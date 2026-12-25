@@ -1,0 +1,28 @@
+{
+ "mob_atlas": {
+  "tipo": "opaco",
+  "color": "tex/mob.png",
+  "normal": "tex/mob_n.png",
+  "rugosidad": "tex/mob_r.png",
+  "metal": 0.15,
+  "variacion": 0.2
+ },
+ "mob_rotulo": {
+  "tipo": "opaco",
+  "color": "tex/mob_rot.png",
+  "rugosidad": 0.55,
+  "metal": 0.0
+ },
+ "mob_calca": {
+  "tipo": "recortado",
+  "color": "tex/mob_calca.png",
+  "rugosidad": 0.75,
+  "metal": 0.0
+ },
+ "mob_malla": {
+  "tipo": "recortado",
+  "color": "tex/mob_malla.png",
+  "rugosidad": 0.45,
+  "metal": 0.6
+ }
+}

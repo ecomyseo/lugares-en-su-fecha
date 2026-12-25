@@ -1,0 +1,385 @@
+{
+ "sur_ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/ladrillo.png",
+  "normal": "tex/ladrillo_n.png",
+  "rugosidad": "tex/ladrillo_r.png",
+  "variacion": 0.25,
+  "m": 1.8
+ },
+ "sur_ladrillo_zoo": {
+  "tipo": "opaco",
+  "color": "tex/ladrillo_zoo.png",
+  "normal": "tex/ladrillo_zoo_n.png",
+  "rugosidad": "tex/ladrillo_zoo_r.png",
+  "variacion": 0.25,
+  "m": 2.4
+ },
+ "sur_ladrillo_arsenal": {
+  "tipo": "opaco",
+  "color": "tex/ladrillo_arsenal.png",
+  "normal": "tex/ladrillo_arsenal_n.png",
+  "rugosidad": "tex/ladrillo_arsenal_r.png",
+  "variacion": 0.25,
+  "m": 1.7
+ },
+ "sur_gneis": {
+  "tipo": "opaco",
+  "color": "tex/gneis.png",
+  "normal": "tex/gneis_n.png",
+  "rugosidad": "tex/gneis_r.png",
+  "variacion": 0.25,
+  "m": 2.6
+ },
+ "sur_caliza": {
+  "tipo": "opaco",
+  "color": "tex/caliza.png",
+  "normal": "tex/caliza_n.png",
+  "rugosidad": "tex/caliza_r.png",
+  "variacion": 0.25,
+  "m": 2.4
+ },
+ "sur_arenisca": {
+  "tipo": "opaco",
+  "color": "tex/arenisca.png",
+  "normal": "tex/arenisca_n.png",
+  "rugosidad": "tex/arenisca_r.png",
+  "variacion": 0.25,
+  "m": 2.0
+ },
+ "sur_granito": {
+  "tipo": "opaco",
+  "color": "tex/granito.png",
+  "normal": "tex/granito_n.png",
+  "rugosidad": "tex/granito_r.png",
+  "variacion": 0.25,
+  "m": 3.0
+ },
+ "sur_pizarra": {
+  "tipo": "opaco",
+  "color": "tex/pizarra.png",
+  "normal": "tex/pizarra_n.png",
+  "rugosidad": "tex/pizarra_r.png",
+  "variacion": 0.25,
+  "m": 2.2
+ },
+ "sur_madera": {
+  "tipo": "opaco",
+  "color": "tex/madera.png",
+  "normal": "tex/madera_n.png",
+  "rugosidad": "tex/madera_r.png",
+  "variacion": 0.25,
+  "m": 1.6
+ },
+ "sur_hormigon": {
+  "tipo": "opaco",
+  "color": "tex/hormigon.png",
+  "normal": "tex/hormigon_n.png",
+  "rugosidad": "tex/hormigon_r.png",
+  "variacion": 0.25,
+  "m": 3.5
+ },
+ "sur_solera": {
+  "tipo": "opaco",
+  "color": "tex/solera.png",
+  "normal": "tex/solera_n.png",
+  "rugosidad": "tex/solera_r.png",
+  "variacion": 0.25,
+  "m": 4.0
+ },
+ "sur_arena": {
+  "tipo": "opaco",
+  "color": "tex/arena.png",
+  "normal": "tex/arena_n.png",
+  "rugosidad": "tex/arena_r.png",
+  "variacion": 0.25,
+  "m": 2.0
+ },
+ "sur_cobre": {
+  "tipo": "opaco",
+  "color": "tex/cobre.png",
+  "normal": "tex/cobre_n.png",
+  "rugosidad": "tex/cobre_r.png",
+  "variacion": 0.25,
+  "m": 2.5
+ },
+ "sur_pizarra_bandas": {
+  "tipo": "opaco",
+  "color": "tex/pizarra_bandas.png",
+  "normal": "tex/pizarra_n.png",
+  "rugosidad": "tex/pizarra_r.png",
+  "variacion": 0.25,
+  "m": 2.2
+ },
+ "sur_rayas": {
+  "tipo": "opaco",
+  "color": "tex/rayas.png",
+  "rugosidad": 0.85,
+  "variacion": 0.2,
+  "m": 1.0
+ },
+ "sur_rayas_v": {
+  "tipo": "opaco",
+  "color": "tex/rayas_v.png",
+  "rugosidad": 0.85,
+  "variacion": 0.2,
+  "m": 1.0
+ },
+ "sur_rayas_a": {
+  "tipo": "opaco",
+  "color": "tex/rayas_a.png",
+  "rugosidad": 0.85,
+  "variacion": 0.2,
+  "m": 1.0
+ },
+ "sur_friso": {
+  "tipo": "opaco",
+  "color": "tex/friso.png",
+  "normal": "tex/friso_n.png",
+  "rugosidad": 0.8,
+  "m": 1.0
+ },
+ "sur_c_wollman": {
+  "tipo": "opaco",
+  "color": "tex/c_wollman.png",
+  "rugosidad": 0.6,
+  "m": 1.0
+ },
+ "sur_c_zoo": {
+  "tipo": "opaco",
+  "color": "tex/c_zoo.png",
+  "rugosidad": 0.6,
+  "m": 1.0
+ },
+ "sur_c_ninos": {
+  "tipo": "opaco",
+  "color": "tex/c_ninos.png",
+  "rugosidad": 0.6,
+  "m": 1.0
+ },
+ "sur_c_cafe": {
+  "tipo": "opaco",
+  "color": "tex/c_cafe.png",
+  "rugosidad": 0.6,
+  "m": 1.0
+ },
+ "sur_c_metro": {
+  "tipo": "opaco",
+  "color": "tex/c_metro.png",
+  "rugosidad": 0.6,
+  "m": 1.0
+ },
+ "sur_c_dairy": {
+  "tipo": "opaco",
+  "color": "tex/c_dairy.png",
+  "rugosidad": 0.6,
+  "m": 1.0
+ },
+ "sur_reloj": {
+  "tipo": "opaco",
+  "color": "tex/reloj.png",
+  "rugosidad": 0.3,
+  "m": 1.0
+ },
+ "sur_malla": {
+  "tipo": "recortado",
+  "color": "tex/malla.png",
+  "rugosidad": 0.45,
+  "metal": 0.6,
+  "m": 1.0
+ },
+ "sur_pintura_crema": {
+  "tipo": "opaco",
+  "color": [
+   0.55,
+   0.45,
+   0.25
+  ],
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "m": 1.0,
+  "variacion": 0.15
+ },
+ "sur_pintura_roja": {
+  "tipo": "opaco",
+  "color": [
+   0.22,
+   0.025,
+   0.018
+  ],
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "m": 1.0,
+  "variacion": 0.15
+ },
+ "sur_pintura_verde": {
+  "tipo": "opaco",
+  "color": [
+   0.028,
+   0.11,
+   0.055
+  ],
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "m": 1.0,
+  "variacion": 0.15
+ },
+ "sur_pintura_blanca": {
+  "tipo": "opaco",
+  "color": [
+   0.55,
+   0.53,
+   0.47
+  ],
+  "rugosidad": 0.6,
+  "metal": 0.0,
+  "m": 1.0,
+  "variacion": 0.25
+ },
+ "sur_pintura_azul": {
+  "tipo": "opaco",
+  "color": [
+   0.05,
+   0.14,
+   0.27
+  ],
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "m": 1.0
+ },
+ "sur_pintura_amarilla": {
+  "tipo": "opaco",
+  "color": [
+   0.62,
+   0.36,
+   0.03
+  ],
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "m": 1.0
+ },
+ "sur_hierro": {
+  "tipo": "opaco",
+  "color": [
+   0.012,
+   0.012,
+   0.013
+  ],
+  "rugosidad": 0.45,
+  "metal": 0.7,
+  "m": 1.0
+ },
+ "sur_bronce": {
+  "tipo": "opaco",
+  "color": [
+   0.045,
+   0.052,
+   0.038
+  ],
+  "rugosidad": 0.4,
+  "metal": 0.85,
+  "m": 1.0,
+  "variacion": 0.4
+ },
+ "sur_bronce_verde": {
+  "tipo": "opaco",
+  "color": [
+   0.07,
+   0.19,
+   0.15
+  ],
+  "rugosidad": 0.55,
+  "metal": 0.6,
+  "m": 1.0,
+  "variacion": 0.4
+ },
+ "sur_dorado": {
+  "tipo": "opaco",
+  "color": [
+   0.72,
+   0.46,
+   0.12
+  ],
+  "rugosidad": 0.32,
+  "metal": 1.0,
+  "m": 1.0,
+  "variacion": 0.2
+ },
+ "sur_vidrio": {
+  "tipo": "vidrio",
+  "color": [
+   0.018,
+   0.025,
+   0.028
+  ],
+  "rugosidad": 0.06,
+  "metal": 0.0,
+  "m": 1.0
+ },
+ "sur_cristal": {
+  "tipo": "vidrio",
+  "color": [
+   0.25,
+   0.3,
+   0.3
+  ],
+  "rugosidad": 0.04,
+  "metal": 0.0,
+  "m": 1.0
+ },
+ "sur_hueco": {
+  "tipo": "opaco",
+  "color": [
+   0.004,
+   0.004,
+   0.004
+  ],
+  "rugosidad": 0.9,
+  "metal": 0.0,
+  "m": 1.0
+ },
+ "sur_agua": {
+  "tipo": "agua",
+  "color": [
+   0.018,
+   0.035,
+   0.025
+  ],
+  "rugosidad": 0.06,
+  "metal": 0.0,
+  "m": 1.0
+ },
+ "sur_espejo": {
+  "tipo": "opaco",
+  "color": [
+   0.5,
+   0.5,
+   0.52
+  ],
+  "rugosidad": 0.08,
+  "metal": 1.0,
+  "m": 1.0
+ },
+ "sur_luz": {
+  "tipo": "emisivo",
+  "color": [
+   1.0,
+   0.72,
+   0.35
+  ],
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "m": 1.0
+ },
+ "sur_globo": {
+  "tipo": "opaco",
+  "color": [
+   0.02,
+   0.2,
+   0.08
+  ],
+  "rugosidad": 0.15,
+  "metal": 0.0,
+  "m": 1.0
+ }
+}

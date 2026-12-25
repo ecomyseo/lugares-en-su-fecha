@@ -1,0 +1,63 @@
+{
+ "ed_muro": {
+  "tipo": "opaco",
+  "color": "tex/muro.png",
+  "normal": "tex/muro_n.png",
+  "rugosidad": 0.88,
+  "metal": 0.0,
+  "variacion": 0.12,
+  "color_vertice": true
+ },
+ "ed_piezas": {
+  "tipo": "opaco",
+  "color": "tex/piezas.png",
+  "normal": "tex/piezas_n.png",
+  "rugosidad": "tex/piezas_r.png",
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "ed_ventana": {
+  "tipo": "ventana",
+  "color": "tex/ventanas.png",
+  "rugosidad": "tex/ventanas_r.png",
+  "metal": 0.0
+ },
+ "ed_lejos": {
+  "tipo": "ventana",
+  "color": "tex/lejos.png",
+  "rugosidad": "tex/lejos_r.png",
+  "metal": 0.0
+ },
+ "ed_rotulo": {
+  "tipo": "opaco",
+  "color": "tex/rotulos.png",
+  "rugosidad": 0.6
+ },
+ "ed_letrero": {
+  "tipo": "recortado",
+  "color": "tex/letrero.png",
+  "rugosidad": 0.5
+ },
+ "ed_arbol": {
+  "tipo": "hoja",
+  "color": "tex/arboles.png",
+  "rugosidad": 0.9,
+  "color_vertice": true,
+  "variacion": 0.25
+ },
+ "ed_agua": {
+  "tipo": "agua",
+  "color": [
+   0.03,
+   0.045,
+   0.05
+  ],
+  "rugosidad": 0.08
+ },
+ "ed_suelo": {
+  "tipo": "opaco",
+  "color": "tex/suelo.png",
+  "rugosidad": 0.92,
+  "color_vertice": true
+ }
+}

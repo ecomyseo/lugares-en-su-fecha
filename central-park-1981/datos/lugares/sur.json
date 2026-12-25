@@ -1,0 +1,1510 @@
+{
+ "lugares": [
+  {
+   "id": "grand_army_plaza",
+   "nombre": "Plaza del Gran Ejército",
+   "original": "Grand Army Plaza",
+   "tipo": "paisaje",
+   "pos": [
+    -150.0,
+    -1090.0
+   ],
+   "llegada": {
+    "pos": [
+     -157.7,
+     -1104.0
+    ],
+    "mira": [
+     -150.0,
+     -1090.0,
+     17.7
+    ]
+   },
+   "ano": "1916",
+   "autor": "Carrère & Hastings (trazado de la plaza)",
+   "resumen": "La entrada de la esquina sureste del parque, entre la Quinta Avenida y la calle 59, con el monumento a Sherman al norte y la fuente Pulitzer al sur. De aquí salían los coches de caballos.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/grand_army_plaza_1.webp",
+     "pie": "Coche de caballos de noche junto a la plaza, 21 de septiembre de 1963.",
+     "ano": "1963",
+     "autor": "wilford peloquin",
+     "licencia": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:6309_NY_3_1963_(51189367596).jpg"
+    },
+    {
+     "f": "fotos/grand_army_plaza_2.webp",
+     "pie": "Coches de caballos junto a Grand Army Plaza, 5 de mayo de 1982.",
+     "ano": "1982",
+     "autor": "Gerd Eichmann",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:New_York-Central_Park-24-Droschke-1982-gje.jpg"
+    }
+   ],
+   "modelo": null,
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "OpenStreetMap (posición; copia del proyecto, 2026)",
+    "https://commons.wikimedia.org/wiki/File:6309_NY_3_1963_(51189367596).jpg",
+    "https://commons.wikimedia.org/wiki/File:New_York-Central_Park-24-Droschke-1982-gje.jpg"
+   ],
+   "dudas": "Que la foto de 1963 sea exactamente de esta acera no está comprobado. El año y los autores del trazado son de referencia general, sin contrastar."
+  },
+  {
+   "id": "sherman",
+   "nombre": "Monumento al general Sherman",
+   "original": "General William Tecumseh Sherman Monument",
+   "tipo": "monumento",
+   "pos": [
+    -127.5,
+    -1088.4
+   ],
+   "llegada": {
+    "pos": [
+     -133.8,
+     -1099.8
+    ],
+    "mira": [
+     -127.5,
+     -1088.4,
+     21.4
+    ]
+   },
+   "ano": "1903",
+   "autor": "Augustus Saint-Gaudens; pedestal de Charles Follen McKim",
+   "resumen": "Sherman a caballo, guiado por una figura alada de la Victoria, sobre pedestal de granito pulido. En 1981 el dorado original se había perdido casi por completo y el bronce estaba oscurecido.",
+   "placa": {
+    "texto": "TO GENERAL\nWILLIAM TECUMSEH SHERMAN\nBORN FEB 8 1820\nDIED FEB 14 1891\nERECTED BY CITIZENS OF NEW YORK\nUNDER THE AUSPICES OF THE\nCHAMBER OF COMMERCE\nOF THE STATE OF NEW YORK",
+    "traduccion": "Al general William Tecumseh Sherman. Nacido el 8 de febrero de 1820, muerto el 14 de febrero de 1891. Erigido por los ciudadanos de Nueva York bajo los auspicios de la Cámara de Comercio del Estado de Nueva York.",
+    "foto": {
+     "f": "fotos/sherman_placa.webp",
+     "pie": "Inscripción del pedestal, fotografiada en 2018; el dorado de la estatua y de las letras es de restauraciones posteriores a 1981.",
+     "ano": "2018",
+     "autor": "Thehornet",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:2018_6_-_WTS_SG_Statue_Base_-_NYC.jpg"
+    }
+   },
+   "fotos": [
+    {
+     "f": "fotos/sherman_1.webp",
+     "pie": "El monumento poco después de inaugurarse, en un álbum de 1906 (entonces aún dorado).",
+     "ano": "1906",
+     "autor": "desconocido (libro «Scenes of modern New York», 1906)",
+     "licencia": "sin restricciones de derechos conocidas",
+     "url": "https://commons.wikimedia.org/wiki/File:Scenes_of_modern_New_York._(1906)_(14753239776).jpg"
+    }
+   ],
+   "modelo": "bethesda_sherman",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/bethesda/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Scenes_of_modern_New_York._(1906)_(14753239776).jpg",
+    "https://commons.wikimedia.org/wiki/File:2018_6_-_WTS_SG_Statue_Base_-_NYC.jpg"
+   ],
+   "dudas": "En la foto de la placa (2018) el dorado y el entorno no son los de 1981. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "pulitzer",
+   "nombre": "Fuente Pulitzer (Pomona)",
+   "original": "Pulitzer Memorial Fountain",
+   "tipo": "fuente",
+   "pos": [
+    -172.0,
+    -1171.0
+   ],
+   "llegada": {
+    "pos": [
+     -165.2,
+     -1158.7
+    ],
+    "mira": [
+     -172.0,
+     -1171.0,
+     21.3
+    ]
+   },
+   "ano": "1916",
+   "autor": "Karl Bitter (figura terminada por Karl Gruppe e Isidore Konti); arquitectos Carrère & Hastings",
+   "resumen": "Fuente de tazas escalonadas pagada con el legado de Joseph Pulitzer, coronada por Pomona, diosa de la abundancia, con su cesta de fruta. En 1981 la piedra estaba muy gastada.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/pulitzer_1.webp",
+     "pie": "La Pomona y las tazas de la fuente, 5 de mayo de 1982.",
+     "ano": "1982",
+     "autor": "Gerd Eichmann",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:New_York-Central_Park-20-Brunnen-1982-gje.jpg"
+    }
+   ],
+   "modelo": "sur_pulitzer",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:New_York-Central_Park-20-Brunnen-1982-gje.jpg"
+   ],
+   "dudas": "Está al sur de la calle 59, en el borde o justo fuera del rectángulo de 2 km²: el juego tiene el modelo, pero hay que comprobar andando que se llega bien. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "the_pond",
+   "nombre": "El Estanque",
+   "original": "The Pond",
+   "tipo": "lago",
+   "pos": [
+    -247.3,
+    -918.7
+   ],
+   "llegada": {
+    "pos": [
+     -237.7,
+     -924.0
+    ],
+    "mira": [
+     -247.3,
+     -918.7,
+     9.7
+    ]
+   },
+   "ano": "1860",
+   "autor": "Frederick Law Olmsted y Calvert Vaux",
+   "resumen": "Estanque artificial de la esquina sureste, bajo el nivel de la calle. En 1981 estaba colmatado y cubierto de vegetación, pendiente del dragado anunciado en la primera fase de la restauración.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/the_pond_1.webp",
+     "pie": "El estanque y el puente Gapstow, 25 de septiembre de 2016: las orillas se rehicieron después de 1981.",
+     "ano": "2016",
+     "autor": "Mjburgesswiki",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Gapstow_Bridge_in_autumn.jpg"
+    }
+   ],
+   "modelo": null,
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "OpenStreetMap (posición; copia del proyecto, 2026)",
+    "https://commons.wikimedia.org/wiki/File:Gapstow_Bridge_in_autumn.jpg"
+   ],
+   "dudas": "La foto es posterior a 1982 y la orilla actual es la de la restauración de 2000-2001. No hay foto libre de la época desde la orilla."
+  },
+  {
+   "id": "cartel_pond",
+   "nombre": "Cartel de la restauración del Estanque",
+   "original": "Central Park Restoration: Phase 1 · The Pond-scape",
+   "tipo": "placa",
+   "pos": [
+    -186.8,
+    -946.1
+   ],
+   "llegada": {
+    "pos": [
+     -181.5,
+     -949.0
+    ],
+    "mira": [
+     -186.8,
+     -946.1,
+     11.0
+    ]
+   },
+   "ano": "1980",
+   "autor": "Departamento de Parques de Nueva York y Central Park Conservancy",
+   "resumen": "Cartel verde en varios idiomas, junto a la barandilla sobre el Estanque, que anunciaba el dragado y la nueva plantación. Se veía en enero de 1981.",
+   "placa": {
+    "texto": "CENTRAL PARK RESTORATION:\nPhase 1\nRestoration of this internationally famous corner is now underway.\n\nThe Pond-scape\nExcavated in 1860, this man-made body of water soon became New York's favorite vista. Now silted up and overgrown, it will be dredged and the excavated material recycled into new topsoil for use in re-landscaping the slopes around it.",
+    "traduccion": "Restauración de Central Park: fase 1. La restauración de este rincón de fama internacional ya está en marcha. El paisaje del Estanque: excavada en 1860, esta masa de agua artificial pronto se convirtió en la vista favorita de Nueva York. Hoy, colmatada e invadida por la vegetación, se dragará y el material extraído se reciclará como tierra nueva para volver a ajardinar las laderas que la rodean.",
+    "foto": {
+     "f": "fotos/cartel_pond_placa.webp",
+     "pie": "Los dos paneles del cartel, enero de 1981. (Recortada.)",
+     "ano": "1981",
+     "autor": "LBM1948",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Nueva_York,_Central_Park_(1981)_05.jpg"
+    }
+   },
+   "fotos": [
+    {
+     "f": "fotos/cartel_pond_1.webp",
+     "pie": "El cartel con su banco y su barandilla, enero de 1981.",
+     "ano": "1981",
+     "autor": "LBM1948",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Nueva_York,_Central_Park_(1981)_05.jpg"
+    }
+   ],
+   "modelo": "cartel_pond",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/mobiliario/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Nueva_York,_Central_Park_(1981)_05.jpg"
+   ],
+   "dudas": "El texto se ha leído de una foto de baja resolución; la columna inglesa se lee bien pero conviene revisarla. La letra pequeña de la izquierda no se lee y no se ha transcrito. La fecha de colocación (1980) es aproximada."
+  },
+  {
+   "id": "gapstow",
+   "nombre": "Puente Gapstow",
+   "original": "Gapstow Bridge",
+   "tipo": "puente",
+   "pos": [
+    -193.8,
+    -853.7
+   ],
+   "llegada": {
+    "pos": [
+     -201.5,
+     -867.7
+    ],
+    "mira": [
+     -193.8,
+     -853.7,
+     12.0
+    ]
+   },
+   "ano": "1896",
+   "autor": "Howard & Caudwell",
+   "resumen": "Arco rústico de esquisto de Manhattan sobre el brazo norte del Estanque; sustituyó a uno de madera. En 1981 tenía más hiedra y las orillas más cerradas que hoy.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/gapstow_1.webp",
+     "pie": "El puente reflejado en el Estanque. Foto antigua en blanco y negro, de fecha no anotada.",
+     "ano": "desconocido",
+     "autor": "desconocido",
+     "licencia": "dominio público",
+     "url": "https://commons.wikimedia.org/wiki/File:Central_Park_New_York_City_New_York_26.jpg"
+    }
+   ],
+   "modelo": "arco_Gapstow",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Central_Park_New_York_City_New_York_26.jpg"
+   ],
+   "dudas": "La foto es de dominio público pero su ficha no da año ni autor."
+  },
+  {
+   "id": "santuario_aves",
+   "nombre": "Santuario de aves (promontorio del Estanque)",
+   "original": "Bird Sanctuary / The Promontory",
+   "tipo": "paisaje",
+   "pos": [
+    -288.8,
+    -905.7
+   ],
+   "llegada": {
+    "pos": [
+     -279.1,
+     -888.2
+    ],
+    "mira": [
+     -288.8,
+     -905.7,
+     25.2
+    ]
+   },
+   "ano": "años treinta (cierre al público)",
+   "autor": "",
+   "resumen": "Península arbolada en el Estanque, vallada y cerrada al público desde los años treinta; en 1981 era un matorral sin cuidar. El nombre «Hallett Nature Sanctuary» es posterior (1986).",
+   "placa": null,
+   "fotos": [],
+   "modelo": null,
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "OpenStreetMap (posición; copia del proyecto, 2026)"
+   ],
+   "dudas": "Sin foto libre. La valla concreta de 1981 (malla metálica) es supuesta."
+  },
+  {
+   "id": "moore",
+   "nombre": "Busto de Thomas Moore",
+   "original": "Thomas Moore",
+   "tipo": "estatua",
+   "pos": [
+    -144.4,
+    -964.5
+   ],
+   "llegada": {
+    "pos": [
+     -150.5,
+     -961.1
+    ],
+    "mira": [
+     -144.4,
+     -964.5,
+     15.5
+    ]
+   },
+   "ano": "1879",
+   "autor": "Dennis B. Sheahan",
+   "resumen": "Busto en bronce del poeta irlandés sobre un alto pedestal de granito, entre el Estanque y la Quinta Avenida.",
+   "placa": {
+    "texto": "MOORE",
+    "traduccion": "Moore (Thomas Moore, poeta irlandés, 1779-1852).",
+    "foto": {
+     "f": "fotos/moore_placa.webp",
+     "pie": "El nombre en el pedestal, 2011.",
+     "ano": "2011",
+     "autor": "Jim.henderson",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Thomas_Moore_bust_CP_jeh.jpg"
+    }
+   },
+   "fotos": [
+    {
+     "f": "fotos/moore_1.webp",
+     "pie": "El busto de Moore en un día de sol, 2011.",
+     "ano": "2011",
+     "autor": "Jim.henderson",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Thomas_Moore_bust_CP_jeh.jpg"
+    }
+   ],
+   "modelo": null,
+   "fuentes": [
+    "OpenStreetMap (posición; copia del proyecto, 2026)",
+    "https://commons.wikimedia.org/wiki/File:Thomas_Moore_bust_CP_jeh.jpg"
+   ],
+   "dudas": "Posición de OpenStreetMap (hoy): no está comprobado que en 1981 estuviera en el mismo punto. No tiene modelo en el juego. Hacia dónde mira el busto es supuesto. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "wollman",
+   "nombre": "Pista Wollman (cerrada)",
+   "original": "Wollman Memorial Rink",
+   "tipo": "juego",
+   "pos": [
+    -252.5,
+    -758.5
+   ],
+   "llegada": {
+    "pos": [
+     -264.6,
+     -780.4
+    ],
+    "mira": [
+     -252.5,
+     -758.5,
+     11.2
+    ]
+   },
+   "ano": "1950",
+   "autor": "Departamento de Parques",
+   "resumen": "Pista de patinaje al aire libre. Se cerró a finales de 1980 al combarse la solera de hormigón y no reabrió hasta 1986: en 1981 era un recinto en obras, vallado y sin patinadores.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/wollman_1.webp",
+     "pie": "La pista en funcionamiento en 1953; en 1981 estaba cerrada y con la solera rota.",
+     "ano": "1953",
+     "autor": "Gottscho-Schleisner Collection",
+     "licencia": "dominio público",
+     "url": "https://commons.wikimedia.org/wiki/File:Wollman_Skating_Rink,_Central_Park._LOC_gsc.5a30006.jpg"
+    }
+   ],
+   "modelo": "sur_wollman_solera",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Wollman_Skating_Rink,_Central_Park._LOC_gsc.5a30006.jpg"
+   ],
+   "dudas": "No hay foto libre de la pista cerrada; el aspecto de la obra en 1981 es supuesto."
+  },
+  {
+   "id": "arsenal",
+   "nombre": "El Arsenal",
+   "original": "The Arsenal",
+   "tipo": "edificio",
+   "pos": [
+    17.0,
+    -773.3
+   ],
+   "llegada": {
+    "pos": [
+     36.3,
+     -783.9
+    ],
+    "mira": [
+     17.0,
+     -773.3,
+     19.9
+    ]
+   },
+   "ano": "1847-1851",
+   "autor": "Martin E. Thompson",
+   "resumen": "Antiguo arsenal de ladrillo con torres de aire almenado, anterior al parque. En 1981 alojaba las oficinas del Departamento de Parques.",
+   "placa": {
+    "texto": "CENTRAL PARK\nHAS BEEN DESIGNATED A\nREGISTERED NATIONAL\nHISTORIC LANDMARK\nUNDER THE PROVISIONS OF THE\nHISTORIC SITES ACT OF AUGUST 21, 1935\nTHIS SITE POSSESSES EXCEPTIONAL VALUE\nIN COMMEMORATING AND ILLUSTRATING\nTHE HISTORY OF THE UNITED STATES\nU.S. DEPARTMENT OF THE INTERIOR\nNATIONAL PARK SERVICE\n1965",
+    "traduccion": "Central Park ha sido declarado Monumento Histórico Nacional registrado. Conforme a la Ley de Lugares Históricos de 21 de agosto de 1935, este lugar posee un valor excepcional para conmemorar e ilustrar la historia de los Estados Unidos. Departamento del Interior, Servicio de Parques Nacionales. 1965.",
+    "foto": {
+     "f": "fotos/arsenal_placa.webp",
+     "pie": "La placa de 1965, fotografiada en 2009.",
+     "ano": "2009",
+     "autor": "Andrew Russeth from New York, New York",
+     "licencia": "CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Central_Park_plaque_at_the_Arsenal_(4002496247).jpg"
+    }
+   },
+   "fotos": [
+    {
+     "f": "fotos/arsenal_1.webp",
+     "pie": "El Arsenal en 1914; las casetas y la valla rústica ya no estaban en 1981.",
+     "ano": "1914",
+     "autor": "Underhill, Irving, -1960, photographer",
+     "licencia": "dominio público",
+     "url": "https://commons.wikimedia.org/wiki/File:Arsenal_Central_Park_LCCN97517295.jpg"
+    }
+   ],
+   "modelo": "sur_arsenal",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Arsenal_Central_Park_LCCN97517295.jpg",
+    "https://commons.wikimedia.org/wiki/File:Central_Park_plaque_at_the_Arsenal_(4002496247).jpg"
+   ],
+   "dudas": "La foto de la placa se titula «en el Arsenal», pero el muro que se ve es de piedra gris y no de ladrillo: falta comprobar en qué pared estaba en 1981."
+  },
+  {
+   "id": "zoo",
+   "nombre": "Zoo de 1934 (estanque de los leones marinos)",
+   "original": "Central Park Menagerie",
+   "tipo": "edificio",
+   "pos": [
+    -37.2,
+    -743.6
+   ],
+   "llegada": {
+    "pos": [
+     -43.5,
+     -755.0
+    ],
+    "mira": [
+     -37.2,
+     -743.6,
+     14.6
+    ]
+   },
+   "ano": "1934",
+   "autor": "Aymar Embury II; frisos de Frederick G. R. Roth",
+   "resumen": "El viejo zoo de ladrillo, con jaulas, casa de los leones, cafetería y el estanque central de leones marinos. En 1981 seguía abierto pero muy deteriorado; cerró en 1983.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/zoo_1.webp",
+     "pie": "Verja, alambre de espino y jaulas en febrero de 1983, con el zoo recién vaciado.",
+     "ano": "1983",
+     "autor": "Cisum.ili.dilm",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Harbinger_of_Zoo.jpg"
+    }
+   ],
+   "modelo": "sur_focas",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Harbinger_of_Zoo.jpg"
+   ],
+   "dudas": "La única foto libre cercana es de 1983; se ha recortado para quitar el cartel de traslado de los animales, que en 1981 no estaba."
+  },
+  {
+   "id": "reloj_delacorte",
+   "nombre": "Reloj musical Delacorte",
+   "original": "Delacorte Musical Clock",
+   "tipo": "monumento",
+   "pos": [
+    15.1,
+    -716.0
+   ],
+   "llegada": {
+    "pos": [
+     9.3,
+     -726.5
+    ],
+    "mira": [
+     15.1,
+     -716.0,
+     20.2
+    ]
+   },
+   "ano": "1965",
+   "autor": "Andrea Spadini (animales); Edward Coe Embury (arquitecto)",
+   "resumen": "Reloj sobre una arcada de ladrillo entre el zoo y el zoo infantil, con animales de bronce que tocan instrumentos y giran cada media hora.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/reloj_delacorte_1.webp",
+     "pie": "El reloj sobre la arcada, 2018. Los carteles y el pavimento pueden ser posteriores a 1981.",
+     "ano": "2018",
+     "autor": "David Wilson",
+     "licencia": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Delacorte_Clock_with_arcaded_gateway,_Central_Park.jpg"
+    }
+   ],
+   "modelo": "sur_reloj",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Delacorte_Clock_with_arcaded_gateway,_Central_Park.jpg"
+   ],
+   "dudas": "No hay foto libre anterior a 1983. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "zoo_infantil",
+   "nombre": "Zoo infantil",
+   "original": "Lehman Children's Zoo",
+   "tipo": "juego",
+   "pos": [
+    77.0,
+    -683.5
+   ],
+   "llegada": {
+    "pos": [
+     69.3,
+     -697.5
+    ],
+    "mira": [
+     77.0,
+     -683.5,
+     18.2
+    ]
+   },
+   "ano": "1961",
+   "autor": "Edward Coe Embury; puertas de Paul Manship",
+   "resumen": "Pequeño zoo para niños al norte del de 1934, abierto en 1981, con figuras de cuento y animales de granja.",
+   "placa": null,
+   "fotos": [],
+   "modelo": "sur_zoo_ninos",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)"
+   ],
+   "dudas": "Sin foto libre. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "dairy",
+   "nombre": "La Lechería",
+   "original": "The Dairy",
+   "tipo": "edificio",
+   "pos": [
+    -187.3,
+    -612.2
+   ],
+   "llegada": {
+    "pos": [
+     -195.0,
+     -626.2
+    ],
+    "mira": [
+     -187.3,
+     -612.2,
+     23.6
+    ]
+   },
+   "ano": "1870",
+   "autor": "Calvert Vaux",
+   "resumen": "Casita neogótica de piedra y madera donde se vendía leche fresca a los niños. Reabrió restaurada en noviembre de 1979 como primer centro de visitantes; la galería de madera se reconstruyó en 1981.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/dairy_1.webp",
+     "pie": "La Lechería con su galería reconstruida, 2013.",
+     "ano": "2013",
+     "autor": "Ingfbruno",
+     "licencia": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:3030-Central_Park-The_Dairy.JPG"
+    }
+   ],
+   "modelo": "sur_dairy",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:3030-Central_Park-The_Dairy.JPG"
+   ],
+   "dudas": "No está fijado en qué mes de 1981 quedó terminada la galería. No hay foto libre de la época."
+  },
+  {
+   "id": "ajedrez",
+   "nombre": "Casa de ajedrez y damas",
+   "original": "Chess and Checkers House",
+   "tipo": "juego",
+   "pos": [
+    -265.5,
+    -611.9
+   ],
+   "llegada": {
+    "pos": [
+     -272.7,
+     -625.0
+    ],
+    "mira": [
+     -265.5,
+     -611.9,
+     26.6
+    ]
+   },
+   "ano": "1952",
+   "autor": "Departamento de Parques",
+   "resumen": "Pabellón octogonal de ladrillo sobre la roca Kinderberg, rodeado de mesas de piedra con tablero.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/ajedrez_1.webp",
+     "pie": "El pabellón de ladrillo en 2016: la pérgola con glicinia probablemente no estaba en 1981. (Recortada.)",
+     "ano": "2016",
+     "autor": "Rhododendrites",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Central_Park_Chess_and_Checkers_House_1.jpg"
+    }
+   ],
+   "modelo": "sur_ajedrez",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Central_Park_Chess_and_Checkers_House_1.jpg"
+   ],
+   "dudas": "La foto es de 2016; la pérgola y los bancos pueden ser de la reforma de los años ochenta."
+  },
+  {
+   "id": "carrusel",
+   "nombre": "El carrusel",
+   "original": "Friedsam Memorial Carousel",
+   "tipo": "juego",
+   "pos": [
+    -318.7,
+    -520.8
+   ],
+   "llegada": {
+    "pos": [
+     -327.4,
+     -536.6
+    ],
+    "mira": [
+     -318.7,
+     -520.8,
+     21.8
+    ]
+   },
+   "ano": "1951",
+   "autor": "Caballos tallados por Solomon Stein y Harry Goldstein (hacia 1908)",
+   "resumen": "Tiovivo de caballos de madera en una caseta poligonal de ladrillo de 1951. En 1981 estaba sin renovar (la renovación fue en 1982).",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/carrusel_1.webp",
+     "pie": "La caseta del carrusel, 2011; en 1981 se veía más gastada.",
+     "ano": "2011",
+     "autor": "Jim.henderson",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:CP_Carousel_spring_jeh.jpg"
+    },
+    {
+     "f": "fotos/carrusel_2.webp",
+     "pie": "Los caballos de madera, 2015.",
+     "ano": "2015",
+     "autor": "MusikAnimal",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Central_Park_Carousel_interior_in_2015.JPG"
+    }
+   ],
+   "modelo": "sur_carrusel",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:CP_Carousel_spring_jeh.jpg",
+    "https://commons.wikimedia.org/wiki/File:Central_Park_Carousel_interior_in_2015.JPG"
+   ],
+   "dudas": "Sin foto libre de la época. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "heckscher_juegos",
+   "nombre": "Parque infantil Heckscher",
+   "original": "Heckscher Playground",
+   "tipo": "juego",
+   "pos": [
+    -509.0,
+    -664.6
+   ],
+   "llegada": {
+    "pos": [
+     -499.3,
+     -647.1
+    ],
+    "mira": [
+     -509.0,
+     -664.6,
+     18.8
+    ]
+   },
+   "ano": "1926",
+   "autor": "Legado de August Heckscher; zona de agua de Richard Dattner (1973)",
+   "resumen": "El mayor parque infantil del sur del parque, reabierto hacia 1977 tras las obras del metro, con columpios y la zona de agua de Dattner.",
+   "placa": null,
+   "fotos": [],
+   "modelo": "sur_juegos",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "OpenStreetMap (posición; copia del proyecto, 2026)",
+    "salida/sur/instancias.json (posición del modelo del juego)"
+   ],
+   "dudas": "Sin foto libre de la época. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "heckscher_campos",
+   "nombre": "Campos de béisbol Heckscher",
+   "original": "Heckscher Ballfields",
+   "tipo": "juego",
+   "pos": [
+    -469.7,
+    -501.3
+   ],
+   "llegada": {
+    "pos": [
+     -476.9,
+     -514.4
+    ],
+    "mira": [
+     -469.7,
+     -501.3,
+     19.1
+    ]
+   },
+   "ano": "1926 (campos)",
+   "autor": "",
+   "resumen": "Seis diamantes de sóftbol de tierra y césped muy gastado, con pantallas de malla detrás del bateador.",
+   "placa": null,
+   "fotos": [],
+   "modelo": null,
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "OpenStreetMap (posición; copia del proyecto, 2026)"
+   ],
+   "dudas": "Sin foto libre identificada con seguridad. El año es el del parque Heckscher."
+  },
+  {
+   "id": "umpire_rock",
+   "nombre": "La roca del Árbitro",
+   "original": "Umpire Rock (Rat Rock)",
+   "tipo": "paisaje",
+   "pos": [
+    -528.7,
+    -608.9
+   ],
+   "llegada": {
+    "pos": [
+     -517.1,
+     -587.9
+    ],
+    "mira": [
+     -528.7,
+     -608.9,
+     27.1
+    ]
+   },
+   "ano": "",
+   "autor": "",
+   "resumen": "Gran afloramiento de esquisto de Manhattan pulido por los glaciares, al que se subían escaladores; domina los campos de Heckscher.",
+   "placa": null,
+   "fotos": [],
+   "modelo": null,
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "OpenStreetMap (posición; copia del proyecto, 2026)"
+   ],
+   "dudas": "Sin foto libre. Las pintadas concretas de 1981 son supuestas."
+  },
+  {
+   "id": "tavern",
+   "nombre": "Tavern on the Green",
+   "original": "Tavern on the Green",
+   "tipo": "edificio",
+   "pos": [
+    -517.2,
+    -266.0
+   ],
+   "llegada": {
+    "pos": [
+     -495.3,
+     -278.1
+    ],
+    "mira": [
+     -517.2,
+     -266.0,
+     29.8
+    ]
+   },
+   "ano": "1870 (redil); restaurante desde 1934",
+   "autor": "Jacob Wrey Mould (redil original)",
+   "resumen": "El antiguo redil de ladrillo de las ovejas, convertido en restaurante. Warner LeRoy lo reabrió en 1976 con el salón de cristal y luces en los árboles; aquí acababa el maratón.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/tavern_1.webp",
+     "pie": "La terraza y el edificio en 1944, antes de la reforma de 1976 (sin el salón de cristal).",
+     "ano": "1944",
+     "autor": "Gottscho-Schleisner Collection",
+     "licencia": "dominio público",
+     "url": "https://commons.wikimedia.org/wiki/File:Tavern_on_the_Green,_Central_Park._LOC_gsc.5a10774.jpg"
+    }
+   ],
+   "modelo": "sur_tavern",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Tavern_on_the_Green,_Central_Park._LOC_gsc.5a10774.jpg"
+   ],
+   "dudas": "La foto es anterior a la reforma de 1976. Se incluye en este sector aunque queda a la altura de las calles 66-67. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "maine",
+   "nombre": "Monumento nacional al Maine",
+   "original": "USS Maine National Monument",
+   "tipo": "monumento",
+   "pos": [
+    -802.0,
+    -715.0
+   ],
+   "llegada": {
+    "pos": [
+     -812.6,
+     -725.6
+    ],
+    "mira": [
+     -802.0,
+     -715.0,
+     32.7
+    ]
+   },
+   "ano": "1913",
+   "autor": "H. Van Buren Magonigle (arquitecto) y Attilio Piccirilli (esculturas)",
+   "resumen": "Pilono de piedra en la Puerta de los Mercaderes, con grupos de mármol en la base y arriba Columbia sobre un carro tirado por tres hipocampos, de bronce dorado. Recuerda a los muertos del acorazado Maine (1898).",
+   "placa": {
+    "texto": "TO\nTHE VALIANT SEAMEN\nWHO PERISHED IN THE\nMAINE\nBY FATE UNWARNED\nIN DEATH UNAFRAID\nMDCCCXCVIII\nMCMXII\n\n(cara opuesta)\nTO\nTHE FREEMEN\nWHO DIED IN THE\nWAR WITH SPAIN\nTHAT OTHERS\nMIGHT BE FREE\nMDCCCXCVIII\nMCMXII",
+    "traduccion": "A los valientes marineros que perecieron en el Maine, sin aviso del destino, sin miedo ante la muerte. 1898, 1912. / A los hombres libres que murieron en la guerra con España para que otros pudieran ser libres. 1898, 1912.",
+    "foto": {
+     "f": "fotos/maine_placa.webp",
+     "pie": "La dedicatoria a los marineros del Maine, 2024. (Recortada.)",
+     "ano": "2024",
+     "autor": "Photograph by Mike Peel (www.mikepeel.net).",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_240.jpg"
+    }
+   },
+   "fotos": [
+    {
+     "f": "fotos/maine_1.webp",
+     "pie": "Inauguración del monumento, 30 de mayo de 1913.",
+     "ano": "1913",
+     "autor": "Bain News Service, publisher",
+     "licencia": "dominio público",
+     "url": "https://commons.wikimedia.org/wiki/File:MAINE_Mon%27t_(i.e.,_Monument)_unveiled_LCCN2014693081.jpg"
+    }
+   ],
+   "modelo": "sur_maine",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_246.jpg",
+    "https://commons.wikimedia.org/wiki/File:MAINE_Mon%27t_(i.e.,_Monument)_unveiled_LCCN2014693081.jpg",
+    "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_240.jpg"
+   ],
+   "dudas": "En los lados hay además listas con los nombres de los muertos, no transcritas. El orden de las caras (cuál mira a la plaza) no está comprobado. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "colon",
+   "nombre": "Monumento a Colón",
+   "original": "Columbus Monument",
+   "tipo": "monumento",
+   "pos": [
+    -878.0,
+    -735.0
+   ],
+   "llegada": {
+    "pos": [
+     -884.3,
+     -746.4
+    ],
+    "mira": [
+     -878.0,
+     -735.0,
+     36.1
+    ]
+   },
+   "ano": "1892",
+   "autor": "Gaetano Russo",
+   "resumen": "Colón en lo alto de una columna de granito con proas y anclas de bronce, en el centro de Columbus Circle; regalo de los italianos de América en el cuarto centenario.",
+   "placa": {
+    "texto": "TO\nCHRISTOPHER COLUMBUS\nTHE ITALIANS RESIDENT IN AMERICA,\nSCOFFED AT BEFORE,\nDURING THE VOYAGE, MENACED,\nAFTER IT, CHAINED,\nAS GENEROUS AS OPPRESSED,\nTO THE WORLD HE GAVE A WORLD.\n\nJOY AND GLORY\nNEVER UTTERED A MORE THRILLING CALL\nTHAN THAT WHICH RESOUNDED\nFROM THE CONQUERED OCEAN\nIN SIGHT OF THE FIRST AMERICAN ISLAND\nLAND! LAND!\n\nON THE XII OF OCTOBER MDCCCXCII\nTHE FOURTH CENTENARY\nOF THE DISCOVERY OF AMERICA\nIN IMPERISHABLE REMEMBRANCE",
+    "traduccion": "A Cristóbal Colón, los italianos residentes en América. Escarnecido antes, amenazado durante el viaje, encadenado después; tan generoso como oprimido, al mundo le dio un mundo. La alegría y la gloria no lanzaron nunca un grito más emocionante que el que resonó desde el océano conquistado a la vista de la primera isla americana: ¡tierra, tierra! El 12 de octubre de 1892, cuarto centenario del descubrimiento de América, en recuerdo imperecedero.",
+    "foto": {
+     "f": "fotos/colon_placa.webp",
+     "pie": "Dedicatoria del pedestal, 2024. (Recortada.)",
+     "ano": "2024",
+     "autor": "Photograph by Mike Peel (www.mikepeel.net).",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_235.jpg"
+    }
+   },
+   "fotos": [
+    {
+     "f": "fotos/colon_1.webp",
+     "pie": "La columna de Colón en 1893.",
+     "ano": "1893",
+     "autor": "desconocido",
+     "licencia": "dominio público",
+     "url": "https://commons.wikimedia.org/wiki/File:(King1893NYC)_pg188_COLUMBUS_STATUE,_59TH_STREET,_BROADWAY_AND_EIGHTH_AVENUE.jpg"
+    }
+   ],
+   "modelo": "sur_colon",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/sur/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_234.jpg",
+    "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_231.jpg",
+    "https://commons.wikimedia.org/wiki/File:(King1893NYC)_pg188_COLUMBUS_STATUE,_59TH_STREET,_BROADWAY_AND_EIGHTH_AVENUE.jpg",
+    "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_235.jpg"
+   ],
+   "dudas": "Hay otra cara con el mismo texto en italiano, no incluida entera. En 1981 la columna estaba rodeada de tráfico y sin las fuentes actuales: comprobar que el punto de llegada no cae en calzada."
+  },
+  {
+   "id": "bolivar",
+   "nombre": "Estatua de Simón Bolívar",
+   "original": "Simón Bolívar",
+   "tipo": "estatua",
+   "pos": [
+    -358.0,
+    -991.3
+   ],
+   "llegada": {
+    "pos": [
+     -363.3,
+     -1000.9
+    ],
+    "mira": [
+     -358.0,
+     -991.3,
+     22.7
+    ]
+   },
+   "ano": "1921",
+   "autor": "Sally James Farnham",
+   "resumen": "Bolívar a caballo sobre un pedestal de granito negro con escudos, en la entrada de la Sexta Avenida (Puerta de los Artistas). Se colocó aquí en 1951.",
+   "placa": {
+    "texto": "SIMON BOLIVAR\nEL LIBERTADOR\n\nNACIO EN CARACAS\nEL 24 DE JULIO DE 1783\nMURIO EN SANTA MARTA\nEL 17 DE DICIEMBRE\nDE 1830",
+    "traduccion": "Simón Bolívar, el Libertador. Nació en Caracas el 24 de julio de 1783; murió en Santa Marta el 17 de diciembre de 1830.",
+    "foto": {
+     "f": "fotos/bolivar_placa.webp",
+     "pie": "Frente del pedestal, fotografiado en 2026.",
+     "ano": "2026",
+     "autor": "HAL333",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar_Monument.jpg"
+    }
+   },
+   "fotos": [
+    {
+     "f": "fotos/bolivar_1.webp",
+     "pie": "Bolívar a caballo, 2006.",
+     "ano": "2006",
+     "autor": "The original uploader was David Shankbone at Engli",
+     "licencia": "CC BY 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:SimonBolivarCentralParkNYC.JPG"
+    }
+   ],
+   "modelo": "bethesda_bolivar",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/bethesda/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:SimonBolivarCentralParkNYC.JPG",
+    "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar_Monument.jpg"
+   ],
+   "dudas": "La inscripción está en castellano sin tildes, tal como está grabada. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "san_martin",
+   "nombre": "Estatua del general José de San Martín",
+   "original": "General José de San Martín",
+   "tipo": "estatua",
+   "pos": [
+    -430.3,
+    -955.1
+   ],
+   "llegada": {
+    "pos": [
+     -435.6,
+     -964.7
+    ],
+    "mira": [
+     -430.3,
+     -955.1,
+     24.9
+    ]
+   },
+   "ano": "1950 (colocada en 1951)",
+   "autor": "Copia de la de Louis-Joseph Daumas en Buenos Aires (1862)",
+   "resumen": "San Martín a caballo señalando el camino, regalo de la ciudad de Buenos Aires, junto a Central Park South.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/san_martin_1.webp",
+     "pie": "La estatua de San Martín, 2019.",
+     "ano": "2019",
+     "autor": "Jay Dobkin",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Central_Park_statue_of_Jos%C3%A9_de_San_Mart%C3%ADn.jpg"
+    }
+   ],
+   "modelo": "bethesda_sanmartin",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/bethesda/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Central_Park_statue_of_Jos%C3%A9_de_San_Mart%C3%ADn.jpg"
+   ],
+   "dudas": "La inscripción no se ha podido leer en ninguna foto libre: se deja sin placa. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "marti",
+   "nombre": "Estatua de José Martí",
+   "original": "José Martí",
+   "tipo": "estatua",
+   "pos": [
+    -382.7,
+    -954.2
+   ],
+   "llegada": {
+    "pos": [
+     -388.0,
+     -963.8
+    ],
+    "mira": [
+     -382.7,
+     -954.2,
+     24.4
+    ]
+   },
+   "ano": "1959 (colocada en 1965)",
+   "autor": "Anna Hyatt Huntington",
+   "resumen": "El poeta y patriota cubano, herido de muerte, sobre un caballo encabritado; alto pedestal de granito negro.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/marti_1.webp",
+     "pie": "Martí en su caballo encabritado, 2006.",
+     "ano": "2006",
+     "autor": "David Shankbone",
+     "licencia": "dominio público",
+     "url": "https://commons.wikimedia.org/wiki/File:JoseMartiCentralParkNYC.JPG"
+    }
+   ],
+   "modelo": "bethesda_marti",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/bethesda/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:JoseMartiCentralParkNYC.JPG"
+   ],
+   "dudas": "La inscripción del pedestal no se ha podido leer en ninguna foto libre: se deja sin placa. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "septimo_regimiento",
+   "nombre": "Monumento al 7.º Regimiento",
+   "original": "Seventh Regiment Memorial",
+   "tipo": "monumento",
+   "pos": [
+    -424.3,
+    -98.0
+   ],
+   "llegada": {
+    "pos": [
+     -415.5,
+     -102.8
+    ],
+    "mira": [
+     -424.3,
+     -98.0,
+     32.6
+    ]
+   },
+   "ano": "1874",
+   "autor": "John Quincy Adams Ward; pedestal de Richard Morris Hunt",
+   "resumen": "Un soldado de la Unión en bronce, apoyado en su fusil, sobre pedestal de granito, junto al West Drive cerca de la calle 67.",
+   "placa": {
+    "texto": "IN HONOR OF THE MEMBERS\nOF THE\nSEVENTH REGIMENT N.G.S.N.Y.\nFIFTY EIGHT IN NUMBER\nWHO GAVE THEIR LIVES\nIN\nDEFENCE OF THE UNION\n1861-1865\n\n(otra cara)\nERECTED\nBY THE\nSEVENTH REGIMENT\nNATIONAL GUARD S.N.Y.\nMDCCCLXXIII",
+    "traduccion": "En honor de los miembros del 7.º Regimiento de la Guardia Nacional del Estado de Nueva York, cincuenta y ocho en total, que dieron su vida en defensa de la Unión, 1861-1865. / Erigido por el 7.º Regimiento de la Guardia Nacional del Estado de Nueva York, 1873.",
+    "foto": {
+     "f": "fotos/septimo_regimiento_placa.webp",
+     "pie": "La dedicatoria del pedestal, 2025.",
+     "ano": "2025",
+     "autor": "Rosebudd56",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Inscription_on_Seventh_Regiment_Memorial_base.jpg"
+    }
+   },
+   "fotos": [
+    {
+     "f": "fotos/septimo_regimiento_1.webp",
+     "pie": "El soldado de Ward, 2009.",
+     "ano": "2009",
+     "autor": "Jim.henderson",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:7th_Regt_Mem_of_1861-1865_CP_big_jeh.jpg"
+    }
+   ],
+   "modelo": "bethesda_setimo",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "salida/bethesda/instancias.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Inscription_on_Seventh_Regiment_Memorial_Base.jpg",
+    "https://commons.wikimedia.org/wiki/File:7th_Regt_Mem_of_1861-1865_CP_big_jeh.jpg",
+    "https://commons.wikimedia.org/wiki/File:Inscription_on_Seventh_Regiment_Memorial_base.jpg"
+   ],
+   "dudas": "Qué cara del pedestal mira al camino no está comprobado. Autor y fecha son los de las referencias habituales; no se han podido releer en la ficha de NYC Parks (la web no respondió)."
+  },
+  {
+   "id": "inscope",
+   "nombre": "Arco Inscope",
+   "original": "Inscope Arch",
+   "tipo": "puente",
+   "pos": [
+    -119.2,
+    -869.7
+   ],
+   "llegada": {
+    "pos": [
+     -141.0,
+     -879.8
+    ],
+    "mira": [
+     -119.2,
+     -869.7,
+     12.9
+    ]
+   },
+   "ano": "1873",
+   "autor": "Calvert Vaux (con Jacob Wrey Mould en la ornamentación)",
+   "resumen": "Paso de granito rosa y gris bajo el East Drive, cerca del Estanque.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/inscope_1.webp",
+     "pie": "La boca del arco, 2012; la farola y el indicador pueden no ser de 1981.",
+     "ano": "2012",
+     "autor": "Jim.henderson",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Inscope_Arch_E62_gloomy_jeh.jpg"
+    }
+   ],
+   "modelo": "arco_Inscope",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Inscope_Arch_E62_gloomy_jeh.jpg"
+   ],
+   "dudas": ""
+  },
+  {
+   "id": "greengap",
+   "nombre": "Arco Green Gap",
+   "original": "Green Gap Arch",
+   "tipo": "puente",
+   "pos": [
+    -146.0,
+    -740.0
+   ],
+   "llegada": {
+    "pos": [
+     -125.0,
+     -740.0
+    ],
+    "mira": [
+     -146.0,
+     -740.0,
+     16.4
+    ]
+   },
+   "ano": "1861",
+   "autor": "Calvert Vaux (con Jacob Wrey Mould en la ornamentación)",
+   "resumen": "Arco de arenisca bajo el East Drive, camino del zoo. En 1981 estaba en mal estado (se restauró en 1988).",
+   "placa": null,
+   "fotos": [],
+   "modelo": "arco_GreenGap",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)"
+   ],
+   "dudas": "Sin foto libre."
+  },
+  {
+   "id": "denesmouth",
+   "nombre": "Arco Denesmouth",
+   "original": "Denesmouth Arch",
+   "tipo": "puente",
+   "pos": [
+    33.8,
+    -690.5
+   ],
+   "llegada": {
+    "pos": [
+     26.5,
+     -701.3
+    ],
+    "mira": [
+     33.8,
+     -690.5,
+     15.0
+    ]
+   },
+   "ano": "1860",
+   "autor": "Calvert Vaux (con Jacob Wrey Mould en la ornamentación)",
+   "resumen": "Arco de arenisca que lleva la Transversal de la calle 65 sobre el paseo del zoo infantil, con balaustrada de cuadrifolios.",
+   "placa": null,
+   "fotos": [],
+   "modelo": "arco_Denesmouth",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)"
+   ],
+   "dudas": "Sin foto libre."
+  },
+  {
+   "id": "playmates",
+   "nombre": "Arco de los Compañeros de Juego",
+   "original": "Playmates Arch",
+   "tipo": "puente",
+   "pos": [
+    -281.4,
+    -562.7
+   ],
+   "llegada": {
+    "pos": [
+     -267.5,
+     -575.7
+    ],
+    "mira": [
+     -281.4,
+     -562.7,
+     18.8
+    ]
+   },
+   "ano": "1863",
+   "autor": "Calvert Vaux (con Jacob Wrey Mould en la ornamentación)",
+   "resumen": "Paso de ladrillo de dos colores y granito entre la Lechería y el carrusel. En 1981 le faltaba la barandilla oeste.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/playmates_1.webp",
+     "pie": "La boca de ladrillo y granito, 2007; en 1981 faltaba la barandilla oeste. (Recortada.)",
+     "ano": "2007",
+     "autor": "Godot13",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Central_Park_(New_York)_07.jpg"
+    }
+   ],
+   "modelo": "arco_Playmates",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Central_Park_(New_York)_07.jpg"
+   ],
+   "dudas": ""
+  },
+  {
+   "id": "driprock",
+   "nombre": "Arco Driprock",
+   "original": "Driprock Arch",
+   "tipo": "puente",
+   "pos": [
+    -353.6,
+    -677.7
+   ],
+   "llegada": {
+    "pos": [
+     -337.6,
+     -685.9
+    ],
+    "mira": [
+     -353.6,
+     -677.7,
+     15.9
+    ]
+   },
+   "ano": "1859",
+   "autor": "Calvert Vaux (con Jacob Wrey Mould en la ornamentación)",
+   "resumen": "Arco de ladrillo rojo y arenisca bajo el Center Drive; sin restaurar, sucio y con manchas de sales en 1981.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/driprock_1.webp",
+     "pie": "El arco en 2010, ya limpio; en 1981 estaba mucho más sucio.",
+     "ano": "2010",
+     "autor": "Tony Hisgett from Birmingham, UK",
+     "licencia": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Central_Park_Bridge_(4688304769).jpg"
+    }
+   ],
+   "modelo": "arco_Driprock",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Central_Park_Bridge_(4688304769).jpg"
+   ],
+   "dudas": ""
+  },
+  {
+   "id": "dipway",
+   "nombre": "Arco Dipway",
+   "original": "Dipway Arch",
+   "tipo": "puente",
+   "pos": [
+    -558.5,
+    -799.3
+   ],
+   "llegada": {
+    "pos": [
+     -565.8,
+     -812.4
+    ],
+    "mira": [
+     -558.5,
+     -799.3,
+     18.2
+    ]
+   },
+   "ano": "1860",
+   "autor": "Calvert Vaux (con Jacob Wrey Mould en la ornamentación)",
+   "resumen": "Pequeño paso de granito gris con bóveda de ladrillo y barandilla de fundición, cerca de la entrada de la Séptima Avenida.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/dipway_1.webp",
+     "pie": "El arco en 2025.",
+     "ano": "2025",
+     "autor": "Clyde Charles Brown",
+     "licencia": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Dipway_Arch,_Manhattan,_New_York,_US.jpg"
+    }
+   ],
+   "modelo": "arco_Dipway",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Dipway_Arch,_Manhattan,_New_York,_US.jpg"
+   ],
+   "dudas": ""
+  },
+  {
+   "id": "greyshot",
+   "nombre": "Arco Greyshot",
+   "original": "Greyshot Arch",
+   "tipo": "puente",
+   "pos": [
+    -706.6,
+    -602.4
+   ],
+   "llegada": {
+    "pos": [
+     -690.3,
+     -607.4
+    ],
+    "mira": [
+     -706.6,
+     -602.4,
+     20.0
+    ]
+   },
+   "ano": "1862",
+   "autor": "Calvert Vaux (con Jacob Wrey Mould en la ornamentación)",
+   "resumen": "Arco ancho de piedra bajo el West Drive, cerca de la calle 61, con balaustrada de arenisca calada.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/greyshot_1.webp",
+     "pie": "El arco y su balaustrada, 2013.",
+     "ano": "2013",
+     "autor": "Jim.henderson",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:61st_St_arch_Central_Park_jeh.jpg"
+    }
+   ],
+   "modelo": "arco_Greyshot",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:61st_St_arch_Central_Park_jeh.jpg"
+   ],
+   "dudas": "La ficha de la foto lo llama Willowdell, pero el título (calle 61) y la balaustrada de piedra corresponden a Greyshot: conviene comprobarlo."
+  },
+  {
+   "id": "dalehead",
+   "nombre": "Arco Dalehead",
+   "original": "Dalehead Arch",
+   "tipo": "puente",
+   "pos": [
+    -598.1,
+    -436.8
+   ],
+   "llegada": {
+    "pos": [
+     -583.7,
+     -450.7
+    ],
+    "mira": [
+     -598.1,
+     -436.8,
+     18.6
+    ]
+   },
+   "ano": "1860",
+   "autor": "Calvert Vaux (con Jacob Wrey Mould en la ornamentación)",
+   "resumen": "Arco de arenisca y piedra parda bajo el West Drive, a la altura de la calle 64; sin restaurar en 1981.",
+   "placa": null,
+   "fotos": [
+    {
+     "f": "fotos/dalehead_1.webp",
+     "pie": "El arco visto hacia el noroeste, 2013.",
+     "ano": "2013",
+     "autor": "Jim.henderson",
+     "licencia": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Dalehead_Arch_W64_CP_jeh.jpg"
+    }
+   ],
+   "modelo": "arco_Dalehead",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)",
+    "https://commons.wikimedia.org/wiki/File:Dalehead_Arch_W64_CP_jeh.jpg"
+   ],
+   "dudas": ""
+  },
+  {
+   "id": "pinebank",
+   "nombre": "Puente de Pine Bank",
+   "original": "Pine Bank Arch",
+   "tipo": "puente",
+   "pos": [
+    -629.4,
+    -603.8
+   ],
+   "llegada": {
+    "pos": [
+     -622.1,
+     -610.6
+    ],
+    "mira": [
+     -629.4,
+     -603.8,
+     23.1
+    ]
+   },
+   "ano": "1861",
+   "autor": "Calvert Vaux (con Jacob Wrey Mould en la ornamentación)",
+   "resumen": "Pasarela de hierro fundido con barandilla gótica sobre el camino de herradura. En 1981 tenía el tablero de hormigón y la pintura estropeada (se reformó en 1984).",
+   "placa": null,
+   "fotos": [],
+   "modelo": "arco_PineBank",
+   "fuentes": [
+    "datos/observado1981.md (proyecto, con sus fuentes anteriores a 1982 indicadas allí)",
+    "datos/arcos.json (posición del modelo del juego)"
+   ],
+   "dudas": "No se pone foto: las libres lo muestran restaurado y pintado de claro, como no estaba en 1981."
+  }
+ ]
+}

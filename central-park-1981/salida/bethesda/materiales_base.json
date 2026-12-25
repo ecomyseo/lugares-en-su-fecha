@@ -1,0 +1,154 @@
+{
+ "beth_sillar": {
+  "tipo": "opaco",
+  "color": "tex/sillar.png",
+  "rugosidad": 0.85,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/sillar_n.png"
+ },
+ "beth_moldura": {
+  "tipo": "opaco",
+  "color": "tex/moldura.png",
+  "rugosidad": 0.85,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/moldura_n.png"
+ },
+ "beth_talla": {
+  "tipo": "opaco",
+  "color": "tex/talla.png",
+  "rugosidad": 0.85,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/talla_n.png"
+ },
+ "beth_granito": {
+  "tipo": "opaco",
+  "color": "tex/granito.png",
+  "rugosidad": 0.75,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/granito_n.png"
+ },
+ "beth_ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/ladrillo.png",
+  "rugosidad": 0.8,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/ladrillo_n.png"
+ },
+ "beth_losa": {
+  "tipo": "opaco",
+  "color": "tex/losa_azul.png",
+  "rugosidad": 0.7,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/losa_azul_n.png"
+ },
+ "beth_asfalto": {
+  "tipo": "opaco",
+  "color": "tex/asfalto.png",
+  "rugosidad": 0.9,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/asfalto_n.png"
+ },
+ "beth_bronce": {
+  "tipo": "opaco",
+  "color": "tex/bronce.png",
+  "rugosidad": 0.45,
+  "metal": 0.6,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/bronce_n.png"
+ },
+ "beth_fundicion": {
+  "tipo": "opaco",
+  "color": "tex/fundicion.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/fundicion_n.png"
+ },
+ "beth_caliza": {
+  "tipo": "opaco",
+  "color": "tex/caliza.png",
+  "rugosidad": 0.85,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/caliza_n.png"
+ },
+ "beth_hierro": {
+  "tipo": "opaco",
+  "color": "tex/negro.png",
+  "rugosidad": 0.5,
+  "metal": 0.4,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/negro_n.png"
+ },
+ "beth_banco": {
+  "tipo": "opaco",
+  "color": "tex/verde_banco.png",
+  "rugosidad": 0.6,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/verde_banco_n.png"
+ },
+ "beth_minton_a": {
+  "tipo": "opaco",
+  "color": "tex/minton_a.png",
+  "rugosidad": 0.35,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true
+ },
+ "beth_minton_b": {
+  "tipo": "opaco",
+  "color": "tex/minton_b.png",
+  "rugosidad": 0.35,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true
+ },
+ "beth_viga": {
+  "tipo": "opaco",
+  "color": "tex/viga.png",
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true
+ },
+ "beth_agua": {
+  "tipo": "agua",
+  "color": [
+   0.02,
+   0.035,
+   0.028
+  ],
+  "rugosidad": 0.08,
+  "metal": 0.0
+ },
+ "beth_chorro": {
+  "tipo": "vidrio",
+  "color": [
+   0.65,
+   0.7,
+   0.72
+  ],
+  "rugosidad": 0.12,
+  "metal": 0.0
+ }
+}

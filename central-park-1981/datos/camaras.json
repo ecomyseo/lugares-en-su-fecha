@@ -1,0 +1,17 @@
+{
+ "_nota": "pos en metros locales (geo.py). base: terreno (sobre el suelo) o superficie (sobre lo más alto que haya). mira: [x, y, altura sobre el terreno de ese punto].",
+ "camaras": [
+  {"nombre": "01_mall", "titulo": "The Mall desde el sur", "pos": [-62, -430], "base": "terreno", "altura": 1.65, "mira": [15, -210, 4], "fov": 75},
+  {"nombre": "02_bethesda", "titulo": "Bethesda y el lago desde la terraza alta", "pos": [18, -118], "base": "terreno", "altura": 1.65, "mira": [60, 10, 1], "fov": 75},
+  {"nombre": "03_lago_oeste", "titulo": "Las torres de Central Park West desde Bow Bridge", "pos": [40, 118], "base": "terreno", "altura": 3.0, "mira": [-340, 230, 25], "fov": 70},
+  {"nombre": "04_sheep_meadow", "titulo": "Sheep Meadow y las torres de la calle 59", "pos": [-255, -270], "base": "terreno", "altura": 1.65, "mira": [-420, -700, 30], "fov": 70},
+  {"nombre": "05_pond", "titulo": "The Pond y el Plaza desde Gapstow", "pos": [-190, -835], "base": "terreno", "altura": 3.0, "mira": [-150, -1050, 20], "fov": 70},
+  {"nombre": "06_great_lawn", "titulo": "Great Lawn hacia el sur", "pos": [395, 830], "base": "terreno", "altura": 1.65, "mira": [205, 526, 14], "fov": 70},
+  {"nombre": "07_ramble", "titulo": "Una senda del Ramble", "pos": [110, 330], "base": "terreno", "altura": 1.65, "mira": [135, 375, 1.5], "fov": 75},
+  {"nombre": "08_east_drive", "titulo": "East Drive", "pos": [215, 20], "base": "terreno", "altura": 1.65, "mira": [285, 250, 4], "fov": 75},
+  {"nombre": "09_quinta", "titulo": "La Quinta Avenida", "pos": [330, -380], "base": "terreno", "altura": 1.65, "mira": [470, -130, 10], "fov": 80},
+  {"nombre": "10_aereo", "titulo": "El parque desde el aire", "pos": [-150, -900], "base": "terreno", "altura": 300, "mira": [150, 200, 0], "fov": 70},
+  {"nombre": "11_conservatory", "titulo": "Conservatory Water", "pos": [345, -85], "base": "terreno", "altura": 1.65, "mira": [380, 40, 3], "fov": 75},
+  {"nombre": "12_gapstow", "titulo": "Puente Gapstow", "pos": [-225, -880], "base": "terreno", "altura": 1.65, "mira": [-193.8, -853.7, 2], "fov": 65}
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "mob_atlas": {
+  "tipo": "opaco",
+  "color": "tex/mob.png",
+  "normal": "tex/mob_n.png",
+  "rugosidad": "tex/mob_r.png",
+  "metal": 0.15,
+  "variacion": 0.2
+ },
+ "mob_rotulo": {
+  "tipo": "opaco",
+  "color": "tex/mob_rot.png",
+  "rugosidad": 0.55,
+  "metal": 0.0
+ },
+ "mob_calca": {
+  "tipo": "recortado",
+  "color": "tex/mob_calca.png",
+  "rugosidad": 0.75,
+  "metal": 0.0
+ },
+ "mob_malla": {
+  "tipo": "recortado",
+  "color": "tex/mob_malla.png",
+  "rugosidad": 0.45,
+  "metal": 0.6
+ },
+ "mob_gente_Business_Female_03": {
+  "tipo": "opaco",
+  "color": "tex/gente_Business_Female_03.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Business_Female_03_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Business_Female_03_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_02": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_02.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_02_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Male_Adult_02_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_07": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Adult_07.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_07_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Female_Adult_07_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Business_Male_03": {
+  "tipo": "opaco",
+  "color": "tex/gente_Business_Male_03.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Business_Male_03_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Business_Male_03_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_13": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_13.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_13_o": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_13.png",
+  "rugosidad": 0.85
+ },
+ "mob_gente_Male_Adult_12": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_12.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_12_o": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_12.png",
+  "rugosidad": 0.85
+ },
+ "mob_gente_Sports_Male_04": {
+  "tipo": "opaco",
+  "color": "tex/gente_Sports_Male_04.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Sports_Male_04_o": {
+  "tipo": "opaco",
+  "color": "tex/gente_Sports_Male_04.png",
+  "rugosidad": 0.85
+ },
+ "mob_gente_Male_Adult_10": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_10.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_10_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Male_Adult_10_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Child_01": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Child_01.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Child_01_o": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Child_01.png",
+  "rugosidad": 0.85
+ },
+ "mob_gente_Female_Adult_05": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Adult_05.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_05_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Female_Adult_05_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_11": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Adult_11.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_11_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Female_Adult_11_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_01": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_01.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_01_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Male_Adult_01_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_03": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_03.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_03_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Male_Adult_03_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_08": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_08.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_08_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Male_Adult_08_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_09": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Adult_09.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_09_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Female_Adult_09_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_02": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Adult_02.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_02_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Female_Adult_02_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_04": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Adult_04.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_04_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Female_Adult_04_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Child_02": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Child_02.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Child_02_o": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Child_02.png",
+  "rugosidad": 0.85
+ },
+ "mob_gente_Female_Child_01": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Child_01.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Child_01_o": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Child_01.png",
+  "rugosidad": 0.85
+ },
+ "mob_gente_Male_Adult_20": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_20.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_20_o": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_20.png",
+  "rugosidad": 0.85
+ },
+ "mob_gente_Female_Adult_01": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Adult_01.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_01_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Female_Adult_01_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_07": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_07.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_07_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Male_Adult_07_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_05": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_05.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_05_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Male_Adult_05_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_06": {
+  "tipo": "opaco",
+  "color": "tex/gente_Male_Adult_06.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Male_Adult_06_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Male_Adult_06_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_14": {
+  "tipo": "opaco",
+  "color": "tex/gente_Female_Adult_14.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ },
+ "mob_gente_Female_Adult_14_o": {
+  "tipo": "recortado",
+  "color": "tex/gente_Female_Adult_14_o.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "mob_caballo": {
+  "tipo": "opaco",
+  "color": "tex/caballo.png",
+  "rugosidad": 0.6,
+  "metal": 0.0
+ },
+ "mob_calle_metal": {
+  "tipo": "opaco",
+  "color": "tex/v_calle.png",
+  "normal": "tex/v_calle_n.png",
+  "rugosidad": "tex/v_calle_r.png",
+  "metal": 0.25
+ },
+ "mob_calle_rotulo": {
+  "tipo": "opaco",
+  "color": "tex/v_rotulos.png",
+  "rugosidad": 0.35,
+  "metal": 0.0
+ },
+ "mob_calle_luz": {
+  "tipo": "emisivo",
+  "color": "tex/v_calle.png",
+  "rugosidad": 0.2,
+  "metal": 0.0
+ }
+}

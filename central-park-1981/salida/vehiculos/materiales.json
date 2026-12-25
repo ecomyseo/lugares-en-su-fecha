@@ -1,0 +1,196 @@
+{
+ "carroceria": {
+  "tipo": "coche",
+  "color": "tex/pintura.png",
+  "normal": "tex/pintura_n.png",
+  "rugosidad": 0.24,
+  "metal": 0.0,
+  "tono": true,
+  "mate": 1.2
+ },
+ "veh_cromo": {
+  "tipo": "coche",
+  "color": [
+   0.62,
+   0.63,
+   0.64
+  ],
+  "rugosidad": 0.17,
+  "metal": 1.0,
+  "mate": 1.6
+ },
+ "veh_detalle": {
+  "tipo": "coche",
+  "color": "tex/veh.png",
+  "normal": "tex/veh_n.png",
+  "rugosidad": "tex/veh_r.png",
+  "metal": 0.0,
+  "mate": 4.5
+ },
+ "veh_vidrio": {
+  "tipo": "luna",
+  "color": [
+   0.018,
+   0.024,
+   0.028
+  ],
+  "rugosidad": 0.6,
+  "metal": 0.0
+ },
+ "veh_esmalte_bus": {
+  "tipo": "coche",
+  "color": "tex/pintura.png",
+  "normal": "tex/pintura_n.png",
+  "rugosidad": 0.24,
+  "metal": 0.0,
+  "tono": false,
+  "mate": 1.2
+ },
+ "veh_cristal": {
+  "tipo": "cristal"
+ },
+ "veh_diplomat": {
+  "tipo": "coche",
+  "color": "tex/coche_diplomat.png",
+  "normal": "tex/coche_diplomat_n.png",
+  "rugosidad": "tex/coche_diplomat_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_fairmont": {
+  "tipo": "coche",
+  "color": "tex/coche_fairmont.png",
+  "normal": "tex/coche_fairmont_n.png",
+  "rugosidad": "tex/coche_fairmont_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_cutlass": {
+  "tipo": "coche",
+  "color": "tex/coche_cutlass.png",
+  "normal": "tex/coche_cutlass_n.png",
+  "rugosidad": "tex/coche_cutlass_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_newyorker": {
+  "tipo": "coche",
+  "color": "tex/coche_newyorker.png",
+  "normal": "tex/coche_newyorker_n.png",
+  "rugosidad": "tex/coche_newyorker_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_matador": {
+  "tipo": "coche",
+  "color": "tex/coche_matador.png",
+  "normal": "tex/coche_matador_n.png",
+  "rugosidad": "tex/coche_matador_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_monaco": {
+  "tipo": "coche",
+  "color": "tex/coche_monaco.png",
+  "normal": "tex/coche_monaco_n.png",
+  "rugosidad": "tex/coche_monaco_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_corolla": {
+  "tipo": "coche",
+  "color": "tex/coche_corolla.png",
+  "normal": "tex/coche_corolla_n.png",
+  "rugosidad": "tex/coche_corolla_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_ranchera": {
+  "tipo": "coche",
+  "color": "tex/coche_ranchera.png",
+  "normal": "tex/coche_ranchera_n.png",
+  "rugosidad": "tex/coche_ranchera_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_madera": {
+  "tipo": "coche",
+  "color": "tex/coche_madera.png",
+  "normal": "tex/coche_madera_n.png",
+  "rugosidad": "tex/coche_madera_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_datsun": {
+  "tipo": "coche",
+  "color": "tex/coche_datsun.png",
+  "normal": "tex/coche_datsun_n.png",
+  "rugosidad": "tex/coche_datsun_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_escarabajo": {
+  "tipo": "coche",
+  "color": "tex/coche_escarabajo.png",
+  "normal": "tex/coche_escarabajo_n.png",
+  "rugosidad": "tex/coche_escarabajo_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_elcamino": {
+  "tipo": "coche",
+  "color": "tex/coche_elcamino.png",
+  "normal": "tex/coche_elcamino_n.png",
+  "rugosidad": "tex/coche_elcamino_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_volkswagen": {
+  "tipo": "coche",
+  "color": "tex/furgon_volkswagen.png",
+  "normal": "tex/furgon_volkswagen_n.png",
+  "rugosidad": "tex/furgon_volkswagen_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_chevy": {
+  "tipo": "coche",
+  "color": "tex/furgon_chevy.png",
+  "normal": "tex/furgon_chevy_n.png",
+  "rugosidad": "tex/furgon_chevy_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_gmc": {
+  "tipo": "coche",
+  "color": "tex/camioneta_gmc.png",
+  "normal": "tex/camioneta_gmc_n.png",
+  "rugosidad": "tex/camioneta_gmc_r.png",
+  "atlas": true,
+  "tono": true
+ },
+ "veh_reparto": {
+  "tipo": "coche",
+  "color": "tex/camion_reparto.png",
+  "normal": "tex/camion_reparto_n.png",
+  "rugosidad": "tex/camion_reparto_r.png",
+  "atlas": true,
+  "tono": false
+ },
+ "veh_checker": {
+  "tipo": "coche",
+  "color": "tex/taxi_checker.png",
+  "normal": "tex/taxi_checker_n.png",
+  "rugosidad": "tex/taxi_checker_r.png",
+  "atlas": true,
+  "tono": false
+ },
+ "veh_patrulla": {
+  "tipo": "coche",
+  "color": "tex/vehic_patrulla.png",
+  "normal": "tex/vehic_patrulla_n.png",
+  "rugosidad": "tex/vehic_patrulla_r.png",
+  "atlas": true,
+  "tono": false
+ }
+}

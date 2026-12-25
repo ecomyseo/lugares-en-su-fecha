@@ -1,0 +1,56 @@
+{
+ "arcos_piedra": {
+  "tipo": "opaco",
+  "color": "tex/arcos_piedra.png",
+  "normal": "tex/arcos_piedra_n.png",
+  "color_vertice": true,
+  "rugosidad": "tex/arcos_piedra_r.png"
+ },
+ "arcos_rustica": {
+  "tipo": "opaco",
+  "color": "tex/arcos_rustica.png",
+  "normal": "tex/arcos_rustica_n.png",
+  "color_vertice": true,
+  "rugosidad": "tex/arcos_rustica_r.png"
+ },
+ "arcos_ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/arcos_ladrillo.png",
+  "normal": "tex/arcos_ladrillo_n.png",
+  "color_vertice": true,
+  "rugosidad": "tex/arcos_ladrillo_r.png"
+ },
+ "arcos_hierro": {
+  "tipo": "opaco",
+  "color": "tex/arcos_hierro.png",
+  "normal": "tex/arcos_hierro_n.png",
+  "color_vertice": true,
+  "metal": 0.25,
+  "rugosidad": 0.55
+ },
+ "arcos_suelo": {
+  "tipo": "opaco",
+  "color": "tex/arcos_suelo.png",
+  "normal": "tex/arcos_suelo_n.png",
+  "color_vertice": true,
+  "rugosidad": 0.92
+ },
+ "arcos_madera": {
+  "tipo": "opaco",
+  "color": "tex/arcos_madera.png",
+  "normal": "tex/arcos_madera_n.png",
+  "color_vertice": true,
+  "rugosidad": 0.85
+ },
+ "arcos_hiedra": {
+  "tipo": "hoja",
+  "color": "tex/arcos_hiedra.png",
+  "rugosidad": 0.6,
+  "color_vertice": true
+ },
+ "arcos_pintada": {
+  "tipo": "recortado",
+  "color": "tex/arcos_pintada.png",
+  "rugosidad": 0.6
+ }
+}

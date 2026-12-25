@@ -1,0 +1,350 @@
+[
+ {
+  "nombre": "gente_00",
+  "avatar": "Male_Adult_01",
+  "postura": "pie",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.82,
+  "frente": 0.25
+ },
+ {
+  "nombre": "gente_01",
+  "avatar": "Male_Adult_05",
+  "postura": "pie",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.81,
+  "frente": 0.28
+ },
+ {
+  "nombre": "gente_02",
+  "avatar": "Male_Adult_13",
+  "postura": "pie",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.8,
+  "frente": 0.26
+ },
+ {
+  "nombre": "gente_03",
+  "avatar": "Female_Adult_02",
+  "postura": "pie",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.73,
+  "frente": 0.17
+ },
+ {
+  "nombre": "gente_04",
+  "avatar": "Female_Adult_07",
+  "postura": "pie",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.72,
+  "frente": 0.15
+ },
+ {
+  "nombre": "gente_05",
+  "avatar": "Female_Adult_11",
+  "postura": "pie",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.73,
+  "frente": 0.16
+ },
+ {
+  "nombre": "gente_06",
+  "avatar": "Business_Male_03",
+  "postura": "pie",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.81,
+  "frente": 0.28
+ },
+ {
+  "nombre": "gente_07",
+  "avatar": "Male_Adult_20",
+  "postura": "pie",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.8,
+  "frente": 0.26
+ },
+ {
+  "nombre": "gente_08",
+  "avatar": "Male_Adult_02",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.82,
+  "frente": 0.26
+ },
+ {
+  "nombre": "gente_09",
+  "avatar": "Male_Adult_06",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.79,
+  "frente": 0.57
+ },
+ {
+  "nombre": "gente_10",
+  "avatar": "Male_Adult_08",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.82,
+  "frente": 0.28
+ },
+ {
+  "nombre": "gente_11",
+  "avatar": "Female_Adult_01",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.75,
+  "frente": 0.38
+ },
+ {
+  "nombre": "gente_12",
+  "avatar": "Female_Adult_04",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.72,
+  "frente": 0.4
+ },
+ {
+  "nombre": "gente_13",
+  "avatar": "Female_Adult_09",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.73,
+  "frente": 0.4
+ },
+ {
+  "nombre": "gente_14",
+  "avatar": "Male_Adult_07",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.78,
+  "frente": 0.45
+ },
+ {
+  "nombre": "gente_15",
+  "avatar": "Female_Adult_14",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.69,
+  "frente": 0.39
+ },
+ {
+  "nombre": "gente_24",
+  "avatar": "Sports_Male_04",
+  "postura": "corre",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.77,
+  "frente": 0.48
+ },
+ {
+  "nombre": "gente_25",
+  "avatar": "Male_Adult_10",
+  "postura": "corre",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.81,
+  "frente": 0.39
+ },
+ {
+  "nombre": "gente_26",
+  "avatar": "Female_Child_01",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.43,
+  "frente": 0.11
+ },
+ {
+  "nombre": "gente_27",
+  "avatar": "Male_Child_01",
+  "postura": "pie",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.43,
+  "frente": 0.16
+ },
+ {
+  "nombre": "gente_28",
+  "avatar": "Male_Child_02",
+  "postura": "anda",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.43,
+  "frente": 0.16
+ },
+ {
+  "nombre": "gente_16",
+  "avatar": "Male_Adult_03",
+  "postura": "sentado",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.47,
+  "frente": 0.65
+ },
+ {
+  "nombre": "gente_17",
+  "avatar": "Male_Adult_10",
+  "postura": "sentado",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.44,
+  "frente": 0.67
+ },
+ {
+  "nombre": "gente_18",
+  "avatar": "Male_Adult_12",
+  "postura": "sentado",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.45,
+  "frente": 0.87
+ },
+ {
+  "nombre": "gente_19",
+  "avatar": "Female_Adult_05",
+  "postura": "sentado",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.39,
+  "frente": 0.64
+ },
+ {
+  "nombre": "gente_20",
+  "avatar": "Business_Female_03",
+  "postura": "sentado",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.45,
+  "frente": 0.73
+ },
+ {
+  "nombre": "gente_21",
+  "avatar": "Female_Adult_01",
+  "postura": "sentado",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.37,
+  "frente": 0.66
+ },
+ {
+  "nombre": "gente_22",
+  "avatar": "Male_Adult_13",
+  "postura": "sentado",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.48,
+  "frente": 0.65
+ },
+ {
+  "nombre": "gente_23",
+  "avatar": "Female_Adult_11",
+  "postura": "sentado",
+  "tris": [
+   5200,
+   1300,
+   320
+  ],
+  "alto": 1.4,
+  "frente": 0.61
+ }
+]

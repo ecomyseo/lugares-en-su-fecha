@@ -1,0 +1,8 @@
+{
+ "mob_caballo": {
+  "tipo": "opaco",
+  "color": "tex/caballo.png",
+  "rugosidad": 0.6,
+  "metal": 0.0
+ }
+}

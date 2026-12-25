@@ -1,0 +1,52 @@
+{
+ "arb_corteza": {
+  "tipo": "opaco",
+  "color": "tex/corteza.png",
+  "normal": "tex/corteza_n.png",
+  "rugosidad": "tex/corteza_r.png",
+  "metal": 0.0
+ },
+ "arb_hoja": {
+  "tipo": "hoja",
+  "color": "tex/hojas.png",
+  "normal": "tex/hojas_n.png",
+  "rugosidad": 0.72,
+  "metal": 0.0,
+  "variacion": 0.3
+ },
+ "arb_hoja2": {
+  "tipo": "hoja",
+  "color": "tex/hojas2.png",
+  "normal": "tex/hojas2_n.png",
+  "rugosidad": 0.72,
+  "metal": 0.0,
+  "variacion": 0.3
+ },
+ "arb_lejos": {
+  "tipo": "hoja",
+  "color": "tex/lejos.png",
+  "rugosidad": 0.9,
+  "metal": 0.0,
+  "variacion": 0.3
+ },
+ "arb_lejos2": {
+  "tipo": "hoja",
+  "color": "tex/lejos2.png",
+  "rugosidad": 0.9,
+  "metal": 0.0,
+  "variacion": 0.3
+ },
+ "arb_hojarasca": {
+  "tipo": "recortado",
+  "color": "tex/hojarasca.png",
+  "normal": "tex/hojarasca_n.png",
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "arb_hierba": {
+  "tipo": "hoja",
+  "color": "tex/hierba.png",
+  "rugosidad": 0.85,
+  "metal": 0.0
+ }
+}

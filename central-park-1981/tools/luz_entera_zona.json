@@ -1,0 +1,118 @@
+{
+ "nombre": "central_park_entero",
+ "salida": "D:/dev/central-park-1981/salida",
+ "web": "D:/dev/central-park-1981/web_entero",
+ "centro": [
+  45,
+  -50,
+  17.6
+ ],
+ "sol": {
+  "azimut": 222.4,
+  "altura": 26.3
+ },
+ "exposicion": 1.1,
+ "niebla_densidad": 0.00016,
+ "niebla_altura": 220,
+ "foco": [
+  45,
+  -50
+ ],
+ "radio_detalle": 90,
+ "radio_arboles": 9000,
+ "radio_obra": 9000,
+ "nivel_obra": 1,
+ "hilos": 3,
+ "sin_solido": "suelo_(muro|bloque)|ed_(torres|manzanas|barrio|fila|hito)",
+ "piezas": {
+  "bethesda": "bethesda_",
+  "arcos": "arco_",
+  "suelo": "suelo_(verde|firme|roca|obra|escaleras|muro|bloque|agua)",
+  "arboles": "^(?!hierba|hojarasca)",
+  "edificios": "^ed",
+  "sur": "^sur_(?!caballo|luces)"
+ },
+ "marco": {
+  "origen": [
+   -45,
+   50
+  ],
+  "cos": 0.483282,
+  "sen": 0.875465,
+  "perfil": {
+   "f": "luz/perfil.bin",
+   "origen": [
+    -1075.0,
+    -465.0
+   ],
+   "paso": 4.0,
+   "n": [
+    538,
+    233
+   ]
+  }
+ },
+ "rejillas": [
+  {
+   "nombre": "cerca",
+   "desde": [
+    -182,
+    -135,
+    0.0
+   ],
+   "hasta": [
+    47,
+    -2,
+    15.0
+   ],
+   "paso": [
+    2.5,
+    2.5,
+    1.5
+   ]
+  },
+  {
+   "nombre": "media",
+   "desde": [
+    -1075.0,
+    -465.0,
+    1.2
+   ],
+   "hasta": [
+    1075.0,
+    465.0,
+    4.7
+   ],
+   "paso": [
+    8,
+    8,
+    3.5
+   ]
+  },
+  {
+   "nombre": "alta",
+   "desde": [
+    -1075.0,
+    -465.0,
+    8.0
+   ],
+   "hasta": [
+    1075.0,
+    465.0,
+    40.0
+   ],
+   "paso": [
+    20,
+    20,
+    16
+   ]
+  }
+ ],
+ "muestras": {
+  "cerca": 112,
+  "media": 48,
+  "alta": 32
+ },
+ "vistas": {},
+ "puntos": {}
+}

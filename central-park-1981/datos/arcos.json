@@ -1,0 +1,1391 @@
+{
+ "leeme": "Metros locales (tools/geo.py). rumbo: grados desde el norte en horario del eje de lo que pasa por ENCIMA; u es ese eje y v el del paso inferior. largo: tablero a lo largo de u; ancho: a lo largo de v (longitud de bóveda); luz: hueco medido a lo largo de u; alto: flecha libre sobre cota_abajo. cota_arriba: suelo que se pisa encima; la malla del arco trae su propio tablero a esa cota. Para el suelo: dentro de 'hueco' (prolongado en v hasta las bocas) excavar hasta cota_abajo; dentro de 'tablero' el terreno no debe asomar por encima de cota_arriba-0.15 ni tapar el hueco (la bóveda y el relleno los pone esta pieza). terreno_tiene_relleno: terreno.tif ya trae el terraplén a cota de tablero y hay que abrir el paso.",
+ "arcos": [
+  {
+   "nombre": "Dalehead",
+   "x": -598.1,
+   "y": -436.8,
+   "rumbo": 44,
+   "u": [
+    0.6947,
+    0.7193
+   ],
+   "v": [
+    0.7193,
+    -0.6947
+   ],
+   "largo": 30.0,
+   "ancho": 24.0,
+   "luz": 7.3,
+   "alto": 3.4,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 21.16,
+   "cota_abajo": 16.61,
+   "cota_bocas": [
+    16.61,
+    16.7
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "West Drive y dos aceras",
+   "debajo": "camino peatonal",
+   "estado_1981": "sin restaurar, piedra ennegrecida",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -609.27,
+     -431.09
+    ],
+    [
+     -604.2,
+     -425.84
+    ],
+    [
+     -586.93,
+     -442.51
+    ],
+    [
+     -592.0,
+     -447.76
+    ]
+   ],
+   "tablero": [
+    [
+     -617.15,
+     -439.25
+    ],
+    [
+     -596.31,
+     -417.67
+    ],
+    [
+     -579.05,
+     -434.35
+    ],
+    [
+     -599.89,
+     -455.93
+    ]
+   ]
+  },
+  {
+   "nombre": "Driprock",
+   "x": -353.6,
+   "y": -677.7,
+   "rumbo": 27,
+   "u": [
+    0.454,
+    0.891
+   ],
+   "v": [
+    0.891,
+    -0.454
+   ],
+   "largo": 34.0,
+   "ancho": 20.0,
+   "luz": 7.3,
+   "alto": 3.4,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 18.4,
+   "cota_abajo": 13.93,
+   "cota_bocas": [
+    14.18,
+    13.93
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "Center Drive y dos aceras",
+   "debajo": "camino peatonal",
+   "estado_1981": "sin restaurar; ladrillo rojo sucio, sales",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -364.17,
+     -676.41
+    ],
+    [
+     -360.85,
+     -669.91
+    ],
+    [
+     -343.03,
+     -678.99
+    ],
+    [
+     -346.35,
+     -685.49
+    ]
+   ],
+   "tablero": [
+    [
+     -370.23,
+     -688.31
+    ],
+    [
+     -354.79,
+     -658.01
+    ],
+    [
+     -336.97,
+     -667.09
+    ],
+    [
+     -352.41,
+     -697.39
+    ]
+   ]
+  },
+  {
+   "nombre": "Greyshot",
+   "x": -706.6,
+   "y": -602.4,
+   "rumbo": 17,
+   "u": [
+    0.2924,
+    0.9563
+   ],
+   "v": [
+    0.9563,
+    -0.2924
+   ],
+   "largo": 30.0,
+   "ancho": 19.5,
+   "luz": 9.3,
+   "alto": 3.1,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 22.16,
+   "cota_abajo": 17.99,
+   "cota_bocas": [
+    17.99,
+    21.98
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "West Drive",
+   "debajo": "camino peatonal",
+   "estado_1981": "sin restaurar; balaustrada de arenisca",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -717.28,
+     -604.0
+    ],
+    [
+     -714.56,
+     -595.1
+    ],
+    [
+     -695.92,
+     -600.8
+    ],
+    [
+     -698.64,
+     -609.7
+    ]
+   ],
+   "tablero": [
+    [
+     -720.31,
+     -613.89
+    ],
+    [
+     -711.54,
+     -585.2
+    ],
+    [
+     -692.89,
+     -590.91
+    ],
+    [
+     -701.66,
+     -619.6
+    ]
+   ]
+  },
+  {
+   "nombre": "Dipway",
+   "x": -558.5,
+   "y": -799.3,
+   "rumbo": 119,
+   "u": [
+    0.8746,
+    -0.4848
+   ],
+   "v": [
+    -0.4848,
+    -0.8746
+   ],
+   "largo": 14.0,
+   "ancho": 15.7,
+   "luz": 4.7,
+   "alto": 3.2,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 20.6,
+   "cota_abajo": 16.19,
+   "cota_bocas": [
+    16.27,
+    16.19
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "camino peatonal",
+   "debajo": "camino peatonal",
+   "estado_1981": "sin restaurar; barandilla de fundición oxidada",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -556.75,
+     -791.29
+    ],
+    [
+     -552.64,
+     -793.57
+    ],
+    [
+     -560.25,
+     -807.31
+    ],
+    [
+     -564.36,
+     -805.03
+    ]
+   ],
+   "tablero": [
+    [
+     -560.82,
+     -789.04
+    ],
+    [
+     -548.57,
+     -795.83
+    ],
+    [
+     -556.18,
+     -809.56
+    ],
+    [
+     -568.43,
+     -802.77
+    ]
+   ]
+  },
+  {
+   "nombre": "PineBank",
+   "x": -629.4,
+   "y": -603.8,
+   "rumbo": 43,
+   "u": [
+    0.682,
+    0.7314
+   ],
+   "v": [
+    0.7314,
+    -0.682
+   ],
+   "largo": 24.7,
+   "ancho": 4.9,
+   "luz": 11.0,
+   "alto": 3.4,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 24.2,
+   "cota_abajo": 21.06,
+   "cota_bocas": [
+    21.16,
+    21.06
+   ],
+   "terreno_tiene_relleno": false,
+   "encima": "camino peatonal",
+   "debajo": "camino de herradura",
+   "estado_1981": "antes de 1984: tablero de hormigón, pintura de la fundición perdida y óxido",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -634.94,
+     -606.15
+    ],
+    [
+     -627.44,
+     -598.11
+    ],
+    [
+     -623.86,
+     -601.45
+    ],
+    [
+     -631.36,
+     -609.49
+    ]
+   ],
+   "tablero": [
+    [
+     -639.61,
+     -611.16
+    ],
+    [
+     -622.77,
+     -593.1
+    ],
+    [
+     -619.19,
+     -596.44
+    ],
+    [
+     -636.03,
+     -614.5
+    ]
+   ]
+  },
+  {
+   "nombre": "Playmates",
+   "x": -281.4,
+   "y": -562.7,
+   "rumbo": 43,
+   "u": [
+    0.682,
+    0.7314
+   ],
+   "v": [
+    0.7314,
+    -0.682
+   ],
+   "largo": 20.0,
+   "ancho": 22.0,
+   "luz": 5.4,
+   "alto": 3.0,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 21.07,
+   "cota_abajo": 16.79,
+   "cota_bocas": [
+    16.79,
+    16.83
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "Center/East Drive (cerca del carrusel)",
+   "debajo": "camino peatonal",
+   "estado_1981": "ladrillo bicolor sucio; barandilla oeste sin reponer (valla provisional)",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -291.29,
+     -557.17
+    ],
+    [
+     -287.6,
+     -553.22
+    ],
+    [
+     -271.51,
+     -568.23
+    ],
+    [
+     -275.2,
+     -572.18
+    ]
+   ],
+   "tablero": [
+    [
+     -296.26,
+     -562.51
+    ],
+    [
+     -282.62,
+     -547.88
+    ],
+    [
+     -266.54,
+     -562.89
+    ],
+    [
+     -280.18,
+     -577.52
+    ]
+   ]
+  },
+  {
+   "nombre": "Willowdell",
+   "x": 14.8,
+   "y": -494.7,
+   "rumbo": 29,
+   "u": [
+    0.4848,
+    0.8746
+   ],
+   "v": [
+    0.8746,
+    -0.4848
+   ],
+   "largo": 33.0,
+   "ancho": 15.3,
+   "luz": 4.5,
+   "alto": 3.0,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 23.04,
+   "cota_abajo": 19.06,
+   "cota_bocas": [
+    19.06,
+    19.21
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "East Drive",
+   "debajo": "camino peatonal",
+   "estado_1981": "sin restaurar",
+   "planta_segura": true,
+   "hueco": [
+    [
+     7.02,
+     -492.96
+    ],
+    [
+     9.2,
+     -489.02
+    ],
+    [
+     22.58,
+     -496.44
+    ],
+    [
+     20.4,
+     -500.38
+    ]
+   ],
+   "tablero": [
+    [
+     0.11,
+     -505.42
+    ],
+    [
+     16.11,
+     -476.56
+    ],
+    [
+     29.49,
+     -483.98
+    ],
+    [
+     13.49,
+     -512.84
+    ]
+   ]
+  },
+  {
+   "nombre": "Denesmouth",
+   "x": 33.8,
+   "y": -690.5,
+   "rumbo": 124,
+   "u": [
+    0.829,
+    -0.5592
+   ],
+   "v": [
+    -0.5592,
+    -0.829
+   ],
+   "largo": 36.3,
+   "ancho": 11.0,
+   "luz": 6.7,
+   "alto": 4.2,
+   "desfase_tablero": 4.2,
+   "cota_arriba": 17.89,
+   "cota_abajo": 12.97,
+   "cota_bocas": [
+    12.97,
+    15.7
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "65th Street Transverse (calzada de dos sentidos)",
+   "debajo": "camino peatonal",
+   "estado_1981": "arenisca sucia, faroles de bronce incompletos",
+   "planta_segura": true,
+   "hueco": [
+    [
+     34.1,
+     -684.07
+    ],
+    [
+     39.65,
+     -687.81
+    ],
+    [
+     33.5,
+     -696.93
+    ],
+    [
+     27.95,
+     -693.19
+    ]
+   ],
+   "tablero": [
+    [
+     25.31,
+     -678.14
+    ],
+    [
+     55.4,
+     -698.44
+    ],
+    [
+     49.25,
+     -707.56
+    ],
+    [
+     19.16,
+     -687.26
+    ]
+   ]
+  },
+  {
+   "nombre": "GreenGap",
+   "x": -146.0,
+   "y": -740.0,
+   "rumbo": 0,
+   "u": [
+    0.0,
+    1.0
+   ],
+   "v": [
+    1.0,
+    -0.0
+   ],
+   "largo": 32.6,
+   "ancho": 26.1,
+   "luz": 7.6,
+   "alto": 4.0,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 19.92,
+   "cota_abajo": 14.4,
+   "cota_bocas": [
+    14.92,
+    14.4
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "East Drive, camino de herradura y aceras",
+   "debajo": "camino peatonal",
+   "estado_1981": "mal estado (restaurado en 1988)",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -159.05,
+     -743.8
+    ],
+    [
+     -159.05,
+     -736.2
+    ],
+    [
+     -132.95,
+     -736.2
+    ],
+    [
+     -132.95,
+     -743.8
+    ]
+   ],
+   "tablero": [
+    [
+     -159.05,
+     -756.3
+    ],
+    [
+     -159.05,
+     -723.7
+    ],
+    [
+     -132.95,
+     -723.7
+    ],
+    [
+     -132.95,
+     -756.3
+    ]
+   ]
+  },
+  {
+   "nombre": "Inscope",
+   "x": -119.2,
+   "y": -869.7,
+   "rumbo": 155,
+   "u": [
+    0.4226,
+    -0.9063
+   ],
+   "v": [
+    -0.9063,
+    -0.4226
+   ],
+   "largo": 20.0,
+   "ancho": 30.0,
+   "luz": 4.1,
+   "alto": 3.6,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 15.99,
+   "cota_abajo": 10.92,
+   "cota_bocas": [
+    10.92,
+    11.23
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "East Drive y aceras",
+   "debajo": "camino peatonal",
+   "estado_1981": "restaurado en los setenta",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -106.47,
+     -861.5
+    ],
+    [
+     -104.74,
+     -865.22
+    ],
+    [
+     -131.93,
+     -877.9
+    ],
+    [
+     -133.66,
+     -874.18
+    ]
+   ],
+   "tablero": [
+    [
+     -109.83,
+     -854.3
+    ],
+    [
+     -101.38,
+     -872.42
+    ],
+    [
+     -128.57,
+     -885.1
+    ],
+    [
+     -137.02,
+     -866.98
+    ]
+   ]
+  },
+  {
+   "nombre": "Gapstow",
+   "x": -193.8,
+   "y": -853.7,
+   "rumbo": 62,
+   "u": [
+    0.8829,
+    0.4695
+   ],
+   "v": [
+    0.4695,
+    -0.8829
+   ],
+   "largo": 23.0,
+   "ancho": 6.3,
+   "luz": 12.0,
+   "alto": 3.3,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 12.7,
+   "cota_abajo": 9.2,
+   "cota_bocas": [
+    9.19,
+    9.19
+   ],
+   "terreno_tiene_relleno": false,
+   "encima": "camino peatonal",
+   "debajo": "The Pond (agua)",
+   "estado_1981": "en pie, con hiedra",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -200.58,
+     -853.74
+    ],
+    [
+     -189.98,
+     -848.1
+    ],
+    [
+     -187.02,
+     -853.66
+    ],
+    [
+     -197.62,
+     -859.3
+    ]
+   ],
+   "tablero": [
+    [
+     -205.43,
+     -856.32
+    ],
+    [
+     -185.12,
+     -845.52
+    ],
+    [
+     -182.17,
+     -851.08
+    ],
+    [
+     -202.48,
+     -861.88
+    ]
+   ]
+  },
+  {
+   "nombre": "Trefoil",
+   "x": 211.3,
+   "y": -5.2,
+   "rumbo": 36,
+   "u": [
+    0.5878,
+    0.809
+   ],
+   "v": [
+    0.809,
+    -0.5878
+   ],
+   "largo": 15.0,
+   "ancho": 21.0,
+   "luz": 4.8,
+   "alto": 3.6,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 18.33,
+   "cota_abajo": 13.56,
+   "cota_bocas": [
+    13.56,
+    13.99
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "East Drive y aceras",
+   "debajo": "camino peatonal",
+   "estado_1981": "antes de 1983-85; arenisca sucia, barandilla de fundición",
+   "planta_segura": true,
+   "hueco": [
+    [
+     201.39,
+     -0.97
+    ],
+    [
+     204.22,
+     2.91
+    ],
+    [
+     221.21,
+     -9.43
+    ],
+    [
+     218.38,
+     -13.31
+    ]
+   ],
+   "tablero": [
+    [
+     198.4,
+     -5.1
+    ],
+    [
+     207.21,
+     7.04
+    ],
+    [
+     224.2,
+     -5.3
+    ],
+    [
+     215.39,
+     -17.44
+    ]
+   ]
+  },
+  {
+   "nombre": "Glade",
+   "x": 483.5,
+   "y": 213.2,
+   "rumbo": 86,
+   "u": [
+    0.9976,
+    0.0698
+   ],
+   "v": [
+    0.0698,
+    -0.9976
+   ],
+   "largo": 29.0,
+   "ancho": 15.4,
+   "luz": 9.0,
+   "alto": 3.0,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 21.95,
+   "cota_abajo": 17.82,
+   "cota_bocas": [
+    17.82,
+    17.95
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "camino peatonal (ancho, antes calzada)",
+   "debajo": "camino peatonal",
+   "estado_1981": "balaustrada norte reparada en 1981",
+   "planta_segura": false,
+   "hueco": [
+    [
+     478.47,
+     220.57
+    ],
+    [
+     487.45,
+     221.2
+    ],
+    [
+     488.53,
+     205.83
+    ],
+    [
+     479.55,
+     205.2
+    ]
+   ],
+   "tablero": [
+    [
+     468.5,
+     219.87
+    ],
+    [
+     497.43,
+     221.89
+    ],
+    [
+     498.5,
+     206.53
+    ],
+    [
+     469.57,
+     204.51
+    ]
+   ]
+  },
+  {
+   "nombre": "Riftstone",
+   "x": -358.0,
+   "y": 157.9,
+   "rumbo": 120,
+   "u": [
+    0.866,
+    -0.5
+   ],
+   "v": [
+    -0.5,
+    -0.866
+   ],
+   "largo": 22.0,
+   "ancho": 31.0,
+   "luz": 9.0,
+   "alto": 3.6,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 28.1,
+   "cota_abajo": 23.51,
+   "cota_bocas": [
+    23.55,
+    23.51
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "72nd Street / West Drive",
+   "debajo": "camino de herradura",
+   "estado_1981": "esquisto rústico, igual que hoy",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -354.15,
+     173.57
+    ],
+    [
+     -346.35,
+     169.07
+    ],
+    [
+     -361.85,
+     142.23
+    ],
+    [
+     -369.65,
+     146.73
+    ]
+   ],
+   "tablero": [
+    [
+     -359.78,
+     176.82
+    ],
+    [
+     -340.72,
+     165.82
+    ],
+    [
+     -356.22,
+     138.98
+    ],
+    [
+     -375.28,
+     149.98
+    ]
+   ]
+  },
+  {
+   "nombre": "Balcony",
+   "x": -93.4,
+   "y": 446.9,
+   "rumbo": 49,
+   "u": [
+    0.7547,
+    0.6561
+   ],
+   "v": [
+    0.6561,
+    -0.7547
+   ],
+   "largo": 27.0,
+   "ancho": 19.2,
+   "luz": 8.2,
+   "alto": 3.5,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 21.27,
+   "cota_abajo": 16.6,
+   "cota_bocas": [
+    16.57,
+    17.15
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "West Drive y aceras con balcones",
+   "debajo": "brazo del Lake (agua) y orilla",
+   "estado_1981": "sin restaurar; pretil cuadrilobulado",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -102.79,
+     451.46
+    ],
+    [
+     -96.6,
+     456.84
+    ],
+    [
+     -84.01,
+     442.34
+    ],
+    [
+     -90.2,
+     436.96
+    ]
+   ],
+   "tablero": [
+    [
+     -109.89,
+     445.29
+    ],
+    [
+     -89.51,
+     463.0
+    ],
+    [
+     -76.91,
+     448.51
+    ],
+    [
+     -97.29,
+     430.8
+    ]
+   ]
+  },
+  {
+   "nombre": "Oak",
+   "x": -29.2,
+   "y": 456.8,
+   "rumbo": 147,
+   "u": [
+    0.5446,
+    -0.8387
+   ],
+   "v": [
+    -0.8387,
+    -0.5446
+   ],
+   "largo": 19.8,
+   "ancho": 4.7,
+   "luz": 17.0,
+   "alto": 1.9,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 18.9,
+   "cota_abajo": 16.6,
+   "cota_bocas": [
+    16.57,
+    16.57
+   ],
+   "terreno_tiene_relleno": false,
+   "encima": "camino peatonal",
+   "debajo": "Bank Rock Bay del Lake (agua)",
+   "estado_1981": "versión de 1935 (madera y acero), muy deteriorado",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -31.86,
+     465.21
+    ],
+    [
+     -22.6,
+     450.95
+    ],
+    [
+     -26.54,
+     448.39
+    ],
+    [
+     -35.8,
+     462.65
+    ]
+   ],
+   "tablero": [
+    [
+     -32.62,
+     466.38
+    ],
+    [
+     -21.84,
+     449.78
+    ],
+    [
+     -25.78,
+     447.22
+    ],
+    [
+     -36.56,
+     463.82
+    ]
+   ]
+  },
+  {
+   "nombre": "Greywacke",
+   "x": 487.8,
+   "y": 503.9,
+   "rumbo": 45,
+   "u": [
+    0.7071,
+    0.7071
+   ],
+   "v": [
+    0.7071,
+    -0.7071
+   ],
+   "largo": 17.0,
+   "ancho": 16.6,
+   "luz": 5.6,
+   "alto": 3.4,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 30.09,
+   "cota_abajo": 25.39,
+   "cota_bocas": [
+    25.39,
+    25.51
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "East Drive",
+   "debajo": "camino peatonal",
+   "estado_1981": "abandonado hasta 1985",
+   "planta_segura": true,
+   "hueco": [
+    [
+     479.95,
+     507.79
+    ],
+    [
+     483.91,
+     511.75
+    ],
+    [
+     495.65,
+     500.01
+    ],
+    [
+     491.69,
+     496.05
+    ]
+   ],
+   "tablero": [
+    [
+     475.92,
+     503.76
+    ],
+    [
+     487.94,
+     515.78
+    ],
+    [
+     499.68,
+     504.04
+    ],
+    [
+     487.66,
+     492.02
+    ]
+   ]
+  },
+  {
+   "nombre": "Winterdale",
+   "x": 157.8,
+   "y": 807.8,
+   "rumbo": 175,
+   "u": [
+    0.0872,
+    -0.9962
+   ],
+   "v": [
+    -0.9962,
+    -0.0872
+   ],
+   "largo": 23.2,
+   "ancho": 14.5,
+   "luz": 9.0,
+   "alto": 3.7,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 31.15,
+   "cota_abajo": 26.16,
+   "cota_bocas": [
+    26.18,
+    26.16
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "West Drive",
+   "debajo": "camino peatonal y de herradura",
+   "estado_1981": "sin barandillas (retiradas en los años cuarenta)",
+   "planta_segura": true,
+   "hueco": [
+    [
+     164.63,
+     812.91
+    ],
+    [
+     165.41,
+     803.95
+    ],
+    [
+     150.97,
+     802.69
+    ],
+    [
+     150.19,
+     811.65
+    ]
+   ],
+   "tablero": [
+    [
+     164.01,
+     819.99
+    ],
+    [
+     166.03,
+     796.88
+    ],
+    [
+     151.59,
+     795.61
+    ],
+    [
+     149.57,
+     818.72
+    ]
+   ]
+  },
+  {
+   "nombre": "Eaglevale",
+   "x": -163.0,
+   "y": 513.5,
+   "rumbo": 141,
+   "u": [
+    0.6293,
+    -0.7771
+   ],
+   "v": [
+    -0.7771,
+    -0.6293
+   ],
+   "largo": 42.2,
+   "ancho": 13.5,
+   "luz": 21.0,
+   "alto": 4.1,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 26.24,
+   "cota_abajo": 20.15,
+   "cota_bocas": [
+    20.61,
+    20.15
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "West 77th Street",
+   "debajo": "camino peatonal y camino de herradura (dos arcos)",
+   "estado_1981": "gneis, igual que hoy",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -164.36,
+     525.91
+    ],
+    [
+     -151.15,
+     509.59
+    ],
+    [
+     -161.64,
+     501.09
+    ],
+    [
+     -174.85,
+     517.41
+    ]
+   ],
+   "tablero": [
+    [
+     -171.03,
+     534.15
+    ],
+    [
+     -144.48,
+     501.35
+    ],
+    [
+     -154.97,
+     492.85
+    ],
+    [
+     -181.52,
+     525.65
+    ]
+   ]
+  },
+  {
+   "nombre": "GillRustico",
+   "x": 49.8,
+   "y": 340.9,
+   "rumbo": 20,
+   "u": [
+    0.342,
+    0.9397
+   ],
+   "v": [
+    0.9397,
+    -0.342
+   ],
+   "largo": 12.4,
+   "ancho": 2.2,
+   "luz": 6.0,
+   "alto": 1.8,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 24.68,
+   "cota_abajo": 22.28,
+   "cota_bocas": [
+    24.85,
+    22.28
+   ],
+   "terreno_tiene_relleno": true,
+   "encima": "sendero del Ramble",
+   "debajo": "arroyo The Gill",
+   "estado_1981": "puente rústico de troncos",
+   "planta_segura": false,
+   "hueco": [
+    [
+     47.74,
+     338.46
+    ],
+    [
+     49.79,
+     344.1
+    ],
+    [
+     51.86,
+     343.34
+    ],
+    [
+     49.81,
+     337.7
+    ]
+   ],
+   "tablero": [
+    [
+     46.65,
+     335.45
+    ],
+    [
+     50.89,
+     347.1
+    ],
+    [
+     52.95,
+     346.35
+    ],
+    [
+     48.71,
+     334.7
+    ]
+   ]
+  },
+  {
+   "nombre": "RambleArch",
+   "x": -0.4,
+   "y": 419.8,
+   "rumbo": 32,
+   "u": [
+    0.5299,
+    0.848
+   ],
+   "v": [
+    0.848,
+    -0.5299
+   ],
+   "largo": 9.9,
+   "ancho": 3.0,
+   "luz": 1.5,
+   "alto": 4.1,
+   "desfase_tablero": 0.0,
+   "cota_arriba": 25.2,
+   "cota_abajo": 20.18,
+   "cota_bocas": [
+    20.51,
+    20.18
+   ],
+   "terreno_tiene_relleno": false,
+   "encima": "sendero del Ramble",
+   "debajo": "paso estrecho entre rocas",
+   "estado_1981": "arco de piedra sin labrar, 1,5 m de hueco",
+   "planta_segura": true,
+   "hueco": [
+    [
+     -2.07,
+     419.96
+    ],
+    [
+     -1.27,
+     421.23
+    ],
+    [
+     1.27,
+     419.64
+    ],
+    [
+     0.47,
+     418.37
+    ]
+   ],
+   "tablero": [
+    [
+     -4.3,
+     416.4
+    ],
+    [
+     0.95,
+     424.79
+    ],
+    [
+     3.5,
+     423.2
+    ],
+    [
+     -1.75,
+     414.81
+    ]
+   ]
+  }
+ ]
+}

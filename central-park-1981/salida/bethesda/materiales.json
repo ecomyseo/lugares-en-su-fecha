@@ -1,0 +1,249 @@
+{
+ "beth_sillar": {
+  "tipo": "opaco",
+  "color": "tex/sillar.png",
+  "rugosidad": 0.85,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/sillar_n.png"
+ },
+ "beth_moldura": {
+  "tipo": "opaco",
+  "color": "tex/moldura.png",
+  "rugosidad": 0.85,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/moldura_n.png"
+ },
+ "beth_talla": {
+  "tipo": "opaco",
+  "color": "tex/talla.png",
+  "rugosidad": 0.85,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/talla_n.png"
+ },
+ "beth_granito": {
+  "tipo": "opaco",
+  "color": "tex/granito.png",
+  "rugosidad": 0.75,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/granito_n.png"
+ },
+ "beth_ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/ladrillo.png",
+  "rugosidad": 0.8,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/ladrillo_n.png"
+ },
+ "beth_losa": {
+  "tipo": "opaco",
+  "color": "tex/losa_azul.png",
+  "rugosidad": 0.7,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/losa_azul_n.png"
+ },
+ "beth_asfalto": {
+  "tipo": "opaco",
+  "color": "tex/asfalto.png",
+  "rugosidad": 0.9,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/asfalto_n.png"
+ },
+ "beth_bronce": {
+  "tipo": "opaco",
+  "color": "tex/bronce.png",
+  "rugosidad": 0.45,
+  "metal": 0.6,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/bronce_n.png"
+ },
+ "beth_fundicion": {
+  "tipo": "opaco",
+  "color": "tex/fundicion.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/fundicion_n.png"
+ },
+ "beth_caliza": {
+  "tipo": "opaco",
+  "color": "tex/caliza.png",
+  "rugosidad": 0.85,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/caliza_n.png"
+ },
+ "beth_hierro": {
+  "tipo": "opaco",
+  "color": "tex/negro.png",
+  "rugosidad": 0.5,
+  "metal": 0.4,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/negro_n.png"
+ },
+ "beth_banco": {
+  "tipo": "opaco",
+  "color": "tex/verde_banco.png",
+  "rugosidad": 0.6,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true,
+  "normal": "tex/verde_banco_n.png"
+ },
+ "beth_minton_a": {
+  "tipo": "opaco",
+  "color": "tex/minton_a.png",
+  "rugosidad": 0.35,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true
+ },
+ "beth_minton_b": {
+  "tipo": "opaco",
+  "color": "tex/minton_b.png",
+  "rugosidad": 0.35,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true
+ },
+ "beth_viga": {
+  "tipo": "opaco",
+  "color": "tex/viga.png",
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "variacion": 0.25,
+  "color_vertice": true
+ },
+ "beth_agua": {
+  "tipo": "agua",
+  "color": [
+   0.02,
+   0.035,
+   0.028
+  ],
+  "rugosidad": 0.08,
+  "metal": 0.0
+ },
+ "beth_chorro": {
+  "tipo": "vidrio",
+  "color": [
+   0.65,
+   0.7,
+   0.72
+  ],
+  "rugosidad": 0.12,
+  "metal": 0.0
+ },
+ "beth_est_taine": {
+  "tipo": "opaco",
+  "color": "tex/est_taine.png",
+  "normal": "tex/est_taine_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_schiller": {
+  "tipo": "opaco",
+  "color": "tex/est_schiller.png",
+  "normal": "tex/est_schiller_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_andersen": {
+  "tipo": "opaco",
+  "color": "tex/est_andersen.png",
+  "normal": "tex/est_andersen_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_mommsen": {
+  "tipo": "opaco",
+  "color": "tex/est_mommsen.png",
+  "normal": "tex/est_mommsen_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_amerind": {
+  "tipo": "opaco",
+  "color": "tex/est_amerind.png",
+  "normal": "tex/est_amerind_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_aguila": {
+  "tipo": "opaco",
+  "color": "tex/est_aguila.png",
+  "normal": "tex/est_aguila_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_husky": {
+  "tipo": "opaco",
+  "color": "tex/est_husky.png",
+  "normal": "tex/est_husky_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_alicia": {
+  "tipo": "opaco",
+  "color": "tex/est_alicia.png",
+  "normal": "tex/est_alicia_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_napoleon": {
+  "tipo": "opaco",
+  "color": "tex/est_napoleon.png",
+  "normal": "tex/est_napoleon_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_angel": {
+  "tipo": "opaco",
+  "color": "tex/est_angel.png",
+  "normal": "tex/est_angel_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_marco": {
+  "tipo": "opaco",
+  "color": "tex/est_marco.png",
+  "normal": "tex/est_marco_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_est_soldado": {
+  "tipo": "opaco",
+  "color": "tex/est_soldado.png",
+  "normal": "tex/est_soldado_n.png",
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "beth_tela": {
+  "tipo": "opaco",
+  "color": [
+   0.55,
+   0.56,
+   0.52
+  ],
+  "rugosidad": 0.8,
+  "metal": 0.0,
+  "color_vertice": true
+ }
+}
