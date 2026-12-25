@@ -1,0 +1,47 @@
+[
+ {
+  "tema": "IMAX",
+  "duda": "Que el volumen hexagonal suroeste (o el abanico) sea el Wortham IMAX de 1989 es una hipótesis.",
+  "como_resolver": "Plano del museo de los años noventa."
+ },
+ {
+  "tema": "alturas",
+  "duda": "Las alturas del museo salen del lidar de 2001 (posterior a 1994); la del Garden Center y las de los vecinos siguen sin medir.",
+  "como_resolver": "Lidar 2001 sobre cada huella."
+ },
+ {
+  "tema": "mariposario",
+  "duda": "Diámetro de la boca superior e inclinación del cono sin medir.",
+  "como_resolver": "Lidar 2001 o foto de 1994-95."
+ },
+ {
+  "tema": "fachadas",
+  "duda": "Colores, rótulo de fachada, carpintería y pavimento salen de fotos de 2003-2013.",
+  "como_resolver": "Fotos anteriores a 1995 (Houston Public Library, Portal to Texas History, vídeos)."
+ },
+ {
+  "tema": "aparcamientos",
+  "duda": "No está probado que el bloque noreste fuera aparcamiento en 1994.",
+  "como_resolver": "Plano o foto de la época."
+ },
+ {
+  "tema": "dinosaurio",
+  "duda": "Sin prueba de dinosaurio exterior en 1994.",
+  "como_resolver": "Foto fechada."
+ },
+ {
+  "tema": "vecinos",
+  "duda": "Park Plaza Hospital, 1400 Hermann y Hermann Professional sin posición o sin plantas y colores; Museum of Health y Holocaust Museum (se cree que abrieron en 1996) sin comprobar.",
+  "como_resolver": "Contrastar con la aérea de 1995 y fuentes escritas."
+ },
+ {
+  "tema": "Pabellón de Taipéi",
+  "duda": "Puesto en (486, -141) por las aéreas de 1983 y 1995; Fox (Cite, 1983) lo sitúa «al final sur de Crawford Street, junto a Hermann Drive» y el punto queda a unos 85 m de la calzada.",
+  "como_resolver": "Plano del jardín chino (1983) o foto fechada con referencias."
+ },
+ {
+  "tema": "Garden Center",
+  "duda": "Edificio identificado en (401, -37). Sin probar: colores, alturas, sitio del murete «PERENNIAL GARDEN», de la palmera y de las estatuas, y qué era la construcción en U de (287, 9).",
+  "como_resolver": "Fotos del Garden Center anteriores a 1995 (HMRC, Houston Public Library)."
+ }
+]

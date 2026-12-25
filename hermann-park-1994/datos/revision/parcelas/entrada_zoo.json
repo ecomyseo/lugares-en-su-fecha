@@ -1,0 +1,66 @@
+{
+ "id": "entrada_zoo",
+ "buscado": [
+  "cúpula, taquillas, estanque reflectante y paseos de la entrada del zoo"
+ ],
+ "encontrado": [
+  {
+   "que": "Las puertas antiguas se derribaron y las sustituyó el acuario Kipp (1980-1982), en el eje, en la orilla sur del lago.",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "primavera de 1983 (fotos de diciembre de 1982 y febrero de 1983)",
+   "autor": "Stephen Fox, Cite, pp. 18-21; fotos de Paul Hester y Harper Leiper"
+  },
+  {
+   "que": "El acuario Kipp, la administración del zoo y el pabellón de entrada se terminaron en 1981; el acuario es un edificio bajo circular.",
+   "enlace": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Drexel Turner, Cite (Rice Design Alliance), pp. 24-27"
+  },
+  {
+   "que": "Foto desde el lago: edificio circular de muro oscuro y cubierta cónica clara y rebajada, con una corona de huecos arriba, y un segundo tejado cónico pequeño a la derecha.",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Aérea de 1982: al sur del acuario, explanada pavimentada con un parterre ovalado central y árboles redondos a los lados, y después el estanque del zoo.",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "diciembre de 1982",
+   "autor": "Harper Leiper Studios"
+  },
+  {
+   "que": "El estanque reflectante del zoo (1926, tres vasos) es un solo vaso largo desde los años cincuenta, con robles a los lados.",
+   "enlace": "https://www.houstonzoo.org/blog/looking-back-brief-history-zoos-reflection-pool/",
+   "fecha": "16/05/2017 (foto aérea de 1971)",
+   "autor": "Lauren Wappler, Houston Zoo"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "La «cúpula» de la entrada es la cubierta cónica baja del acuario Kipp; no consta otra cúpula ni taquillas monumentales.",
+   "donde": "entrada del zoo",
+   "prueba": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)",
+   "que_hacer": "Comprobar cubierta, corona de huecos y muro oscuro en salida/zoo/gen/zoo.py; no inventar cúpula."
+  },
+  {
+   "que": "Explanada con parterre ovalado central entre el acuario y el estanque.",
+   "donde": "sur del acuario",
+   "prueba": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1982)",
+   "que_hacer": "Comprobar que existe el parterre ovalado y los árboles laterales."
+  }
+ ],
+ "sin_prueba": [
+  "Taquillas, puerta y valla de 1994",
+  "Colores reales del acuario",
+  "Pavimento, bancos y farolas de la explanada",
+  "Forma y sitio de las casetas de cobro",
+  "Árboles laterales de la explanada (los pone la pieza de árboles)",
+  "Ancho del estanque central bajo los robles"
+ ],
+ "cambiado": [
+  "Quitados el pórtico, las taquillas grandes y la tienda de regalos; quedan dos casetas sobrias, torniquetes y el rótulo en postes.",
+  "Añadido el parterre ovalado de la explanada (centro 10, -636; 14 x 18 m), según aérea del 23/01/1995 (datos/base/orto_1995), con la de 1983 como apoyo y la aérea de 1982 en Cite.",
+  "El estanque central pasa al eje x = 10."
+ ],
+ "revision_1981": "Fecha cambiada a octubre de 1981: ver datos/cambios_1981_edificios.json. Lo encontrado de 1994-1995 en esta ficha ya no manda."
+}

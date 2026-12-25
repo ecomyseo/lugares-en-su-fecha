@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "miller_cubierta",
+  "nombre": "Miller Outdoor Theatre, cubierta de acero corten de 1968",
+  "tipo": "edificio",
+  "lat": 29.719297,
+  "lon": -95.388822,
+  "poligono": [
+   [
+    29.719029,
+    -95.389068
+   ],
+   [
+    29.718947,
+    -95.388685
+   ],
+   [
+    29.719218,
+    -95.388458
+   ],
+   [
+    29.719552,
+    -95.388313
+   ],
+   [
+    29.719498,
+    -95.388706
+   ],
+   [
+    29.719462,
+    -95.388882
+   ],
+   [
+    29.719453,
+    -95.388913
+   ],
+   [
+    29.719398,
+    -95.388985
+   ],
+   [
+    29.719317,
+    -95.389088
+   ],
+   [
+    29.719092,
+    -95.38912
+   ]
+  ],
+  "medidas": {
+   "alto_punta_norte_m": 22,
+   "alto_bordes_bajos_m": 6.5,
+   "planta_aprox_m": "78 x 67",
+   "boca_de_escena_m": {
+    "ancho": 18.3,
+    "fondo": 13.7,
+    "alto": 7.9
+   },
+   "fuente_boca": "60 x 45 x 26 pies (HH; otra fuente da escenario de 64 x 41 pies)"
+  },
+  "materiales": "acero corten",
+  "colores": {
+   "corten": "#7a3f2a"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1968 (estreno 1/9/1968)",
+  "fuente": "Houston History Magazine vol. 7 n.º 2, D. Z. Harwell, «Miller Outdoor Theatre» (hacia 2010): https://houstonhistorymagazine.org/wp-content/uploads/2011/01/Harwell-Miller-Outdoor-Theatre.pdf; Lidar HCFCD 7/10-5/11/2001 (NOAA), datos/base/originales/lidar2001; Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Tres planchas triangulares plegadas; la punta alta mira al noroeste, hacia la colina. Alturas sobre el suelo (12,1 m NAVD88) medidas en 2001. Contorno tomado de la envolvente del lidar (±3 m). Apoyada en dos bloques de hormigón inclinados con grandes articulaciones (PB). El lado abierto da al noroeste."
+ },
+ {
+  "id": "miller_caja_escena",
+  "nombre": "Caja de escena y anexos tras el escenario",
+  "tipo": "edificio",
+  "lat": 29.719081,
+  "lon": -95.388617,
+  "poligono": [
+   [
+    29.71911,
+    -95.388768
+   ],
+   [
+    29.719209,
+    -95.388541
+   ],
+   [
+    29.719101,
+    -95.388468
+   ],
+   [
+    29.719002,
+    -95.388613
+   ],
+   [
+    29.718984,
+    -95.388696
+   ]
+  ],
+  "medidas": {
+   "planta_aprox_m": "25 x 17",
+   "alto_m": 22
+  },
+  "materiales": "por determinar",
+  "colores": {
+   "cubierta": "#e8e8e2"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1968",
+  "fuente": "Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano; Lidar HCFCD 7/10-5/11/2001 (NOAA), datos/base/originales/lidar2001",
+  "notas": "Volumen de cubierta clara bajo la cubierta, al sureste. Los dos cuerpos bajos a los lados (camerinos, aseos, puesto de comida) son los blancos de la ortofoto. Fachadas sin foto de antes de 1996, año en que se cambió el revestimiento."
+ },
+ {
+  "id": "miller_butacas",
+  "nombre": "Butacas bajo cubierta",
+  "tipo": "gradas",
+  "lat": 29.719335,
+  "lon": -95.38884,
+  "medidas": {
+   "plazas": 1750
+  },
+  "materiales": "plástico moldeado",
+  "colores": {
+   "asiento": "#d9531e"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1968",
+  "fuente": "Houston History Magazine vol. 7 n.º 2, D. Z. Harwell, «Miller Outdoor Theatre» (hacia 2010): https://houstonhistorymagazine.org/wp-content/uploads/2011/01/Harwell-Miller-Outdoor-Theatre.pdf",
+  "notas": "1.750 asientos (TSHA da 1.705). Butacas de plástico moldeado rojo anaranjado; asientos iguales atornillados boca abajo en el techo para la acústica, retirados después en fecha no conocida."
+ },
+ {
+  "id": "miller_mascaras",
+  "nombre": "Máscaras de comedia y tragedia de Harry Fulcher",
+  "tipo": "escultura",
+  "lat": 29.719047,
+  "lon": -95.388613,
+  "medidas": {},
+  "materiales": null,
+  "colores": {
+   "naranja": "#f07a1e",
+   "turquesa": "#1fb5ad"
+  },
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1968",
+  "fuente": "Houston History Magazine vol. 7 n.º 2, D. Z. Harwell, «Miller Outdoor Theatre» (hacia 2010): https://houstonhistorymagazine.org/wp-content/uploads/2011/01/Harwell-Miller-Outdoor-Theatre.pdf",
+  "notas": "Naranja vivo y turquesa, en el muro sobre el puesto de comida. No consta si seguían en 1994 ni en qué muro exacto."
+ },
+ {
+  "id": "miller_colina",
+  "nombre": "Colina de césped (Miller Hill)",
+  "tipo": "terreno",
+  "lat": 29.719859,
+  "lon": -95.389337,
+  "medidas": {
+   "alto_m": 6,
+   "radio_cima_desde_escenario_m": 100
+  },
+  "materiales": null,
+  "colores": {
+   "cesped_enero": "#8d8a55"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1948; remodelada en 1968",
+  "fuente": "Lidar HCFCD 7/10-5/11/2001 (NOAA), datos/base/originales/lidar2001; Hermann Park Conservancy, History Guide: https://hermannpark.org/about/hermann-park-history-guide/; Houston History Magazine vol. 7 n.º 2, D. Z. Harwell, «Miller Outdoor Theatre» (hacia 2010): https://houstonhistorymagazine.org/wp-content/uploads/2011/01/Harwell-Miller-Outdoor-Theatre.pdf; Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Césped en media luna al noroeste del escenario. En 2001 la cima está unos 6 m sobre el suelo a unos 100 m del escenario. En 2009 se subió 6 pies y se le añadió un muro: no reproducir eso. Aforo de césped citado: 8.000 (HH) o 4.500 (TSHA)."
+ },
+ {
+  "id": "atropos_key",
+  "nombre": "Atropos Key, Hannah H. Stewart",
+  "tipo": "escultura",
+  "lat": 29.719931,
+  "lon": -95.389171,
+  "medidas": {},
+  "materiales": "bronce, hormigón y pizarra",
+  "colores": {
+   "bronce": "#8a6a3a",
+   "base": "#222326"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "24/8/1972",
+  "fuente": "https://www.milleroutdoortheatre.com/art-in-hermann-park/ ; Houston History Magazine vol. 7 n.º 2, D. Z. Harwell, «Miller Outdoor Theatre» (hacia 2010): https://houstonhistorymagazine.org/wp-content/uploads/2011/01/Harwell-Miller-Outdoor-Theatre.pdf ; posición de OSM",
+  "notas": "En lo alto de la colina. Bronce pulido y cincelado sobre base trapezoidal de hormigón forrada de pizarra negra. Placa de bronce en la placa base.",
+  "placa": "ATROPOS KEY / SCULPTOR / HANNAH STEWART / DONOR / PATRICIA S. WOODWARD / GIVEN TO THE CITY OF HOUSTON / AUGUST 24, 1972"
+ },
+ {
+  "id": "oliver_twist",
+  "nombre": "Oliver Twist, Trace (Tracey) Guthrie",
+  "tipo": "estatua",
+  "lat": 29.719281,
+  "lon": -95.388448,
+  "medidas": {
+   "figura_m": {
+    "alto": 1.37,
+    "ancho": 0.41
+   },
+   "pedestal_m": {
+    "alto": 0.25,
+    "lado": 0.81
+   }
+  },
+  "materiales": "bronce sobre hormigón",
+  "colores": {
+   "bronce": "#3b2c20"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "11/11/1976",
+  "fuente": "https://www.milleroutdoortheatre.com/art-in-hermann-park/ ; Houston History Magazine vol. 7 n.º 2, D. Z. Harwell, «Miller Outdoor Theatre» (hacia 2010): https://houstonhistorymagazine.org/wp-content/uploads/2011/01/Harwell-Miller-Outdoor-Theatre.pdf ; posición de OSM",
+  "notas": "Niño con los brazos tendidos y un cuenco vacío con cuchara, junto a la puerta del escenario. Pátina marrón oscura."
+ },
+ {
+  "id": "jardin_japones",
+  "nombre": "Japanese Garden (Ken Nakajima)",
+  "tipo": "jardin",
+  "lat": 29.719366,
+  "lon": -95.392354,
+  "poligono": [
+   [
+    29.718693,
+    -95.391408
+   ],
+   [
+    29.718684,
+    -95.392101
+   ],
+   [
+    29.718636,
+    -95.392849
+   ],
+   [
+    29.718915,
+    -95.393311
+   ],
+   [
+    29.719374,
+    -95.393244
+   ],
+   [
+    29.719412,
+    -95.393213
+   ],
+   [
+    29.719428,
+    -95.39319
+   ],
+   [
+    29.719434,
+    -95.393151
+   ],
+   [
+    29.719985,
+    -95.392165
+   ],
+   [
+    29.720149,
+    -95.391929
+   ],
+   [
+    29.720132,
+    -95.39188
+   ],
+   [
+    29.720047,
+    -95.391645
+   ],
+   [
+    29.719544,
+    -95.391457
+   ],
+   [
+    29.718693,
+    -95.391408
+   ]
+  ],
+  "medidas": {
+   "superficie_ha": 2.2
+  },
+  "materiales": "granito rosa, grava, madera",
+  "colores": {
+   "granito": "#b98a7c",
+   "grava": "#c9bfae"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "obras 26/3/1991; inaugurado 4/5/1992",
+  "fuente": "Wikipedia «Japanese Garden (Houston)», consultada 24/12/2026: https://en.wikipedia.org/wiki/Japanese_Garden_(Houston); perímetro de OSM (hoy)",
+  "notas": "Estilo daimyō, 2,2 ha. Sendas de grava, estanques con carpas, pinar preexistente, rocas de granito rosa de Marble Falls. Plantas citadas: árbol de Júpiter, azaleas, arce japonés, ciclamor, cornejo, melocotonero y cerezo. El perímetro es el actual."
+ },
+ {
+  "id": "jardin_estanque_oeste",
+  "nombre": "Estanque oeste del jardín japonés",
+  "tipo": "agua",
+  "lat": 29.719016,
+  "lon": -95.392728,
+  "poligono": [
+   [
+    29.719182,
+    -95.392706
+   ],
+   [
+    29.71911,
+    -95.392747
+   ],
+   [
+    29.718947,
+    -95.392819
+   ],
+   [
+    29.718884,
+    -95.392809
+   ],
+   [
+    29.718875,
+    -95.392685
+   ],
+   [
+    29.719002,
+    -95.392654
+   ],
+   [
+    29.71911,
+    -95.392675
+   ]
+  ],
+  "medidas": {},
+  "materiales": null,
+  "colores": {
+   "agua": "#2f3d33"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1992",
+  "fuente": "Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Contorno visible del agua (±2 m); bajo las copas puede continuar."
+ },
+ {
+  "id": "jardin_estanque_central",
+  "nombre": "Estanque central del jardín japonés",
+  "tipo": "agua",
+  "lat": 29.718884,
+  "lon": -95.39252,
+  "poligono": [
+   [
+    29.718993,
+    -95.392644
+   ],
+   [
+    29.719011,
+    -95.392458
+   ],
+   [
+    29.718812,
+    -95.392344
+   ],
+   [
+    29.718776,
+    -95.392416
+   ],
+   [
+    29.718776,
+    -95.392561
+   ],
+   [
+    29.718893,
+    -95.392582
+   ],
+   [
+    29.718929,
+    -95.392633
+   ]
+  ],
+  "medidas": {},
+  "materiales": null,
+  "colores": {
+   "agua": "#2f3d33"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1992",
+  "fuente": "Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Contorno visible del agua (±2 m); bajo las copas puede continuar."
+ },
+ {
+  "id": "jardin_estanque_este",
+  "nombre": "Estanque este del jardín japonés",
+  "tipo": "agua",
+  "lat": 29.71909,
+  "lon": -95.391977,
+  "poligono": [
+   [
+    29.719218,
+    -95.392065
+   ],
+   [
+    29.719209,
+    -95.391962
+   ],
+   [
+    29.71902,
+    -95.391848
+   ],
+   [
+    29.718965,
+    -95.391879
+   ],
+   [
+    29.718984,
+    -95.392024
+   ],
+   [
+    29.719146,
+    -95.392086
+   ]
+  ],
+  "medidas": {},
+  "materiales": null,
+  "colores": {
+   "agua": "#2f3d33"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1992",
+  "fuente": "Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Contorno visible del agua (±2 m); bajo las copas puede continuar."
+ },
+ {
+  "id": "jardin_senda_oeste",
+  "nombre": "Senda de grava del lado oeste",
+  "tipo": "camino",
+  "lat": 29.719029,
+  "lon": -95.392776,
+  "linea": [
+   [
+    29.719516,
+    -95.392706
+   ],
+   [
+    29.719453,
+    -95.392851
+   ],
+   [
+    29.719236,
+    -95.392726
+   ],
+   [
+    29.719146,
+    -95.39283
+   ],
+   [
+    29.71902,
+    -95.393006
+   ],
+   [
+    29.718893,
+    -95.393037
+   ],
+   [
+    29.718812,
+    -95.392913
+   ],
+   [
+    29.718767,
+    -95.392747
+   ],
+   [
+    29.718695,
+    -95.392561
+   ],
+   [
+    29.718749,
+    -95.392385
+   ]
+  ],
+  "medidas": {
+   "ancho_m": 1.8
+  },
+  "materiales": "grava",
+  "colores": {
+   "grava": "#c9bfae"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1992",
+  "fuente": "Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Tramo visible sin arbolado encima."
+ },
+ {
+  "id": "jardin_entrada",
+  "nombre": "Portada de entrada con taquilla y aseos",
+  "tipo": "edificio",
+  "lat": 29.718659,
+  "lon": -95.392168,
+  "medidas": {},
+  "materiales": "madera y teja",
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1992",
+  "fuente": "Wikipedia «Japanese Garden (Houston)», consultada 24/12/2026: https://en.wikipedia.org/wiki/Japanese_Garden_(Houston); Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "La fuente describe el estado actual: portada tradicional con un farol de piedra y, a los lados, taquilla, cuarto de útiles y aseos. Posición tomada de la senda que sale al sur hacia la calzada."
+ },
+ {
+  "id": "jardin_casa_te",
+  "nombre": "Casa de té regalada por Japón",
+  "tipo": "edificio",
+  "lat": 29.718848,
+  "lon": -95.392602,
+  "medidas": {
+   "planta_aprox_m": "5 x 8"
+  },
+  "materiales": "madera sin clavos",
+  "colores": {
+   "madera": "#8a6b4a"
+  },
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1991-1992",
+  "fuente": "Wikipedia «Japanese Garden (Houston)», consultada 24/12/2026: https://en.wikipedia.org/wiki/Japanese_Garden_(Houston); Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Construida en Japón y remontada sin clavos (existía en 1994: seguro). La posición es la de la cubierta clara al borde del estanque central: sin confirmar."
+ },
+ {
+  "id": "jardin_cenador",
+  "nombre": "Cenador (gazebo) junto al arroyo",
+  "tipo": "edificio",
+  "lat": 29.719353,
+  "lon": -95.392995,
+  "medidas": {},
+  "materiales": "madera",
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": "Wikipedia «Japanese Garden (Houston)», consultada 24/12/2026: https://en.wikipedia.org/wiki/Japanese_Garden_(Houston); Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Existe hoy; la mancha clara al noroeste podría ser él."
+ },
+ {
+  "id": "jardin_faroles",
+  "nombre": "Faroles de piedra (cuatro, dos yukimi)",
+  "tipo": "mobiliario",
+  "lat": null,
+  "lon": null,
+  "medidas": {
+   "alto_m": "0,9-1,8 (estimado)"
+  },
+  "materiales": "granito",
+  "colores": {
+   "piedra": "#9b968c"
+  },
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1992",
+  "fuente": "Wikipedia «Japanese Garden (Houston)», consultada 24/12/2026: https://en.wikipedia.org/wiki/Japanese_Garden_(Houston)",
+  "notas": "Uno en la entrada, uno yukimi regalo de Chiba frente a la casa de té al otro lado del estanque, otro junto al cenador, el cuarto sin situar."
+ },
+ {
+  "id": "jardin_cascada_puentes",
+  "nombre": "Cascada de granito y puentes",
+  "tipo": "agua",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1992",
+  "fuente": "North American Japanese Garden Association: https://najga.org/hermann-park-japanese-garden/ ; Houston Chronicle (pie de foto, 2015)",
+  "notas": "Cascada de granito y varios puentes pequeños: existen hoy; posición y forma de 1994 sin foto."
+ },
+ {
+  "id": "tren_via",
+  "nombre": "Hermann Park Railroad, vía en el entorno del lago",
+  "tipo": "via_ferrea",
+  "lat": 29.717759,
+  "lon": -95.391081,
+  "linea": [
+   [
+    29.718274,
+    -95.388842
+   ],
+   [
+    29.718345,
+    -95.38941
+   ],
+   [
+    29.718367,
+    -95.389942
+   ],
+   [
+    29.718344,
+    -95.390475
+   ],
+   [
+    29.718306,
+    -95.391168
+   ],
+   [
+    29.718292,
+    -95.3917
+   ],
+   [
+    29.718356,
+    -95.392072
+   ],
+   [
+    29.718347,
+    -95.392606
+   ],
+   [
+    29.718292,
+    -95.393031
+   ],
+   [
+    29.718185,
+    -95.393353
+   ],
+   [
+    29.717959,
+    -95.393532
+   ],
+   [
+    29.71773,
+    -95.39356
+   ],
+   [
+    29.717518,
+    -95.393441
+   ],
+   [
+    29.717398,
+    -95.393203
+   ],
+   [
+    29.717343,
+    -95.392885
+   ],
+   [
+    29.717362,
+    -95.392564
+   ],
+   [
+    29.71742,
+    -95.392271
+   ],
+   [
+    29.717555,
+    -95.392136
+   ],
+   [
+    29.717783,
+    -95.392027
+   ],
+   [
+    29.718032,
+    -95.391837
+   ],
+   [
+    29.718151,
+    -95.391633
+   ],
+   [
+    29.71826,
+    -95.391382
+   ],
+   [
+    29.718274,
+    -95.391009
+   ],
+   [
+    29.718247,
+    -95.390689
+   ],
+   [
+    29.718181,
+    -95.390424
+   ],
+   [
+    29.718014,
+    -95.390213
+   ],
+   [
+    29.71773,
+    -95.38995
+   ],
+   [
+    29.717496,
+    -95.389768
+   ],
+   [
+    29.717265,
+    -95.389759
+   ],
+   [
+    29.717058,
+    -95.389825
+   ],
+   [
+    29.716873,
+    -95.389812
+   ],
+   [
+    29.716755,
+    -95.389696
+   ],
+   [
+    29.716727,
+    -95.389484
+   ],
+   [
+    29.716837,
+    -95.389269
+   ],
+   [
+    29.717112,
+    -95.38916
+   ],
+   [
+    29.717407,
+    -95.389022
+   ],
+   [
+    29.717472,
+    -95.388852
+   ]
+  ],
+  "medidas": {
+   "ancho_de_via_m": "0,61 en el artículo, que mezcla el cambio de 2008; en 1994 sin confirmar"
+  },
+  "materiales": "carril de acero sobre traviesas",
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1957-1958 (vía fija desde 1958; puente sobre la ensenada de 1958)",
+  "fuente": "PBworks «The Secret», cronología de Hermann Park (planos de 1981, 1985 y 1989 redibujados de aéreas y vídeos domésticos; fuente no oficial): http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History (plano de 1989); https://en.wikipedia.org/wiki/Hermann_Park_Railroad ; Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Ajustada a la ortofoto de 1995 con cinco puntos (error 4 a 8 m en ellos). Bucle al oeste del lago, puente sobre la ensenada, paso entre el obelisco y el lago, tramo por el bosque hacia el este y curva con túnel junto al aparcamiento. Solo cubre la zona del lago: falta el resto del circuito. La vía y el trazado actuales son de 2008: no usar OSM."
+ },
+ {
+  "id": "tren_puente",
+  "nombre": "Puente del tren sobre la ensenada noroeste",
+  "tipo": "puente",
+  "lat": 29.718024,
+  "lon": -95.391872,
+  "linea": [
+   [
+    29.718108,
+    -95.391745
+   ],
+   [
+    29.718009,
+    -95.3919
+   ],
+   [
+    29.717955,
+    -95.391972
+   ]
+  ],
+  "medidas": {
+   "largo_m": 28,
+   "ancho_m": 2
+  },
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "si",
+  "fecha_construccion": "1958",
+  "fuente": "Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano; PBworks «The Secret», cronología de Hermann Park (planos de 1981, 1985 y 1989 redibujados de aéreas y vídeos domésticos; fuente no oficial): http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+  "notas": "Se ve en la ortofoto, al norte de la pasarela."
+ },
+ {
+  "id": "pasarela_ensenada",
+  "nombre": "Pasarela peatonal sobre la ensenada",
+  "tipo": "puente",
+  "lat": 29.717847,
+  "lon": -95.391807,
+  "linea": [
+   [
+    29.717811,
+    -95.39191
+   ],
+   [
+    29.717883,
+    -95.391703
+   ]
+  ],
+  "medidas": {
+   "largo_m": 22,
+   "ancho_m": 2.5
+  },
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "si",
+  "fecha_construccion": "entre 1982 y 1985",
+  "fuente": "Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano; PBworks «The Secret», cronología de Hermann Park (planos de 1981, 1985 y 1989 redibujados de aéreas y vídeos domésticos; fuente no oficial): http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+  "notas": "Justo al sur del puente del tren."
+ },
+ {
+  "id": "tren_tunel",
+  "nombre": "Túnel del tren junto al aparcamiento del lago",
+  "tipo": "edificio",
+  "lat": 29.717035,
+  "lon": -95.389244,
+  "medidas": {
+   "largo_m": 25,
+   "ancho_m": 8
+  },
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": "PBworks «The Secret», cronología de Hermann Park (planos de 1981, 1985 y 1989 redibujados de aéreas y vídeos domésticos; fuente no oficial): http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History (vídeo de 1985 y plano de 1989); Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "El tren salía de un túnel y curvaba junto al aparcamiento (vídeo del 9/3/1985). El plano de 1989 pone un volumen alargado donde la ortofoto muestra una cubierta azulada. Los murales actuales son de 2014."
+ },
+ {
+  "id": "tren_maquina",
+  "nombre": "Tren en miniatura tipo C. P. Huntington",
+  "tipo": "vehiculo",
+  "lat": null,
+  "lon": null,
+  "medidas": {
+   "escala": "1/3"
+  },
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": "Hermann Park Conservancy, History Guide: https://hermannpark.org/about/hermann-park-history-guide/; búsqueda web 24/12/2026",
+  "notas": "Réplica a escala 1/3 de una locomotora C. P. Huntington de 1863, con coches abiertos. Fabricante, colores y número de coches de 1994 sin confirmar."
+ },
+ {
+  "id": "locomotora_sp982",
+  "nombre": "Locomotora de vapor Southern Pacific 982 con ténder",
+  "tipo": "monumento",
+  "lat": 29.717035,
+  "lon": -95.390112,
+  "linea": [
+   [
+    29.717134,
+    -95.390081
+   ],
+   [
+    29.716936,
+    -95.390163
+   ]
+  ],
+  "medidas": {
+   "rodaje": "2-10-2",
+   "largo_con_tender_m": 28.9,
+   "ancho_m": 3.18,
+   "rueda_motriz_m": 1.6,
+   "alto_m_estimado": 4.7
+  },
+  "materiales": "acero",
+  "colores": {
+   "caldera": "#151515",
+   "caja_de_humos": "#b9bcbc",
+   "verja": "#111111"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "Baldwin, julio de 1919; en el parque desde mayo de 1957; en esta orilla desde 1982; retirada en 2005",
+  "fuente": "https://en.wikipedia.org/wiki/Southern_Pacific_982 ; PBworks «The Secret», cronología de Hermann Park (planos de 1981, 1985 y 1989 redibujados de aéreas y vídeos domésticos; fuente no oficial): http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History; Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Orilla este del lago, tras los muelles de pesca, con el morro (caja de humos plateada) al SUR y una verja de hierro negro (puesta entre 1982 y 1985). Wikipedia dice que se expuso sin ténder; las fuentes de PB hablan de «locomotora y ténder»: ver dudas."
+ },
+ {
+  "id": "surtidor_lago",
+  "nombre": "Surtidor del lago",
+  "tipo": "fuente",
+  "lat": 29.717233,
+  "lon": -95.391641,
+  "medidas": {},
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "si",
+  "fecha_construccion": "antes de 1981; desplazado en 1982",
+  "fuente": "PBworks «The Secret», cronología de Hermann Park (planos de 1981, 1985 y 1989 redibujados de aéreas y vídeos domésticos; fuente no oficial): http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History; Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "En la mitad oeste del lago."
+ },
+ {
+  "id": "muelles_pesca",
+  "nombre": "Muelles de pesca de hormigón",
+  "tipo": "muelle",
+  "lat": 29.716674,
+  "lon": -95.390969,
+  "medidas": {},
+  "materiales": "hormigón",
+  "colores": {},
+  "estado_1994": "si",
+  "fecha_construccion": "1982",
+  "fuente": "PBworks «The Secret», cronología de Hermann Park (planos de 1981, 1985 y 1989 redibujados de aéreas y vídeos domésticos; fuente no oficial): http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History; Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Plataformas claras con borde quebrado en las orillas sur, este y noroeste. El contorno exacto es cosa del tema del lago."
+ },
+ {
+  "id": "obelisco_pioneros",
+  "nombre": "Pioneer Memorial (obelisco), Frank Teich",
+  "tipo": "monumento",
+  "lat": 29.718848,
+  "lon": -95.390897,
+  "medidas": {
+   "alto_m_estimado": 11
+  },
+  "materiales": "granito",
+  "colores": {
+   "granito": "#b4a49a",
+   "placa": "#57503f"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "dedicado el 30/8/1936",
+  "fuente": "Hermann Park Conservancy, History Guide: https://hermannpark.org/about/hermann-park-history-guide/; fotos de Wikimedia Commons (2012, CC BY-SA 3.0) en referencia/teatro_parque/; PBworks «The Secret», cronología de Hermann Park (planos de 1981, 1985 y 1989 redibujados de aéreas y vídeos domésticos; fuente no oficial): http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History; Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png, digitalizada a mano",
+  "notas": "Entre el estanque reflectante y el lago, en una plaza cuadrada. Obelisco de granito gris rosado sobre dos zócalos lisos y un dado rústico. La plaza y el pavimento de las fotos son posteriores (Molly Ann Smith Plaza): no copiarlos.",
+  "placa": "PIONEER MEMORIAL / IN HONOR OF THE / PIONEER MEN AND WOMEN / OF HOUSTON / ERECTED BY THE / SAN JACINTO CENTENNIAL ASSOCIATION / DEDICATED AUGUST 30, 1936 / THE ONE HUNDREDTH ANNIVERSARY OF THE / FOUNDING OF THE CITY OF HOUSTON",
+  "foto_placa": "referencia/teatro_parque/pioneer_memorial_placa_2012.jpg"
+ },
+ {
+  "id": "casa_pioneros",
+  "nombre": "Pioneer Memorial Log House",
+  "tipo": "edificio",
+  "lat": 29.712132,
+  "lon": -95.393786,
+  "medidas": {},
+  "materiales": "troncos y tejado de tablilla",
+  "colores": {
+   "troncos": "#6e5138"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "dedicada el 2/3/1936",
+  "fuente": "Texas Historical Commission Atlas: https://atlas.thc.texas.gov/Details/5201012051 ; posición de OSM",
+  "notas": "Casa de troncos de la sección San Jacinto de las Daughters of the Republic of Texas. El marcador de 1997 no existía; el de 1986 (OSM) sí. Texto del marcador sin recoger."
+ },
+ {
+  "id": "dick_dowling",
+  "nombre": "Estatua de Dick Dowling, Frank Teich",
+  "tipo": "estatua",
+  "lat": 29.709048,
+  "lon": -95.390812,
+  "medidas": {
+   "figura_m": 2.4,
+   "pedestal_m": 6.1
+  },
+  "materiales": "mármol de Carrara sobre granito",
+  "colores": {
+   "marmol": "#d9d6cf"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1905; en Hermann Park desde 1958; retirada en 2020",
+  "fuente": "Harris County Historical Commission https://historicalcommission.harriscountytx.gov/Historical-Markers/Historical-Marker-Inventory/Marker-Details/11938 ; Wikipedia; posición de OSM",
+  "notas": "En la entrada de Cambridge Street, extremo sur. Inscripción del pedestal sin verificar."
+ },
+ {
+  "id": "george_hermann",
+  "nombre": "Estatua de George H. Hermann, Lonnie Edwards",
+  "tipo": "estatua",
+  "lat": 29.715258,
+  "lon": -95.395744,
+  "medidas": {},
+  "materiales": "bronce y granito rosa",
+  "colores": {
+   "granito": "#a8766a"
+  },
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1981",
+  "fuente": "City of Houston, Art in Parks: https://www.houstontx.gov/sites/default/files/migrated/parks/artinparks/pdfs/GeorgeHermannStatue.pdf ; Hermann Park Conservancy, History Guide: https://hermannpark.org/about/hermann-park-history-guide/",
+  "notas": "Bronce sobre gran pedestal de granito rosa con inscripciones en las cuatro caras («The Man», «His Gift», «His Concern», «His Legacy»). Existía en 1994, pero hoy está en Family Commons; su sitio de 1994 no está probado. REVISIÓN: posición de OpenStreetMap (hoy); en la ortofoto de 1995 ya hay ahí una plazoleta circular de unos 16 m con un punto central. Sigue dudoso: no prueba que la estatua estuviera en 1994."
+ },
+ {
+  "id": "cancer_esperanza",
+  "nombre": "«Cancer, There Is Hope», Víctor Salmones, y Cancer Survivors Plaza",
+  "tipo": "escultura",
+  "lat": 29.72339,
+  "lon": -95.390457,
+  "medidas": {},
+  "materiales": "bronce, piedra y hierro",
+  "colores": {},
+  "estado_1994": "si",
+  "fecha_construccion": "dedicada el 16/5/1993",
+  "fuente": "https://en.wikipedia.org/wiki/Cancer,_There_Is_Hope",
+  "notas": "Extremo norte, entre la fuente Mecom y la columnata. Figuras de bronce atravesando un laberinto (ocho al principio) y templete de piedra con cúpula de forja sobre una fuente. Texto de las placas sin recoger."
+ },
+ {
+  "id": "pabellon_taipei",
+  "nombre": "Friendship Pavilion (Taipéi)",
+  "tipo": "edificio",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": "madera lacada y teja",
+  "colores": {
+   "laca": "#a3241c"
+  },
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1976 (regalo); instalado en 1978",
+  "fuente": "Hermann Park Conservancy, History Guide: https://hermannpark.org/about/hermann-park-history-guide/; PBworks «The Secret», cronología de Hermann Park (planos de 1981, 1985 y 1989 redibujados de aéreas y vídeos domésticos; fuente no oficial): http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+  "notas": "Templete chino lacado en rojo, en el Houston Garden Center, al final de Crawford Street junto a Hermann Drive. Se trasladó en 2014: no usar la posición de OSM."
+ },
+ {
+  "id": "busto_bolivar",
+  "nombre": "Busto de Simón Bolívar",
+  "tipo": "estatua",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": "bronce",
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1977-1978",
+  "fuente": "búsqueda web (City of Houston / Wikipedia)",
+  "notas": "Anterior a 1995, pero hoy está en Centennial Gardens (2014); su sitio de 1994 (entorno del Garden Center) no está probado."
+ },
+ {
+  "id": "busto_marti",
+  "nombre": "Busto de José Martí, Tony López",
+  "tipo": "estatua",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": "bronce",
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1981",
+  "fuente": "https://en.wikipedia.org/wiki/Bust_of_Jos%C3%A9_Mart%C3%AD",
+  "notas": "Anterior a 1995, pero hoy está en Centennial Gardens (2014); su sitio de 1994 (entorno del Garden Center) no está probado."
+ },
+ {
+  "id": "busto_juarez",
+  "nombre": "Busto de Benito Juárez, Julián Martínez",
+  "tipo": "estatua",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": "bronce",
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1985",
+  "fuente": "https://en.wikipedia.org/wiki/Bust_of_Benito_Ju%C3%A1rez",
+  "notas": "Anterior a 1995, pero hoy está en Centennial Gardens (2014); su sitio de 1994 (entorno del Garden Center) no está probado."
+ },
+ {
+  "id": "sprayground_1990",
+  "nombre": "Juegos de agua de 1990",
+  "tipo": "juegos_de_agua",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "dudoso",
+  "fecha_construccion": "1990",
+  "fuente": "City of Houston, Playgrounds and Spraygrounds: http://www.houstontx.gov/parks/playgrounds-spraygrounds",
+  "notas": "Existía en 1994, pero la fuente solo lo sitúa junto al Playground for All Children, con pabellón con aseos. Los elementos descritos hoy (palmeras, espiral, superficie azul) pueden ser posteriores."
+ },
+ {
+  "id": "playground_all_children",
+  "nombre": "Buddy Carruth Playground for All Children",
+  "tipo": "parque_infantil",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "no",
+  "fecha_construccion": "1995 (entregado en otoño)",
+  "fuente": "City of Houston, Playgrounds and Spraygrounds: http://www.houstontx.gov/parks/playgrounds-spraygrounds ; https://landscapearchitect.com/landscape-articles/houstons-hermann-park-for-decades-a-playground-for-all-childrenhoustons-hermann-park-for-decades-a-playground-for-all-children-3458",
+  "notas": "NO construirlo."
+ },
+ {
+  "id": "no_estanque_reflectante_nuevo",
+  "nombre": "Estanque reflectante Jones reconstruido y Molly Ann Smith Plaza",
+  "tipo": "posterior",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "no",
+  "fecha_construccion": "2001-2003",
+  "fuente": "Hermann Park Conservancy, History Guide: https://hermannpark.org/about/hermann-park-history-guide/",
+  "notas": "NO reproducir."
+ },
+ {
+  "id": "no_lago_ampliado",
+  "nombre": "Lago McGovern ampliado y sus bordes",
+  "tipo": "posterior",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "no",
+  "fecha_construccion": "1999-2001",
+  "fuente": "https://en.wikipedia.org/wiki/McGovern_Lake",
+  "notas": "NO reproducir."
+ },
+ {
+  "id": "no_tren_2008",
+  "nombre": "Vía, estaciones y túnel con murales actuales",
+  "tipo": "posterior",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "no",
+  "fecha_construccion": "2008-2014",
+  "fuente": "https://en.wikipedia.org/wiki/Hermann_Park_Railroad",
+  "notas": "NO reproducir."
+ },
+ {
+  "id": "no_reforma_teatro",
+  "nombre": "Reforma del teatro y colina recrecida",
+  "tipo": "posterior",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "no",
+  "fecha_construccion": "1996 y 2009",
+  "fuente": "Houston History Magazine vol. 7 n.º 2, D. Z. Harwell, «Miller Outdoor Theatre» (hacia 2010): https://houstonhistorymagazine.org/wp-content/uploads/2011/01/Harwell-Miller-Outdoor-Theatre.pdf",
+  "notas": "NO reproducir."
+ },
+ {
+  "id": "no_gandhi_king_burns_confucio",
+  "nombre": "Gandhi (2004), Martin Luther King (2007), Robert Burns (2002), Confucio (2009)",
+  "tipo": "posterior",
+  "lat": null,
+  "lon": null,
+  "medidas": {},
+  "materiales": null,
+  "colores": {},
+  "estado_1994": "no",
+  "fecha_construccion": "2002-2009",
+  "fuente": "OSM y Wikipedia",
+  "notas": "NO reproducir."
+ },
+ {
+  "id": "columnata_mecom_rockwell",
+  "nombre": "Mecom-Rockwell Colonnade",
+  "tipo": "columnata",
+  "lat": 29.723106,
+  "lon": -95.390039,
+  "medidas": {
+   "diametro_m_estimado": 18
+  },
+  "materiales": "columnas de caliza del Miller Outdoor Theatre de 1923 en torno a un estanque circular",
+  "colores": {
+   "caliza": "#cfc5ad"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1968",
+  "fuente": "https://hermannpark.org/place/mecom-rockwell-colonnade/ (consulta 24/12/2026); Ortofoto TxGIO TOP96 1 m (vuelo 23/01/1995), datos/base/orto_1995.png",
+  "notas": "Añadida en la revisión: faltaba. Anillo visible en 1983 y 1995. Número, orden y altura de las columnas sin comprobar en fotos anteriores a 1995."
+ }
+]

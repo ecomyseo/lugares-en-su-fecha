@@ -1,0 +1,88 @@
+{
+ "id": "paseo_sur_lago",
+ "buscado": [
+  "paseo sur del lago McGovern junto al zoo: borde, barandilla, muro, bancos, arriates, quiosco de barcas",
+  "fotos con el lago vacío",
+  "aérea de 1989"
+ ],
+ "encontrado": [
+  {
+   "que": "Fotos con el lago vaciado (obras de 1981-1983): muro de orilla de hormigón liso con pilastras y desagües redondos; encima, barandilla clara de barrotes verticales finos; muelles de pesca rectangulares salientes, con escalones; postes altos y delgados de alumbrado; detrás, al sur, el acuario redondo.",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Los bordes del lago se habían cambiado por «una serie alineada de muros de contención de hormigón y guardarraíles metálicos».",
+   "enlace": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Drexel Turner, Cite (Rice Design Alliance), pp. 24-27"
+  },
+  {
+   "que": "La aérea de 1989 muestra el borde sur recto con tres salientes rectangulares (los muelles): ese es el perfil «ondulado» visto en planta. No se ven arriates reconocibles.",
+   "enlace": "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+   "fecha": "1989",
+   "autor": "PBworks «The Secret» (aérea de 1989 reproducida)"
+  },
+  {
+   "que": "Foto de prensa de gente en barcas de pedales en el lago de Hermann Park (anuncio de venta; solo se ha leído el texto del anuncio).",
+   "enlace": "https://www.ebay.com/itm/296443780121",
+   "fecha": "19/03/1990",
+   "autor": "vendedor de eBay; fotógrafo sin identificar"
+  },
+  {
+   "que": "La casa de botes y los muelles de atraque figuran como elementos NUEVOS de la ampliación de 2000: en 1994 no había casa de botes como esa.",
+   "enlace": "http://georgekessler.org/images/hermann/FHP_Plan.pdf",
+   "fecha": "hacia 2000 (describe obras posteriores a 1995)",
+   "autor": "Friends of Hermann Park, Action Plan 2000"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "El borde sur es muro de hormigón con pilastras, barandilla clara de barrotes y muelles rectangulares con escalones; no lleva balaustrada ni murete ornamental.",
+   "donde": "orilla sur del lago, frente al acuario",
+   "prueba": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)",
+   "que_hacer": "Comparar con las mallas del lago y conservar ese perfil; no añadir arriates sin prueba."
+  },
+  {
+   "que": "En 1990 había barcas de pedales en el lago (prueba débil: anuncio de una foto de prensa).",
+   "donde": "lago McGovern",
+   "prueba": "https://www.ebay.com/itm/296443780121 (19/03/1990)",
+   "que_hacer": "Valorar poner unas pocas barcas de pedales; sin casa de botes."
+  }
+ ],
+ "sin_prueba": [
+  "Bancos, arriates y plantas del paseo sur en 1994",
+  "Quiosco o taquilla de barcas y punto de embarque",
+  "Color real de la barandilla (las fotos son en blanco y negro)",
+  "Foto a pie de 1990-1994 del paseo sur",
+  "Sitio y forma de las escaleras de los muelles y del hueco de la barandilla (supuestos)"
+ ],
+ "cambiado": [
+  "Contorno sur con tres muelles rectangulares de esquinas vivas: agua en y = -539,5 en los muelles y -542,6 en los entrantes; muelles en x -22,2 a -13, -3,1 a 6,6, 15,9 a 25,3 y explanada desde 34,4. El resto del contorno no se mueve.",
+  "Muro, barandilla y paseo siguen las esquinas; antepechos macizos en los cantos de cada muelle y escalera en su costado de poniente."
+ ],
+ "revision_1981": {
+  "fecha_objetivo": "17/10/1981",
+  "buscado": [
+   "aéreas y mapa de 1981 y 1982",
+   "Cite, primavera 1983 (tres artículos)",
+   "aérea de 1964 y de noviembre de 1979",
+   "fecha de inicio de la obra (dos búsquedas web)"
+  ],
+  "encontrado": [
+   "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg (1981)",
+   "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+   "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1983)",
+   "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)"
+  ],
+  "sin_prueba": [
+   "No hay fecha de inicio de la remodelación del lago: Cite dice «entre 1981 y 1982». Si en octubre de 1981 ya estaba vaciado, el escenario debería cambiar.",
+   "La aérea de 1981 de PBworks no tiene mes ni autor.",
+   "Orilla de 1981 a la altura de los ojos: sin foto. Tierra natural y canto de hormigón en el sur son interpretación de la planta.",
+   "Barandilla del borde sur: se ve una línea en 1964 (fuera de fechas) y no se distingue en 1981; no se pone.",
+   "Muelles de pesca en T: visibles en 1964, no en la aérea de 1981; no se ponen."
+  ],
+  "cambiado": "Sin muelles, muro, barandilla ni escaleras (son de 1982). Paseo recto con canto bajo de hormigón. Las entradas anteriores de esta ficha describen 1983-1994."
+ }
+}

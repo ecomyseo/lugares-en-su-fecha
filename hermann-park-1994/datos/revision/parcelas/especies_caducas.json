@@ -1,0 +1,66 @@
+{
+ "zona": "Árboles de hoja caduca de todo el parque y cipreses calvos de la orilla del lago",
+ "pedido": "Usuario, 25/12/2026: foto actual de cipreses calvos junto al lago; «te había pedido los mismos árboles y especies».",
+ "buscado": [
+  "bald cypress en Hermann Park y fecha de plantación",
+  "inventario de arbolado",
+  "ejemplares identificados con posición (iNaturalist)",
+  "copas sin hoja en las aéreas de febrero de 1983, 1989 y enero de 1995",
+  "altura en el láser de 2001",
+  "porte de cada copa de la orilla en la aérea oblicua de 1982 (lago vaciado, árboles con hoja), situada sobre el juego con ocho puntos"
+ ],
+ "hallado": [
+  {
+   "dato": "120 anotaciones de Taxodium en el recinto, el árbol más anotado del parque; se agrupan alrededor del lago",
+   "fecha": "consulta 25/12/2026, describe el parque de hoy",
+   "fuente_url": "https://www.inaturalist.org/places/mcgovern-lake",
+   "seguridad": "probado para hoy"
+  },
+  {
+   "dato": "El lago está rodeado de pinos, cipreses calvos, sicómoros, arces rojos y robles",
+   "fecha": "sin fecha (página actual)",
+   "fuente_url": "https://houstonaudubon.org/programs/birding/bird-surveys/hermann-park.html",
+   "seguridad": "probado para hoy"
+  },
+  {
+   "dato": "Cipreses calvos junto a la pasarela del área de picnic del lago",
+   "fecha": "sin fecha (página actual)",
+   "fuente_url": "https://hermannpark.org/visit/trees/",
+   "seguridad": "probado para hoy"
+  },
+  {
+   "dato": "En 2012 se plantaron 100 árboles, entre ellos cipreses calvos, al este del lago: esos no valen para 1981",
+   "fecha": "2012",
+   "fuente_url": "https://news2.rice.edu/2012/11/28/planting-a-living-lasting-tribute-to-rice-and-hermann-park/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Copas grandes y redondas sin hoja en la orilla oeste y sur del lago",
+   "fecha": "febrero de 1983",
+   "fuente_url": "datos/base/orto_1983.png",
+   "seguridad": "probado que había árboles caducos; la especie no se distingue"
+  },
+  {
+   "dato": "Orilla oeste, sur y ensenada nordeste: copas anchas, redondas y densas, que no son de ciprés. Solo tres árboles altos, estrechos y claros junto al paseo sur tienen porte de ciprés calvo: (42, -550), (-52, -556) y (-52, -580). El bosque del este está cerrado y no deja distinguirlos.",
+   "fecha": "1982",
+   "fuente_url": "http://thesecret.pbworks.com (Harper Leiper Studios), copia en D:/dev/fotos-epoca/hermann-park-1994/1982",
+   "seguridad": "probado el porte; la especie, supuesta"
+  }
+ ],
+ "cambiado": [
+  "Los árboles sin hoja en enero ya no van todos como olmo, pacana o roble de agua: tools/cipreses.py les da la especie identificada hoy en el mismo sitio o una de las de alrededor.",
+  "7 cipreses calvos en todo el parque, 6 de ellos alrededor del lago (antes 152 y 26). Ninguno por sorteo: solo donde hay porte de ciprés en 1982 o uno identificado hoy en el mismo sitio.",
+  "Modelos nuevos: ciprés calvo adulto, mediano y joven; sicómoro; liquidámbar.",
+  "Color del 17 de octubre: verde amarillento que empieza a ponerse óxido. En la noche de Sirio, con hoja en diciembre y sin ella desde el 1 de enero.",
+  "Orilla del lago revisada árbol a árbol con la aérea de febrero de 1983 al lado de la de 1995 (tools/orilla_arboles.py): 15 árboles que faltaban, 2 mal clasificados como perennes y 1 quitado. Lista y motivo de cada uno en datos/arboles_orilla_1983.json. La copa está probada; la especie de las grises, no.",
+  "El sorteo de especie, modelo y giro va atado al sitio de cada árbol: añadir uno no cambia los demás.",
+  "Liquidámbar: datos/liquidambar.json. Círculo en el pie de todos y, con la tecla B, icono y flecha encima: rojo, identificado y pudo estar en 1981 (4); azul, identificado hoy pero no estaba en 1983 (4, dos solo con círculo porque el punto era aparcamiento); amarillo, supuesto.",
+  "Invierno: los caducos desaparecían enteros de cerca y seguían con hoja de lejos; ahora se quedan en tronco y ramas (motor/noche.js, web/lejos_pelado.png)."
+ ],
+ "falta": [
+  "Una foto de 1976-1991 en la que se reconozca un ciprés calvo del lago",
+  "Plano de plantación o inventario municipal con fechas",
+  "Modelos propios de almez, fresno y robles caducos: hoy se dibujan con el más parecido",
+  "Una foto a pie de 1976-1991 con las hojas de los tres árboles de porte cónico del paseo sur"
+ ]
+}

@@ -1,0 +1,6672 @@
+{
+ "lado_m": 50,
+ "clave": "x_y de la esquina suroeste",
+ "aerea": "ortofoto infrarroja del 23/01/1995 (1 m por píxel)",
+ "cuadros": {
+  "-500_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.558,
+   "falta_verde": 0.0
+  },
+  "-500_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.406,
+   "falta_verde": 0.021
+  },
+  "-500_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.277,
+   "falta_verde": 0.306
+  },
+  "-500_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.136,
+   "falta_verde": 0.08
+  },
+  "-500_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.421,
+   "falta_verde": 0.041
+  },
+  "-500_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.453,
+   "falta_verde": 0.0
+  },
+  "-500_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.409,
+   "falta_verde": 0.0
+  },
+  "-500_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.184,
+   "falta_verde": 0.0
+  },
+  "-500_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.361,
+   "falta_verde": 0.0
+  },
+  "-500_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.242,
+   "falta_verde": 0.0
+  },
+  "-500_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.297,
+   "falta_verde": 0.002
+  },
+  "-500_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.538
+  },
+  "-500_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.08,
+   "falta_verde": 0.41
+  },
+  "-500_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.134,
+   "falta_verde": 0.0
+  },
+  "-500_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.391,
+   "falta_verde": 0.0
+  },
+  "-500_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.377,
+   "falta_verde": 0.0
+  },
+  "-500_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.165,
+   "falta_verde": 0.067
+  },
+  "-500_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.076,
+   "falta_verde": 0.057
+  },
+  "-500_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.159,
+   "falta_verde": 0.016
+  },
+  "-500_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.143,
+   "falta_verde": 0.08
+  },
+  "-500_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.0
+  },
+  "-500_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.099,
+   "falta_verde": 0.08
+  },
+  "-500_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.059,
+   "falta_verde": 0.104
+  },
+  "-500_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.178,
+   "falta_verde": 0.0
+  },
+  "-500_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.0
+  },
+  "-500_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.089
+  },
+  "-500_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.041
+  },
+  "-500_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "-500_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-500_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-500_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-500_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-500_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.051
+  },
+  "-500_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.035,
+   "falta_verde": 0.0
+  },
+  "-500_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.0
+  },
+  "-500_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.015
+  },
+  "-500_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.064,
+   "falta_verde": 0.14
+  },
+  "-500_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.013
+  },
+  "-500_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.0
+  },
+  "-500_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "-500_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.125,
+   "falta_verde": 0.234
+  },
+  "-500_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.185,
+   "falta_verde": 0.071
+  },
+  "-500_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.032,
+   "falta_verde": 0.546
+  },
+  "-450_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.537
+  },
+  "-450_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.111,
+   "falta_verde": 0.186
+  },
+  "-450_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.21
+  },
+  "-450_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.146,
+   "falta_verde": 0.064
+  },
+  "-450_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.13,
+   "falta_verde": 0.139
+  },
+  "-450_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.207,
+   "falta_verde": 0.0
+  },
+  "-450_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.273,
+   "falta_verde": 0.103
+  },
+  "-450_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.136
+  },
+  "-450_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.368,
+   "falta_verde": 0.0
+  },
+  "-450_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.405,
+   "falta_verde": 0.0
+  },
+  "-450_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.418,
+   "falta_verde": 0.065
+  },
+  "-450_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.087,
+   "falta_verde": 0.44
+  },
+  "-450_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.061,
+   "falta_verde": 0.261
+  },
+  "-450_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.069
+  },
+  "-450_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.43,
+   "falta_verde": 0.0
+  },
+  "-450_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.653,
+   "falta_verde": 0.016
+  },
+  "-450_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.394
+  },
+  "-450_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.137,
+   "falta_verde": 0.138
+  },
+  "-450_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.067,
+   "falta_verde": 0.077
+  },
+  "-450_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.105
+  },
+  "-450_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.088
+  },
+  "-450_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.112
+  },
+  "-450_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.045,
+   "falta_verde": 0.191
+  },
+  "-450_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.18
+  },
+  "-450_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.017
+  },
+  "-450_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.0
+  },
+  "-450_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.084
+  },
+  "-450_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.057,
+   "falta_verde": 0.255
+  },
+  "-450_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.022
+  },
+  "-450_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-450_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.0
+  },
+  "-450_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-450_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.097,
+   "falta_verde": 0.0
+  },
+  "-450_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.231,
+   "falta_verde": 0.0
+  },
+  "-450_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.034,
+   "falta_verde": 0.0
+  },
+  "-450_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.081,
+   "falta_verde": 0.0
+  },
+  "-450_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.077,
+   "falta_verde": 0.002
+  },
+  "-450_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.006
+  },
+  "-450_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.0
+  },
+  "-450_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.017,
+   "falta_verde": 0.0
+  },
+  "-450_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.158
+  },
+  "-450_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.157,
+   "falta_verde": 0.063
+  },
+  "-450_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.268
+  },
+  "-400_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.059,
+   "falta_verde": 0.274
+  },
+  "-400_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.144,
+   "falta_verde": 0.134
+  },
+  "-400_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.215
+  },
+  "-400_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.13,
+   "falta_verde": 0.164
+  },
+  "-400_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.143,
+   "falta_verde": 0.233
+  },
+  "-400_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.356,
+   "falta_verde": 0.0
+  },
+  "-400_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.314,
+   "falta_verde": 0.099
+  },
+  "-400_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.304,
+   "falta_verde": 0.089
+  },
+  "-400_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.431,
+   "falta_verde": 0.015
+  },
+  "-400_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.516,
+   "falta_verde": 0.056
+  },
+  "-400_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.217,
+   "falta_verde": 0.452
+  },
+  "-400_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.053,
+   "falta_verde": 0.369
+  },
+  "-400_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.29
+  },
+  "-400_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.307
+  },
+  "-400_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.114,
+   "falta_verde": 0.201
+  },
+  "-400_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.258,
+   "falta_verde": 0.0
+  },
+  "-400_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.115,
+   "falta_verde": 0.143
+  },
+  "-400_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.141,
+   "falta_verde": 0.215
+  },
+  "-400_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.111
+  },
+  "-400_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.015
+  },
+  "-400_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.024,
+   "falta_verde": 0.0
+  },
+  "-400_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.0
+  },
+  "-400_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.087,
+   "falta_verde": 0.0
+  },
+  "-400_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.086
+  },
+  "-400_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.047,
+   "falta_verde": 0.138
+  },
+  "-400_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.024,
+   "falta_verde": 0.268
+  },
+  "-400_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.151
+  },
+  "-400_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.048
+  },
+  "-400_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.268
+  },
+  "-400_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.077
+  },
+  "-400_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-400_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-400_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.331,
+   "falta_verde": 0.0
+  },
+  "-400_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.031,
+   "falta_verde": 0.0
+  },
+  "-400_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.136,
+   "falta_verde": 0.0
+  },
+  "-400_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.039,
+   "falta_verde": 0.0
+  },
+  "-400_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.0
+  },
+  "-400_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.139,
+   "falta_verde": 0.0
+  },
+  "-400_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.0
+  },
+  "-400_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "-400_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.016
+  },
+  "-400_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.053,
+   "falta_verde": 0.088
+  },
+  "-400_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.022,
+   "falta_verde": 0.001
+  },
+  "-350_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.533,
+   "falta_verde": 0.0
+  },
+  "-350_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.359,
+   "falta_verde": 0.0
+  },
+  "-350_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.291,
+   "falta_verde": 0.09
+  },
+  "-350_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.359,
+   "falta_verde": 0.054
+  },
+  "-350_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.445,
+   "falta_verde": 0.081
+  },
+  "-350_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.13,
+   "falta_verde": 0.27
+  },
+  "-350_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.422
+  },
+  "-350_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.227,
+   "falta_verde": 0.3
+  },
+  "-350_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.6,
+   "falta_verde": 0.037
+  },
+  "-350_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.368,
+   "falta_verde": 0.21
+  },
+  "-350_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.074,
+   "falta_verde": 0.432
+  },
+  "-350_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.194,
+   "falta_verde": 0.386
+  },
+  "-350_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.462,
+   "falta_verde": 0.074
+  },
+  "-350_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.141,
+   "falta_verde": 0.23
+  },
+  "-350_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.058,
+   "falta_verde": 0.238
+  },
+  "-350_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.324,
+   "falta_verde": 0.035
+  },
+  "-350_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.438,
+   "falta_verde": 0.0
+  },
+  "-350_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.13,
+   "falta_verde": 0.033
+  },
+  "-350_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.096,
+   "falta_verde": 0.073
+  },
+  "-350_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.045
+  },
+  "-350_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.037
+  },
+  "-350_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.007
+  },
+  "-350_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.032,
+   "falta_verde": 0.001
+  },
+  "-350_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.0
+  },
+  "-350_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "-350_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.179
+  },
+  "-350_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.178
+  },
+  "-350_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.245
+  },
+  "-350_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.036,
+   "falta_verde": 0.173
+  },
+  "-350_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.175
+  },
+  "-350_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.249
+  },
+  "-350_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.04,
+   "falta_verde": 0.018
+  },
+  "-350_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.011
+  },
+  "-350_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.0
+  },
+  "-350_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.226,
+   "falta_verde": 0.0
+  },
+  "-350_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.0
+  },
+  "-350_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.046,
+   "falta_verde": 0.0
+  },
+  "-350_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.096,
+   "falta_verde": 0.0
+  },
+  "-350_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.0
+  },
+  "-350_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.059,
+   "falta_verde": 0.01
+  },
+  "-350_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.081,
+   "falta_verde": 0.106
+  },
+  "-350_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.069,
+   "falta_verde": 0.087
+  },
+  "-350_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.079,
+   "falta_verde": 0.014
+  },
+  "-300_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.0
+  },
+  "-300_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.396,
+   "falta_verde": 0.009
+  },
+  "-300_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.396,
+   "falta_verde": 0.014
+  },
+  "-300_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.389,
+   "falta_verde": 0.127
+  },
+  "-300_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.47,
+   "falta_verde": 0.002
+  },
+  "-300_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.324,
+   "falta_verde": 0.152
+  },
+  "-300_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.199,
+   "falta_verde": 0.42
+  },
+  "-300_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.092,
+   "falta_verde": 0.348
+  },
+  "-300_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.374,
+   "falta_verde": 0.121
+  },
+  "-300_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.045,
+   "falta_verde": 0.385
+  },
+  "-300_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.089,
+   "falta_verde": 0.513
+  },
+  "-300_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.08,
+   "falta_verde": 0.049
+  },
+  "-300_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.127,
+   "falta_verde": 0.012
+  },
+  "-300_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.37,
+   "falta_verde": 0.02
+  },
+  "-300_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.107,
+   "falta_verde": 0.08
+  },
+  "-300_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.299,
+   "falta_verde": 0.088
+  },
+  "-300_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.125,
+   "falta_verde": 0.024
+  },
+  "-300_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.111,
+   "falta_verde": 0.0
+  },
+  "-300_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.044,
+   "falta_verde": 0.0
+  },
+  "-300_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.027
+  },
+  "-300_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.043,
+   "falta_verde": 0.071
+  },
+  "-300_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.082
+  },
+  "-300_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.02
+  },
+  "-300_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.026,
+   "falta_verde": 0.0
+  },
+  "-300_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.046,
+   "falta_verde": 0.007
+  },
+  "-300_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.043,
+   "falta_verde": 0.044
+  },
+  "-300_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.107
+  },
+  "-300_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.131
+  },
+  "-300_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.216
+  },
+  "-300_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.054,
+   "falta_verde": 0.205
+  },
+  "-300_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.182
+  },
+  "-300_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.057,
+   "falta_verde": 0.312
+  },
+  "-300_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.054
+  },
+  "-300_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.112,
+   "falta_verde": 0.0
+  },
+  "-300_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.036,
+   "falta_verde": 0.0
+  },
+  "-300_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.0
+  },
+  "-300_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.0
+  },
+  "-300_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.09,
+   "falta_verde": 0.0
+  },
+  "-300_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.0
+  },
+  "-300_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.174,
+   "falta_verde": 0.0
+  },
+  "-300_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.065,
+   "falta_verde": 0.056
+  },
+  "-300_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.066,
+   "falta_verde": 0.182
+  },
+  "-300_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.012
+  },
+  "-250_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.002
+  },
+  "-250_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.015
+  },
+  "-250_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.106,
+   "falta_verde": 0.124
+  },
+  "-250_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.041,
+   "falta_verde": 0.184
+  },
+  "-250_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.353,
+   "falta_verde": 0.097
+  },
+  "-250_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.126,
+   "falta_verde": 0.474
+  },
+  "-250_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.247,
+   "falta_verde": 0.017
+  },
+  "-250_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.324,
+   "falta_verde": 0.056
+  },
+  "-250_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.238,
+   "falta_verde": 0.395
+  },
+  "-250_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.449
+  },
+  "-250_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.062,
+   "falta_verde": 0.315
+  },
+  "-250_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.058,
+   "falta_verde": 0.017
+  },
+  "-250_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.063
+  },
+  "-250_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.086,
+   "falta_verde": 0.072
+  },
+  "-250_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.07,
+   "falta_verde": 0.021
+  },
+  "-250_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.021,
+   "falta_verde": 0.0
+  },
+  "-250_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.01
+  },
+  "-250_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.115,
+   "falta_verde": 0.055
+  },
+  "-250_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.098,
+   "falta_verde": 0.038
+  },
+  "-250_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.109,
+   "falta_verde": 0.059
+  },
+  "-250_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.179
+  },
+  "-250_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.036,
+   "falta_verde": 0.091
+  },
+  "-250_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.057
+  },
+  "-250_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.08,
+   "falta_verde": 0.009
+  },
+  "-250_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.038
+  },
+  "-250_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.0
+  },
+  "-250_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.047,
+   "falta_verde": 0.078
+  },
+  "-250_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.043
+  },
+  "-250_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.0
+  },
+  "-250_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.121
+  },
+  "-250_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.091,
+   "falta_verde": 0.139
+  },
+  "-250_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.117,
+   "falta_verde": 0.13
+  },
+  "-250_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.297
+  },
+  "-250_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.213
+  },
+  "-250_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.067,
+   "falta_verde": 0.0
+  },
+  "-250_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.0
+  },
+  "-250_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.052,
+   "falta_verde": 0.0
+  },
+  "-250_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.0
+  },
+  "-250_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.0
+  },
+  "-250_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.074,
+   "falta_verde": 0.0
+  },
+  "-250_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.018
+  },
+  "-250_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.027,
+   "falta_verde": 0.09
+  },
+  "-250_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.071,
+   "falta_verde": 0.0
+  },
+  "-200_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.247
+  },
+  "-200_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.17
+  },
+  "-200_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.038,
+   "falta_verde": 0.045
+  },
+  "-200_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.263,
+   "falta_verde": 0.029
+  },
+  "-200_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.245,
+   "falta_verde": 0.299
+  },
+  "-200_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.224,
+   "falta_verde": 0.125
+  },
+  "-200_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.0
+  },
+  "-200_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.036,
+   "falta_verde": 0.0
+  },
+  "-200_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.391,
+   "falta_verde": 0.007
+  },
+  "-200_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.158,
+   "falta_verde": 0.246
+  },
+  "-200_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.08
+  },
+  "-200_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.083,
+   "falta_verde": 0.051
+  },
+  "-200_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.055,
+   "falta_verde": 0.001
+  },
+  "-200_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.05,
+   "falta_verde": 0.058
+  },
+  "-200_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.206,
+   "falta_verde": 0.084
+  },
+  "-200_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.253,
+   "falta_verde": 0.066
+  },
+  "-200_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.08,
+   "falta_verde": 0.024
+  },
+  "-200_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.078,
+   "falta_verde": 0.094
+  },
+  "-200_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.112,
+   "falta_verde": 0.056
+  },
+  "-200_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.119,
+   "falta_verde": 0.049
+  },
+  "-200_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.062,
+   "falta_verde": 0.121
+  },
+  "-200_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.307
+  },
+  "-200_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.088
+  },
+  "-200_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.046
+  },
+  "-200_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.025
+  },
+  "-200_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.0
+  },
+  "-200_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.077,
+   "falta_verde": 0.032
+  },
+  "-200_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.06,
+   "falta_verde": 0.152
+  },
+  "-200_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.076,
+   "falta_verde": 0.165
+  },
+  "-200_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.057,
+   "falta_verde": 0.0
+  },
+  "-200_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.097
+  },
+  "-200_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.068
+  },
+  "-200_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.116,
+   "falta_verde": 0.086
+  },
+  "-200_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.281
+  },
+  "-200_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.253
+  },
+  "-200_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.033
+  },
+  "-200_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.065,
+   "falta_verde": 0.0
+  },
+  "-200_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.0
+  },
+  "-200_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.021,
+   "falta_verde": 0.0
+  },
+  "-200_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.0
+  },
+  "-200_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "-200_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.14
+  },
+  "-200_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.056,
+   "falta_verde": 0.104
+  },
+  "-150_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.234
+  },
+  "-150_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.292
+  },
+  "-150_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.032,
+   "falta_verde": 0.153
+  },
+  "-150_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.219,
+   "falta_verde": 0.071
+  },
+  "-150_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.449,
+   "falta_verde": 0.003
+  },
+  "-150_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.278,
+   "falta_verde": 0.0
+  },
+  "-150_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "-150_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.066,
+   "falta_verde": 0.0
+  },
+  "-150_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.05,
+   "falta_verde": 0.0
+  },
+  "-150_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.205,
+   "falta_verde": 0.01
+  },
+  "-150_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.134,
+   "falta_verde": 0.038
+  },
+  "-150_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.135,
+   "falta_verde": 0.015
+  },
+  "-150_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.139,
+   "falta_verde": 0.054
+  },
+  "-150_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "-150_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.128,
+   "falta_verde": 0.0
+  },
+  "-150_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.073,
+   "falta_verde": 0.045
+  },
+  "-150_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.171,
+   "falta_verde": 0.194
+  },
+  "-150_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.138
+  },
+  "-150_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.06
+  },
+  "-150_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.114
+  },
+  "-150_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.076,
+   "falta_verde": 0.157
+  },
+  "-150_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.069,
+   "falta_verde": 0.096
+  },
+  "-150_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.07
+  },
+  "-150_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.014
+  },
+  "-150_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.048
+  },
+  "-150_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.039
+  },
+  "-150_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.033
+  },
+  "-150_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.157
+  },
+  "-150_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.107
+  },
+  "-150_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-150_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-150_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.161
+  },
+  "-150_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.006
+  },
+  "-150_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.044,
+   "falta_verde": 0.038
+  },
+  "-150_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.036,
+   "falta_verde": 0.24
+  },
+  "-150_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.327
+  },
+  "-150_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.166
+  },
+  "-150_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.049,
+   "falta_verde": 0.0
+  },
+  "-150_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.038,
+   "falta_verde": 0.0
+  },
+  "-150_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-150_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-150_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.049
+  },
+  "-150_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.161
+  },
+  "-100_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.225
+  },
+  "-100_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.036
+  },
+  "-100_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.206,
+   "falta_verde": 0.093
+  },
+  "-100_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.081,
+   "falta_verde": 0.029
+  },
+  "-100_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.082
+  },
+  "-100_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.091,
+   "falta_verde": 0.0
+  },
+  "-100_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.056,
+   "falta_verde": 0.0
+  },
+  "-100_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.105,
+   "falta_verde": 0.0
+  },
+  "-100_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.039,
+   "falta_verde": 0.012
+  },
+  "-100_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.197,
+   "falta_verde": 0.036
+  },
+  "-100_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.16,
+   "falta_verde": 0.004
+  },
+  "-100_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.047,
+   "falta_verde": 0.12
+  },
+  "-100_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.078
+  },
+  "-100_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.083,
+   "falta_verde": 0.13
+  },
+  "-100_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.072,
+   "falta_verde": 0.194
+  },
+  "-100_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.24
+  },
+  "-100_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.304
+  },
+  "-100_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.073
+  },
+  "-100_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.026,
+   "falta_verde": 0.058
+  },
+  "-100_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.071,
+   "falta_verde": 0.148
+  },
+  "-100_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.138,
+   "falta_verde": 0.143
+  },
+  "-100_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.081,
+   "falta_verde": 0.172
+  },
+  "-100_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.106
+  },
+  "-100_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.036,
+   "falta_verde": 0.006
+  },
+  "-100_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.039,
+   "falta_verde": 0.028
+  },
+  "-100_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.031,
+   "falta_verde": 0.181
+  },
+  "-100_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.136
+  },
+  "-100_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.031,
+   "falta_verde": 0.088
+  },
+  "-100_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.097
+  },
+  "-100_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-100_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-100_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.009
+  },
+  "-100_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.148
+  },
+  "-100_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.044,
+   "falta_verde": 0.0
+  },
+  "-100_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.005
+  },
+  "-100_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.079,
+   "falta_verde": 0.153
+  },
+  "-100_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.214
+  },
+  "-100_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.29
+  },
+  "-100_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.023
+  },
+  "-100_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-100_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.0
+  },
+  "-100_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.093,
+   "falta_verde": 0.0
+  },
+  "-100_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.084
+  },
+  "-50_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.006
+  },
+  "-50_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.043
+  },
+  "-50_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.114
+  },
+  "-50_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.023
+  },
+  "-50_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.061,
+   "falta_verde": 0.1
+  },
+  "-50_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.061,
+   "falta_verde": 0.101
+  },
+  "-50_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.058,
+   "falta_verde": 0.035
+  },
+  "-50_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.119,
+   "falta_verde": 0.034
+  },
+  "-50_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.106
+  },
+  "-50_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.125,
+   "falta_verde": 0.039
+  },
+  "-50_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.015
+  },
+  "-50_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.101,
+   "falta_verde": 0.129
+  },
+  "-50_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.081,
+   "falta_verde": 0.134
+  },
+  "-50_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.152,
+   "falta_verde": 0.085
+  },
+  "-50_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.077,
+   "falta_verde": 0.128
+  },
+  "-50_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.084,
+   "falta_verde": 0.091
+  },
+  "-50_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.024,
+   "falta_verde": 0.019
+  },
+  "-50_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.095,
+   "falta_verde": 0.192
+  },
+  "-50_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.019,
+   "falta_verde": 0.24
+  },
+  "-50_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.038,
+   "falta_verde": 0.335
+  },
+  "-50_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.093,
+   "falta_verde": 0.259
+  },
+  "-50_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.443
+  },
+  "-50_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.051
+  },
+  "-50_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.039,
+   "falta_verde": 0.124
+  },
+  "-50_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "-50_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.015
+  },
+  "-50_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.041,
+   "falta_verde": 0.091
+  },
+  "-50_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.087,
+   "falta_verde": 0.097
+  },
+  "-50_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.022
+  },
+  "-50_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.016,
+   "falta_verde": 0.038
+  },
+  "-50_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.062
+  },
+  "-50_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.035
+  },
+  "-50_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.148
+  },
+  "-50_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.113
+  },
+  "-50_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.154
+  },
+  "-50_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.061
+  },
+  "-50_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.297
+  },
+  "-50_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.117
+  },
+  "-50_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.081,
+   "falta_verde": 0.224
+  },
+  "-50_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.021,
+   "falta_verde": 0.241
+  },
+  "-50_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.03
+  },
+  "-50_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.0
+  },
+  "-50_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "0_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.696
+  },
+  "0_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.122
+  },
+  "0_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.193
+  },
+  "0_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.04
+  },
+  "0_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.066
+  },
+  "0_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.055,
+   "falta_verde": 0.118
+  },
+  "0_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.084
+  },
+  "0_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.102
+  },
+  "0_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.07,
+   "falta_verde": 0.002
+  },
+  "0_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.06,
+   "falta_verde": 0.064
+  },
+  "0_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.021,
+   "falta_verde": 0.159
+  },
+  "0_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.042
+  },
+  "0_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.268,
+   "falta_verde": 0.002
+  },
+  "0_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.296,
+   "falta_verde": 0.004
+  },
+  "0_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.07,
+   "falta_verde": 0.105
+  },
+  "0_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.057,
+   "falta_verde": 0.117
+  },
+  "0_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.062,
+   "falta_verde": 0.056
+  },
+  "0_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.114,
+   "falta_verde": 0.194
+  },
+  "0_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.032,
+   "falta_verde": 0.195
+  },
+  "0_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.222
+  },
+  "0_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.082,
+   "falta_verde": 0.397
+  },
+  "0_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.082,
+   "falta_verde": 0.483
+  },
+  "0_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.034,
+   "falta_verde": 0.146
+  },
+  "0_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.105
+  },
+  "0_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "0_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.016,
+   "falta_verde": 0.01
+  },
+  "0_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.072,
+   "falta_verde": 0.081
+  },
+  "0_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.035,
+   "falta_verde": 0.171
+  },
+  "0_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.016
+  },
+  "0_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.041
+  },
+  "0_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.01
+  },
+  "0_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.056
+  },
+  "0_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.178
+  },
+  "0_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.175
+  },
+  "0_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.188
+  },
+  "0_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.09
+  },
+  "0_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.026,
+   "falta_verde": 0.193
+  },
+  "0_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.217
+  },
+  "0_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.063,
+   "falta_verde": 0.182
+  },
+  "0_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.269
+  },
+  "0_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.027
+  },
+  "0_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "0_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.085,
+   "falta_verde": 0.176
+  },
+  "50_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.0
+  },
+  "50_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.062,
+   "falta_verde": 0.015
+  },
+  "50_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.169
+  },
+  "50_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.108
+  },
+  "50_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.048
+  },
+  "50_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.137,
+   "falta_verde": 0.101
+  },
+  "50_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.063
+  },
+  "50_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.017,
+   "falta_verde": 0.034
+  },
+  "50_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.083
+  },
+  "50_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.047
+  },
+  "50_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.05
+  },
+  "50_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.031,
+   "falta_verde": 0.11
+  },
+  "50_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.073,
+   "falta_verde": 0.135
+  },
+  "50_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.13,
+   "falta_verde": 0.106
+  },
+  "50_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.228,
+   "falta_verde": 0.021
+  },
+  "50_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.046,
+   "falta_verde": 0.224
+  },
+  "50_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.065,
+   "falta_verde": 0.165
+  },
+  "50_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.052,
+   "falta_verde": 0.111
+  },
+  "50_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.084,
+   "falta_verde": 0.207
+  },
+  "50_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.047,
+   "falta_verde": 0.21
+  },
+  "50_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.431
+  },
+  "50_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.291,
+   "falta_verde": 0.042
+  },
+  "50_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.032,
+   "falta_verde": 0.085
+  },
+  "50_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.104,
+   "falta_verde": 0.187
+  },
+  "50_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.06,
+   "falta_verde": 0.103
+  },
+  "50_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.115,
+   "falta_verde": 0.01
+  },
+  "50_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.038
+  },
+  "50_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.11
+  },
+  "50_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.017,
+   "falta_verde": 0.007
+  },
+  "50_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.032
+  },
+  "50_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.014
+  },
+  "50_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.005
+  },
+  "50_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.128
+  },
+  "50_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.135
+  },
+  "50_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.028
+  },
+  "50_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.038,
+   "falta_verde": 0.283
+  },
+  "50_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.137
+  },
+  "50_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.187
+  },
+  "50_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.058,
+   "falta_verde": 0.259
+  },
+  "50_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.049,
+   "falta_verde": 0.376
+  },
+  "50_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.251
+  },
+  "50_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.0
+  },
+  "50_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.019,
+   "falta_verde": 0.114
+  },
+  "100_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.824,
+   "falta_verde": 0.0
+  },
+  "100_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.545,
+   "falta_verde": 0.0
+  },
+  "100_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.132
+  },
+  "100_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.13
+  },
+  "100_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.145
+  },
+  "100_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.027,
+   "falta_verde": 0.131
+  },
+  "100_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.015
+  },
+  "100_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.041
+  },
+  "100_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.031
+  },
+  "100_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.046
+  },
+  "100_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.007
+  },
+  "100_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.034
+  },
+  "100_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.04
+  },
+  "100_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.093
+  },
+  "100_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.062,
+   "falta_verde": 0.154
+  },
+  "100_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.208,
+   "falta_verde": 0.124
+  },
+  "100_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.169,
+   "falta_verde": 0.079
+  },
+  "100_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.06,
+   "falta_verde": 0.23
+  },
+  "100_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.079,
+   "falta_verde": 0.001
+  },
+  "100_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.201
+  },
+  "100_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.2,
+   "falta_verde": 0.069
+  },
+  "100_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.22,
+   "falta_verde": 0.065
+  },
+  "100_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.126
+  },
+  "100_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.06,
+   "falta_verde": 0.113
+  },
+  "100_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.034,
+   "falta_verde": 0.024
+  },
+  "100_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.016
+  },
+  "100_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.009
+  },
+  "100_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.166
+  },
+  "100_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.017,
+   "falta_verde": 0.047
+  },
+  "100_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.051
+  },
+  "100_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.044,
+   "falta_verde": 0.0
+  },
+  "100_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.0
+  },
+  "100_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.017,
+   "falta_verde": 0.19
+  },
+  "100_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.054,
+   "falta_verde": 0.154
+  },
+  "100_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.11,
+   "falta_verde": 0.302
+  },
+  "100_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.059,
+   "falta_verde": 0.249
+  },
+  "100_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.073,
+   "falta_verde": 0.107
+  },
+  "100_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.067,
+   "falta_verde": 0.136
+  },
+  "100_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.088,
+   "falta_verde": 0.3
+  },
+  "100_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.538
+  },
+  "100_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.31,
+   "falta_verde": 0.22
+  },
+  "100_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.0
+  },
+  "100_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "150_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.126,
+   "falta_verde": 0.0
+  },
+  "150_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.27,
+   "falta_verde": 0.0
+  },
+  "150_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.157
+  },
+  "150_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.504
+  },
+  "150_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.023,
+   "falta_verde": 0.065
+  },
+  "150_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.087
+  },
+  "150_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.016,
+   "falta_verde": 0.002
+  },
+  "150_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.0
+  },
+  "150_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.036
+  },
+  "150_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.018
+  },
+  "150_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.033
+  },
+  "150_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.047
+  },
+  "150_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.024
+  },
+  "150_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.029
+  },
+  "150_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.034
+  },
+  "150_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.036,
+   "falta_verde": 0.051
+  },
+  "150_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.143,
+   "falta_verde": 0.106
+  },
+  "150_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.1,
+   "falta_verde": 0.087
+  },
+  "150_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.195,
+   "falta_verde": 0.055
+  },
+  "150_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.204,
+   "falta_verde": 0.045
+  },
+  "150_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.279,
+   "falta_verde": 0.047
+  },
+  "150_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.089,
+   "falta_verde": 0.072
+  },
+  "150_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.071,
+   "falta_verde": 0.094
+  },
+  "150_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.061,
+   "falta_verde": 0.039
+  },
+  "150_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.04
+  },
+  "150_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.0
+  },
+  "150_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.034,
+   "falta_verde": 0.0
+  },
+  "150_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.118,
+   "falta_verde": 0.104
+  },
+  "150_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.078,
+   "falta_verde": 0.361
+  },
+  "150_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.017,
+   "falta_verde": 0.062
+  },
+  "150_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.017
+  },
+  "150_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.082,
+   "falta_verde": 0.0
+  },
+  "150_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.068,
+   "falta_verde": 0.116
+  },
+  "150_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.195,
+   "falta_verde": 0.145
+  },
+  "150_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.132,
+   "falta_verde": 0.341
+  },
+  "150_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.068,
+   "falta_verde": 0.275
+  },
+  "150_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.144,
+   "falta_verde": 0.054
+  },
+  "150_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.201,
+   "falta_verde": 0.038
+  },
+  "150_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.079,
+   "falta_verde": 0.522
+  },
+  "150_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.113,
+   "falta_verde": 0.474
+  },
+  "150_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.167,
+   "falta_verde": 0.088
+  },
+  "150_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.045,
+   "falta_verde": 0.001
+  },
+  "150_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.12,
+   "falta_verde": 0.0
+  },
+  "200_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.485,
+   "falta_verde": 0.0
+  },
+  "200_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.19,
+   "falta_verde": 0.268
+  },
+  "200_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.145
+  },
+  "200_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.258
+  },
+  "200_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.043
+  },
+  "200_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.031
+  },
+  "200_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.074
+  },
+  "200_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.0
+  },
+  "200_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.0
+  },
+  "200_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.013
+  },
+  "200_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.056
+  },
+  "200_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.049
+  },
+  "200_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.039
+  },
+  "200_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.036
+  },
+  "200_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.04
+  },
+  "200_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.054
+  },
+  "200_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.09,
+   "falta_verde": 0.038
+  },
+  "200_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.313,
+   "falta_verde": 0.345
+  },
+  "200_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.068
+  },
+  "200_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.082
+  },
+  "200_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.059
+  },
+  "200_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.026,
+   "falta_verde": 0.159
+  },
+  "200_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.076
+  },
+  "200_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "200_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.016,
+   "falta_verde": 0.049
+  },
+  "200_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.012
+  },
+  "200_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.081,
+   "falta_verde": 0.003
+  },
+  "200_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.171,
+   "falta_verde": 0.008
+  },
+  "200_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.531
+  },
+  "200_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.055,
+   "falta_verde": 0.354
+  },
+  "200_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.05
+  },
+  "200_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.035,
+   "falta_verde": 0.015
+  },
+  "200_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.117,
+   "falta_verde": 0.082
+  },
+  "200_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.074,
+   "falta_verde": 0.099
+  },
+  "200_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.127,
+   "falta_verde": 0.041
+  },
+  "200_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.368,
+   "falta_verde": 0.015
+  },
+  "200_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.111,
+   "falta_verde": 0.009
+  },
+  "200_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.508,
+   "falta_verde": 0.0
+  },
+  "200_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.303,
+   "falta_verde": 0.077
+  },
+  "200_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.313,
+   "falta_verde": 0.101
+  },
+  "200_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.168
+  },
+  "200_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.159,
+   "falta_verde": 0.148
+  },
+  "200_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.688,
+   "falta_verde": 0.0
+  },
+  "250_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.648,
+   "falta_verde": 0.0
+  },
+  "250_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.16,
+   "falta_verde": 0.442
+  },
+  "250_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.318
+  },
+  "250_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.161
+  },
+  "250_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.089
+  },
+  "250_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.022
+  },
+  "250_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.146
+  },
+  "250_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "250_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.02
+  },
+  "250_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.032
+  },
+  "250_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.0
+  },
+  "250_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "250_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.051
+  },
+  "250_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.04
+  },
+  "250_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.022,
+   "falta_verde": 0.0
+  },
+  "250_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "250_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.01
+  },
+  "250_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.197,
+   "falta_verde": 0.023
+  },
+  "250_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.12,
+   "falta_verde": 0.058
+  },
+  "250_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.056
+  },
+  "250_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.045,
+   "falta_verde": 0.029
+  },
+  "250_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.062,
+   "falta_verde": 0.033
+  },
+  "250_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.052,
+   "falta_verde": 0.012
+  },
+  "250_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.064
+  },
+  "250_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.039
+  },
+  "250_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.001
+  },
+  "250_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.068,
+   "falta_verde": 0.011
+  },
+  "250_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.016,
+   "falta_verde": 0.0
+  },
+  "250_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.155,
+   "falta_verde": 0.024
+  },
+  "250_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.061,
+   "falta_verde": 0.057
+  },
+  "250_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.066,
+   "falta_verde": 0.011
+  },
+  "250_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.123,
+   "falta_verde": 0.071
+  },
+  "250_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.023
+  },
+  "250_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.008
+  },
+  "250_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.053,
+   "falta_verde": 0.113
+  },
+  "250_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.06,
+   "falta_verde": 0.044
+  },
+  "250_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.126,
+   "falta_verde": 0.074
+  },
+  "250_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.479,
+   "falta_verde": 0.0
+  },
+  "250_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.23,
+   "falta_verde": 0.133
+  },
+  "250_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.168
+  },
+  "250_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.193
+  },
+  "250_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.339,
+   "falta_verde": 0.038
+  },
+  "250_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.823,
+   "falta_verde": 0.0
+  },
+  "300_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.598,
+   "falta_verde": 0.0
+  },
+  "300_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.072,
+   "falta_verde": 0.289
+  },
+  "300_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.196
+  },
+  "300_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.027,
+   "falta_verde": 0.112
+  },
+  "300_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "300_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.035,
+   "falta_verde": 0.107
+  },
+  "300_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.054
+  },
+  "300_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.053
+  },
+  "300_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.046
+  },
+  "300_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.02
+  },
+  "300_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.057
+  },
+  "300_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.055
+  },
+  "300_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.021
+  },
+  "300_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.026,
+   "falta_verde": 0.0
+  },
+  "300_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "300_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "300_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.023
+  },
+  "300_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.039
+  },
+  "300_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.095
+  },
+  "300_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.035
+  },
+  "300_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.088
+  },
+  "300_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.11,
+   "falta_verde": 0.069
+  },
+  "300_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.021,
+   "falta_verde": 0.078
+  },
+  "300_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.027,
+   "falta_verde": 0.004
+  },
+  "300_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.061
+  },
+  "300_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.12
+  },
+  "300_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.003
+  },
+  "300_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "300_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "300_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.102
+  },
+  "300_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.035,
+   "falta_verde": 0.094
+  },
+  "300_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.019
+  },
+  "300_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.025
+  },
+  "300_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.035,
+   "falta_verde": 0.007
+  },
+  "300_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.064,
+   "falta_verde": 0.044
+  },
+  "300_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.22,
+   "falta_verde": 0.139
+  },
+  "300_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.024,
+   "falta_verde": 0.729
+  },
+  "300_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.086,
+   "falta_verde": 0.227
+  },
+  "300_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.175,
+   "falta_verde": 0.068
+  },
+  "300_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.038,
+   "falta_verde": 0.306
+  },
+  "300_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.324,
+   "falta_verde": 0.202
+  },
+  "300_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.242,
+   "falta_verde": 0.053
+  },
+  "300_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.547,
+   "falta_verde": 0.0
+  },
+  "350_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.279,
+   "falta_verde": 0.0
+  },
+  "350_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.09,
+   "falta_verde": 0.0
+  },
+  "350_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.134
+  },
+  "350_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.158
+  },
+  "350_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "350_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.022,
+   "falta_verde": 0.024
+  },
+  "350_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.132,
+   "falta_verde": 0.09
+  },
+  "350_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.05
+  },
+  "350_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.099
+  },
+  "350_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.125
+  },
+  "350_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.058
+  },
+  "350_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.04
+  },
+  "350_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.06
+  },
+  "350_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.088,
+   "falta_verde": 0.042
+  },
+  "350_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.0
+  },
+  "350_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "350_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.046
+  },
+  "350_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.168
+  },
+  "350_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.017,
+   "falta_verde": 0.25
+  },
+  "350_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.14
+  },
+  "350_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.022,
+   "falta_verde": 0.122
+  },
+  "350_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.023
+  },
+  "350_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.026,
+   "falta_verde": 0.057
+  },
+  "350_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.043,
+   "falta_verde": 0.125
+  },
+  "350_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.111,
+   "falta_verde": 0.096
+  },
+  "350_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.099
+  },
+  "350_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.085
+  },
+  "350_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.041
+  },
+  "350_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.094
+  },
+  "350_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.075
+  },
+  "350_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.027,
+   "falta_verde": 0.055
+  },
+  "350_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.003
+  },
+  "350_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.107
+  },
+  "350_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.045,
+   "falta_verde": 0.0
+  },
+  "350_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.128
+  },
+  "350_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.218,
+   "falta_verde": 0.008
+  },
+  "350_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.161,
+   "falta_verde": 0.241
+  },
+  "350_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.082,
+   "falta_verde": 0.531
+  },
+  "350_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.119,
+   "falta_verde": 0.243
+  },
+  "350_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.316,
+   "falta_verde": 0.031
+  },
+  "350_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.285,
+   "falta_verde": 0.0
+  },
+  "350_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.298,
+   "falta_verde": 0.056
+  },
+  "350_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.098,
+   "falta_verde": 0.191
+  },
+  "400_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.069,
+   "falta_verde": 0.0
+  },
+  "400_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.068,
+   "falta_verde": 0.0
+  },
+  "400_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.049,
+   "falta_verde": 0.133
+  },
+  "400_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.038,
+   "falta_verde": 0.26
+  },
+  "400_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "400_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.161,
+   "falta_verde": 0.012
+  },
+  "400_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.241,
+   "falta_verde": 0.333
+  },
+  "400_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.062,
+   "falta_verde": 0.028
+  },
+  "400_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.065
+  },
+  "400_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.031,
+   "falta_verde": 0.044
+  },
+  "400_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.097
+  },
+  "400_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.033
+  },
+  "400_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.04,
+   "falta_verde": 0.066
+  },
+  "400_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.022,
+   "falta_verde": 0.038
+  },
+  "400_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.056
+  },
+  "400_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.031,
+   "falta_verde": 0.039
+  },
+  "400_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.0
+  },
+  "400_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.238
+  },
+  "400_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.035,
+   "falta_verde": 0.232
+  },
+  "400_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.024,
+   "falta_verde": 0.099
+  },
+  "400_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.158
+  },
+  "400_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.032
+  },
+  "400_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.036
+  },
+  "400_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "400_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "400_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.001
+  },
+  "400_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.032
+  },
+  "400_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.018
+  },
+  "400_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.017
+  },
+  "400_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.016,
+   "falta_verde": 0.015
+  },
+  "400_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.006
+  },
+  "400_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.056
+  },
+  "400_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.084,
+   "falta_verde": 0.004
+  },
+  "400_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.089,
+   "falta_verde": 0.055
+  },
+  "400_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.156,
+   "falta_verde": 0.042
+  },
+  "400_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.364,
+   "falta_verde": 0.0
+  },
+  "400_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.586,
+   "falta_verde": 0.0
+  },
+  "400_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.468,
+   "falta_verde": 0.089
+  },
+  "400_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.629,
+   "falta_verde": 0.021
+  },
+  "400_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.46,
+   "falta_verde": 0.0
+  },
+  "400_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.129,
+   "falta_verde": 0.0
+  },
+  "400_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.16,
+   "falta_verde": 0.0
+  },
+  "400_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.278,
+   "falta_verde": 0.059
+  },
+  "450_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.106,
+   "falta_verde": 0.0
+  },
+  "450_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.024,
+   "falta_verde": 0.0
+  },
+  "450_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.054,
+   "falta_verde": 0.041
+  },
+  "450_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.465
+  },
+  "450_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.054,
+   "falta_verde": 0.152
+  },
+  "450_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.057,
+   "falta_verde": 0.0
+  },
+  "450_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.0
+  },
+  "450_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "450_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.004
+  },
+  "450_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.144
+  },
+  "450_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.072
+  },
+  "450_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.027,
+   "falta_verde": 0.041
+  },
+  "450_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.06
+  },
+  "450_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.048
+  },
+  "450_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.017
+  },
+  "450_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.023
+  },
+  "450_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.002
+  },
+  "450_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.153
+  },
+  "450_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.022
+  },
+  "450_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.0
+  },
+  "450_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.165,
+   "falta_verde": 0.131
+  },
+  "450_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.024,
+   "falta_verde": 0.0
+  },
+  "450_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.052
+  },
+  "450_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.016
+  },
+  "450_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.005
+  },
+  "450_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "450_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "450_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "450_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.03
+  },
+  "450_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.045
+  },
+  "450_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "450_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "450_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.059,
+   "falta_verde": 0.014
+  },
+  "450_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.625,
+   "falta_verde": 0.073
+  },
+  "450_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.28,
+   "falta_verde": 0.0
+  },
+  "450_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.413,
+   "falta_verde": 0.0
+  },
+  "450_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.737,
+   "falta_verde": 0.0
+  },
+  "450_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.888,
+   "falta_verde": 0.0
+  },
+  "450_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.614,
+   "falta_verde": 0.058
+  },
+  "450_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.356,
+   "falta_verde": 0.005
+  },
+  "450_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.16,
+   "falta_verde": 0.0
+  },
+  "450_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.468,
+   "falta_verde": 0.0
+  },
+  "450_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.528,
+   "falta_verde": 0.0
+  },
+  "500_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.112,
+   "falta_verde": 0.0
+  },
+  "500_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.074,
+   "falta_verde": 0.0
+  },
+  "500_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.0
+  },
+  "500_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.056,
+   "falta_verde": 0.066
+  },
+  "500_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.375
+  },
+  "500_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.054,
+   "falta_verde": 0.442
+  },
+  "500_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.394
+  },
+  "500_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.303
+  },
+  "500_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.287
+  },
+  "500_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.141
+  },
+  "500_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.071
+  },
+  "500_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.126
+  },
+  "500_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.072
+  },
+  "500_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.062
+  },
+  "500_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.051
+  },
+  "500_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.004
+  },
+  "500_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.046
+  },
+  "500_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.017
+  },
+  "500_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.005
+  },
+  "500_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.058
+  },
+  "500_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.06
+  },
+  "500_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.005
+  },
+  "500_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "500_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.018
+  },
+  "500_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.016
+  },
+  "500_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "500_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "500_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.007
+  },
+  "500_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.036
+  },
+  "500_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.0
+  },
+  "500_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.0
+  },
+  "500_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.0
+  },
+  "500_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.093,
+   "falta_verde": 0.043
+  },
+  "500_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.558,
+   "falta_verde": 0.0
+  },
+  "500_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.713,
+   "falta_verde": 0.0
+  },
+  "500_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.171,
+   "falta_verde": 0.265
+  },
+  "500_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.306,
+   "falta_verde": 0.267
+  },
+  "500_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.665,
+   "falta_verde": 0.001
+  },
+  "500_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.137,
+   "falta_verde": 0.104
+  },
+  "500_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.211,
+   "falta_verde": 0.238
+  },
+  "500_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.311,
+   "falta_verde": 0.017
+  },
+  "500_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.274,
+   "falta_verde": 0.032
+  },
+  "500_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.319,
+   "falta_verde": 0.128
+  },
+  "550_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.412,
+   "falta_verde": 0.0
+  },
+  "550_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.121,
+   "falta_verde": 0.0
+  },
+  "550_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.0
+  },
+  "550_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.175,
+   "falta_verde": 0.0
+  },
+  "550_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.138,
+   "falta_verde": 0.0
+  },
+  "550_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.087,
+   "falta_verde": 0.0
+  },
+  "550_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.041
+  },
+  "550_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.052,
+   "falta_verde": 0.113
+  },
+  "550_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.145
+  },
+  "550_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.236
+  },
+  "550_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.288
+  },
+  "550_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.122
+  },
+  "550_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.053,
+   "falta_verde": 0.091
+  },
+  "550_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.054,
+   "falta_verde": 0.097
+  },
+  "550_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.046,
+   "falta_verde": 0.047
+  },
+  "550_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.051
+  },
+  "550_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.02
+  },
+  "550_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.001
+  },
+  "550_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.074
+  },
+  "550_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "550_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "550_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.066
+  },
+  "550_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.002
+  },
+  "550_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.021
+  },
+  "550_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.046
+  },
+  "550_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.0
+  },
+  "550_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.032
+  },
+  "550_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.046
+  },
+  "550_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "550_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.0
+  },
+  "550_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.0
+  },
+  "550_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.116,
+   "falta_verde": 0.056
+  },
+  "550_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.003
+  },
+  "550_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.0
+  },
+  "550_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.332,
+   "falta_verde": 0.037
+  },
+  "550_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.305,
+   "falta_verde": 0.064
+  },
+  "550_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.101,
+   "falta_verde": 0.026
+  },
+  "550_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.303,
+   "falta_verde": 0.001
+  },
+  "550_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.134,
+   "falta_verde": 0.038
+  },
+  "550_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.295,
+   "falta_verde": 0.273
+  },
+  "550_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.091,
+   "falta_verde": 0.569
+  },
+  "550_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.147,
+   "falta_verde": 0.254
+  },
+  "550_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.29,
+   "falta_verde": 0.047
+  },
+  "600_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.318,
+   "falta_verde": 0.0
+  },
+  "600_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.262,
+   "falta_verde": 0.0
+  },
+  "600_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.216,
+   "falta_verde": 0.0
+  },
+  "600_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.354,
+   "falta_verde": 0.049
+  },
+  "600_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.257,
+   "falta_verde": 0.0
+  },
+  "600_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.345,
+   "falta_verde": 0.0
+  },
+  "600_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.358,
+   "falta_verde": 0.076
+  },
+  "600_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.289,
+   "falta_verde": 0.065
+  },
+  "600_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "600_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.029
+  },
+  "600_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.131
+  },
+  "600_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.268
+  },
+  "600_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.209
+  },
+  "600_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.021,
+   "falta_verde": 0.066
+  },
+  "600_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.13
+  },
+  "600_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.011
+  },
+  "600_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.036
+  },
+  "600_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.008
+  },
+  "600_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.001
+  },
+  "600_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "600_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "600_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.034,
+   "falta_verde": 0.0
+  },
+  "600_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.037
+  },
+  "600_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.054
+  },
+  "600_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.048
+  },
+  "600_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.031,
+   "falta_verde": 0.0
+  },
+  "600_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.022,
+   "falta_verde": 0.005
+  },
+  "600_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.039,
+   "falta_verde": 0.011
+  },
+  "600_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.003
+  },
+  "600_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.229
+  },
+  "600_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.249
+  },
+  "600_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.077
+  },
+  "600_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.188,
+   "falta_verde": 0.0
+  },
+  "600_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.163,
+   "falta_verde": 0.026
+  },
+  "600_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.668
+  },
+  "600_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.455
+  },
+  "600_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.292,
+   "falta_verde": 0.003
+  },
+  "600_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.191,
+   "falta_verde": 0.123
+  },
+  "600_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.329,
+   "falta_verde": 0.0
+  },
+  "600_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.443,
+   "falta_verde": 0.033
+  },
+  "600_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.086,
+   "falta_verde": 0.51
+  },
+  "600_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.074,
+   "falta_verde": 0.178
+  },
+  "600_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.045,
+   "falta_verde": 0.407
+  },
+  "650_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.177,
+   "falta_verde": 0.0
+  },
+  "650_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.405,
+   "falta_verde": 0.0
+  },
+  "650_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.594,
+   "falta_verde": 0.0
+  },
+  "650_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.229,
+   "falta_verde": 0.0
+  },
+  "650_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.323,
+   "falta_verde": 0.0
+  },
+  "650_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.246,
+   "falta_verde": 0.0
+  },
+  "650_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.233,
+   "falta_verde": 0.0
+  },
+  "650_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.224,
+   "falta_verde": 0.001
+  },
+  "650_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "650_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.035,
+   "falta_verde": 0.0
+  },
+  "650_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.016,
+   "falta_verde": 0.007
+  },
+  "650_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.023,
+   "falta_verde": 0.06
+  },
+  "650_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.228
+  },
+  "650_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.058,
+   "falta_verde": 0.154
+  },
+  "650_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.023,
+   "falta_verde": 0.057
+  },
+  "650_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.09
+  },
+  "650_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.008,
+   "falta_verde": 0.088
+  },
+  "650_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "650_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.0
+  },
+  "650_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "650_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.044
+  },
+  "650_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.028
+  },
+  "650_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.046
+  },
+  "650_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.075
+  },
+  "650_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.027
+  },
+  "650_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.031
+  },
+  "650_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.012
+  },
+  "650_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.069
+  },
+  "650_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.021,
+   "falta_verde": 0.091
+  },
+  "650_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.023
+  },
+  "650_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "650_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "650_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.049,
+   "falta_verde": 0.0
+  },
+  "650_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.218,
+   "falta_verde": 0.017
+  },
+  "650_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.024,
+   "falta_verde": 0.369
+  },
+  "650_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.123,
+   "falta_verde": 0.231
+  },
+  "650_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.083,
+   "falta_verde": 0.184
+  },
+  "650_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.142,
+   "falta_verde": 0.048
+  },
+  "650_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.543,
+   "falta_verde": 0.0
+  },
+  "650_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.26,
+   "falta_verde": 0.312
+  },
+  "650_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.231,
+   "falta_verde": 0.193
+  },
+  "650_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.393,
+   "falta_verde": 0.089
+  },
+  "650_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.231,
+   "falta_verde": 0.175
+  },
+  "700_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.038,
+   "falta_verde": 0.031
+  },
+  "700_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.145,
+   "falta_verde": 0.018
+  },
+  "700_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.167,
+   "falta_verde": 0.208
+  },
+  "700_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.304,
+   "falta_verde": 0.0
+  },
+  "700_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.279,
+   "falta_verde": 0.0
+  },
+  "700_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.364,
+   "falta_verde": 0.022
+  },
+  "700_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.196,
+   "falta_verde": 0.0
+  },
+  "700_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.159,
+   "falta_verde": 0.0
+  },
+  "700_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.027,
+   "falta_verde": 0.001
+  },
+  "700_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.0
+  },
+  "700_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.02,
+   "falta_verde": 0.0
+  },
+  "700_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.0
+  },
+  "700_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.037
+  },
+  "700_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.067,
+   "falta_verde": 0.119
+  },
+  "700_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.019,
+   "falta_verde": 0.39
+  },
+  "700_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.022,
+   "falta_verde": 0.106
+  },
+  "700_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.18
+  },
+  "700_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.023
+  },
+  "700_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.039,
+   "falta_verde": 0.033
+  },
+  "700_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.043
+  },
+  "700_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.003
+  },
+  "700_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.015
+  },
+  "700_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.052
+  },
+  "700_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.067
+  },
+  "700_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.069
+  },
+  "700_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.035
+  },
+  "700_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.018
+  },
+  "700_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.082,
+   "falta_verde": 0.181
+  },
+  "700_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.07,
+   "falta_verde": 0.252
+  },
+  "700_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "700_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "700_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.0
+  },
+  "700_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.346,
+   "falta_verde": 0.044
+  },
+  "700_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.17,
+   "falta_verde": 0.283
+  },
+  "700_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.181,
+   "falta_verde": 0.161
+  },
+  "700_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.246,
+   "falta_verde": 0.148
+  },
+  "700_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.164,
+   "falta_verde": 0.198
+  },
+  "700_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.302,
+   "falta_verde": 0.176
+  },
+  "700_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.26,
+   "falta_verde": 0.144
+  },
+  "700_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.368,
+   "falta_verde": 0.007
+  },
+  "700_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.062,
+   "falta_verde": 0.486
+  },
+  "700_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.131,
+   "falta_verde": 0.311
+  },
+  "700_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.141,
+   "falta_verde": 0.179
+  },
+  "750_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.106
+  },
+  "750_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.171,
+   "falta_verde": 0.122
+  },
+  "750_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.147,
+   "falta_verde": 0.244
+  },
+  "750_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.097
+  },
+  "750_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.088,
+   "falta_verde": 0.015
+  },
+  "750_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.522
+  },
+  "750_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.025,
+   "falta_verde": 0.177
+  },
+  "750_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.133,
+   "falta_verde": 0.31
+  },
+  "750_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.234,
+   "falta_verde": 0.097
+  },
+  "750_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.116,
+   "falta_verde": 0.193
+  },
+  "750_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.006,
+   "falta_verde": 0.21
+  },
+  "750_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.057,
+   "falta_verde": 0.027
+  },
+  "750_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "750_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.043,
+   "falta_verde": 0.02
+  },
+  "750_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.086
+  },
+  "750_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.223
+  },
+  "750_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.026
+  },
+  "750_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.061
+  },
+  "750_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.0
+  },
+  "750_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.041
+  },
+  "750_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.016,
+   "falta_verde": 0.066
+  },
+  "750_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.074
+  },
+  "750_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.036
+  },
+  "750_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.0
+  },
+  "750_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.047,
+   "falta_verde": 0.029
+  },
+  "750_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.013
+  },
+  "750_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.124,
+   "falta_verde": 0.0
+  },
+  "750_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.176,
+   "falta_verde": 0.007
+  },
+  "750_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.002,
+   "falta_verde": 0.201
+  },
+  "750_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.0
+  },
+  "750_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "750_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.225,
+   "falta_verde": 0.023
+  },
+  "750_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.174,
+   "falta_verde": 0.191
+  },
+  "750_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.225,
+   "falta_verde": 0.168
+  },
+  "750_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.24,
+   "falta_verde": 0.082
+  },
+  "750_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.084,
+   "falta_verde": 0.248
+  },
+  "750_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.174,
+   "falta_verde": 0.142
+  },
+  "750_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.393,
+   "falta_verde": 0.102
+  },
+  "750_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.064,
+   "falta_verde": 0.157
+  },
+  "750_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.088,
+   "falta_verde": 0.176
+  },
+  "750_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.241,
+   "falta_verde": 0.159
+  },
+  "750_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.156,
+   "falta_verde": 0.233
+  },
+  "750_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.139,
+   "falta_verde": 0.359
+  },
+  "800_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.111
+  },
+  "800_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.092,
+   "falta_verde": 0.151
+  },
+  "800_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.086,
+   "falta_verde": 0.048
+  },
+  "800_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.053
+  },
+  "800_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.079,
+   "falta_verde": 0.031
+  },
+  "800_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.397
+  },
+  "800_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.046,
+   "falta_verde": 0.035
+  },
+  "800_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.158,
+   "falta_verde": 0.273
+  },
+  "800_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.229,
+   "falta_verde": 0.0
+  },
+  "800_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.043,
+   "falta_verde": 0.085
+  },
+  "800_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.143,
+   "falta_verde": 0.034
+  },
+  "800_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.333,
+   "falta_verde": 0.131
+  },
+  "800_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.206,
+   "falta_verde": 0.024
+  },
+  "800_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.217,
+   "falta_verde": 0.045
+  },
+  "800_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.116,
+   "falta_verde": 0.031
+  },
+  "800_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.289
+  },
+  "800_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.031,
+   "falta_verde": 0.035
+  },
+  "800_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.03,
+   "falta_verde": 0.058
+  },
+  "800_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.009,
+   "falta_verde": 0.052
+  },
+  "800_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.039
+  },
+  "800_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.021
+  },
+  "800_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.048,
+   "falta_verde": 0.0
+  },
+  "800_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.061,
+   "falta_verde": 0.108
+  },
+  "800_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.381,
+   "falta_verde": 0.015
+  },
+  "800_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.096,
+   "falta_verde": 0.034
+  },
+  "800_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.0
+  },
+  "800_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.128,
+   "falta_verde": 0.0
+  },
+  "800_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.503,
+   "falta_verde": 0.0
+  },
+  "800_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.194,
+   "falta_verde": 0.029
+  },
+  "800_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.01,
+   "falta_verde": 0.0
+  },
+  "800_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.103,
+   "falta_verde": 0.0
+  },
+  "800_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.229,
+   "falta_verde": 0.234
+  },
+  "800_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.223,
+   "falta_verde": 0.182
+  },
+  "800_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.212,
+   "falta_verde": 0.263
+  },
+  "800_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.144,
+   "falta_verde": 0.183
+  },
+  "800_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.051,
+   "falta_verde": 0.122
+  },
+  "800_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.306,
+   "falta_verde": 0.049
+  },
+  "800_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.249,
+   "falta_verde": 0.237
+  },
+  "800_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.179,
+   "falta_verde": 0.073
+  },
+  "800_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.097,
+   "falta_verde": 0.273
+  },
+  "800_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.252,
+   "falta_verde": 0.147
+  },
+  "800_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.322,
+   "falta_verde": 0.129
+  },
+  "800_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.4,
+   "falta_verde": 0.113
+  },
+  "850_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.172,
+   "falta_verde": 0.0
+  },
+  "850_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.123,
+   "falta_verde": 0.03
+  },
+  "850_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "850_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.047,
+   "falta_verde": 0.004
+  },
+  "850_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.015
+  },
+  "850_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.278
+  },
+  "850_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.022,
+   "falta_verde": 0.184
+  },
+  "850_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.22,
+   "falta_verde": 0.0
+  },
+  "850_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.025
+  },
+  "850_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.904
+  },
+  "850_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.093,
+   "falta_verde": 0.182
+  },
+  "850_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.247,
+   "falta_verde": 0.045
+  },
+  "850_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.198,
+   "falta_verde": 0.055
+  },
+  "850_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.049,
+   "falta_verde": 0.06
+  },
+  "850_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.035,
+   "falta_verde": 0.115
+  },
+  "850_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.015,
+   "falta_verde": 0.209
+  },
+  "850_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.168,
+   "falta_verde": 0.106
+  },
+  "850_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.013,
+   "falta_verde": 0.021
+  },
+  "850_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.043,
+   "falta_verde": 0.002
+  },
+  "850_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.011,
+   "falta_verde": 0.0
+  },
+  "850_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.049,
+   "falta_verde": 0.0
+  },
+  "850_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.136,
+   "falta_verde": 0.0
+  },
+  "850_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.181,
+   "falta_verde": 0.062
+  },
+  "850_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.058,
+   "falta_verde": 0.115
+  },
+  "850_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "850_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.028,
+   "falta_verde": 0.0
+  },
+  "850_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.552,
+   "falta_verde": 0.0
+  },
+  "850_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.785,
+   "falta_verde": 0.0
+  },
+  "850_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.615,
+   "falta_verde": 0.0
+  },
+  "850_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.055,
+   "falta_verde": 0.0
+  },
+  "850_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.279,
+   "falta_verde": 0.151
+  },
+  "850_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.244,
+   "falta_verde": 0.269
+  },
+  "850_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.273,
+   "falta_verde": 0.092
+  },
+  "850_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.13,
+   "falta_verde": 0.194
+  },
+  "850_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.236,
+   "falta_verde": 0.064
+  },
+  "850_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.302,
+   "falta_verde": 0.1
+  },
+  "850_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.51,
+   "falta_verde": 0.035
+  },
+  "850_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.179,
+   "falta_verde": 0.115
+  },
+  "850_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.164,
+   "falta_verde": 0.303
+  },
+  "850_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.383,
+   "falta_verde": 0.034
+  },
+  "850_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.192,
+   "falta_verde": 0.22
+  },
+  "850_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.315,
+   "falta_verde": 0.171
+  },
+  "850_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.451,
+   "falta_verde": 0.134
+  },
+  "900_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.923,
+   "falta_verde": 0.0
+  },
+  "900_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.159,
+   "falta_verde": 0.049
+  },
+  "900_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.172,
+   "falta_verde": 0.095
+  },
+  "900_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.057,
+   "falta_verde": 0.0
+  },
+  "900_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.311
+  },
+  "900_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.178
+  },
+  "900_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.109,
+   "falta_verde": 0.448
+  },
+  "900_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.258,
+   "falta_verde": 0.067
+  },
+  "900_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.503,
+   "falta_verde": 0.033
+  },
+  "900_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.241,
+   "falta_verde": 0.196
+  },
+  "900_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.198,
+   "falta_verde": 0.189
+  },
+  "900_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.126,
+   "falta_verde": 0.084
+  },
+  "900_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.033,
+   "falta_verde": 0.224
+  },
+  "900_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.099
+  },
+  "900_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.115
+  },
+  "900_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.07,
+   "falta_verde": 0.089
+  },
+  "900_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.279,
+   "falta_verde": 0.155
+  },
+  "900_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.252,
+   "falta_verde": 0.021
+  },
+  "900_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.239,
+   "falta_verde": 0.125
+  },
+  "900_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.313,
+   "falta_verde": 0.048
+  },
+  "900_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.167,
+   "falta_verde": 0.018
+  },
+  "900_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.158,
+   "falta_verde": 0.035
+  },
+  "900_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.416,
+   "falta_verde": 0.088
+  },
+  "900_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.007,
+   "falta_verde": 0.08
+  },
+  "900_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "900_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.121,
+   "falta_verde": 0.0
+  },
+  "900_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.606,
+   "falta_verde": 0.007
+  },
+  "900_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.329,
+   "falta_verde": 0.174
+  },
+  "900_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.345,
+   "falta_verde": 0.0
+  },
+  "900_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.327,
+   "falta_verde": 0.075
+  },
+  "900_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.133,
+   "falta_verde": 0.323
+  },
+  "900_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.264,
+   "falta_verde": 0.198
+  },
+  "900_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.44,
+   "falta_verde": 0.104
+  },
+  "900_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.269,
+   "falta_verde": 0.082
+  },
+  "900_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.294,
+   "falta_verde": 0.185
+  },
+  "900_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.207,
+   "falta_verde": 0.129
+  },
+  "900_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.137,
+   "falta_verde": 0.285
+  },
+  "900_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.186,
+   "falta_verde": 0.193
+  },
+  "900_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.253,
+   "falta_verde": 0.199
+  },
+  "900_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.239,
+   "falta_verde": 0.208
+  },
+  "900_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.275,
+   "falta_verde": 0.113
+  },
+  "900_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.518,
+   "falta_verde": 0.041
+  },
+  "900_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.104,
+   "falta_verde": 0.348
+  },
+  "950_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.495,
+   "falta_verde": 0.0
+  },
+  "950_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.223,
+   "falta_verde": 0.163
+  },
+  "950_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.085,
+   "falta_verde": 0.115
+  },
+  "950_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.059,
+   "falta_verde": 0.0
+  },
+  "950_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "950_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "950_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.025
+  },
+  "950_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.146,
+   "falta_verde": 0.0
+  },
+  "950_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.447,
+   "falta_verde": 0.052
+  },
+  "950_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.242,
+   "falta_verde": 0.015
+  },
+  "950_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.192,
+   "falta_verde": 0.124
+  },
+  "950_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.034,
+   "falta_verde": 0.002
+  },
+  "950_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.084,
+   "falta_verde": 0.209
+  },
+  "950_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.017,
+   "falta_verde": 0.113
+  },
+  "950_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.003,
+   "falta_verde": 0.102
+  },
+  "950_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.196,
+   "falta_verde": 0.102
+  },
+  "950_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.118,
+   "falta_verde": 0.114
+  },
+  "950_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.216,
+   "falta_verde": 0.005
+  },
+  "950_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.186,
+   "falta_verde": 0.155
+  },
+  "950_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.126,
+   "falta_verde": 0.39
+  },
+  "950_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.187
+  },
+  "950_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.012,
+   "falta_verde": 0.043
+  },
+  "950_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.111,
+   "falta_verde": 0.044
+  },
+  "950_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.062
+  },
+  "950_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.102,
+   "falta_verde": 0.151
+  },
+  "950_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.133,
+   "falta_verde": 0.071
+  },
+  "950_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.155,
+   "falta_verde": 0.216
+  },
+  "950_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.123,
+   "falta_verde": 0.345
+  },
+  "950_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.274,
+   "falta_verde": 0.019
+  },
+  "950_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.291,
+   "falta_verde": 0.148
+  },
+  "950_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.167,
+   "falta_verde": 0.316
+  },
+  "950_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.314,
+   "falta_verde": 0.103
+  },
+  "950_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.291,
+   "falta_verde": 0.095
+  },
+  "950_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.224,
+   "falta_verde": 0.16
+  },
+  "950_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.295,
+   "falta_verde": 0.025
+  },
+  "950_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.042,
+   "falta_verde": 0.08
+  },
+  "950_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.101,
+   "falta_verde": 0.241
+  },
+  "950_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.177,
+   "falta_verde": 0.248
+  },
+  "950_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.284,
+   "falta_verde": 0.154
+  },
+  "950_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.302,
+   "falta_verde": 0.199
+  },
+  "950_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.343,
+   "falta_verde": 0.052
+  },
+  "950_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.169,
+   "falta_verde": 0.28
+  },
+  "950_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.312,
+   "falta_verde": 0.223
+  },
+  "1000_-1700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.087,
+   "falta_verde": 0.0
+  },
+  "1000_-1650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.092,
+   "falta_verde": 0.184
+  },
+  "1000_-1600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.069,
+   "falta_verde": 0.567
+  },
+  "1000_-1550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.029,
+   "falta_verde": 0.0
+  },
+  "1000_-1500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "1000_-1450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "1000_-1400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "1000_-1350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.004,
+   "falta_verde": 0.21
+  },
+  "1000_-1300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.207,
+   "falta_verde": 0.151
+  },
+  "1000_-1250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.084,
+   "falta_verde": 0.287
+  },
+  "1000_-1200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.193,
+   "falta_verde": 0.363
+  },
+  "1000_-1150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.036,
+   "falta_verde": 0.0
+  },
+  "1000_-1100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.267,
+   "falta_verde": 0.0
+  },
+  "1000_-1050": {
+   "estado": "pendiente",
+   "sobra_verde": 0.043,
+   "falta_verde": 0.0
+  },
+  "1000_-1000": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.134
+  },
+  "1000_-950": {
+   "estado": "pendiente",
+   "sobra_verde": 0.534,
+   "falta_verde": 0.017
+  },
+  "1000_-900": {
+   "estado": "pendiente",
+   "sobra_verde": 0.07,
+   "falta_verde": 0.0
+  },
+  "1000_-850": {
+   "estado": "pendiente",
+   "sobra_verde": 0.15,
+   "falta_verde": 0.013
+  },
+  "1000_-800": {
+   "estado": "pendiente",
+   "sobra_verde": 0.4,
+   "falta_verde": 0.223
+  },
+  "1000_-750": {
+   "estado": "pendiente",
+   "sobra_verde": 0.014,
+   "falta_verde": 0.392
+  },
+  "1000_-700": {
+   "estado": "pendiente",
+   "sobra_verde": 0.005,
+   "falta_verde": 0.135
+  },
+  "1000_-650": {
+   "estado": "pendiente",
+   "sobra_verde": 0.001,
+   "falta_verde": 0.0
+  },
+  "1000_-600": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "1000_-550": {
+   "estado": "pendiente",
+   "sobra_verde": 0.0,
+   "falta_verde": 0.0
+  },
+  "1000_-500": {
+   "estado": "pendiente",
+   "sobra_verde": 0.347,
+   "falta_verde": 0.003
+  },
+  "1000_-450": {
+   "estado": "pendiente",
+   "sobra_verde": 0.018,
+   "falta_verde": 0.634
+  },
+  "1000_-400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.102,
+   "falta_verde": 0.069
+  },
+  "1000_-350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.41,
+   "falta_verde": 0.0
+  },
+  "1000_-300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.586,
+   "falta_verde": 0.0
+  },
+  "1000_-250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.553,
+   "falta_verde": 0.0
+  },
+  "1000_-200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.355,
+   "falta_verde": 0.032
+  },
+  "1000_-150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.315,
+   "falta_verde": 0.053
+  },
+  "1000_-100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.332,
+   "falta_verde": 0.12
+  },
+  "1000_-50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.364,
+   "falta_verde": 0.029
+  },
+  "1000_0": {
+   "estado": "pendiente",
+   "sobra_verde": 0.133,
+   "falta_verde": 0.0
+  },
+  "1000_50": {
+   "estado": "pendiente",
+   "sobra_verde": 0.019,
+   "falta_verde": 0.0
+  },
+  "1000_100": {
+   "estado": "pendiente",
+   "sobra_verde": 0.129,
+   "falta_verde": 0.242
+  },
+  "1000_150": {
+   "estado": "pendiente",
+   "sobra_verde": 0.431,
+   "falta_verde": 0.035
+  },
+  "1000_200": {
+   "estado": "pendiente",
+   "sobra_verde": 0.128,
+   "falta_verde": 0.089
+  },
+  "1000_250": {
+   "estado": "pendiente",
+   "sobra_verde": 0.161,
+   "falta_verde": 0.307
+  },
+  "1000_300": {
+   "estado": "pendiente",
+   "sobra_verde": 0.454,
+   "falta_verde": 0.035
+  },
+  "1000_350": {
+   "estado": "pendiente",
+   "sobra_verde": 0.153,
+   "falta_verde": 0.083
+  },
+  "1000_400": {
+   "estado": "pendiente",
+   "sobra_verde": 0.037,
+   "falta_verde": 0.015
+  }
+ }
+}

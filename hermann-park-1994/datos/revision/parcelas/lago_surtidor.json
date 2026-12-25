@@ -1,0 +1,62 @@
+{
+ "id": "lago_mcgovern_surtidor",
+ "buscado": [
+  "ortofoto 23/01/1995",
+  "vídeos domésticos desde el tren (YouTube)",
+  "web y Texas Archive of the Moving Image, sin resultado del lago"
+ ],
+ "encontrado": [
+  {
+   "enlace": "https://youtu.be/4Azy5IRIdzc?t=139",
+   "fecha": "1985-03-09",
+   "autor": "Bill Block",
+   "ensena": "chorro detrás de la pasarela, tan alto como los árboles, con la cortina de agua a un lado"
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=374",
+   "fecha": "1989-03-11",
+   "autor": "Bill Block",
+   "ensena": "el mismo chorro ante la torre, desde el tren; lago azulado"
+  },
+  {
+   "enlace": "https://mavmatrix.uta.edu/jchenry_texasarch/2411/",
+   "fecha": "1986-08-01",
+   "autor": "Jay C. Henry",
+   "ensena": "fuente Mecom: tres cúpulas y chorro central en cada una"
+  }
+ ],
+ "cambiado": [
+  "chorro del lago de 11,6 m",
+  "agua del lago azul",
+  "fuente Mecom y reloj de sol con agua",
+  "obelisco movido de (7, -304) a (7, -297,5) por su sombra; arriate de 12 m detrás"
+ ],
+ "sin_prueba": [
+  "horario del surtidor",
+  "altura de los surtidores del reloj de sol",
+  "rejilla y luces de noche"
+ ],
+ "revision_1981": {
+  "fecha_objetivo": "17/10/1981",
+  "buscado": [
+   "aéreas y mapa de 1981 y 1982",
+   "Cite, primavera 1983 (tres artículos)",
+   "aérea de 1964 y de noviembre de 1979",
+   "fecha de inicio de la obra (dos búsquedas web)"
+  ],
+  "encontrado": [
+   "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg (1981)",
+   "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+   "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1983)",
+   "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)"
+  ],
+  "sin_prueba": [
+   "No hay fecha de inicio de la remodelación del lago: Cite dice «entre 1981 y 1982». Si en octubre de 1981 ya estaba vaciado, el escenario debería cambiar.",
+   "La aérea de 1981 de PBworks no tiene mes ni autor.",
+   "Orilla de 1981 a la altura de los ojos: sin foto. Tierra natural y canto de hormigón en el sur son interpretación de la planta.",
+   "Barandilla del borde sur: se ve una línea en 1964 (fuera de fechas) y no se distingue en 1981; no se pone.",
+   "Muelles de pesca en T: visibles en 1964, no en la aérea de 1981; no se ponen."
+  ],
+  "cambiado": "Surtidor movido a (-58,5, -474) según la aérea de 1981; lago con el contorno de 1981."
+ }
+}

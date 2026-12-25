@@ -1,0 +1,15 @@
+{
+ "lago_placa": {
+  "tipo": "opaco",
+  "color": "tex/placa.png",
+  "color_vertice": false,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.4,
+  "metal": 0.5
+ }
+}

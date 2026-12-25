@@ -1,0 +1,94 @@
+{
+ "zona": "Miller Outdoor Theatre y colina",
+ "buscado": [
+  "teatro 1968 y su forma",
+  "colina y su origen",
+  "esculturas y columnas",
+  "renovaciones antes de 1995"
+ ],
+ "hallado": [
+  {
+   "dato": "Nuevo teatro construido por la ciudad (diseño de Eugene Werlin and Associates); las columnas del anterior se trasladaron a la columnata Mecom-Rockwell",
+   "fecha": "1968",
+   "fuente_url": "https://www.milleroutdoortheatre.com/past-and-present/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Apertura del nuevo teatro con concierto de 15.000 espectadores",
+   "fecha": "1 de septiembre de 1968",
+   "fuente_url": "https://www.milleroutdoortheatre.com/past-and-present/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Máscaras de Harry Fulcher instaladas en el teatro",
+   "fecha": "1968",
+   "fuente_url": "https://www.milleroutdoortheatre.com/past-and-present/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Escultura Atropos Key (Hanna Stewart) colocada sobre la colina del Miller",
+   "fecha": "24 de agosto de 1972",
+   "fuente_url": "https://www.milleroutdoortheatre.com/past-and-present/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Estatua Oliver dedicada junto a la puerta del escenario",
+   "fecha": "11 de noviembre de 1976",
+   "fuente_url": "https://www.milleroutdoortheatre.com/past-and-present/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Sustitución de la cubierta del teatro",
+   "fecha": "1985-1986",
+   "fuente_url": "https://www.milleroutdoortheatre.com/past-and-present/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "La colina se formó con tierra de excavaciones de Fannin Street",
+   "fecha": "sin fecha (1910-1950)",
+   "fuente_url": "https://www.milleroutdoortheatre.com/past-and-present/",
+   "seguridad": "probable"
+  }
+ ],
+ "falta": [
+  "Forma y altura de la colina en 1994",
+  "Asientos y escenario de 1994",
+  "Vallas y accesos",
+  "Aérea o plano de 1994 de la colina",
+  "Foto a pie de las máscaras y de la escultura en 1994"
+ ],
+ "id": "miller_colina",
+ "encontrado": [
+  {
+   "que": "Cubierta en V de acero autopatinable (tipo Corten) anclada con dos grandes articulaciones a bloques de hormigón inclinados; premio AISC de 1969.",
+   "enlace": "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+   "fecha": "describe la obra de 1968",
+   "autor": "PBworks «The Secret»"
+  },
+  {
+   "que": "Aéreas de 1982-1983: cubierta muy oscura, torre de escena prismática detrás y colina de césped pelada con un camino diagonal.",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "primavera de 1983 (fotos de diciembre de 1982 y febrero de 1983)",
+   "autor": "Stephen Fox, Cite, pp. 18-21; fotos de Paul Hester y Harper Leiper"
+  },
+  {
+   "que": "La ampliación con aseos, taquillas, plazas, terrazas y alumbrado nuevo es de 1996-1998: no debe aparecer.",
+   "enlace": "http://georgekessler.org/images/hermann/FHP_Plan.pdf",
+   "fecha": "hacia 2000 (describe obras posteriores a 1995)",
+   "autor": "Friends of Hermann Park, Action Plan 2000"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "En 1994 no existían las plazas, terrazas, aseos ni taquilla nuevos del teatro.",
+   "donde": "entorno del teatro",
+   "prueba": "http://georgekessler.org/images/hermann/FHP_Plan.pdf",
+   "que_hacer": "Quitar cualquier elemento sacado de fotos posteriores a 1996."
+  }
+ ],
+ "sin_prueba": [
+  "Forma exacta de gradas y asientos cubiertos en 1994"
+ ],
+ "cambiado": [],
+ "revision_1981": "Fecha cambiada a octubre de 1981: ver datos/cambios_1981_edificios.json. Lo encontrado de 1994-1995 en esta ficha ya no manda."
+}

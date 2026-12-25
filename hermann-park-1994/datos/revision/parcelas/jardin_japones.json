@@ -1,0 +1,77 @@
+{
+ "zona": "Jardín japonés",
+ "buscado": [
+  "diseño y autoría",
+  "fecha de apertura",
+  "origen de la casa de té",
+  "puentes, faroles, cascada, cerca",
+  "estado antes de 1995"
+ ],
+ "hallado": [
+  {
+   "dato": "Diseño de Takeshi 'Ken' Nakajima como marco para la casa de té; conserva un pinar junto al agua",
+   "fecha": "sin fecha de diseño",
+   "fuente_url": "https://www.tclf.org/landscapes/hermann-park-japanese-garden",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Plan de 1930 de Hare & Hare que sugería un jardín japonés junto al Grand Basin (no se construyó)",
+   "fecha": "1930",
+   "fuente_url": "https://www.tclf.org/landscapes/hermann-park-japanese-garden",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Visita del primer ministro japonés a Houston y donación de una casa de té tradicional a la ciudad",
+   "fecha": "1990 visita; 1991 donación",
+   "fuente_url": "https://www.tclf.org/landscapes/hermann-park-japanese-garden",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Apertura del jardín",
+   "fecha": "1992 (dedicado el 4 de mayo de 1992 según otra fuente)",
+   "fuente_url": "https://www.tclf.org/landscapes/hermann-park-japanese-garden",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Linterna yukimi de piedra junto al agua, cascada de granito rosa y puerta tradicional de entrada",
+   "fecha": "sin fecha (estado de la obra de 1992)",
+   "fuente_url": "https://www.tclf.org/landscapes/hermann-park-japanese-garden",
+   "seguridad": "probable"
+  },
+  {
+   "dato": "Restauración de 2006 con los dibujos originales de Nakajima (Terunobu Nakai e Hiroshi Iwasaki)",
+   "fecha": "2006 (posterior: solo describe el original)",
+   "fuente_url": "https://www.tclf.org/landscapes/hermann-park-japanese-garden",
+   "seguridad": "probado"
+  }
+ ],
+ "falta": [
+  "Puentes (la fuente TCLF no menciona ninguno)",
+  "Posición de la casa de té, cenador, cascada y faroles en 1994",
+  "Cerca perimetral y su altura",
+  "Plano de plantación de 1992",
+  "Fotos a pie de 1992-1994"
+ ],
+ "id": "jardin_japones",
+ "encontrado": [
+  {
+   "que": "Puerta tradicional con taquilla, cuarto de servicio y aseos a los lados; casa de té montada sin clavos; cenador junto al arroyo; estanque y arroyo; rocas de granito rosa de Marble Falls; una linterna en la puerta, otras tres de piedra y dos yukimi (una frente a la casa de té, otra junto al cenador); arces japoneses, árbol de Júpiter, azaleas, ciclamor, cornejos, melocotoneros, cerezos y un pinar anterior.",
+   "enlace": "https://en.wikipedia.org/wiki/Japanese_Garden_(Houston)",
+   "fecha": "página actual; apertura el 4/5/1992",
+   "autor": "Wikipedia"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "Recuento de elementos del jardín: seis linternas (1 de puerta, 3 de piedra, 2 yukimi) y un cenador junto al arroyo.",
+   "donde": "jardín japonés",
+   "prueba": "https://en.wikipedia.org/wiki/Japanese_Garden_(Houston) (página actual; describe la obra de 1992, sin probar que no cambiara)",
+   "que_hacer": "Comprobar el número de linternas y que el cenador esté junto al arroyo."
+  }
+ ],
+ "sin_prueba": [
+  "Posición de cada elemento en 1992-1994"
+ ],
+ "cambiado": [],
+ "revision_1981": "Fecha cambiada a octubre de 1981: ver datos/cambios_1981_edificios.json. Lo encontrado de 1994-1995 en esta ficha ya no manda."
+}

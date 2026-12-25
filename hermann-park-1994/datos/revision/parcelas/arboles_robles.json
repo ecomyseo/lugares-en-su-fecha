@@ -1,0 +1,41 @@
+{
+ "zona": "Especies de árboles por zona, robles y hileras",
+ "buscado": [
+  "inventario de arbolado de 1994",
+  "plano de plantación de Hare & Hare",
+  "robles conmemorativos",
+  "especies por zona",
+  "musgo español",
+  "palmeras"
+ ],
+ "hallado": [
+  {
+   "dato": "Encinas (Quercus virginiana) unas 1.800 bajo la copa de los bordillos y senderos de jogging (cifra actual, no de 1994)",
+   "fecha": "sin fecha (página actual)",
+   "fuente_url": "https://www.hermannpark.org/visit/park-guides/trees/",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Pino loblolly (Pinus taeda), unos 1.400 jóvenes y maduros repartidos por el parque (cifra actual)",
+   "fecha": "sin fecha (página actual)",
+   "fuente_url": "https://www.hermannpark.org/visit/park-guides/trees/",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Plan de 1936 de Hare & Hare nunca realizado por completo",
+   "fecha": "1936",
+   "fuente_url": "https://www.tclf.org/landscapes/hermann-park-japanese-garden",
+   "seguridad": "probado"
+  }
+ ],
+ "falta": [
+  "Inventario de arbolado de 1994 (no encontrado)",
+  "Plano de plantación de Hare & Hare de 1936 o de la época",
+  "Robles conmemorativos vivos fechados antes de enero de 1995",
+  "Especie por árbol en el lago, estanque largo y glorieta",
+  "Prueba del musgo español y de palmeras (la fuente oficial no las menciona)",
+  "Árboles jóvenes cónicos de la orilla sur del lago"
+ ],
+ "nota": "La fuente oficial de árboles describe el parque de hoy; las cifras de arriba no son de 1994 y no sirven como prueba de estado.",
+ "revision_1981": "Fecha cambiada a octubre de 1981: ver datos/cambios_1981_edificios.json. Lo encontrado de 1994-1995 en esta ficha ya no manda."
+}

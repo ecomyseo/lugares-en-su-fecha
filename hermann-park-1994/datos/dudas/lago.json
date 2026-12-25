@@ -1,0 +1,67 @@
+[
+ {
+  "id": "color_agua",
+  "duda": "Color visible del agua del lago, del estanque largo y del bayou en 1994. La ortofoto es infrarroja y las fotos de 1983 son en blanco y negro. Propuesta para el modelo: verde pardo turbio, sin fondo visible."
+ },
+ {
+  "id": "altura_orilla",
+  "duda": "Altura del muro (1,4 m desde el fondo) y de la barandilla (1,05 m) estimadas en las fotos de febrero de 1983 con el lago vacío. No se sabe cuánto sobresalía el muro del agua; propuesta: 0,3-0,5 m."
+ },
+ {
+  "id": "color_barandilla",
+  "duda": "Color de la barandilla del lago en 1994 (en las fotos de 1983 se ve clara)."
+ },
+ {
+  "id": "orilla_norte_oeste",
+  "duda": "Acabado de la orilla en los tramos sin paseo (norte y suroeste): tierra, césped o bordillo."
+ },
+ {
+  "id": "botes",
+  "duda": "Si en 1994 había alquiler de barcas de pedales y dónde embarcaban. Solo consta un anuncio de una foto de prensa del 19/03/1990, sin verificar. No se ha encontrado ninguna casa de botes."
+ },
+ {
+  "id": "patos_vegetacion",
+  "duda": "Patos en el lago en 1994: hay patos en la foto del estanque largo de 1983 como mucho; no hay prueba fechada en 1994. Vegetación acuática de orilla: no se aprecia."
+ },
+ {
+  "id": "chorro_surtidor",
+  "duda": "Resuelta el 25/12/2026: un solo chorro, vena fina con cortina que abre el viento, entre 10,6 y 11,9 m (se pone 11,6). Pruebas en datos/surtidores.json. Queda sin prueba el horario en que funcionaba."
+ },
+ {
+  "id": "puentes",
+  "duda": "Material, barandillas y altura de la pasarela peatonal y del puente del tren. Hay películas domésticas de 1985 (youtu.be/4Azy5IRIdzc) y de 1989 (youtu.be/vUgQiHIf4Ls) que la sesión principal puede mirar; este agente no las ha visto."
+ },
+ {
+  "id": "terraza_norte",
+  "duda": "Qué es la franja clara curva de la orilla norte (mirador, paseo o bordillo)."
+ },
+ {
+  "id": "estanque_largo_borde",
+  "duda": "Resuelto en el modelo (25/12/2026): orilla de tierra y hierba hasta el agua, como en la foto de Cite de 1983; se quitó la coronación de hormigón. Sigue sin foto de 1990-1994 que lo confirme. Profundidad desconocida.",
+  "estado": "resuelto en el modelo"
+ },
+ {
+  "id": "japones",
+  "duda": "Contorno de los dos estanques del Jardín Japonés (tapados en parte por copas), cascada y fecha exacta de inauguración."
+ },
+ {
+  "id": "bayou_seccion",
+  "duda": "La sección del Brays Bayou sale del lidar de 2001 (cuatro perfiles al suroeste). Falta comprobar que no hubiera obras entre 1995 y 2001 y el ancho exacto del revestimiento de hormigón."
+ },
+ {
+  "id": "acequias",
+  "duda": "Las líneas oscuras del campo de golf se han interpretado como zanjas de drenaje; solo se han trazado dos tramos claros."
+ },
+ {
+  "id": "zoo_fuentes",
+  "duda": "Estanques y fosos del zoo y fuentes del museo no se han digitalizado: corresponden a los temas zoo y museo."
+ },
+ {
+  "id": "muelles_escalones",
+  "duda": "Los muelles del sur son rectangulares (Cite 1983, aéreas de 1989 y 1995; medidos en la de 1995, ±0,4 m). Las escaleras se han puesto en el costado de poniente de cada uno, con 6 peldaños de 1,2 m de ancho y un hueco en la barandilla: forma, sitio exacto, número de peldaños y hueco son supuestos; en las fotos solo se intuyen."
+ },
+ {
+  "id": "obelisco_proporciones",
+  "duda": "Altura de 15,2 m (50 pies, Cite 1983). Las proporciones salen de una foto de 2012 ampliadas a esa altura; la solera de 12 m es supuesta."
+ }
+]

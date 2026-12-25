@@ -1,0 +1,30 @@
+{
+ "mobiliario_pintura": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "rugosidad": 0.55
+ },
+ "mobiliario_letras": {
+  "tipo": "opaco",
+  "color": "tex/rotulos.png",
+  "color_vertice": true,
+  "rugosidad": 0.4
+ },
+ "mobiliario_tela": {
+  "tipo": "recortado",
+  "color": "tex/tela.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.3,
+   0.32,
+   0.31
+  ],
+  "rugosidad": 0.5
+ }
+}

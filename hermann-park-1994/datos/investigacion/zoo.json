@@ -1,0 +1,2561 @@
+[
+ {
+  "id": "zoo_perimetro",
+  "nombre": "Perímetro y valla del zoo",
+  "tipo": "valla",
+  "linea": [
+   [
+    29.710532,
+    -95.390902
+   ],
+   [
+    29.710464,
+    -95.391498
+   ],
+   [
+    29.710707,
+    -95.391897
+   ],
+   [
+    29.711384,
+    -95.392739
+   ],
+   [
+    29.71247,
+    -95.393405
+   ],
+   [
+    29.713187,
+    -95.39357
+   ],
+   [
+    29.713562,
+    -95.393534
+   ],
+   [
+    29.714573,
+    -95.393424
+   ],
+   [
+    29.715089,
+    -95.393052
+   ],
+   [
+    29.715417,
+    -95.392618
+   ],
+   [
+    29.715883,
+    -95.391747
+   ],
+   [
+    29.716187,
+    -95.391114
+   ],
+   [
+    29.716103,
+    -95.390716
+   ],
+   [
+    29.71562,
+    -95.390155
+   ],
+   [
+    29.715234,
+    -95.389714
+   ],
+   [
+    29.714662,
+    -95.389371
+   ],
+   [
+    29.71391,
+    -95.389316
+   ],
+   [
+    29.71335,
+    -95.389458
+   ],
+   [
+    29.712384,
+    -95.389846
+   ],
+   [
+    29.711569,
+    -95.390316
+   ],
+   [
+    29.710532,
+    -95.390902
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 413,
+   "largo_ns_m": 634
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "55 acres según la ficha municipal y el NRHP. Material y altura de la valla en 1994 no documentados."
+ },
+ {
+  "id": "entrada_principal",
+  "nombre": "Entrada principal y taquillas (norte, junto al lago)",
+  "tipo": "entrada",
+  "poligono": [
+   [
+    29.716015,
+    -95.390591
+   ],
+   [
+    29.716061,
+    -95.390515
+   ],
+   [
+    29.715942,
+    -95.390357
+   ],
+   [
+    29.715887,
+    -95.390433
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 22,
+   "largo_ns_m": 20
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "City of Houston, «The Houston Zoological Gardens», 1-9-1995, rev. 27-8-1996 (Wayback 19961031172507, ci.houston.tx.us/departme/parks/zoogard.html)",
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)"
+  ],
+  "notas": "De pago desde el 1-1-1989: adultos 2,50 $, mayores (65+) 2,00 $, niños 3-12 0,50 $, hasta 2 años gratis; gratis los festivos municipales. Abierto 10:00-18:00. Forma exacta de taquillas y rótulo de 1994 no documentados. Posición según el plano de 1999."
+ },
+ {
+  "id": "zoo_plaza_entrada",
+  "nombre": "Plaza de entrada",
+  "tipo": "pavimento",
+  "poligono": [
+   [
+    29.716069,
+    -95.391342
+   ],
+   [
+    29.716209,
+    -95.391061
+   ],
+   [
+    29.716149,
+    -95.390672
+   ],
+   [
+    29.715949,
+    -95.390486
+   ],
+   [
+    29.715542,
+    -95.390554
+   ],
+   [
+    29.715449,
+    -95.390681
+   ],
+   [
+    29.715463,
+    -95.391146
+   ],
+   [
+    29.715664,
+    -95.391255
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 82,
+   "largo_ns_m": 85
+  },
+  "materiales": "pavimento claro",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)"
+  ],
+  "notas": "Con alcorques circulares y árboles visibles en la aérea de 17/02/1983. Pavimento de árido visto en fotos de los años 2000 (no probado para 1994)."
+ },
+ {
+  "id": "acuario_kipp",
+  "nombre": "Herbert A. & Elizabeth N. Kipp Memorial Aquarium",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.716319,
+    -95.390702
+   ],
+   [
+    29.716268,
+    -95.39071
+   ],
+   [
+    29.716221,
+    -95.390736
+   ],
+   [
+    29.716183,
+    -95.390777
+   ],
+   [
+    29.716158,
+    -95.39083
+   ],
+   [
+    29.716149,
+    -95.390889
+   ],
+   [
+    29.716156,
+    -95.390948
+   ],
+   [
+    29.716179,
+    -95.391002
+   ],
+   [
+    29.716215,
+    -95.391045
+   ],
+   [
+    29.716261,
+    -95.391073
+   ],
+   [
+    29.716312,
+    -95.391084
+   ],
+   [
+    29.716364,
+    -95.391076
+   ],
+   [
+    29.716411,
+    -95.39105
+   ],
+   [
+    29.716449,
+    -95.391008
+   ],
+   [
+    29.716474,
+    -95.390956
+   ],
+   [
+    29.716483,
+    -95.390897
+   ],
+   [
+    29.716476,
+    -95.390838
+   ],
+   [
+    29.716453,
+    -95.390784
+   ],
+   [
+    29.716417,
+    -95.390741
+   ],
+   [
+    29.716371,
+    -95.390712
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 37,
+   "largo_ns_m": 37,
+   "diametro_m": 37
+  },
+  "materiales": "ladrillo visto; alero perimetral de chapa vertical; cubierta cónica baja con linterna central",
+  "colores": {
+   "ladrillo": "#a9765c",
+   "alero": "#7d8795",
+   "cubierta": "#e4e6e4"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": 1981,
+  "fuente": [
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "Commons File:KippAquarium.JPG (dominio público, años 2000)"
+  ],
+  "notas": "Rótulo sobre la puerta: «HERBERT A & ELIZABETH N. KIPP MEMORIAL AQUARIUM» (foto posterior). Tanque de 5.000 galones, sección de peces venenosos y «Denizens of the Deep» con tiburones y morenas. La ampliación de 1997 (costa de Texas, Amazonas) NO va."
+ },
+ {
+  "id": "quiosco_redondo_entrada",
+  "nombre": "Pabellón redondo de comida y aseos junto a la entrada",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.715889,
+    -95.391317
+   ],
+   [
+    29.715857,
+    -95.391322
+   ],
+   [
+    29.715827,
+    -95.391338
+   ],
+   [
+    29.715804,
+    -95.391364
+   ],
+   [
+    29.715789,
+    -95.391396
+   ],
+   [
+    29.715783,
+    -95.391433
+   ],
+   [
+    29.715787,
+    -95.39147
+   ],
+   [
+    29.715801,
+    -95.391503
+   ],
+   [
+    29.715824,
+    -95.39153
+   ],
+   [
+    29.715853,
+    -95.391548
+   ],
+   [
+    29.715885,
+    -95.391554
+   ],
+   [
+    29.715917,
+    -95.391549
+   ],
+   [
+    29.715946,
+    -95.391533
+   ],
+   [
+    29.715969,
+    -95.391507
+   ],
+   [
+    29.715985,
+    -95.391475
+   ],
+   [
+    29.71599,
+    -95.391438
+   ],
+   [
+    29.715986,
+    -95.391401
+   ],
+   [
+    29.715972,
+    -95.391368
+   ],
+   [
+    29.715949,
+    -95.391341
+   ],
+   [
+    29.715921,
+    -95.391323
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 23,
+   "largo_ns_m": 23,
+   "diametro_m": 23
+  },
+  "materiales": null,
+  "colores": {
+   "cubierta": "#dfe2e0"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Cubierta cónica clara. El nombre Macaw Cafe aparece en el plano de 2003; no probado para 1994."
+ },
+ {
+  "id": "tienda_regalos_entrada",
+  "nombre": "Tienda de regalos de la entrada",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.716012,
+    -95.39072
+   ],
+   [
+    29.716037,
+    -95.390592
+   ],
+   [
+    29.715938,
+    -95.390564
+   ],
+   [
+    29.715909,
+    -95.390692
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 15,
+   "largo_ns_m": 14
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)"
+  ],
+  "notas": "Solo consta en el plano de 1999. La Zoological Society explotaba comida y regalos."
+ },
+ {
+  "id": "estanque_reflejo",
+  "nombre": "Estanque central alargado (reflecting pool)",
+  "tipo": "estanque",
+  "poligono": [
+   [
+    29.715129,
+    -95.390932
+   ],
+   [
+    29.71513,
+    -95.39086
+   ],
+   [
+    29.714535,
+    -95.390845
+   ],
+   [
+    29.714534,
+    -95.390918
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 7,
+   "largo_ns_m": 66
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "OSM way 106294907 (situación)"
+  ],
+  "notas": "Flanqueado por dos hileras de árboles y paseos. Hare & Hare trazaron el zoo en torno a estanques en los años 20; reformados en los 50."
+ },
+ {
+  "id": "leones_marinos",
+  "nombre": "McGovern Mammal Marina (piscina de leones marinos)",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.715443,
+    -95.391001
+   ],
+   [
+    29.715447,
+    -95.390795
+   ],
+   [
+    29.715267,
+    -95.39078
+   ],
+   [
+    29.715254,
+    -95.390986
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 21,
+   "largo_ns_m": 21
+  },
+  "materiales": null,
+  "colores": {
+   "vaso": "#3f6fd0"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": 1989,
+  "fuente": [
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)"
+  ],
+  "notas": "León marino Ethyl (epiléptica) de 1989 a 1996. Vaso azul en la aérea, en la cabecera norte del estanque (ya se ve un vaso ahí en 1981-83: la obra de 1989 pudo reformarlo)."
+ },
+ {
+  "id": "casa_aves_tropicales",
+  "nombre": "Tropical Bird House",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.714957,
+    -95.391444
+   ],
+   [
+    29.714961,
+    -95.391264
+   ],
+   [
+    29.714447,
+    -95.391252
+   ],
+   [
+    29.714443,
+    -95.391432
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 18,
+   "largo_ns_m": 57
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": 1966,
+  "fuente": [
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Nave alargada al oeste del estanque. Su renovación (1997-98) es posterior."
+ },
+ {
+  "id": "casa_reptiles",
+  "nombre": "Casa de reptiles (y anfibios)",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.714839,
+    -95.390496
+   ],
+   [
+    29.714843,
+    -95.390279
+   ],
+   [
+    29.714428,
+    -95.390269
+   ],
+   [
+    29.714426,
+    -95.390373
+   ],
+   [
+    29.714544,
+    -95.390375
+   ],
+   [
+    29.714542,
+    -95.390489
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 21,
+   "largo_ns_m": 46
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": 1961,
+  "fuente": [
+   "centennial.houstonzoo.org/explore-a-century",
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "OSM way 106294901"
+  ],
+  "notas": "Abierta el 25-2-1961 (Irving R. Klein): unas 100 vitrinas, unos 250 animales y foso de demostración. Reordenada por hábitats en 1989. Caimanes chinos desde 1989."
+ },
+ {
+  "id": "mundo_pequenos_mamiferos",
+  "nombre": "Small Mammal World",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.715725,
+    -95.390378
+   ],
+   [
+    29.71573,
+    -95.390104
+   ],
+   [
+    29.715572,
+    -95.3901
+   ],
+   [
+    29.715556,
+    -95.390281
+   ],
+   [
+    29.715276,
+    -95.390274
+   ],
+   [
+    29.715272,
+    -95.390481
+   ],
+   [
+    29.715452,
+    -95.390536
+   ],
+   [
+    29.715611,
+    -95.390452
+   ],
+   [
+    29.715613,
+    -95.390375
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 42,
+   "largo_ns_m": 50
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": "1962, remodelado en 1993",
+  "fuente": [
+   "City of Houston, «The Houston Zoological Gardens», 1-9-1995, rev. 27-8-1996 (Wayback 19961031172507, ci.houston.tx.us/departme/parks/zoogard.html)",
+   "centennial.houstonzoo.org/explore-a-century",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "OSM way 45192119"
+  ],
+  "notas": "Más de 50 especies de mamíferos y algunos reptiles y aves. El nombre Carruth Natural Encounters (2005) NO va."
+ },
+ {
+  "id": "centro_brown",
+  "nombre": "George R. Brown Education Center",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.715112,
+    -95.39012
+   ],
+   [
+    29.715125,
+    -95.389423
+   ],
+   [
+    29.714994,
+    -95.38942
+   ],
+   [
+    29.714981,
+    -95.390117
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 68,
+   "largo_ns_m": 14
+  },
+  "materiales": "ladrillo con banda de ladrillo rojo; cubierta inclinada de chapa con junta alzada; relieves de animales en piedra",
+  "colores": {
+   "ladrillo": "#8d7458",
+   "cubierta": "#9aa0a2"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "Commons File:BrownEducationCenterHoustonZoo.JPG (dominio público, años 2000)"
+  ],
+  "notas": "No está en la aérea de 17/02/1983 y sí en la de 23/01/1995; fecha exacta sin encontrar. Ala norte piramidal: ver centro_brown_piramide. Rótulo verde en la foto de los 2000 (no probado para 1994)."
+ },
+ {
+  "id": "centro_brown_piramide",
+  "nombre": "Brown Education Center, cubierta a cuatro aguas norte",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.715112,
+    -95.390105
+   ],
+   [
+    29.715411,
+    -95.389812
+   ],
+   [
+    29.715124,
+    -95.389459
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 62,
+   "largo_ns_m": 32
+  },
+  "materiales": "chapa",
+  "colores": {
+   "cubierta": "#6f7b86"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": ""
+ },
+ {
+  "id": "wortham_primates",
+  "nombre": "Wortham World of Primates",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.713612,
+    -95.390176
+   ],
+   [
+    29.713459,
+    -95.39085
+   ],
+   [
+    29.713452,
+    -95.391327
+   ],
+   [
+    29.713811,
+    -95.39141
+   ],
+   [
+    29.714277,
+    -95.391295
+   ],
+   [
+    29.71427,
+    -95.390222
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 119,
+   "largo_ns_m": 92,
+   "superficie_oficial_ha": 0.89
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": 1993,
+  "fuente": [
+   "City of Houston, «The Houston Zoological Gardens», 1-9-1995, rev. 27-8-1996 (Wayback 19961031172507, ci.houston.tx.us/departme/parks/zoogard.html)",
+   "centennial.houstonzoo.org/explore-a-century",
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "2,2 acres, 13 especies de primates de África, Sudamérica, Madagascar y Asia; pasarela elevada de visitantes y grandes jaulas exteriores; vegetación densa de selva. Coste 6,7 M$ (7,5 M$ según el centenario); diseño Jones & Jones. Sustituyó a la casa de primates de 1950 (NO va)."
+ },
+ {
+  "id": "elefantes_mcnair",
+  "nombre": "Janice Suber McNair Asian Elephant Habitat",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.714139,
+    -95.389485
+   ],
+   [
+    29.713673,
+    -95.3896
+   ],
+   [
+    29.713428,
+    -95.389578
+   ],
+   [
+    29.713301,
+    -95.389736
+   ],
+   [
+    29.71338,
+    -95.389915
+   ],
+   [
+    29.713642,
+    -95.389878
+   ],
+   [
+    29.713695,
+    -95.389739
+   ],
+   [
+    29.714181,
+    -95.389644
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 43,
+   "largo_ns_m": 97
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": "diciembre de 1994",
+  "fuente": [
+   "City of Houston, «The Houston Zoological Gardens», 1-9-1995, rev. 27-8-1996 (Wayback 19961031172507, ci.houston.tx.us/departme/parks/zoogard.html)",
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Recién inaugurado: establos calefactados, zona de lavado, sala de entrenamiento, patio ampliado y plataforma de madera elevada para el público. Elefantes asiáticos, entre ellos Methai y su cría Kimba (nacida en julio de 1991). Wikipedia lo fecha en 1994. El contorno es del plano de 1999."
+ },
+ {
+  "id": "establo_elefantes",
+  "nombre": "Establo de elefantes",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.714237,
+    -95.389629
+   ],
+   [
+    29.714208,
+    -95.389463
+   ],
+   [
+    29.713878,
+    -95.389497
+   ],
+   [
+    29.713911,
+    -95.389704
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 24,
+   "largo_ns_m": 40
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": 1994,
+  "fuente": [
+   "City of Houston, «The Houston Zoological Gardens», 1-9-1995, rev. 27-8-1996 (Wayback 19961031172507, ci.houston.tx.us/departme/parks/zoogard.html)",
+   "OSM way 429789662"
+  ],
+  "notas": "Huella actual de OSM; la ficha de 1996 habla de establos calefactados pero no da su planta."
+ },
+ {
+  "id": "guepardos",
+  "nombre": "Recinto de guepardos en obras (abrió en enero de 1995)",
+  "tipo": "obra",
+  "poligono": [
+   [
+    29.714571,
+    -95.389477
+   ],
+   [
+    29.714775,
+    -95.390147
+   ],
+   [
+    29.714944,
+    -95.390168
+   ],
+   [
+    29.714931,
+    -95.389632
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 66,
+   "largo_ns_m": 43
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": "enero de 1995",
+  "fuente": [
+   "City of Houston, «The Houston Zoological Gardens», 1-9-1995, rev. 27-8-1996 (Wayback 19961031172507, ci.houston.tx.us/departme/parks/zoogard.html)",
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)"
+  ],
+  "notas": "Abrió en enero de 1995: a finales de 1994 estaba en obras. Representar como obra vallada. Luego: cinco machos, hierba de la pampa, arbustos, troncos, rocas y un montículo. REVISIÓN: se modela como obra vallada, sin animales."
+ },
+ {
+  "id": "jirafas",
+  "nombre": "Recinto de jirafas",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.714203,
+    -95.389804
+   ],
+   [
+    29.714249,
+    -95.390142
+   ],
+   [
+    29.714681,
+    -95.390146
+   ],
+   [
+    29.714655,
+    -95.389848
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 33,
+   "largo_ns_m": 54
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": 1996,
+  "fuente": [
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)"
+  ],
+  "notas": "El hábitat de jirafas abrió en 1996: NO va como tal. Se desconoce dónde estaban las jirafas (si las había) a finales de 1994."
+ },
+ {
+  "id": "recinto_junto_elefantes",
+  "nombre": "Recinto pequeño al norte de los elefantes (especie sin confirmar)",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.713848,
+    -95.38984
+   ],
+   [
+    29.713854,
+    -95.390098
+   ],
+   [
+    29.714155,
+    -95.390121
+   ],
+   [
+    29.714149,
+    -95.389863
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 27,
+   "largo_ns_m": 35
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)"
+  ],
+  "notas": ""
+ },
+ {
+  "id": "corrales_oeste_1",
+  "nombre": "Corral oeste grande (camélidos)",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.71409,
+    -95.392863
+   ],
+   [
+    29.714177,
+    -95.393361
+   ],
+   [
+    29.714788,
+    -95.393029
+   ],
+   [
+    29.715303,
+    -95.392597
+   ],
+   [
+    29.715033,
+    -95.392276
+   ],
+   [
+    29.714479,
+    -95.392648
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 107,
+   "largo_ns_m": 134
+  },
+  "materiales": "arena y hierba, vallado",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Icono de camello en el plano."
+ },
+ {
+  "id": "corrales_oeste_2",
+  "nombre": "Corral oeste norte del plano (lado suroeste del zoo)",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.713605,
+    -95.392998
+   ],
+   [
+    29.713617,
+    -95.393475
+   ],
+   [
+    29.714178,
+    -95.393401
+   ],
+   [
+    29.714054,
+    -95.392923
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 54,
+   "largo_ns_m": 64
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Especie sin icono."
+ },
+ {
+  "id": "flamencos_pajarera_historica",
+  "nombre": "Pajarera de 1926 (hábitat de flamencos) con hormigón imitación madera de Dionicio Rodríguez",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.714546,
+    -95.391556
+   ],
+   [
+    29.714558,
+    -95.392053
+   ],
+   [
+    29.714765,
+    -95.392055
+   ],
+   [
+    29.714753,
+    -95.391558
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 48,
+   "largo_ns_m": 25
+  },
+  "materiales": "hormigón imitación madera (faux bois): tocón hueco, troncos, fuente sobre rocas; sin la jaula de alambre (destruida en 1961)",
+  "colores": {
+   "faux_bois": "#8b8275",
+   "flamenco": "#e8845f"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": 1926,
+  "fuente": [
+   "NRHP 05000858, atlas.thc.texas.gov",
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "OSM (situación de las pajareras)"
+  ],
+  "notas": "Unos 234 m (768 pies) al oeste-suroeste de la entrada principal. Flamencos chilenos (documentado 2005)."
+ },
+ {
+  "id": "pajarera_oeste",
+  "nombre": "Pajareras del lado oeste",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.714828,
+    -95.391559
+   ],
+   [
+    29.714861,
+    -95.392135
+   ],
+   [
+    29.715084,
+    -95.392058
+   ],
+   [
+    29.715129,
+    -95.391581
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 56,
+   "largo_ns_m": 33
+  },
+  "materiales": "jaulas de malla",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": ""
+ },
+ {
+  "id": "aves_norte",
+  "nombre": "Aviario junto a la entrada oeste (nave en V)",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.71531,
+    -95.391305
+   ],
+   [
+    29.715358,
+    -95.391742
+   ],
+   [
+    29.715693,
+    -95.391626
+   ],
+   [
+    29.715669,
+    -95.391427
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 42,
+   "largo_ns_m": 43
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": ""
+ },
+ {
+  "id": "concesion_central",
+  "nombre": "Pabellón central redondo: comida, regalos, primeros auxilios, teléfonos y aseos",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.713621,
+    -95.391516
+   ],
+   [
+    29.713569,
+    -95.391523
+   ],
+   [
+    29.713521,
+    -95.391544
+   ],
+   [
+    29.713479,
+    -95.391579
+   ],
+   [
+    29.713447,
+    -95.391626
+   ],
+   [
+    29.713426,
+    -95.39168
+   ],
+   [
+    29.713418,
+    -95.391739
+   ],
+   [
+    29.713424,
+    -95.391798
+   ],
+   [
+    29.713443,
+    -95.391853
+   ],
+   [
+    29.713474,
+    -95.391901
+   ],
+   [
+    29.713514,
+    -95.391938
+   ],
+   [
+    29.713562,
+    -95.391962
+   ],
+   [
+    29.713613,
+    -95.391971
+   ],
+   [
+    29.713664,
+    -95.391964
+   ],
+   [
+    29.713712,
+    -95.391943
+   ],
+   [
+    29.713754,
+    -95.391907
+   ],
+   [
+    29.713787,
+    -95.391861
+   ],
+   [
+    29.713807,
+    -95.391807
+   ],
+   [
+    29.713815,
+    -95.391748
+   ],
+   [
+    29.71381,
+    -95.391689
+   ],
+   [
+    29.713791,
+    -95.391634
+   ],
+   [
+    29.71376,
+    -95.391586
+   ],
+   [
+    29.71372,
+    -95.391549
+   ],
+   [
+    29.713672,
+    -95.391525
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 44,
+   "largo_ns_m": 44,
+   "diametro_m": 44,
+   "diametro_patio_m": 18
+  },
+  "materiales": null,
+  "colores": {
+   "cubierta": "#e8e8e2"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)"
+  ],
+  "notas": "Anillo de cubierta blanca con hueco central."
+ },
+ {
+  "id": "estanque_patos",
+  "nombre": "Estanque de aves acuáticas junto al pabellón central",
+  "tipo": "estanque",
+  "poligono": [
+   [
+    29.714305,
+    -95.392111
+   ],
+   [
+    29.714276,
+    -95.391945
+   ],
+   [
+    29.714357,
+    -95.391699
+   ],
+   [
+    29.714237,
+    -95.391608
+   ],
+   [
+    29.713943,
+    -95.391689
+   ],
+   [
+    29.71383,
+    -95.39165
+   ],
+   [
+    29.713804,
+    -95.391882
+   ],
+   [
+    29.714117,
+    -95.392019
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 48,
+   "largo_ns_m": 61
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)"
+  ],
+  "notas": "Muy claro en 1981-83 (con dos isletas); en 23/01/1995 queda bajo los árboles. «Duck Pond» figura en el plano de 2003."
+ },
+ {
+  "id": "felinos_pequenos",
+  "nombre": "Casa alargada de felinos pequeños y foso al este del centro",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.712961,
+    -95.39044
+   ],
+   [
+    29.712979,
+    -95.391183
+   ],
+   [
+    29.713284,
+    -95.391345
+   ],
+   [
+    29.713305,
+    -95.39069
+   ],
+   [
+    29.713149,
+    -95.39045
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 87,
+   "largo_ns_m": 39
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "La cubierta blanca alargada se ve en 23/01/1995."
+ },
+ {
+  "id": "osos",
+  "nombre": "Recinto de osos (foso curvo)",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.712643,
+    -95.390465
+   ],
+   [
+    29.712642,
+    -95.3912
+   ],
+   [
+    29.712773,
+    -95.391209
+   ],
+   [
+    29.712755,
+    -95.390466
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 72,
+   "largo_ns_m": 16
+  },
+  "materiales": "foso, muro curvo y roca artificial",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Icono de oso. Especies de 1994 sin confirmar (los osos malayos llegaron hacia 2000)."
+ },
+ {
+  "id": "rinocerontes",
+  "nombre": "Recinto de rinocerontes",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.712588,
+    -95.390524
+   ],
+   [
+    29.712217,
+    -95.390719
+   ],
+   [
+    29.712206,
+    -95.391017
+   ],
+   [
+    29.712604,
+    -95.39118
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 63,
+   "largo_ns_m": 44
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Icono en el plano de 1999."
+ },
+ {
+  "id": "leones",
+  "nombre": "Recinto de leones",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.712664,
+    -95.391339
+   ],
+   [
+    29.712672,
+    -95.391677
+   ],
+   [
+    29.712826,
+    -95.391838
+   ],
+   [
+    29.713032,
+    -95.39182
+   ],
+   [
+    29.713041,
+    -95.391403
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 48,
+   "largo_ns_m": 42
+  },
+  "materiales": "foso y muro de roca; cristales tapados con chapas de acero desde 1989",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": "1984-1985",
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Exhibición de grandes felinos abierta en noviembre de 1985."
+ },
+ {
+  "id": "tigres",
+  "nombre": "Recinto de tigres siberianos",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.712269,
+    -95.391316
+   ],
+   [
+    29.712259,
+    -95.391674
+   ],
+   [
+    29.712615,
+    -95.391637
+   ],
+   [
+    29.712626,
+    -95.391339
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 35,
+   "largo_ns_m": 40
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": "1984-1985",
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "En 1988 el tigre Miguel mató a un cuidador; reabierto en abril de 1989 con chapas en las ventanas. El icono puede ser de tigre o gorila."
+ },
+ {
+  "id": "pumas",
+  "nombre": "Recinto de felinos (puma/leopardo)",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.711914,
+    -95.391352
+   ],
+   [
+    29.711908,
+    -95.391909
+   ],
+   [
+    29.712135,
+    -95.39199
+   ],
+   [
+    29.712121,
+    -95.391394
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 61,
+   "largo_ns_m": 26
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": "1984-1985",
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": ""
+ },
+ {
+  "id": "zorros_lobos",
+  "nombre": "Foso alargado de cánidos o felinos",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.711776,
+    -95.391093
+   ],
+   [
+    29.711631,
+    -95.39131
+   ],
+   [
+    29.711625,
+    -95.391827
+   ],
+   [
+    29.711718,
+    -95.391788
+   ],
+   [
+    29.71189,
+    -95.391153
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 71,
+   "largo_ns_m": 28
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)"
+  ],
+  "notas": "El lobo mexicano era un proyecto en 1996: no poner lobos."
+ },
+ {
+  "id": "antilopes_este",
+  "nombre": "Pradera alargada de antílopes (lado este)",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.712944,
+    -95.389732
+   ],
+   [
+    29.711685,
+    -95.390436
+   ],
+   [
+    29.711261,
+    -95.39075
+   ],
+   [
+    29.711659,
+    -95.390913
+   ],
+   [
+    29.712993,
+    -95.39021
+   ],
+   [
+    29.713101,
+    -95.390012
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 117,
+   "largo_ns_m": 203
+  },
+  "materiales": "arena y hierba con corrales",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Icono de antílope."
+ },
+ {
+  "id": "tortugas",
+  "nombre": "Recinto de tortugas (Galápagos)",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.711412,
+    -95.391566
+   ],
+   [
+    29.711397,
+    -95.391745
+   ],
+   [
+    29.711528,
+    -95.391726
+   ],
+   [
+    29.711525,
+    -95.391587
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 17,
+   "largo_ns_m": 14
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "centennial.houstonzoo.org/explore-a-century",
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)"
+  ],
+  "notas": "Hay tortugas de Galápagos desde 1928; el icono del plano sitúa tortugas junto al zoo infantil."
+ },
+ {
+  "id": "zoo_infantil_1968",
+  "nombre": "Children's Zoo antiguo (1968), extremo sur",
+  "tipo": "recinto_animal",
+  "poligono": [
+   [
+    29.710757,
+    -95.390864
+   ],
+   [
+    29.710505,
+    -95.391299
+   ],
+   [
+    29.710857,
+    -95.391899
+   ],
+   [
+    29.711277,
+    -95.392181
+   ],
+   [
+    29.711613,
+    -95.392105
+   ],
+   [
+    29.711488,
+    -95.391627
+   ],
+   [
+    29.71163,
+    -95.39127
+   ],
+   [
+    29.711434,
+    -95.390911
+   ],
+   [
+    29.711056,
+    -95.390828
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 130,
+   "largo_ns_m": 125
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": 1968,
+  "fuente": [
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Con piscina de focas comunes y zona de contacto con animales de granja. El McGovern Children’s Zoo (2000, lado oeste) NO va."
+ },
+ {
+  "id": "quiosco_comida_este",
+  "nombre": "Puesto de comida del lado este",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.713151,
+    -95.390064
+   ],
+   [
+    29.713198,
+    -95.390051
+   ],
+   [
+    29.713231,
+    -95.390015
+   ],
+   [
+    29.713243,
+    -95.389966
+   ],
+   [
+    29.713229,
+    -95.389916
+   ],
+   [
+    29.713194,
+    -95.389879
+   ],
+   [
+    29.713146,
+    -95.389865
+   ],
+   [
+    29.7131,
+    -95.389878
+   ],
+   [
+    29.713066,
+    -95.389914
+   ],
+   [
+    29.713055,
+    -95.389964
+   ],
+   [
+    29.713069,
+    -95.390014
+   ],
+   [
+    29.713104,
+    -95.39005
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 19,
+   "largo_ns_m": 21
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)"
+  ],
+  "notas": "Edificio redondo de cubierta clara visible en ambas aéreas."
+ },
+ {
+  "id": "quiosco_comida_sur",
+  "nombre": "Puesto de comida, fuente y teléfono junto al zoo infantil",
+  "tipo": "punto_servicio",
+  "lat": 29.711439,
+  "lon": -95.391912,
+  "medidas": {},
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)"
+  ],
+  "notas": ""
+ },
+ {
+  "id": "hospital_cooley",
+  "nombre": "Denton A. Cooley Veterinary Hospital",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.716129,
+    -95.392997
+   ],
+   [
+    29.71625,
+    -95.392534
+   ],
+   [
+    29.715689,
+    -95.392392
+   ],
+   [
+    29.715544,
+    -95.392905
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 58,
+   "largo_ns_m": 78,
+   "superficie_m2_documentada": 836
+  },
+  "materiales": null,
+  "colores": {
+   "cubierta": "#e6e6e2"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": 1985,
+  "fuente": [
+   "centennial.houstonzoo.org/explore-a-century",
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Existencia probada; la POSICIÓN es supuesta (conjunto de naves de servicio del noroeste)."
+ },
+ {
+  "id": "nave_servicio_1",
+  "nombre": "Nave de servicio 1",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.715967,
+    -95.39321
+   ],
+   [
+    29.716002,
+    -95.39303
+   ],
+   [
+    29.715733,
+    -95.392936
+   ],
+   [
+    29.715698,
+    -95.393116
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 26,
+   "largo_ns_m": 34
+  },
+  "materiales": null,
+  "colores": {
+   "cubierta": "#e2e2dc"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Fuera del recinto de visitantes; uso sin documentar."
+ },
+ {
+  "id": "nave_servicio_2",
+  "nombre": "Nave de servicio 2",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.716272,
+    -95.392561
+   ],
+   [
+    29.716298,
+    -95.392406
+   ],
+   [
+    29.715761,
+    -95.392161
+   ],
+   [
+    29.715713,
+    -95.392315
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 38,
+   "largo_ns_m": 65
+  },
+  "materiales": null,
+  "colores": {
+   "cubierta": "#e2e2dc"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Fuera del recinto de visitantes; uso sin documentar."
+ },
+ {
+  "id": "nave_servicio_3",
+  "nombre": "Nave de servicio 3",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.715623,
+    -95.392287
+   ],
+   [
+    29.7158,
+    -95.391749
+   ],
+   [
+    29.715657,
+    -95.391652
+   ],
+   [
+    29.715431,
+    -95.392205
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 62,
+   "largo_ns_m": 40
+  },
+  "materiales": null,
+  "colores": {
+   "cubierta": "#e2e2dc"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Fuera del recinto de visitantes; uso sin documentar."
+ },
+ {
+  "id": "nave_servicio_4",
+  "nombre": "Nave de servicio 4",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.715361,
+    -95.393583
+   ],
+   [
+    29.715536,
+    -95.393344
+   ],
+   [
+    29.715337,
+    -95.393123
+   ],
+   [
+    29.715153,
+    -95.393361
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 44,
+   "largo_ns_m": 42
+  },
+  "materiales": null,
+  "colores": {
+   "cubierta": "#e2e2dc"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Fuera del recinto de visitantes; uso sin documentar."
+ },
+ {
+  "id": "nave_servicio_5",
+  "nombre": "Nave de servicio 5",
+  "tipo": "edificio",
+  "poligono": [
+   [
+    29.715591,
+    -95.393309
+   ],
+   [
+    29.715661,
+    -95.393192
+   ],
+   [
+    29.715474,
+    -95.393028
+   ],
+   [
+    29.715405,
+    -95.393134
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 27,
+   "largo_ns_m": 28
+  },
+  "materiales": null,
+  "colores": {
+   "cubierta": "#e2e2dc"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Fuera del recinto de visitantes; uso sin documentar."
+ },
+ {
+  "id": "aparcamiento_entrada",
+  "nombre": "Aparcamiento junto a la entrada (este)",
+  "tipo": "aparcamiento",
+  "poligono": [
+   [
+    29.716225,
+    -95.390172
+   ],
+   [
+    29.716512,
+    -95.389776
+   ],
+   [
+    29.716047,
+    -95.388809
+   ],
+   [
+    29.71553,
+    -95.389185
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 132,
+   "largo_ns_m": 110
+  },
+  "materiales": "asfalto",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)"
+  ],
+  "notas": ""
+ },
+ {
+  "id": "aparcamiento_noreste",
+  "nombre": "Aparcamiento grande del noreste",
+  "tipo": "aparcamiento",
+  "poligono": [
+   [
+    29.716735,
+    -95.38942
+   ],
+   [
+    29.717489,
+    -95.388895
+   ],
+   [
+    29.717077,
+    -95.387981
+   ],
+   [
+    29.716265,
+    -95.387962
+   ],
+   [
+    29.716164,
+    -95.388579
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 140,
+   "largo_ns_m": 148
+  },
+  "materiales": "asfalto",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)"
+  ],
+  "notas": "Compartido con el lago y Miller Theatre."
+ },
+ {
+  "id": "aparcamiento_sureste",
+  "nombre": "Aparcamiento al este de Golf Course Drive",
+  "tipo": "aparcamiento",
+  "poligono": [
+   [
+    29.715483,
+    -95.388822
+   ],
+   [
+    29.715566,
+    -95.387945
+   ],
+   [
+    29.714507,
+    -95.38792
+   ],
+   [
+    29.714361,
+    -95.388485
+   ],
+   [
+    29.714485,
+    -95.389108
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 115,
+   "largo_ns_m": 132
+  },
+  "materiales": "asfalto",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "En 1981-83 estaba en obras."
+ },
+ {
+  "id": "aparcamiento_personal",
+  "nombre": "Aparcamiento de servicio del noroeste",
+  "tipo": "aparcamiento",
+  "poligono": [
+   [
+    29.716342,
+    -95.392459
+   ],
+   [
+    29.716372,
+    -95.39153
+   ],
+   [
+    29.715933,
+    -95.391364
+   ],
+   [
+    29.715805,
+    -95.392188
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 105,
+   "largo_ns_m": 62
+  },
+  "materiales": "asfalto",
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": ""
+ },
+ {
+  "id": "paseo_1",
+  "nombre": "Paseo oeste del estanque",
+  "tipo": "camino",
+  "linea": [
+   [
+    29.715444,
+    -95.39067
+   ],
+   [
+    29.715142,
+    -95.390596
+   ],
+   [
+    29.714373,
+    -95.390588
+   ],
+   [
+    29.714298,
+    -95.3906
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 7,
+   "largo_ns_m": 127,
+   "ancho_m": 5
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Trazado aproximado; anchura estimada."
+ },
+ {
+  "id": "paseo_2",
+  "nombre": "Paseo este del estanque",
+  "tipo": "camino",
+  "linea": [
+   [
+    29.715456,
+    -95.391127
+   ],
+   [
+    29.715156,
+    -95.391144
+   ],
+   [
+    29.714367,
+    -95.391137
+   ],
+   [
+    29.71431,
+    -95.391097
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 4,
+   "largo_ns_m": 127,
+   "ancho_m": 5
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Trazado aproximado; anchura estimada."
+ },
+ {
+  "id": "paseo_3",
+  "nombre": "Paseo transversal norte",
+  "tipo": "camino",
+  "linea": [
+   [
+    29.715186,
+    -95.390071
+   ],
+   [
+    29.715162,
+    -95.390628
+   ],
+   [
+    29.71516,
+    -95.391343
+   ],
+   [
+    29.714995,
+    -95.392256
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 212,
+   "largo_ns_m": 17,
+   "ancho_m": 5
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Trazado aproximado; anchura estimada."
+ },
+ {
+  "id": "paseo_4",
+  "nombre": "Paseo entrada-este",
+  "tipo": "camino",
+  "linea": [
+   [
+    29.715855,
+    -95.390555
+   ],
+   [
+    29.715317,
+    -95.390072
+   ],
+   [
+    29.714934,
+    -95.389751
+   ],
+   [
+    29.714403,
+    -95.389507
+   ],
+   [
+    29.714033,
+    -95.389742
+   ],
+   [
+    29.713479,
+    -95.390135
+   ],
+   [
+    29.71307,
+    -95.39029
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 98,
+   "largo_ns_m": 309,
+   "ancho_m": 5
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Trazado aproximado; anchura estimada."
+ },
+ {
+  "id": "paseo_5",
+  "nombre": "Paseo central transversal",
+  "tipo": "camino",
+  "linea": [
+   [
+    29.713371,
+    -95.390293
+   ],
+   [
+    29.713367,
+    -95.390929
+   ],
+   [
+    29.71336,
+    -95.391406
+   ],
+   [
+    29.713291,
+    -95.391644
+   ],
+   [
+    29.713113,
+    -95.392039
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 170,
+   "largo_ns_m": 26,
+   "ancho_m": 5
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Trazado aproximado; anchura estimada."
+ },
+ {
+  "id": "paseo_6",
+  "nombre": "Paseo central sur",
+  "tipo": "camino",
+  "linea": [
+   [
+    29.71336,
+    -95.391406
+   ],
+   [
+    29.712943,
+    -95.391243
+   ],
+   [
+    29.712569,
+    -95.391279
+   ],
+   [
+    29.712115,
+    -95.391155
+   ],
+   [
+    29.711777,
+    -95.391152
+   ],
+   [
+    29.711592,
+    -95.39127
+   ],
+   [
+    29.71152,
+    -95.391388
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 24,
+   "largo_ns_m": 204,
+   "ancho_m": 5
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Trazado aproximado; anchura estimada."
+ },
+ {
+  "id": "paseo_7",
+  "nombre": "Paseo oeste hacia el sur",
+  "tipo": "camino",
+  "linea": [
+   [
+    29.714995,
+    -95.392256
+   ],
+   [
+    29.714354,
+    -95.392131
+   ],
+   [
+    29.713603,
+    -95.392123
+   ],
+   [
+    29.713112,
+    -95.392
+   ],
+   [
+    29.71236,
+    -95.391953
+   ],
+   [
+    29.711835,
+    -95.391988
+   ],
+   [
+    29.711532,
+    -95.391865
+   ],
+   [
+    29.711411,
+    -95.391546
+   ],
+   [
+    29.711592,
+    -95.39127
+   ]
+  ],
+  "medidas": {
+   "ancho_eo_m": 88,
+   "largo_ns_m": 399,
+   "ancho_m": 5
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "Plano oficial del zoo, houstonzoo.org/general/map.htm (assets/map.gif), archivo Wayback 1999-2000, georreferenciado sobre la ortofoto (error aprox. 5 m)",
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)"
+  ],
+  "notas": "Trazado aproximado; anchura estimada."
+ },
+ {
+  "id": "animales_1994",
+  "nombre": "Animales documentados a finales de 1994",
+  "tipo": "animales",
+  "medidas": {
+   "total_aprox": 2300
+  },
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "City of Houston, «The Houston Zoological Gardens», 1-9-1995, rev. 27-8-1996 (Wayback 19961031172507, ci.houston.tx.us/departme/parks/zoogard.html)",
+   "Wikipedia en, «Houston Zoo» (consultada 24-12-2026)",
+   "centennial.houstonzoo.org/explore-a-century",
+   "UPI 11-10-1990"
+  ],
+  "notas": "2.300 animales según la ficha de 1995-96. Elefantes asiáticos; primates de 13 especies (entre ellas gorilas); leones marinos; tigres siberianos, leones; caimanes chinos, cobras y serpientes de coral; tortugas de Galápagos; loros de San Vicente; flamencos chilenos; murciélagos vampiro (colonia desde 1957); peces, tiburones y morenas; monos titís y tamarinos león dorado. Cinco guepardos: enero de 1995. NO: lobo mexicano, osos malayos, okapi."
+ },
+ {
+  "id": "esculturas",
+  "nombre": "Esculturas Brownie (1905) y Rolling Bear Cubs (1937)",
+  "tipo": "escultura",
+  "medidas": {},
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "dudoso",
+  "fecha_construccion": null,
+  "fuente": [
+   "click2houston.com, 23-3-2022, n.º 57"
+  ],
+  "notas": "Obras antiguas del zoo; su ubicación en 1994 no está documentada."
+ },
+ {
+  "id": "arbolado",
+  "nombre": "Arbolado del zoo",
+  "tipo": "vegetacion",
+  "medidas": {},
+  "materiales": null,
+  "colores": null,
+  "estado_1994": "si",
+  "fecha_construccion": null,
+  "fuente": [
+   "TxGIO/TNRIS, ortofoto CIR TOP de 23/01/1995 (datos/base/exp_TOP96_BW_CIR_1m.tif)",
+   "TxGIO/TNRIS, ortofoto NHAP 17/02/1983 (datos/base/exp_NHAP81_CIR_75cm.tif)"
+  ],
+  "notas": "Cubierta densa (robles de hoja perenne probables) sobre casi todo el recinto sur y el centro; doble hilera junto al estanque. En invierno (CIR de 17/02/1983) hay árboles sin hoja. Extraer copas de la ortofoto de 1995; especies sin confirmar."
+ }
+]

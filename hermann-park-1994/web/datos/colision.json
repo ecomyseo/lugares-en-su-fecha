@@ -1,0 +1,1 @@
+{"paso":0.6,"origen":[-470,-1620],"n":[2417,3350],"capas":2,"z0":12,"escala":0.01,"vacio":-32768,"escalon":0.42,"formato":"Int16 little-endian, capas seguidas; en cada capa x corre antes que y. cota = z0 + v * escala. Capa 0 = piso más alto. El margen de medio cuerpo ya está quitado."}

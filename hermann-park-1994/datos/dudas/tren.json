@@ -1,0 +1,11 @@
+[
+ {"id": "duda_modelo_locomotora", "duda": "Fabricante y modelo de las locomotoras. No se parecen al Chance C. P. Huntington ni al MTC G-16. La placa de la caja de humos no se lee y ninguna fuente lo dice. Wikipedia llama a la flota actual réplica del C. P. Huntington: es la posterior a 2007."},
+ {"id": "duda_flota_1994", "duda": "La prueba visual más cercana es de marzo de 1989. No se ha probado que en 1994 siguieran las mismas libreas, ni cuántos trenes había (se ven al menos dos)."},
+ {"id": "duda_precio_horario", "duda": "Precio y horario de 1994 sin encontrar. Las cifras halladas (3 $, 3,25 $, 3,50 $) son posteriores o sin fecha. No poner precio en rótulos."},
+ {"id": "duda_ancho_via", "duda": "610 mm es el ancho actual (OSM y Wikipedia). Wikipedia dice que en 2008 se sustituyó la vía «hasta su longitud y ancho actuales», así que antes pudo ser otro. En los vídeos la vía y los coches son compatibles con 610 mm, pero no está medido."},
+ {"id": "duda_nombre_1994", "duda": "Nombre comercial exacto en 1994: se han visto «Hermann Park Special» (1958), «Mini Train» (plano hacia 1960) y «miniature train»."},
+ {"id": "duda_trazado_este", "duda": "Todo el tramo al este de x = 45 (estación, borde del aparcamiento, sur del teatro Miller, este del lago) va bajo arbolado y no se ve el carril: es una reconstrucción a partir de los vídeos y de los planos de pbworks. Puede errar decenas de metros."},
+ {"id": "duda_tunel_estacion", "duda": "La cubierta larga (158,-515)-(176,-491) se ha asignado al túnel y la estación justo al suroeste (140,-528), bajo árboles. Podría ser al revés (que esa cubierta fuera la marquesina). La sesión principal puede comprobarlo en las aéreas de Google Earth de enero de 1995."},
+ {"id": "duda_slusky", "duda": "El nombre del fundador aparece como Lewis o Louis Slusky; la concesión, desde 1957 o 1958. No se han leído los artículos (chron.com rechaza clientes automáticos)."},
+ {"id": "duda_verja_982", "duda": "La verja de hierro negra alrededor de la 982 sale solo de fuente no oficial (PBworks «The Secret», con vídeos de 1985 y 1989); en la foto de Cite de febrero de 1983 no se distingue. Altura (1,6 m), paso de barrotes y recinto son supuestos."}
+]

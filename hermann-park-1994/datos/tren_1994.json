@@ -1,0 +1,507 @@
+{
+ "estado": "finales de 1994",
+ "sistema": "metros locales (tools/geo.py)",
+ "sentido": "en el orden de la lista: estación, túnel, Miller, norte del lago hacia el oeste, bucle, puente, estación",
+ "ancho_via_mm": 610,
+ "ancho_via_seguro": false,
+ "longitud_m": 1585,
+ "longitud_segura_m": 741,
+ "tramos": [
+  {
+   "id": "estacion_a_tunel",
+   "seguro": false,
+   "prueba": "planos de thesecret.pbworks.com (Hermann Park History): la vía sale de la esquina sureste hacia el noreste; Kinder Station (OSM) es la estación original renovada en 2009; vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 3:00-3:44",
+   "xy": [
+    [
+     130,
+     -541
+    ],
+    [
+     142,
+     -530
+    ],
+    [
+     158,
+     -515
+    ]
+   ],
+   "largo_m": 38
+  },
+  {
+   "id": "tunel",
+   "seguro": false,
+   "prueba": "Cubierta larga y estrecha en orto 1995 y 1983; barra negra de planos de thesecret.pbworks.com (Hermann Park History); vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 3:44-4:18",
+   "xy": [
+    [
+     158,
+     -515
+    ],
+    [
+     167,
+     -503
+    ],
+    [
+     176,
+     -491
+    ]
+   ],
+   "largo_m": 30
+  },
+  {
+   "id": "borde_aparcamiento",
+   "seguro": false,
+   "prueba": "vídeo youtu.be/4Azy5IRIdzc (9/3/1985) 0:15-0:45 (sale del túnel y curva junto al aparcamiento); no se ve el carril en la ortofoto",
+   "xy": [
+    [
+     176,
+     -491
+    ],
+    [
+     184,
+     -474
+    ],
+    [
+     192,
+     -459
+    ],
+    [
+     204,
+     -449
+    ],
+    [
+     222,
+     -448
+    ],
+    [
+     245,
+     -461
+    ],
+    [
+     268,
+     -477
+    ],
+    [
+     290,
+     -488
+    ],
+    [
+     310,
+     -478
+    ],
+    [
+     326,
+     -458
+    ],
+    [
+     332,
+     -432
+    ],
+    [
+     318,
+     -413
+    ]
+   ],
+   "largo_m": 247
+  },
+  {
+   "id": "sur_del_teatro_miller",
+   "seguro": false,
+   "prueba": "vídeo youtu.be/4Azy5IRIdzc (9/3/1985) 0:45-1:57 y vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 4:29-5:05 (mural del Miller con coches delante, pinar y ladera); recorrido supuesto bajo arbolado",
+   "xy": [
+    [
+     318,
+     -413
+    ],
+    [
+     290,
+     -395
+    ],
+    [
+     266,
+     -377
+    ],
+    [
+     246,
+     -354
+    ],
+    [
+     228,
+     -330
+    ],
+    [
+     204,
+     -320
+    ],
+    [
+     178,
+     -326
+    ],
+    [
+     148,
+     -342
+    ],
+    [
+     112,
+     -352
+    ],
+    [
+     78,
+     -356
+    ],
+    [
+     45,
+     -357
+    ]
+   ],
+   "largo_m": 315
+  },
+  {
+   "id": "norte_del_lago_ida_oeste",
+   "seguro": true,
+   "prueba": "Línea doble en orto 17/02/1983; planos de thesecret.pbworks.com (Hermann Park History) (plano de rutas sobre satélite); vídeo youtu.be/4Azy5IRIdzc (9/3/1985) 2:00-2:24 (obelisco y ensenada a la izquierda)",
+   "xy": [
+    [
+     45,
+     -357
+    ],
+    [
+     0,
+     -356
+    ],
+    [
+     -45,
+     -357
+    ],
+    [
+     -90,
+     -361
+    ],
+    [
+     -140,
+     -368
+    ],
+    [
+     -180,
+     -375
+    ]
+   ],
+   "largo_m": 226
+  },
+  {
+   "id": "bucle_noroeste",
+   "seguro": true,
+   "prueba": "Visible con el lago vaciado en orto 17/02/1983; planos de thesecret.pbworks.com (Hermann Park History): el trazado de 1958 no cambia hasta 2000",
+   "xy": [
+    [
+     -180,
+     -375
+    ],
+    [
+     -208,
+     -382
+    ],
+    [
+     -235,
+     -389
+    ],
+    [
+     -262,
+     -399
+    ],
+    [
+     -279,
+     -410
+    ],
+    [
+     -283,
+     -421
+    ],
+    [
+     -276,
+     -434
+    ],
+    [
+     -262,
+     -447
+    ],
+    [
+     -245,
+     -461
+    ],
+    [
+     -222,
+     -476
+    ],
+    [
+     -198,
+     -479
+    ],
+    [
+     -176,
+     -479
+    ],
+    [
+     -155,
+     -476
+    ]
+   ],
+   "largo_m": 268
+  },
+  {
+   "id": "subida_al_puente",
+   "seguro": true,
+   "prueba": "planos de thesecret.pbworks.com (Hermann Park History) (plano de rutas sobre satélite); orto 1995 y 1983",
+   "xy": [
+    [
+     -155,
+     -476
+    ],
+    [
+     -136,
+     -469
+    ],
+    [
+     -121,
+     -454
+    ],
+    [
+     -108,
+     -436
+    ],
+    [
+     -101,
+     -420
+    ],
+    [
+     -92,
+     -402
+    ]
+   ],
+   "largo_m": 101
+  },
+  {
+   "id": "puente",
+   "seguro": true,
+   "prueba": "Línea norte de las dos que cruzan la cala en orto 23/01/1995; OSM; vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 7:30-7:45",
+   "xy": [
+    [
+     -92,
+     -402
+    ],
+    [
+     -83,
+     -395
+    ],
+    [
+     -72,
+     -388
+    ]
+   ],
+   "largo_m": 24
+  },
+  {
+   "id": "orilla_norte_vuelta_este",
+   "seguro": true,
+   "prueba": "planos de thesecret.pbworks.com (Hermann Park History) (planos de 1985 y 1989); orto 1983; vídeo youtu.be/4Azy5IRIdzc (9/3/1985) 3:59",
+   "xy": [
+    [
+     -72,
+     -388
+    ],
+    [
+     -55,
+     -380
+    ],
+    [
+     -38,
+     -374
+    ],
+    [
+     -11,
+     -368
+    ],
+    [
+     20,
+     -366
+    ],
+    [
+     45,
+     -369
+    ]
+   ],
+   "largo_m": 121
+  },
+  {
+   "id": "este_del_lago_a_estacion",
+   "seguro": false,
+   "prueba": "planos de thesecret.pbworks.com (Hermann Park History): pasa al este de la locomotora 982; vídeo youtu.be/4Azy5IRIdzc (9/3/1985) 4:00-4:30; vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 8:40-9:10 (982 a la vista y marquesina)",
+   "xy": [
+    [
+     45,
+     -369
+    ],
+    [
+     68,
+     -380
+    ],
+    [
+     88,
+     -398
+    ],
+    [
+     101,
+     -425
+    ],
+    [
+     105,
+     -455
+    ],
+    [
+     103,
+     -485
+    ],
+    [
+     103,
+     -508
+    ],
+    [
+     109,
+     -527
+    ],
+    [
+     119,
+     -541
+    ],
+    [
+     130,
+     -541
+    ]
+   ],
+   "largo_m": 214
+  }
+ ],
+ "puentes": [
+  {
+   "id": "puente_tren",
+   "xy": [
+    [
+     -92,
+     -402
+    ],
+    [
+     -72,
+     -388
+    ]
+   ],
+   "largo_m": 24,
+   "ancho_m": 1.8,
+   "seguro": true,
+   "forma": "Tablero de madera sobre pilotes cortos, a poca altura del agua; a ambos lados postes verticales de madera o acero oxidado, marrón rojizo, muy juntos (cada 1,5 m aprox.), con pasamanos inclinados",
+   "prueba": "vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 7:30-7:45; orto 23/01/1995"
+  },
+  {
+   "id": "pasarela_peatonal",
+   "xy": [
+    [
+     -82,
+     -416
+    ],
+    [
+     -61,
+     -408
+    ]
+   ],
+   "largo_m": 22,
+   "seguro": true,
+   "forma": "Pasarela peatonal arqueada de madera oscura, justo al sur del puente del tren; no es del tren; construida entre 1982 y 1985",
+   "prueba": "orto 23/01/1995; vídeo youtu.be/4Azy5IRIdzc (9/3/1985) 3:20; planos de thesecret.pbworks.com (Hermann Park History)"
+  }
+ ],
+ "tunel": {
+  "xy": [
+   [
+    158,
+    -515
+   ],
+   [
+    176,
+    -491
+   ]
+  ],
+  "largo_visible_m": 30,
+  "ancho_m": 5,
+  "seguro": false,
+  "forma": "Nave a ras de suelo (no excavada). Boca suroeste forrada de roca artificial gris claro en grandes bloques redondeados, hueco rectangular oscuro. Fuera, pared de chapa acanalada blanca o gris claro. Dentro, pórticos inclinados cada pocos metros, paredes oscuras, alguna escena iluminada y focos. A la entrada, señal de paso a nivel con cruz «RAILROAD CROSSING», dos luces rojas y rótulo «STOP ON RED SIGNAL»; a la salida, valla de malla con rótulo «DO NOT ENTER».",
+  "prueba": "vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 3:44-4:22; Cite, primavera de 1983, p. 23 (foto de la boca, Douglas Harvey o Paul Hester)"
+ },
+ "estacion": {
+  "centro": [
+   140,
+   -528
+  ],
+  "rumbo_grados": 45,
+  "largo_m": 30,
+  "ancho_m": 12,
+  "seguro": false,
+  "forma": "Marquesina plana con techo de chapa acanalada blanca sobre pilares metálicos finos, unos blancos y otros gris verdoso; un tronco de árbol atraviesa la cubierta. Varias vías paralelas bajo ella (dos trenes a la vez). Andén de hormigón, fluorescentes, altavoz, rótulo «EXIT» en el extremo, valla de malla metálica galvanizada de unos 1,1 m y taquilla bajo alero a un lado.",
+  "rotulos": [
+   "EXIT",
+   "DO NOT ENTER",
+   "Cartel blanco junto a la taquilla con letras negras «NO SMOKING» (poco legible)"
+  ],
+  "prueba": "vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 1:10-2:45 y 9:00; Cite, primavera de 1983, p. 23 (foto del andén)"
+ },
+ "cruces_con_caminos": [
+  {
+   "xy": [
+    158,
+    -515
+   ],
+   "que": "Paso con señal luminosa en la boca del túnel",
+   "seguro": true,
+   "prueba": "vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 3:47"
+  },
+  {
+   "xy": [
+    -96,
+    -410
+   ],
+   "que": "El camino de la pasarela peatonal llega junto a la vía",
+   "seguro": false,
+   "prueba": "orto 1995"
+  },
+  {
+   "xy": [
+    -130,
+    -464
+   ],
+   "que": "Camino del suroeste que cruza la rama sur del bucle",
+   "seguro": false,
+   "prueba": "orto 1995"
+  },
+  {
+   "xy": [
+    110,
+    -530
+   ],
+   "que": "Acceso peatonal de la estación a la orilla del lago y a la 982",
+   "seguro": false,
+   "prueba": "vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 8:50"
+  }
+ ],
+ "locomotora_982": {
+  "xy": [
+   [
+    84,
+    -513
+   ],
+   [
+    90,
+    -487
+   ]
+  ],
+  "frente": "sur",
+  "seguro": true,
+  "prueba": "orto 1983; vídeo youtu.be/vUgQiHIf4Ls (11/3/1989) 8:40 y 9:10; planos de thesecret.pbworks.com (Hermann Park History)"
+ }
+}

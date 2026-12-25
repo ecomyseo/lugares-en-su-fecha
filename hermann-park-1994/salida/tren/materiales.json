@@ -1,0 +1,85 @@
+{
+ "tren_balasto": {
+  "tipo": "opaco",
+  "color": "tex/balasto.png",
+  "color_vertice": true,
+  "lado_m": 1.2,
+  "media": [
+   0.1745,
+   0.1578,
+   0.1324
+  ],
+  "rugosidad": 0.95,
+  "variacion": 0.3
+ },
+ "tren_chapa": {
+  "tipo": "opaco",
+  "color": "tex/chapa.png",
+  "normal": "tex/chapa_n.png",
+  "color_vertice": true,
+  "lado_m": 1.2,
+  "media": [
+   0.6375,
+   0.6304,
+   0.6022
+  ],
+  "rugosidad": 0.45,
+  "metal": 0.25,
+  "variacion": 0.15
+ },
+ "tren_rotulos": {
+  "tipo": "opaco",
+  "color": "tex/rotulos.png",
+  "color_vertice": false,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.5
+ },
+ "tren_malla": {
+  "tipo": "recortado",
+  "color": "tex/malla.png",
+  "color_vertice": true,
+  "lado_m": 0.48,
+  "media": [
+   0.35,
+   0.36,
+   0.35
+  ],
+  "rugosidad": 0.5,
+  "metal": 0.5
+ },
+ "tren_torsion": {
+  "tipo": "recortado",
+  "color": "tex/torsion.png",
+  "normal": "tex/torsion_n.png",
+  "color_vertice": true,
+  "lado_m": 0.5657,
+  "media": [
+   0.34,
+   0.37,
+   0.36
+  ],
+  "rugosidad": 0.45,
+  "metal": 0.6
+ },
+ "tren_luz": {
+  "tipo": "emisivo",
+  "color": [
+   1,
+   0.93,
+   0.8
+  ],
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "intensidad": 2.0
+ }
+}

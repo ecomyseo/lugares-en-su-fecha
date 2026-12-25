@@ -1,0 +1,85 @@
+{
+ "pedido": "Usuario, 25/12/2026: qué especie es la hoja de la ilustración (cielo nocturno con una estrella, esfera, camello y rinoceronte) y marcar con un círculo el pie de los que haya. Después: marcar todos, estén o no en la orilla, y añadir el árbol",
+ "especie": "Liquidambar styraciflua",
+ "porque": "Hoja en estrella de cinco lóbulos afilados, rabillo largo y hojas alternas en la rama. El arce japonés (Acer palmatum) tiene la hoja parecida pero opuesta; el plátano y el sicómoro la tienen más ancha y con los lóbulos cortos. Es una ilustración: la especie es muy probable, no segura.",
+ "marcas": [
+  {
+   "id": "liquidambar_glorieta",
+   "x": 266.5,
+   "y": 21.5,
+   "seguridad": "la mejor",
+   "prueba": "Identificado hoy a 9 m (error del GPS, 10 m); ya medía unos 11 m en 2001 y en la aérea de febrero de 1983 hay copa sin hoja justo al lado",
+   "url": "https://www.inaturalist.org/observations/11701214",
+   "color": "rojo"
+  },
+  {
+   "id": "liquidambar_museo",
+   "x": 74.01,
+   "y": 77.3,
+   "seguridad": "probable",
+   "prueba": "Identificado hoy a 3 m (error del GPS, 20 m), y otro a 20 m; arboleda sin hoja en 1983. Puede ser este o un vecino",
+   "url": "https://www.inaturalist.org/observations/113409028",
+   "color": "rojo"
+  },
+  {
+   "id": "liquidambar_sur",
+   "x": -18.42,
+   "y": -1104.88,
+   "seguridad": "dudosa",
+   "prueba": "Identificado hoy a 20 m (error del GPS, 18 m); copas sin hoja alrededor en 1983",
+   "url": "https://www.inaturalist.org/observations/155759851",
+   "color": "rojo"
+  },
+  {
+   "id": "liquidambar_senda",
+   "x": 261.9,
+   "y": 33.9,
+   "color": "rojo",
+   "seguridad": "dudosa",
+   "prueba": "Identificado hoy a 11 m (error del GPS, 10 m); en 1983 no se distingue la copa",
+   "url": "https://www.inaturalist.org/observations/24042716"
+  },
+  {
+   "id": "liquidambar_hoy_glorieta",
+   "x": 283.5,
+   "y": 25.5,
+   "color": "azul",
+   "seguridad": "solo hoy",
+   "prueba": "Identificado hoy a 1 m (error del GPS, 4 m); en 1983 era césped liso",
+   "url": "https://www.inaturalist.org/observations/104651511"
+  },
+  {
+   "id": "liquidambar_hoy_oeste",
+   "x": -432.7,
+   "y": 78.0,
+   "color": "azul",
+   "seguridad": "solo hoy",
+   "prueba": "Identificado hoy (error del GPS, 6 m); en 1983 era césped",
+   "url": "https://www.inaturalist.org/observations/15015939"
+  }
+ ],
+ "sin_marcar": "Los anotados al oeste de Main Street, x < -590, quedan fuera del recinto del juego (varios eran retoños en 2015). En la orilla del lago no hay ninguno identificado.",
+ "sin_arbol": [
+  {
+   "id": "liquidambar_hoy_aparcamiento_zoo",
+   "x": 194.1,
+   "y": -613.1,
+   "color": "azul",
+   "prueba": "Identificado hoy; en 1983 y en 1995 el punto es calzada o aparcamiento: solo el círculo",
+   "url": "https://www.inaturalist.org/observations/356898190"
+  },
+  {
+   "id": "liquidambar_hoy_aparcamiento_este",
+   "x": 322.5,
+   "y": -59.5,
+   "color": "azul",
+   "prueba": "Identificado hoy; en 1983 y en 1995 el punto es aparcamiento: solo el círculo",
+   "url": "https://www.inaturalist.org/observations/268960511"
+  }
+ ],
+ "colores": {
+  "rojo": "identificado hoy y pudo estar en 1981",
+  "azul": "identificado hoy, pero en 1983 no estaba",
+  "amarillo": "liquidámbar supuesto: árbol caduco real, especie sin comprobar"
+ }
+}

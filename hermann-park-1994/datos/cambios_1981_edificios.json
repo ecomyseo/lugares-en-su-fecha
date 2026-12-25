@@ -1,0 +1,849 @@
+{
+ "momento": "1981-10-17",
+ "cambios": [
+  {
+   "id": "museo_abanico",
+   "estado": "no_existia",
+   "que_habia": "Arboleda",
+   "que_se_pone": "Se quita; 86 árboles repuestos en el sitio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "museo_hexagono",
+   "estado": "no_existia",
+   "que_habia": "Arboleda (cine IMAX de 1989)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "museo_galeria_entrada",
+   "estado": "no_existia",
+   "que_habia": "Paso bajo entre planetario y museo",
+   "que_se_pone": "Se quita la galería; paso acristalado bajo",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "mariposario_cockrell",
+   "estado": "no_existia",
+   "que_habia": "Arboleda (abrió en 1994)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "reloj_sol_cockrell",
+   "estado": "no_existia",
+   "que_habia": "Césped y paseos (1989)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://space.rice.edu/sundial/",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "plaza_entrada",
+   "estado": "no_existia",
+   "que_habia": "Césped y paseos",
+   "que_se_pone": "Se quita el pavimento de 1989",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "museo_bloque_noreste",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento en superficie al norte del museo",
+   "que_se_pone": "Se quita; coches (falta pavimento en el suelo)",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "museo_cuerpo_1969",
+   "estado": "distinto",
+   "que_habia": "Caja ciega con rendijas y anexo tapiado al norte; sin rótulo visible",
+   "que_se_pone": "Se quita el rótulo; anexo de servicio y rendijas NE",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)",
+    "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "planetario_burke_baker",
+   "estado": "distinto",
+   "que_habia": "Cúpula oscura con viga anular exenta",
+   "que_se_pone": "Viga anular y colores",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)",
+    "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "museo_tambor_norte",
+   "estado": "igual",
+   "que_habia": "Depósito de agua",
+   "que_se_pone": "Cubierta gris verdosa",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "warwick_towers",
+   "estado": "distinto",
+   "que_habia": "Terminadas en 1982: en octubre de 1981, en obras",
+   "que_se_pone": "Se representa acabada (terminada en 1982, la estructura ya se vería)",
+   "prueba": [
+    "https://warwicktowers.com/ (página abierta; sin mes)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "torre_parklane",
+   "estado": "no_existia",
+   "que_habia": "Sin terminar (se terminó en 1983)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://www.houstonproperties.com/houston-condos/museum-district-area/parklane (página abierta; una línea dice 1993)"
+   ],
+   "confianza": "baja"
+  },
+  {
+   "id": "acuario_kipp",
+   "estado": "igual",
+   "que_habia": "Acuario, administración del zoo y pabellón de entrada, terminados en 1981 (mes sin probar)",
+   "que_se_pone": "Se queda",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf (Cite, 1983; leído)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "childrens_museum",
+   "estado": "no_existia",
+   "que_habia": "Solar con arbolado (museo de 1992)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "smith_tower",
+   "estado": "no_existia",
+   "que_habia": "Sin torre (1989)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "stlukes_medical_tower",
+   "estado": "no_existia",
+   "que_habia": "Sin torre (1990)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "scurlock_tower",
+   "estado": "igual",
+   "que_habia": "Abierta en 1980",
+   "que_se_pone": "Igual",
+   "prueba": [
+    "https://www.houstonmethodist.org/centennial/history/five-buildings-and-flood/"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "fuente_mecom",
+   "estado": "igual",
+   "que_habia": "Fuente ovalada",
+   "que_se_pone": "Igual",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "cancer_esperanza",
+   "estado": "no_existia",
+   "que_habia": "Césped (plaza de 1993)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://en.wikipedia.org/wiki/Cancer,_There_Is_Hope",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "jardin_japones",
+   "estado": "no_existia",
+   "que_habia": "Arboleda y una calzada en curva (jardín de 1992)",
+   "que_se_pone": "Se quita lo construido; estanques, sendas y calzada son del suelo",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "jardin_estanque_oeste",
+   "estado": "no_existia",
+   "que_habia": "Arboleda y una calzada en curva (jardín de 1992)",
+   "que_se_pone": "Se quita lo construido; estanques, sendas y calzada son del suelo",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "jardin_estanque_central",
+   "estado": "no_existia",
+   "que_habia": "Arboleda y una calzada en curva (jardín de 1992)",
+   "que_se_pone": "Se quita lo construido; estanques, sendas y calzada son del suelo",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "jardin_estanque_este",
+   "estado": "no_existia",
+   "que_habia": "Arboleda y una calzada en curva (jardín de 1992)",
+   "que_se_pone": "Se quita lo construido; estanques, sendas y calzada son del suelo",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "jardin_senda_oeste",
+   "estado": "no_existia",
+   "que_habia": "Arboleda y una calzada en curva (jardín de 1992)",
+   "que_se_pone": "Se quita lo construido; estanques, sendas y calzada son del suelo",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "jardin_entrada",
+   "estado": "no_existia",
+   "que_habia": "Arboleda y una calzada en curva (jardín de 1992)",
+   "que_se_pone": "Se quita lo construido; estanques, sendas y calzada son del suelo",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "jardin_casa_te",
+   "estado": "no_existia",
+   "que_habia": "Arboleda y una calzada en curva (jardín de 1992)",
+   "que_se_pone": "Se quita lo construido; estanques, sendas y calzada son del suelo",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "jardin_cenador",
+   "estado": "no_existia",
+   "que_habia": "Arboleda y una calzada en curva (jardín de 1992)",
+   "que_se_pone": "Se quita lo construido; estanques, sendas y calzada son del suelo",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "george_hermann",
+   "estado": "igual",
+   "que_habia": "Dedicado en 1981 (mes sin probar)",
+   "que_se_pone": "Igual",
+   "prueba": [
+    "https://hermannpark.org/about/hermann-park-history-guide/",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "pabellon_amistad",
+   "estado": "igual",
+   "que_habia": "Pabellón chino de Taipéi (1978)",
+   "que_se_pone": "Ya está como pabellon_taipei",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "centro_brown",
+   "estado": "no_existia",
+   "que_habia": "Arbolado y patios (centro de 1988)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://houston.citycast.fm/history-archive/the-history-of-the-houston-zoo (resumen de búsqueda, 25/12/2026)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "centro_brown_piramide",
+   "estado": "no_existia",
+   "que_habia": "Arbolado y patios (centro de 1988)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://houston.citycast.fm/history-archive/the-history-of-the-houston-zoo (resumen de búsqueda, 25/12/2026)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "hospital_cooley",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento y césped (1985)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://en.wikipedia.org/wiki/Houston_Zoo (consultada el 25/12/2026)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "nave_servicio_1",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento (complejo de servicio previsto para 1983)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "nave_servicio_2",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento (complejo de servicio previsto para 1983)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "nave_servicio_3",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento (complejo de servicio previsto para 1983)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "nave_servicio_4",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento (complejo de servicio previsto para 1983)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "nave_servicio_5",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento (complejo de servicio previsto para 1983)",
+   "que_se_pone": "Se quita",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (Cite, primavera de 1983; fotos de P. Hester y H. Leiper de dic. 1982 y feb. 1983)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "wortham_primates",
+   "estado": "no_existia",
+   "que_habia": "Casa de primates en cruz",
+   "que_se_pone": "Muros crema y jaulas curvas",
+   "prueba": [
+    "https://en.wikipedia.org/wiki/Houston_Zoo (consultada el 25/12/2026)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)",
+    "https://youtu.be/rPKJVMPSkBg?t=0 (1991; anotado por una sesión anterior, no visto ahora)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "elefantes_mcnair",
+   "estado": "distinto",
+   "que_habia": "Patio de arena con casetas (hábitat nuevo de 1994)",
+   "que_se_pone": "Patio y casetas de 1983",
+   "prueba": [
+    "https://en.wikipedia.org/wiki/Houston_Zoo (consultada el 25/12/2026)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "establo_elefantes",
+   "estado": "distinto",
+   "que_habia": "Patio de arena con casetas (hábitat nuevo de 1994)",
+   "que_se_pone": "Patio y casetas de 1983",
+   "prueba": [
+    "https://en.wikipedia.org/wiki/Houston_Zoo (consultada el 25/12/2026)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "guepardos",
+   "estado": "no_existia",
+   "que_habia": "Parte del patio de elefantes (abrió en 1995)",
+   "que_se_pone": "Se quita la obra",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "alta"
+  },
+  {
+   "id": "leones_marinos",
+   "estado": "distinto",
+   "que_habia": "Vaso cuadrado (la marina es de 1989)",
+   "que_se_pone": "Vaso de 1983",
+   "prueba": [
+    "https://en.wikipedia.org/wiki/Houston_Zoo (consultada el 25/12/2026)",
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "aparcamiento_personal",
+   "estado": "distinto",
+   "que_habia": "Aparcamiento mayor",
+   "que_se_pone": "Coches filtrados con la de 1983",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "entorno_osm_43035587",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -249.6,
+    -1204.6
+   ]
+  },
+  {
+   "id": "entorno_osm_43666732",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -382.5,
+    -1585.7
+   ]
+  },
+  {
+   "id": "entorno_osm_45186487",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -1005.5,
+    -265.8
+   ]
+  },
+  {
+   "id": "entorno_osm_45776249",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    555.1,
+    110.3
+   ]
+  },
+  {
+   "id": "entorno_osm_45776276",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    322.5,
+    299.5
+   ]
+  },
+  {
+   "id": "entorno_osm_45776278",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    298.9,
+    264.9
+   ]
+  },
+  {
+   "id": "entorno_osm_51812676",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -574.1,
+    -1781.2
+   ]
+  },
+  {
+   "id": "entorno_osm_51816102",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -1009.3,
+    -1505.4
+   ]
+  },
+  {
+   "id": "entorno_osm_51818052",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -1034.3,
+    -1628.5
+   ]
+  },
+  {
+   "id": "entorno_osm_51818053",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -978.9,
+    -1647.9
+   ]
+  },
+  {
+   "id": "entorno_osm_207525185",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -957.2,
+    -687.4
+   ]
+  },
+  {
+   "id": "entorno_osm_220549878",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -795.8,
+    -1650.3
+   ]
+  },
+  {
+   "id": "entorno_osm_221392216",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -971.0,
+    -1262.9
+   ]
+  },
+  {
+   "id": "entorno_osm_229203447",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    646.0,
+    41.4
+   ]
+  },
+  {
+   "id": "entorno_osm_229203750",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    648.4,
+    39.1
+   ]
+  },
+  {
+   "id": "entorno_osm_229203753",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    595.8,
+    334.8
+   ]
+  },
+  {
+   "id": "entorno_osm_231771803",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -906.4,
+    -1101.0
+   ]
+  },
+  {
+   "id": "entorno_osm_255487612",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -653.4,
+    57.9
+   ]
+  },
+  {
+   "id": "entorno_osm_260532246",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    251.0,
+    -1622.6
+   ]
+  },
+  {
+   "id": "entorno_osm_426609126",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -398.1,
+    -1318.1
+   ]
+  },
+  {
+   "id": "entorno_osm_567174011",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    1071.4,
+    -844.0
+   ]
+  },
+  {
+   "id": "entorno_osm_599088273",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    -869.6,
+    510.7
+   ]
+  },
+  {
+   "id": "entorno_osm_896617343",
+   "estado": "no_existia",
+   "que_habia": "Aparcamiento, solar, césped, arboleda u obra",
+   "que_se_pone": "Se quita el edificio",
+   "prueba": [
+    "datos/base/orto_1983 (NHAP, 17/02/1983, TxGIO)"
+   ],
+   "confianza": "media",
+   "centro": [
+    123.5,
+    -1783.0
+   ]
+  },
+  {
+   "id": "leones",
+   "estado": "no_existia",
+   "que_habia": "Sin prueba de lo que había; en 1983 la zona de grandes felinos está en obras",
+   "que_se_pone": "Se quitan recintos, casas y animales",
+   "prueba": [
+    "http://circusnospin.blogspot.com/2012/04/vintage-houston-zoo.html (blog, 2012; página abierta)",
+    "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf (Cite, 1983; leído)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "tigres",
+   "estado": "no_existia",
+   "que_habia": "Sin prueba de lo que había; en 1983 la zona de grandes felinos está en obras",
+   "que_se_pone": "Se quitan recintos, casas y animales",
+   "prueba": [
+    "http://circusnospin.blogspot.com/2012/04/vintage-houston-zoo.html (blog, 2012; página abierta)",
+    "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf (Cite, 1983; leído)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "pumas",
+   "estado": "no_existia",
+   "que_habia": "Sin prueba de lo que había; en 1983 la zona de grandes felinos está en obras",
+   "que_se_pone": "Se quitan recintos, casas y animales",
+   "prueba": [
+    "http://circusnospin.blogspot.com/2012/04/vintage-houston-zoo.html (blog, 2012; página abierta)",
+    "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf (Cite, 1983; leído)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "casa_reptiles",
+   "estado": "distinto",
+   "que_habia": "Ladrillo de llagas marcadas, rótulo «Reptiles» y dos yucas",
+   "que_se_pone": "Ladrillo de llagas marcadas, rótulo «Reptiles» y dos yucas",
+   "prueba": [
+    "https://texasarchive.org/2016_05697 (1981; visto por la sesión principal)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "elefantes_video_1981",
+   "estado": "distinto",
+   "que_habia": "Empalizada de troncos, foso con bordillo y murete",
+   "que_se_pone": "Empalizada de troncos, foso con bordillo y murete",
+   "prueba": [
+    "https://texasarchive.org/2016_05697 (1981; visto por la sesión principal)"
+   ],
+   "confianza": "media"
+  },
+  {
+   "id": "corrales_video_1981",
+   "estado": "distinto",
+   "que_habia": "Malla de simple torsión y cobertizos abiertos",
+   "que_se_pone": "Malla de simple torsión y cobertizos abiertos",
+   "prueba": [
+    "https://texasarchive.org/2016_05697 (1981; visto por la sesión principal)"
+   ],
+   "confianza": "media"
+  }
+ ]
+}

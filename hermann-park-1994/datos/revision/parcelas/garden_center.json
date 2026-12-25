@@ -1,0 +1,125 @@
+{
+ "zona": "Garden Center (rosaleda, pabellón de Taipéi, bustos)",
+ "buscado": [
+  "fecha del Garden Center y de la rosaleda",
+  "pabellón de Taipéi: fecha y posición",
+  "bustos y estatuas",
+  "demolición"
+ ],
+ "hallado": [
+  {
+   "dato": "Pabellón de Taipéi regalado a Houston para el Bicentenario de EE. UU.",
+   "fecha": "1976",
+   "fuente_url": "https://hermannpark.org/?p=5301",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Pabellón situado en el parque (primero en el Garden Center)",
+   "fecha": "1978",
+   "fuente_url": "https://hermannpark.org/?p=5301",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Pabellón restaurado por la Houston-Taipei Society",
+   "fecha": "1995 (no sirve como estado de 1994; describe la restauración)",
+   "fuente_url": "https://hermannpark.org/?p=5301",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Estatua de George Hermann colocada en el parque (ubicación no dada)",
+   "fecha": "1981",
+   "fuente_url": "https://hermannpark.org/hermann-park-history-guide/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Garden Center construido y rosaleda trazada por Hare & Hare; fuentes dan 1938 o 1941 para el Garden Center",
+   "fecha": "1938 o 1941 (conflicto entre fuentes)",
+   "fuente_url": "https://www.tclf.org/landscapes/mcgovern-centennial-gardens-cherie-flores-garden-pavilion",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Garden Center derribado para el centenario; el sitio pasó a McGovern Centennial Gardens",
+   "fecha": "2008 (demolición); 2014 (apertura de McGovern)",
+   "fuente_url": "https://www.tclf.org/landscapes/mcgovern-centennial-gardens-cherie-flores-garden-pavilion",
+   "seguridad": "probable"
+  },
+  {
+   "dato": "Estatua Dawn estaba dentro de la entrada del Garden Center; bustos del Garden Center restaurados por la Houston Arts Alliance y devueltos al parque",
+   "fecha": "sin fecha",
+   "fuente_url": "https://www.tclf.org/landscapes/mcgovern-centennial-gardens-cherie-flores-garden-pavilion",
+   "seguridad": "probable"
+  }
+ ],
+ "falta": [
+  "Plano de la rosaleda de 1994",
+  "Sculpture Garden de 1994 (no se encontró ninguna fuente)",
+  "Posición del pabellón en 1994 (si ya estaba en el Garden Center)",
+  "Posición de los bustos de Bolívar, Martí y Juárez",
+  "Vallas y accesos del Garden Center",
+  "Fotos a pie de 1976-1994"
+ ],
+ "id": "garden_center",
+ "encontrado": [
+  {
+   "que": "Garden Center: edificio de escala doméstica con salas y oficinas, aparcamiento en herradura para 250 coches y dos jardines en abanico al este y oeste. Al este de LaBranch, el pabellón chino de Taipéi (1978).",
+   "enlace": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Drexel Turner, Cite (Rice Design Alliance), pp. 24-27"
+  },
+  {
+   "que": "El «Chinese Teahouse» y su jardín se construyeron junto a Hermann Drive, en el extremo sur de Crawford Street.",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "primavera de 1983 (fotos de diciembre de 1982 y febrero de 1983)",
+   "autor": "Stephen Fox, Cite, pp. 18-21; fotos de Paul Hester y Harper Leiper"
+  },
+  {
+   "que": "Fotos: Garden Center de una planta, blanco, con cuatro pilastras y cubierta a cuatro aguas; verja de postes alrededor de la herradura; rosaleda en bancales; murete de ladrillo con letras «PERENNIAL GARDEN», una palmera de abanico, pinos y una estatua blanca.",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Pabellón de Taipéi: templete chino sobre plataforma clara con balaustrada y escalinata, columnas y arcos, tejado de teja de aleros levantados con remate.",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "El pabellón de Taipéi está documentado y en el inventario figura sin sitio (pabellon_taipei) o dudoso: falta en las mallas revisadas.",
+   "donde": "Hermann Drive, extremo sur de Crawford Street, al este de LaBranch",
+   "prueba": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf y https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1983)",
+   "que_hacer": "Situarlo ahí (contrastar con la ortofoto de 1995) y modelarlo: plataforma con balaustrada, laca roja y teja."
+  },
+  {
+   "que": "Palmera de abanico y murete con rótulo «PERENNIAL GARDEN» en los jardines del Garden Center.",
+   "donde": "jardines del Garden Center",
+   "prueba": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)",
+   "que_hacer": "Añadirlos; la regla «sin palmeras» no vale en este punto."
+  },
+  {
+   "que": "Fachada con cuatro pilastras y cubierta a cuatro aguas; aparcamiento en herradura con verja.",
+   "donde": "Garden Center",
+   "prueba": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)",
+   "que_hacer": "Comparar con garden_center en salida/monumentos/gen.py."
+  }
+ ],
+ "sin_prueba": [
+  "Color del murete, del edificio y de la teja",
+  "Estado en 1994 de las plantaciones",
+  "Colores y orientación del pabellón (las fotos son en blanco y negro) y que el objeto de (486, -141) sea el pabellón",
+  "Alturas, huecos y puertas del Garden Center",
+  "Posición del murete, la palmera y la estatua: la foto solo dice que están juntos y con el pabellón al fondo",
+  "Qué era la construcción en U de (287, 9)"
+ ],
+ "cambiado": [
+  "Edificio del Garden Center en su sitio: centro (401, -37), eje largo a -38°, cuerpo de 24 x 16 m con cuatro pilastras al nornordeste y dos alas a cuatro aguas (ortofotos de 1983 y 1995 y foto aérea oblicua de Cite, 1983). Malla garden_center_edificio.",
+  "La construcción en U de (287, 9) NO es el Garden Center: se deja como anexo con patio de columnas.",
+  "Pabellón de Taipéi en (486, -141): plataforma hexagonal de mármol con balaustrada y escalinata, seis columnas con arcos y tejado de teja de puntas levantadas. Identificación probable: único objeto aislado al este de LaBranch en las aéreas de 1983 y 1995.",
+  "Verja de postes con dos machones en el borde norte de la herradura.",
+  "Murete «PERENNIAL GARDEN» en (455, -118), estatua blanca en (464, -124) y palmera de abanico en (472, -124).",
+  "La fuente de 15 m de (316, 3) se cambia por un arriate de 6 m en el centro del paseo anular."
+ ],
+ "revision_1981": "Fecha cambiada a octubre de 1981: ver datos/cambios_1981_edificios.json. Lo encontrado de 1994-1995 en esta ficha ya no manda."
+}

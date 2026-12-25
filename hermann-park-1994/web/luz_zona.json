@@ -1,0 +1,107 @@
+{
+ "nombre": "hermann_park",
+ "salida": "D:/dev/hermann-park-1994/salida",
+ "web": "D:/dev/hermann-park-1994/web",
+ "centro": [
+  120.0,
+  -560.0,
+  12.0
+ ],
+ "sol": {
+  "azimut": 233.7,
+  "altura": 32.9
+ },
+ "exposicion": 1.0,
+ "niebla_densidad": 0.00011,
+ "niebla_altura": 300,
+ "marco": {
+  "origen": [
+   -120.0,
+   560.0
+  ],
+  "cos": 1.0,
+  "sen": 0.0,
+  "perfil": {
+   "f": "luz/perfil.bin",
+   "origen": [
+    -500.0,
+    -1660.0
+   ],
+   "paso": 8.0,
+   "n": [
+    189,
+    261
+   ]
+  }
+ },
+ "foco": [
+  120.0,
+  -560.0
+ ],
+ "radio_detalle": 200,
+ "radio_arboles": 9000,
+ "radio_obra": 9000,
+ "pieza_arboles": "arboles",
+ "nivel_obra": 1,
+ "hilos": 3,
+ "piezas": {
+  "arboles": "",
+  "cesped": "",
+  "entorno": "",
+  "gente": "",
+  "lago": "",
+  "lejos": "",
+  "mobiliario": "",
+  "monumentos": "",
+  "museo": "",
+  "suelo": "",
+  "teatro": "",
+  "tren": "",
+  "vehiculos": "",
+  "zoo": ""
+ },
+ "rejillas": [
+  {
+   "nombre": "media",
+   "desde": [
+    -500.0,
+    -1660.0,
+    1.2
+   ],
+   "hasta": [
+    1010.0,
+    420.0,
+    4.7
+   ],
+   "paso": [
+    10,
+    10,
+    3.5
+   ]
+  },
+  {
+   "nombre": "alta",
+   "desde": [
+    -500.0,
+    -1660.0,
+    8
+   ],
+   "hasta": [
+    1010.0,
+    420.0,
+    40
+   ],
+   "paso": [
+    26,
+    26,
+    16
+   ]
+  }
+ ],
+ "muestras": {
+  "media": 48,
+  "alta": 32
+ },
+ "vistas": {},
+ "puntos": {}
+}

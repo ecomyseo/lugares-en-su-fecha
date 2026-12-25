@@ -1,0 +1,1611 @@
+{
+ "mallas": {
+  "puente_almeda": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "puente_macgregor": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "golf_casa_club": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "golf_nave_alargada": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "golf_nave_principal": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "golf_recinto": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "golf_bandera": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "torre_warwick": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "torre_scurlock": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "torre_hotel_warwick": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_2": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_0": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_2": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_2": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_3_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_3_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_0": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_4_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_0": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_3_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_0": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_3_0": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_5_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_6_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_6_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_2": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_6_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_6_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_5_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_5_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_3_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_2_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_5_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_5_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_6_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_6_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_5_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_0_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_3_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_4_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_2_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_1_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_1_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_6_0": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_1_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_0_3_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_0_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_1_1_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "puente_almeda": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "puente_macgregor": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "golf_casa_club": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "golf_nave_alargada": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "golf_nave_principal": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "golf_recinto": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "golf_bandera": [
+   [
+    400.0,
+    -228.0,
+    12.7778,
+    20.0,
+    1.0
+   ],
+   [
+    632.0,
+    -442.0,
+    12.5162,
+    258.8028,
+    1.0
+   ],
+   [
+    492.0,
+    -472.0,
+    12.8824,
+    183.8652,
+    1.0
+   ],
+   [
+    629.0,
+    -597.0,
+    11.9186,
+    115.9043,
+    1.0
+   ],
+   [
+    355.0,
+    -731.0,
+    11.6771,
+    260.2434,
+    1.0
+   ],
+   [
+    343.0,
+    -780.0,
+    12.1861,
+    7.8238,
+    1.0
+   ],
+   [
+    432.0,
+    -900.0,
+    11.7349,
+    282.6779,
+    1.0
+   ],
+   [
+    590.0,
+    -952.0,
+    12.0322,
+    141.9628,
+    1.0
+   ],
+   [
+    697.0,
+    -785.0,
+    12.812,
+    162.2664,
+    1.0
+   ],
+   [
+    852.0,
+    -808.0,
+    12.009,
+    344.0314,
+    1.0
+   ],
+   [
+    265.0,
+    -968.0,
+    12.5294,
+    67.6774,
+    1.0
+   ],
+   [
+    229.0,
+    -1070.0,
+    12.4189,
+    251.4023,
+    1.0
+   ],
+   [
+    80.0,
+    -1200.0,
+    13.1941,
+    102.7397,
+    1.0
+   ],
+   [
+    35.0,
+    -1293.0,
+    12.3486,
+    137.5598,
+    1.0
+   ],
+   [
+    157.0,
+    -1328.0,
+    10.1436,
+    101.5548,
+    1.0
+   ],
+   [
+    312.0,
+    -1243.0,
+    10.4083,
+    278.2896,
+    1.0
+   ]
+  ],
+  "torre_warwick": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "torre_scurlock": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "torre_hotel_warwick": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_2": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_1": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_1": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_0": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_4": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_2": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_3": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_2": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_4": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_3": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_3_6": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_3_5": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_0": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_4": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_4_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_1": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_0": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_1": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_6": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_3_1": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_3": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_5": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_6": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_4": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_5": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_0": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_3_0": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_5": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_5_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_6": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_1": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_6_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_6_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_1": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_2": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_4": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_6_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_6": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_6_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_5_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_5": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_6": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_5_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_5": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_3_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_2_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_5_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_5_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_6_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_6": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_6_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_5": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_5_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_0_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_3_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_4_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_3": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_2_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_1_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_1_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_6_0": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_1_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_0_3_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_0_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_1_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

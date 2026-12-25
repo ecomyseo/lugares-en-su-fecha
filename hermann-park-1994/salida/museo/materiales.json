@@ -1,0 +1,19 @@
+{
+ "museo_vidrio_oscuro": {
+  "tipo": "opaco",
+  "color": [
+   0.028,
+   0.045,
+   0.058
+  ],
+  "rugosidad": 0.08,
+  "metal": 0.55,
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ }
+}

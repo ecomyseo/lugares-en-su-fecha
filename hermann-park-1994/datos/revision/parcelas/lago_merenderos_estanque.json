@@ -1,0 +1,55 @@
+{
+ "zona": "Lago (orillas, barandilla, embarcadero, barcas), merenderos del oeste, estanque largo",
+ "buscado": [
+  "historia del lago y del estanque",
+  "barcas de pedales",
+  "barandilla y muro",
+  "merenderos del oeste"
+ ],
+ "hallado": [
+  {
+   "dato": "Pioneer Memorial Obelisk junto a McGovern Lake (lago al que se refiere la ficha de la plaza)",
+   "fecha": "1936 (obelisco)",
+   "fuente_url": "https://hermannpark.org/?p=5446",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Fuente de reflexión con la renovación 'Heart of the Park' que propuso reformar el estanque reflectante",
+   "fecha": "1992 (concurso); no es obra construida",
+   "fuente_url": "https://hermannpark.org/hermann-park-history-guide/",
+   "seguridad": "probado"
+  }
+ ],
+ "falta": [
+  "Barcas de pedales: no hay fuente fechada (el anuncio de 1990 no se ha leído en esta ronda)",
+  "Barandilla y color en 1994",
+  "Embarcadero y casa de botes",
+  "Merenderos del oeste: no se encontró nada",
+  "Estanque largo y robles lineales: sin fuente",
+  "Vegetación de la orilla en 1994"
+ ],
+ "nota": "Esta ronda no leyó nada específico del lago ni de los merenderos; lo de arriba es lateral. Las dudas del lago ya están en datos/dudas/lago.json.",
+ "revision_1981": {
+  "fecha_objetivo": "17/10/1981",
+  "buscado": [
+   "aéreas y mapa de 1981 y 1982",
+   "Cite, primavera 1983 (tres artículos)",
+   "aérea de 1964 y de noviembre de 1979",
+   "fecha de inicio de la obra (dos búsquedas web)"
+  ],
+  "encontrado": [
+   "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg (1981)",
+   "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+   "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1983)",
+   "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)"
+  ],
+  "sin_prueba": [
+   "No hay fecha de inicio de la remodelación del lago: Cite dice «entre 1981 y 1982». Si en octubre de 1981 ya estaba vaciado, el escenario debería cambiar.",
+   "La aérea de 1981 de PBworks no tiene mes ni autor.",
+   "Orilla de 1981 a la altura de los ojos: sin foto. Tierra natural y canto de hormigón en el sur son interpretación de la planta.",
+   "Barandilla del borde sur: se ve una línea en 1964 (fuera de fechas) y no se distingue en 1981; no se pone.",
+   "Muelles de pesca en T: visibles en 1964, no en la aérea de 1981; no se ponen."
+  ],
+  "cambiado": "Orillas del lago naturales, sin muelle oeste ni pasarela. Estanque largo sin cambios."
+ }
+}

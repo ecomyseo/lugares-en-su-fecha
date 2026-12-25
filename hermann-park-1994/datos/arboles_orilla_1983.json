@@ -1,0 +1,217 @@
+{
+ "fuente": "Ortofoto infrarroja de 17/02/1983 (datos/base/orto_1983.png), leída lado a lado con la de 23/01/1995 con tools/orilla_arboles.py el 25/12/2026. Porte de cada copa: aérea oblicua de 1982 con el lago vaciado (Harper Leiper Studios), situada sobre el juego con ocho puntos (error de 4 a 13 px, unos 10 m en el peor caso)",
+ "nota": "Copas que se ven en 1983 y que no salían del censo de 1995. El sitio es el pie estimado, con unos 3 m de error. Gris = sin hoja en febrero; rojo = perenne. La especie sigue siendo una suposición, pero ya no va por cercanía: en la foto de 1982 las copas anchas, redondas y densas no son cipreses; solo se dejan como ciprés las altas, estrechas y claras, o las que tienen uno identificado hoy en el mismo sitio.",
+ "nuevos": [
+  {
+   "x": -97.0,
+   "y": -482.0,
+   "alto": 10.5,
+   "radio": 5.0,
+   "especie": "Quercus shumardii",
+   "ve": "copa gris alargada entre el paseo y el agua, orilla oeste; en 1995 sigue la franja sin hoja",
+   "prueba": "copa ancha y redonda en la aérea de 1982, sin hoja en febrero de 1983: caduco de hoja ancha, no ciprés; especie supuesta"
+  },
+  {
+   "x": -90.5,
+   "y": -491.0,
+   "alto": 11.0,
+   "radio": 5.0,
+   "especie": "Quercus shumardii",
+   "ve": "segunda copa gris de la misma franja",
+   "prueba": "copa ancha y redonda en la aérea de 1982, sin hoja en febrero de 1983: caduco de hoja ancha, no ciprés; especie supuesta"
+  },
+  {
+   "x": -68.0,
+   "y": -512.5,
+   "alto": 12.0,
+   "radio": 6.0,
+   "especie": "Quercus shumardii",
+   "ve": "copa gris grande donde acaba el paseo oeste",
+   "prueba": "copa ancha y densa en 1982; roble de Shumard identificado hoy a 3 m (error del GPS, 4 m); especie supuesta"
+  },
+  {
+   "x": -97.5,
+   "y": -437.0,
+   "alto": 7.0,
+   "radio": 3.4,
+   "especie": "Celtis laevigata",
+   "ve": "copa gris junto al paseo; ya no está en 1995",
+   "prueba": "copa ancha y redonda en la aérea de 1982, sin hoja en febrero de 1983: caduco de hoja ancha, no ciprés; especie supuesta"
+  },
+  {
+   "x": -120.0,
+   "y": -443.0,
+   "alto": 9.0,
+   "radio": 4.2,
+   "especie": "Celtis laevigata",
+   "ve": "copa gris en 1983 y en 1995; ejemplar identificado hoy a 6 m (error del GPS, 4 m)",
+   "prueba": "copa ancha y redonda en la aérea de 1982, sin hoja en febrero de 1983: caduco de hoja ancha, no ciprés; especie supuesta"
+  },
+  {
+   "x": -19.5,
+   "y": -553.0,
+   "alto": 12.5,
+   "radio": 6.0,
+   "especie": "Quercus nigra",
+   "ve": "copa gris grande junto al paseo sur; ejemplar identificado hoy a 5 m (error del GPS, 12 m)",
+   "prueba": "copa ancha y redonda en la aérea de 1982, sin hoja en febrero de 1983: caduco de hoja ancha, no ciprés; especie supuesta"
+  },
+  {
+   "x": -8.5,
+   "y": -553.0,
+   "alto": 12.0,
+   "radio": 5.6,
+   "especie": "Quercus nigra",
+   "ve": "copa gris grande, pareja de la anterior",
+   "prueba": "copa ancha y redonda en la aérea de 1982, sin hoja en febrero de 1983: caduco de hoja ancha, no ciprés; especie supuesta"
+  },
+  {
+   "x": 42.5,
+   "y": -549.5,
+   "alcorque": true,
+   "alto": 14.0,
+   "radio": 4.6,
+   "especie": "Taxodium distichum",
+   "ve": "copa gris grande en el extremo este del paseo sur, dentro del pavimento: se planta en alcorque",
+   "prueba": "alto, estrecho y de copa clara en la aérea de 1982, sin hoja en febrero de 1983: porte de ciprés calvo; especie supuesta"
+  },
+  {
+   "x": 70.0,
+   "y": -538.0,
+   "alto": 9.0,
+   "radio": 2.8,
+   "especie": "Taxodium distichum",
+   "ve": "copa gris estrecha al sudeste; dos ejemplares identificados hoy a 12 m",
+   "prueba": "copa estrecha en 1982, gris en febrero de 1983; dos identificados hoy a 15 m; especie supuesta"
+  },
+  {
+   "x": -52.0,
+   "y": -556.0,
+   "alto": 10.5,
+   "radio": 3.2,
+   "especie": "Taxodium distichum",
+   "ve": "copa gris al oeste del paseo sur, apartada del agua",
+   "prueba": "alto, estrecho y de copa clara en la aérea de 1982, sin hoja en febrero de 1983: porte de ciprés calvo; especie supuesta"
+  },
+  {
+   "x": 106.5,
+   "y": -446.5,
+   "alto": 11.0,
+   "radio": 3.8,
+   "especie": "Quercus nigra",
+   "ve": "banda gris pegada a la orilla este, mitad norte",
+   "prueba": "copa cerrada dentro del bosque en 1982: no se distingue; especie supuesta"
+  },
+  {
+   "x": 107.0,
+   "y": -455.0,
+   "alto": 11.5,
+   "radio": 4.0,
+   "especie": "Quercus nigra",
+   "ve": "banda gris pegada a la orilla este, mitad sur",
+   "prueba": "copa cerrada dentro del bosque en 1982: no se distingue; especie supuesta"
+  },
+  {
+   "x": -112.8,
+   "y": -501.7,
+   "alto": 11.0,
+   "radio": 4.8,
+   "especie": "Fraxinus pennsylvanica",
+   "ve": "copa gris grande detrás del paseo oeste, grupo de tres; sigue en 1995"
+  },
+  {
+   "x": -121.0,
+   "y": -505.0,
+   "alto": 10.5,
+   "radio": 4.5,
+   "especie": "Fraxinus pennsylvanica",
+   "ve": "copa gris del mismo grupo de tres; la tercera ya estaba en el censo, a 8 m"
+  },
+  {
+   "x": -432.7,
+   "y": 78.0,
+   "alto": 7.5,
+   "radio": 2.4,
+   "especie": "Liquidambar styraciflua",
+   "prueba": "identificado hoy en el sitio; en la aérea de 1983 es césped. Puesto porque lo pide el usuario",
+   "ve": "iNaturalist 15015939, error del GPS 6 m"
+  },
+  {
+   "x": -98.0,
+   "y": -389.0,
+   "alto": 10.0,
+   "radio": 4.8,
+   "especie": "Quercus virginiana",
+   "ve": "copa rojiza ancha al oeste del canal del puente; ya no está en 1995"
+  }
+ ],
+ "cambios": [
+  {
+   "x": 73.5,
+   "y": -441.5,
+   "especie": "Quercus nigra",
+   "alto": 9.5,
+   "ve": "gris en 1983, no roja como un roble vivo; cuatro cipreses identificados hoy alrededor de la cala",
+   "prueba": "copa ancha y redonda en la aérea de 1982, sin hoja en febrero de 1983: caduco de hoja ancha, no ciprés; especie supuesta"
+  },
+  {
+   "x": 59.5,
+   "y": -430.5,
+   "especie": "Taxodium distichum",
+   "alto": 6.5,
+   "ve": "gris en 1983; ejemplar identificado hoy a 4 m (error del GPS, 10 m)",
+   "prueba": "árbol pequeño y estrecho en 1982; ciprés identificado hoy a 4 m (error del GPS, 10 m); especie supuesta"
+  },
+  {
+   "x": -51.5,
+   "y": -580.5,
+   "especie": "Taxodium distichum",
+   "alto": 12.5,
+   "prueba": "alto, estrecho y de copa clara en la aérea de 1982, sin hoja en febrero de 1983: porte de ciprés calvo; especie supuesta",
+   "ve": "pareja del de (-52, -556), junto al aparcamiento"
+  },
+  {
+   "x": 100.5,
+   "y": -485.1,
+   "especie": "Taxodium distichum",
+   "alto": 11.0,
+   "prueba": "ciprés identificado hoy a 9 m (error del GPS, 3 m); en 1982 no se distingue del bosque; especie supuesta",
+   "ve": "gris en 1983"
+  },
+  {
+   "x": 74.01,
+   "y": 77.3,
+   "especie": "Liquidambar styraciflua",
+   "alto": 13.4,
+   "prueba": "liquidámbar identificado hoy a 3 m (error del GPS, 20 m); especie supuesta",
+   "ve": "marcado en datos/liquidambar.json"
+  }
+ ],
+ "quita": [
+  {
+   "x": 282.5,
+   "y": 20.5,
+   "ve": "césped liso en 1983"
+  },
+  {
+   "x": 288.5,
+   "y": 20.5,
+   "ve": "césped liso en 1983"
+  },
+  {
+   "x": -63.5,
+   "y": -506.5,
+   "ve": "era el rebrote de 1995 de la copa grande de 1983, que se pone en su sitio"
+  },
+  {
+   "x": 77.5,
+   "y": -561.5,
+   "ve": "explanada sin árboles en la aérea de 1982: el ciprés identificado hoy es posterior"
+  },
+  {
+   "x": 75.5,
+   "y": -524.5,
+   "ve": "orilla despejada en la aérea de 1982"
+  }
+ ]
+}

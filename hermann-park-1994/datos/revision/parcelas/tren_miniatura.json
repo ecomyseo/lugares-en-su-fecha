@@ -1,0 +1,73 @@
+{
+ "id": "tren_miniatura",
+ "buscado": [
+  "estación, túnel, locomotora, vagones y colores",
+  "locomotora 982"
+ ],
+ "encontrado": [
+  {
+   "que": "La 982 en la orilla este con su ténder, locomotora negra, rótulo blanco «SOUTHERN PACIFIC» en el ténder y «982» en la cabina; mira al sur.",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Detalles: boca de túnel imitando roca junto a la vía, y andén cubierto con un coche de morro blanco (fotos pequeñas sin rótulo; la identificación como tren del parque es por lo que se ve).",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Entre 1982 y 1985 la 982 se cercó con una verja de hierro negra y se añadió una pasarela peatonal junto al puente del tren; vídeos domésticos del 9/3/1985 y de 1989.",
+   "enlace": "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+   "fecha": "1982-1989",
+   "autor": "PBworks «The Secret» (fuente no oficial)"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "La 982 estaba con ténder.",
+   "donde": "orilla este del lago",
+   "prueba": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)",
+   "que_hacer": "Poner locomotora y ténder con los rótulos blancos (cierra la duda «con o sin ténder»)."
+  },
+  {
+   "que": "Verja de hierro negra alrededor de la 982.",
+   "donde": "orilla este del lago",
+   "prueba": "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History (1985)",
+   "que_hacer": "Poner la verja si no está."
+  }
+ ],
+ "sin_prueba": [
+  "Libreas y número de trenes en 1994",
+  "Aspecto de la estación en 1994",
+  "Los vídeos de 1985 y 1989 no se han visto en esta ronda",
+  "Verja de la 982: solo fuente no oficial"
+ ],
+ "cambiado": [
+  "Comprobado en render: 982 con ténder, «SOUTHERN PACIFIC» en blanco, «982» en la cabina y verja negra; ya estaban modelados. Tren regenerado con las cotas de terreno actuales."
+ ],
+ "revision_1981": {
+  "fecha_objetivo": "17/10/1981",
+  "buscado": [
+   "aéreas y mapa de 1981 y 1982",
+   "Cite, primavera 1983 (tres artículos)",
+   "aérea de 1964 y de noviembre de 1979",
+   "fecha de inicio de la obra (dos búsquedas web)"
+  ],
+  "encontrado": [
+   "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg (1981)",
+   "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+   "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1983)",
+   "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)"
+  ],
+  "sin_prueba": [
+   "No hay fecha de inicio de la remodelación del lago: Cite dice «entre 1981 y 1982». Si en octubre de 1981 ya estaba vaciado, el escenario debería cambiar.",
+   "La aérea de 1981 de PBworks no tiene mes ni autor.",
+   "Orilla de 1981 a la altura de los ojos: sin foto. Tierra natural y canto de hormigón en el sur son interpretación de la planta.",
+   "Barandilla del borde sur: se ve una línea en 1964 (fuera de fechas) y no se distingue en 1981; no se pone.",
+   "Muelles de pesca en T: visibles en 1964, no en la aérea de 1981; no se ponen."
+  ],
+  "cambiado": "982 en el sureste del lago (68, -564), morro al oeste, con alambrada; sin pasarela junto al puente; trazado igual. La verja negra y la orilla este son de 1982-1985."
+ }
+}

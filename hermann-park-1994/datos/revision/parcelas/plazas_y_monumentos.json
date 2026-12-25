@@ -1,0 +1,83 @@
+{
+ "zona": "Glorieta y plaza de Sam Houston; plaza del obelisco; Dick Dowling; casa de los pioneros",
+ "buscado": [
+  "monumento a Sam Houston",
+  "obelisco Pioneer",
+  "estatua Dick Dowling",
+  "casa de troncos de los pioneros",
+  "mástil y bandera",
+  "plazoleta de George Hermann"
+ ],
+ "hallado": [
+  {
+   "dato": "Obelisco de granito Pioneer Memorial en la plaza Molly Ann Smith, entre la fuente de reflexión y el McGovern Lake",
+   "fecha": "dedicado en 1936",
+   "fuente_url": "https://hermannpark.org/?p=5446",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Monumento a Sam Houston: estatua ecuestre de bronce de Enrico Cerracchio sobre arco de granito de Frank Teich",
+   "fecha": "dedicado el 16 de agosto de 1925",
+   "fuente_url": "https://hermannpark.org/?p=5495",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Estatua de George Hermann colocada en el parque (ubicación no dada)",
+   "fecha": "1981",
+   "fuente_url": "https://hermannpark.org/hermann-park-history-guide/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Estatua de Dick Dowling en la entrada sur, con marcador del condado",
+   "fecha": "sin fecha de instalación; el marcador la clasifica en 1893-1919",
+   "fuente_url": "https://historicalcommission.harriscountytx.gov/Historical-Markers/Historical-Marker-Inventory/Marker-Details/00220",
+   "seguridad": "probable"
+  }
+ ],
+ "falta": [
+  "Ubicación y fecha de la plazoleta de Hermann en 1994 (el hueco sigue sin prueba)",
+  "Mástil y bandera (ninguna fuente hallada)",
+  "Casa de los pioneros: fecha de la casa de troncos y estado en 1994 (el dato de 1936 se vio en búsqueda sin URL leída)",
+  "Aérea o foto de la glorieta antes de 1995",
+  "Farolas, bancos y papeleras de la plaza"
+ ],
+ "nota": "Las dos primeras fichas vienen de resultados de búsqueda y no se abrieron en la página: sin prueba hasta leerlas.",
+ "id": "plazas_y_monumentos",
+ "encontrado": [
+  {
+   "que": "Monumento a George H. Hermann (1980-1981): estatua de bronce de pie, de Lonnie Edwards, dentro de una fuente rodeada de una plazoleta de granito, en la esquina de Fannin Street con Outer Belt Drive.",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "primavera de 1983 (fotos de diciembre de 1982 y febrero de 1983)",
+   "autor": "Stephen Fox, Cite, pp. 18-21; fotos de Paul Hester y Harper Leiper"
+  },
+  {
+   "que": "La glorieta de Sam Houston con coches aparcados alrededor y en la tierra, y una farola alta de brazo curvo.",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Junto a la glorieta, macizo de agaves y yucas (foto con la estatua al fondo).",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "El monumento a George Hermann está probado en su sitio antes de 1995 y el inventario lo da como dudoso.",
+   "donde": "esquina de Fannin y Outer Belt Drive (x -462, y -702)",
+   "prueba": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1983)",
+   "que_hacer": "Ponerlo: fuente, plazoleta de granito y estatua de bronce sobre pedestal."
+  }
+ ],
+ "sin_prueba": [
+  "Sitio exacto del macizo de agaves",
+  "Mástil y bandera",
+  "Forma del vaso y del pedestal, orientación (suroeste) y rasgos de la estatua de Hermann"
+ ],
+ "cambiado": [
+  "Monumento a George H. Hermann en (-460, -708): plazoleta octogonal de granito de 15 m, vaso de fuente de 9 m, pedestal con nombre y estatua de bronce de pie (ortofotos de 1983 y 1995; Cite, 1983)."
+ ],
+ "revision_1981": "Fecha cambiada a octubre de 1981: ver datos/cambios_1981_edificios.json. Lo encontrado de 1994-1995 en esta ficha ya no manda."
+}

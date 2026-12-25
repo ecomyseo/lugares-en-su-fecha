@@ -1,0 +1,9 @@
+[
+ {"id": "terreno_posterior", "duda": "No se ha encontrado un modelo de elevación anterior a 1995 a resolución útil. El terreno es del lidar de 2001.", "afecta": "lago, campo de golf, zoo, jardín japonés, entorno del teatro", "que_hacer": "Donde la ortofoto de 1995 no coincida con 2001 (orillas, calles de golf, montículos, recintos del zoo), manda la ortofoto y se alisa el terreno."},
+ {"id": "lago_2001", "duda": "Según el encargo, el lago McGovern se amplió a partir de 1995. No está comprobado si en octubre de 2001 el lidar recoge ya el vaso ampliado; su interior va interpolado (cota de entorno en torno a 11,7 m).", "afecta": "cota de orilla y profundidad", "que_hacer": "Usar la orilla de la ortofoto de 23/01/1995 como contorno y fijar el agua plana por debajo de la orilla."},
+ {"id": "golf_rehecho", "duda": "Según el encargo, el campo de golf se rehízo después de 1995; la fecha de la obra no se ha verificado, así que las ondulaciones de 2001 pueden no ser las de 1994.", "afecta": "mitad este del parque"},
+ {"id": "bayou", "duda": "No comprobado si la sección de Brays Bayou cambió entre 1994 y 2001 (hubo obras hidráulicas posteriores en la cuenca).", "afecta": "sureste"},
+ {"id": "color_real", "duda": "La ortofoto de 1995 es infrarrojo color: no da colores reales de tejados, pavimentos ni agua.", "afecta": "materiales", "que_hacer": "Sacar colores de fotografías a pie de calle anteriores a 1995."},
+ {"id": "relieve_edificios", "duda": "La clasificación del lidar deja puntos de tejado como suelo; se han quitado con las huellas de edificios de OSM de hoy y un filtro morfológico. Quedan bultos fuera del parque (centro médico, al suroeste).", "afecta": "entorno exterior"},
+ {"id": "topo_1995", "duda": "No se sabe la fecha de revisión de la hoja Bellaire edición 1995; no usarla como prueba sin mirarla.", "afecta": "mapas"}
+]

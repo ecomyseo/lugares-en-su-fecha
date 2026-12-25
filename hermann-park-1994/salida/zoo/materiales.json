@@ -1,0 +1,54 @@
+{
+ "zoo_rotulo": {
+  "tipo": "opaco",
+  "color": "tex/rotulos.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.6
+ },
+ "zoo_torsion": {
+  "tipo": "recortado",
+  "color": "tex/torsion.png",
+  "normal": "tex/torsion_n.png",
+  "color_vertice": true,
+  "lado_m": 0.5656854248,
+  "media": [
+   0.34,
+   0.37,
+   0.36
+  ],
+  "rugosidad": 0.45,
+  "metal": 0.6
+ },
+ "zoo_torsion_puntas": {
+  "tipo": "recortado",
+  "color": "tex/torsion_puntas.png",
+  "normal": "tex/torsion_puntas_n.png",
+  "color_vertice": true,
+  "lado_m": 0.5656854248,
+  "media": [
+   0.34,
+   0.37,
+   0.36
+  ],
+  "rugosidad": 0.45,
+  "metal": 0.6
+ },
+ "zoo_cebra": {
+  "tipo": "opaco",
+  "color": "tex/cebra.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.3,
+   0.29,
+   0.27
+  ],
+  "rugosidad": 0.85
+ }
+}

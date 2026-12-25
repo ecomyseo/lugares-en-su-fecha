@@ -1,0 +1,35 @@
+{
+ "_nota": "Nivel de las láminas de agua en m NAVD88. Salen del lidar de 2001 (percentiles bajos dentro de cada vaso y cota de la orilla); la del estanque largo y las del jardín son supuestas a partir de la orilla.",
+ "lago": {
+  "nivel": 11.4,
+  "poligono": "lago_mcgovern"
+ },
+ "largo": {
+  "nivel": 11.35,
+  "poligono": "estanque_largo"
+ },
+ "golf_norte": {
+  "nivel": 10.75,
+  "poligono": "golf_estanque_norte"
+ },
+ "golf_central": {
+  "nivel": 10.72,
+  "poligono": "golf_estanque_central"
+ },
+ "golf_sur": {
+  "nivel": 10.75,
+  "poligono": "golf_estanque_sur"
+ },
+ "jardin_oeste": {
+  "nivel": 12.25,
+  "poligono": "japones_estanque_oeste"
+ },
+ "jardin_este": {
+  "nivel": 11.85,
+  "poligono": "japones_estanque_este"
+ },
+ "bayou": {
+  "nivel": 2.2,
+  "poligono": null
+ }
+}

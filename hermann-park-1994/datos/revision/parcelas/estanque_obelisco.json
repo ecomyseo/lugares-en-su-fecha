@@ -1,0 +1,65 @@
+{
+ "id": "estanque_obelisco",
+ "buscado": [
+  "borde del estanque largo",
+  "altura y entorno del obelisco",
+  "hileras de árboles"
+ ],
+ "encontrado": [
+  {
+   "que": "Foto del estanque largo mirando al obelisco: orilla de tierra y hierba sin bordillo de piedra ni hormigón visible, esquinas redondeadas en el extremo cercano, aves en el agua; césped ancho a los lados, hileras de robles y pinos detrás.",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Estanque largo y estrecho flanqueado por anchas márgenes de césped que forman un paseo; hileras simples de robles de Virginia; al oeste, grupos de pinos.",
+   "enlace": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Drexel Turner, Cite (Rice Design Alliance), pp. 24-27"
+  },
+  {
+   "que": "El obelisco (Pioneer Memorial Shaft) es de granito rosa y mide 50 pies (15,2 m); está en el extremo sur del estanque.",
+   "enlace": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Drexel Turner, Cite (Rice Design Alliance), pp. 24-27"
+  },
+  {
+   "que": "Segunda cita: obelisco de granito de 50 pies de alto.",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "primavera de 1983 (fotos de diciembre de 1982 y febrero de 1983)",
+   "autor": "Stephen Fox, Cite, pp. 18-21; fotos de Paul Hester y Harper Leiper"
+  },
+  {
+   "que": "El estanque «nunca se terminó de construir» y estaba deteriorado; los bordes de piedra labrada y el fondo negro son de la obra de 2001.",
+   "enlace": "http://georgekessler.org/images/hermann/FHP_Plan.pdf",
+   "fecha": "hacia 2000 (describe obras posteriores a 1995)",
+   "autor": "Friends of Hermann Park, Action Plan 2000"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "El obelisco mide unos 15,2 m (50 pies), no unos 11 m.",
+   "donde": "obelisco() en salida/lago/gen.py",
+   "prueba": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf y https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1983)",
+   "que_hacer": "Escalar el fuste hasta 15,2 m de alto total y revisar proporciones."
+  },
+  {
+   "que": "El estanque largo no tenía bordillo de hormigón: borde de tierra y hierba.",
+   "donde": "estanque_largo() en salida/lago/gen.py",
+   "prueba": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983); http://georgekessler.org/images/hermann/FHP_Plan.pdf (los bordes de piedra son obra de 2001)",
+   "que_hacer": "Quitar la franja de coronación de hormigón y dejar margen de hierba y tierra."
+  }
+ ],
+ "sin_prueba": [
+  "Foto del estanque entre 1990 y 1994 que confirme que siguió sin bordillo",
+  "Plaza y pavimento al pie del obelisco en 1994",
+  "Profundidad y color del agua",
+  "Proporciones del obelisco (foto de 2012 llevada a 15,2 m)"
+ ],
+ "cambiado": [
+  "Obelisco a 15,2 m (50 pies).",
+  "Estanque largo sin coronación de hormigón: orilla de tierra y hierba casi a ras del agua."
+ ],
+ "revision_1981": "Fecha cambiada a octubre de 1981: ver datos/cambios_1981_edificios.json. Lo encontrado de 1994-1995 en esta ficha ya no manda."
+}

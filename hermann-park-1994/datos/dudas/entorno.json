@@ -1,0 +1,16 @@
+{
+ "tema": "entorno",
+ "dudas": [
+  {"que": "Puentes de Almeda y MacGregor: número y posición de las pilas, vigas, pretil, barandal y marcas viales", "estado": "supuesto; falta foto a pie anterior a 1995"},
+  {"que": "Almeda: línea fina paralela al oeste del tablero, visible en la sombra de 1995 (¿tubería o pasarela?)", "estado": "no modelada"},
+  {"que": "Casa club del golf: alzados, arcos, color del estuco y cubierta a cuatro aguas", "estado": "supuesto; las fotos actuales son posteriores a la restauración"},
+  {"que": "Naves de mantenimiento y edificio del recinto (x 390-440, y -1390 a -1350): uso, alzados y valla", "estado": "supuesto; en la ortofoto se ve un camino en anillo, no un muro claro"},
+  {"que": "The Parklane: material, color y huecos", "estado": "supuesto; sin foto"},
+  {"que": "Torres: reparto exacto de huecos y remates", "estado": "aproximado sobre fotos posteriores a 2000"},
+  {"que": "Hotel Warwick: qué fachada lleva los balcones curvos y color del ladrillo en 1994", "estado": "supuesto"},
+  {"que": "Casas y bloques con lidar de 2001 que en la ortofoto de 1995 no se distinguen (p. ej. dos junto a x 610, y 165)", "estado": "pueden ser posteriores a enero de 1995; revisar cuadro a cuadro"},
+  {"que": "Edificios que estaban en 1995 y se derribaron antes de 2001", "estado": "faltan"},
+  {"que": "Fachadas, colores y cubiertas de los barrios y del centro médico", "estado": "supuesto"},
+  {"que": "Error en planta de las huellas", "estado": "comprobado a la vista en varios sitios (unos 1-2 m); la medida automática por bordes no es concluyente por las sombras"}
+ ]
+}

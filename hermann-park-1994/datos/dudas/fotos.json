@@ -1,0 +1,47 @@
+[
+ {
+  "id": "fecha-fotos-commons-1994",
+  "duda": "Las fotos de Commons fechadas 20 y 22-01-1994 (Jardín Japonés y Miller Theatre) enseñan follaje de primavera.",
+  "como_resolverlo": "Leer el EXIF y la ficha del autor."
+ },
+ {
+  "id": "procedencia-aereas-wiki",
+  "duda": "Los recortes de 1964, 1981 y 1989 de thesecret.pbworks.com no declaran origen; la captura de 1988 lleva fecha nominal.",
+  "como_resolverlo": "Contrastar con las ortofotos de TxGIO y, la sesión principal, con historicaerials."
+ },
+ {
+  "id": "lago-1989-1994",
+  "duda": "El contorno del lago de 1985, 1988, 1989 y 1992 parece el mismo, pero no hay foto a pie completa de 1994 del lago.",
+  "como_resolverlo": "Comparar con la ortofoto de 1995 del proyecto."
+ },
+ {
+  "id": "arboles-orilla-sur",
+  "duda": "Especie de los árboles jóvenes cónicos de la orilla del lago (1992): posible ciprés de los pantanos, sin probar.",
+  "como_resolverlo": "Inventario de arbolado o planos de plantación."
+ },
+ {
+  "id": "musgo-espanol",
+  "duda": "Robles y otros árboles con musgo colgante al oeste del lago (1989); falta especie de cada árbol.",
+  "como_resolverlo": "Inventario de arbolado."
+ },
+ {
+  "id": "henry-2409",
+  "duda": "El edificio de la foto de 1986 se toma por la casa club del golf; la ficha no se ha confirmado con el nombre.",
+  "como_resolverlo": "Leer la ficha completa y el plano."
+ },
+ {
+  "id": "museo-a-pie",
+  "duda": "No se ha encontrado ninguna foto a pie de la fachada ni de las salas del Museo de Ciencias anterior a 1995; solo aéreas de 1983 y el planetario.",
+  "como_resolverlo": "Archivo del HMNS, Houston Chronicle, Houston Public Library (consulta manual)."
+ },
+ {
+  "id": "golf-reflecting-a-pie",
+  "duda": "Del campo de golf y de Brays Bayou en 1994 no hay fotos a pie.",
+  "como_resolverlo": "Buscar en prensa y archivos del condado."
+ },
+ {
+  "id": "archivos-bloqueados",
+  "duda": "Portal to Texas History (validación Altcha), UH finding aids y Library of Congress (403), Rice (respuesta no JSON) y la búsqueda de HPL (error 500) no se han podido consultar por programa.",
+  "como_resolverlo": "La sesión principal en el navegador."
+ }
+]

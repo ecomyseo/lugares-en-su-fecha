@@ -1,0 +1,57 @@
+{
+ "id": "museo_ciencias",
+ "buscado": [
+  "fachadas, planetario, tambor norte, mariposario Cockrell (1994)"
+ ],
+ "encontrado": [
+  {
+   "que": "Entre San Jacinto y Caroline, delante del museo por Hermann Drive, hay un depósito de agua, una estación de bombeo y una subestación eléctrica.",
+   "enlace": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Drexel Turner, Cite (Rice Design Alliance), pp. 24-27"
+  },
+  {
+   "que": "Aérea de 1983: museo blanco de dos cuerpos con huecos verticales estrechos; cúpula del planetario con un anillo de piezas en la base; al norte, gran cilindro bajo de cubierta plana despiezada y muro con nervios.",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "primavera de 1983 (fotos de diciembre de 1982 y febrero de 1983)",
+   "autor": "Stephen Fox, Cite, pp. 18-21; fotos de Paul Hester y Harper Leiper"
+  },
+  {
+   "que": "El museo y el planetario Burke Baker se terminaron en 1964.",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "primavera de 1983 (fotos de diciembre de 1982 y febrero de 1983)",
+   "autor": "Stephen Fox, Cite, pp. 18-21; fotos de Paul Hester y Harper Leiper"
+  },
+  {
+   "que": "El Cockrell Butterfly Center abrió en julio de 1994; vidrio en cono de tres plantas (las fuentes secundarias discrepan en la altura).",
+   "enlace": "https://en.wikipedia.org/wiki/Houston_Museum_of_Natural_Science",
+   "fecha": "sin fecha (página actual)",
+   "autor": "Wikipedia, leída solo en resumen de búsqueda"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "El «tambor norte» de 39 m es el depósito de agua, no una sala del museo.",
+   "donde": "tambor_norte en salida/museo/gen.py",
+   "prueba": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf y https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1983)",
+   "que_hacer": "Darle aspecto de depósito: muro con nervios, cubierta casi plana de chapas, sin huecos; con el recinto de bombeo y la subestación al lado."
+  },
+  {
+   "que": "La cúpula del planetario lleva un anillo de piezas en su base.",
+   "donde": "planetario",
+   "prueba": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf (1983)",
+   "que_hacer": "Comparar y añadir el anillo."
+  }
+ ],
+ "sin_prueba": [
+  "Fachada de entrada, rótulos y pavimento anteriores a 1995",
+  "Foto del mariposario de 1994",
+  "Alturas, fachadas y equipos del recinto de bombeo; material de la tapia; número de pilastras del depósito"
+ ],
+ "cambiado": [
+  "El tambor norte es ahora un depósito de agua: muro con 36 pilastras, sin huecos, cubierta casi plana con juntas radiales.",
+  "Recinto de bombeo al este: nave de ladrillo en (220, 95), depósito con cúpula en (208, 99) (el disco blanco de la aérea), pórticos de subestación en (196, 108) y tapia.",
+  "Anillo de 48 piezas en el arranque de la cúpula del planetario."
+ ],
+ "revision_1981": "Fecha cambiada a octubre de 1981: ver datos/cambios_1981_edificios.json. Lo encontrado de 1994-1995 en esta ficha ya no manda."
+}

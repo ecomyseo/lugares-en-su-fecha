@@ -1,0 +1,202 @@
+{
+ "momento": "sábado 17 de octubre de 1981",
+ "conclusion": "Lago lleno y con la forma anterior a la remodelación. Cite (1983) solo dice que se remodeló «entre 1981 y 1982»; no hay fecha de inicio de la obra, y la aérea de 1981 no tiene mes.",
+ "cambios": [
+  {
+   "id": "lago_mcgovern",
+   "habia": "contorno de 1995 con muelles",
+   "se_pone": "contorno de datos/lago_1981.json (291 puntos, 21 427 m²), lleno",
+   "prueba": [
+    "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf"
+   ],
+   "fecha_prueba": "1981 / 1983",
+   "confianza": "media"
+  },
+  {
+   "id": "muro_orilla_lago",
+   "habia": "muro con pilastras y barandilla (1982)",
+   "se_pone": "orilla natural de tierra; canto bajo de hormigón solo en el borde sur",
+   "prueba": [
+    "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg",
+    "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf"
+   ],
+   "fecha_prueba": "1981 / 1983",
+   "confianza": "media-baja"
+  },
+  {
+   "id": "muelles_pesca_sur_y_oeste",
+   "habia": "tres muelles sur, muelle oeste con jardinera, pasarelas de la orilla este",
+   "se_pone": "ninguno (obra de 1982)",
+   "prueba": [
+    "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+    "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf"
+   ],
+   "fecha_prueba": "1981 / 12-1982",
+   "confianza": "alta"
+  },
+  {
+   "id": "terraza_norte",
+   "habia": "franja curva de hormigón",
+   "se_pone": "nada",
+   "prueba": [
+    "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg"
+   ],
+   "fecha_prueba": "1981",
+   "confianza": "baja"
+  },
+  {
+   "id": "paseo_sur",
+   "habia": "paseo de 3,9 m que seguía los muelles",
+   "se_pone": "paseo recto de 3 m",
+   "prueba": [
+    "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg",
+    "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History"
+   ],
+   "fecha_prueba": "1981",
+   "confianza": "media"
+  },
+  {
+   "id": "puente_peatonal_brazo",
+   "habia": "pasarela arqueada de madera",
+   "se_pone": "nada: se añadió entre 1982 y 1985",
+   "prueba": [
+    "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+    "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg"
+   ],
+   "fecha_prueba": "1981-1985",
+   "confianza": "alta"
+  },
+  {
+   "id": "surtidor_lago",
+   "habia": "(-65, -483)",
+   "se_pone": "(-58,5, -474); en 1982 se corrió algo al oeste",
+   "prueba": [
+    "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg",
+    "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History"
+   ],
+   "fecha_prueba": "1981",
+   "confianza": "media"
+  },
+  {
+   "id": "locomotora_982",
+   "habia": "orilla este, mirando al sur, verja de hierro",
+   "se_pone": "sureste del lago junto a la entrada del zoo, (68, -564), morro al oeste, con ténder, alambrada",
+   "prueba": [
+    "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg",
+    "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf"
+   ],
+   "fecha_prueba": "1981",
+   "confianza": "alta (sitio), media (alambrada)"
+  },
+  {
+   "id": "puente_tren y recorrido",
+   "habia": "trazado de 1958",
+   "se_pone": "sin cambios",
+   "prueba": [
+    "http://thesecret.pbworks.com/f/1723946924/Image08_Hermann-Park_1981_photo.jpg",
+    "http://thesecret.pbworks.com/w/page/103594203/Hermann%20Park%20History"
+   ],
+   "fecha_prueba": "1981",
+   "confianza": "media"
+  },
+  {
+   "id": "estanque_largo y obelisco",
+   "habia": "orillas de tierra, 15,2 m",
+   "se_pone": "sin cambios",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+    "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf"
+   ],
+   "fecha_prueba": "1983",
+   "confianza": "media"
+  },
+  {
+   "id": "tunel, estacion, trenes (libreas)",
+   "habia": "como estaban",
+   "se_pone": "sin cambios: pruebas de 1983, 1985 y 1989",
+   "prueba": [
+    "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+    "https://youtu.be/4Azy5IRIdzc",
+    "https://youtu.be/vUgQiHIf4Ls"
+   ],
+   "fecha_prueba": "1983-1989",
+   "confianza": "media-baja para 1981"
+  },
+  {
+   "id": "suelo_calzada_noroeste",
+   "habia": "no estaba",
+   "se_pone": "curva de 11 m entre (-186,-180) y (-98,-329)",
+   "prueba": [
+    "datos/base/orto_1983 (17/02/1983)"
+   ],
+   "fecha_prueba": "02/1983",
+   "confianza": "media"
+  },
+  {
+   "id": "suelo_jardin_japones_sendas_y_estanques",
+   "habia": "jardín de 1992",
+   "se_pone": "césped",
+   "prueba": [
+    "datos/base/orto_1983 (17/02/1983)"
+   ],
+   "fecha_prueba": "02/1983",
+   "confianza": "media"
+  },
+  {
+   "id": "suelo_aparcamientos",
+   "habia": "no estaban",
+   "se_pone": "norte del museo y noroeste del zoo",
+   "prueba": [
+    "datos/base/orto_1983 (17/02/1983)"
+   ],
+   "fecha_prueba": "02/1983",
+   "confianza": "media"
+  },
+  {
+   "id": "suelo_plaza_cancer_y_paseos_museo",
+   "habia": "sendas y paseos",
+   "se_pone": "césped",
+   "prueba": [
+    "datos/base/orto_1983 (17/02/1983)"
+   ],
+   "fecha_prueba": "02/1983",
+   "confianza": "media"
+  },
+  {
+   "id": "suelo_colina_miller",
+   "habia": "lazo de 1995",
+   "se_pone": "senda diagonal, bajada norte y anillo",
+   "prueba": [
+    "datos/base/orto_1983 (17/02/1983)"
+   ],
+   "fecha_prueba": "02/1983",
+   "confianza": "media"
+  },
+  {
+   "id": "suelo_huellas_no_existentes",
+   "habia": "abanico, IMAX, galería, bloque noreste, naves del zoo",
+   "se_pone": "sin pavimento",
+   "prueba": [
+    "datos/base/orto_1983 (17/02/1983)"
+   ],
+   "fecha_prueba": "02/1983",
+   "confianza": "media"
+  },
+  {
+   "id": "suelo_patio_servicio_zoo_y_arriates_sur",
+   "habia": "1995",
+   "se_pone": "fuera",
+   "prueba": [
+    "datos/base/orto_1983 (17/02/1983)"
+   ],
+   "fecha_prueba": "02/1983",
+   "confianza": "media"
+  }
+ ],
+ "pendiente_otras_piezas": [
+  "salida/zoo: caminos y plazas de 1995 (patio de servicio del noroeste filtrado solo en el suelo)"
+ ]
+}

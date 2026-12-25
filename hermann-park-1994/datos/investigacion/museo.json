@@ -1,0 +1,3136 @@
+[
+ {
+  "id": "museo_cuerpo_1969",
+  "nombre": "Houston Museum of Natural Science, cuerpo principal de 1969",
+  "tipo": "edificio",
+  "lat": 29.721843,
+  "lon": -95.3894,
+  "poligono": [
+   [
+    29.721932,
+    -95.389884
+   ],
+   [
+    29.722198,
+    -95.389611
+   ],
+   [
+    29.72175,
+    -95.38896
+   ],
+   [
+    29.721494,
+    -95.38915
+   ]
+  ],
+  "medidas": {
+   "largo_m": 75,
+   "ancho_m": 35,
+   "rumbo": "eje largo NO-SE",
+   "plantas_museo_hoy": 4,
+   "alto_m_lidar_2001": 11.6,
+   "detalle_alturas": "cubierta general 11,6 m; partes altas 15,4 m"
+  },
+  "materiales": "prefabricado o piedra clara lisa; cubierta plana gris con casetones y lucernarios",
+  "colores": {
+   "muro": "#d8d3c6",
+   "cubierta": "#8f9294",
+   "rotulo": "#4a4640"
+  },
+  "huecos": "pocas ranuras verticales estrechas junto a la entrada (unas 4) y fila de huecos pequeños bajo el peto (unos 10 visibles en la cara fotografiada)",
+  "rotulos": [
+   "HOUSTON / MUSEUM / of / NATURAL / SCIENCE, en letras oscuras arriba a la derecha (visto en fotos de 2005; no comprobado en 1994)"
+  ],
+  "estado_1994": "si",
+  "fecha_construccion": "1964-1969",
+  "fuente": "Ortofoto NHAP 17/02/1983 y ortofoto de 23/01/1995 (TxGIO); fotos Commons HMNS.jpg (2005) y entrada (2012); búsqueda web (Wikipedia y otras)",
+  "notas": "Planta digitalizada de la ortofoto de 1995 (±3 m). Alto estimado por foto."
+ },
+ {
+  "id": "museo_abanico",
+  "nombre": "Ampliación en abanico (posterior a 1983, anterior a la aérea de 1995)",
+  "tipo": "edificio",
+  "lat": 29.72213,
+  "lon": -95.3899,
+  "poligono": [
+   [
+    29.722279,
+    -95.39014
+   ],
+   [
+    29.722367,
+    -95.389739
+   ],
+   [
+    29.722162,
+    -95.389631
+   ],
+   [
+    29.721923,
+    -95.389863
+   ],
+   [
+    29.721966,
+    -95.389978
+   ],
+   [
+    29.722108,
+    -95.390085
+   ]
+  ],
+  "medidas": {
+   "radio_m_aprox": 40,
+   "alto_m_lidar_2001": 16.9,
+   "detalle_alturas": "cubierta plana a 16,9 m"
+  },
+  "materiales": "muro claro ciego, cubierta plana muy clara",
+  "colores": {
+   "muro": "#d8d3c6",
+   "cubierta": "#d9dde0"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "entre 1983 y 1994",
+  "fuente": "Comparación ortofoto NHAP 17/02/1983 / ortofoto de 23/01/1995 (TxGIO)",
+  "notas": "No existe en 1983. Qué sala aloja no está probado."
+ },
+ {
+  "id": "museo_hexagono",
+  "nombre": "Volumen hexagonal suroeste (posible Wortham IMAX, 1989)",
+  "tipo": "edificio",
+  "lat": 29.721759,
+  "lon": -95.390031,
+  "poligono": [
+   [
+    29.721809,
+    -95.390177
+   ],
+   [
+    29.721889,
+    -95.390069
+   ],
+   [
+    29.721863,
+    -95.389913
+   ],
+   [
+    29.721724,
+    -95.389879
+   ],
+   [
+    29.721623,
+    -95.38999
+   ],
+   [
+    29.721647,
+    -95.39016
+   ]
+  ],
+  "medidas": {
+   "ancho_m": 28,
+   "alto_m_lidar_2001": 15.4,
+   "detalle_alturas": "cubierta a 15,4 m"
+  },
+  "materiales": "muro claro, cubierta plana clara",
+  "colores": {
+   "muro": "#d8d3c6",
+   "cubierta": "#d9dde0"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "entre 1983 y 1994; Wortham IMAX abierto en 1989",
+  "fuente": "Ortofotos 17/02/1983 y 23/01/1995; Wikipedia (IMAX 1989)",
+  "notas": "La identificación de este volumen como IMAX es una hipótesis."
+ },
+ {
+  "id": "museo_galeria_entrada",
+  "nombre": "Grand Entry Hall, galería acristalada de entrada",
+  "tipo": "edificio",
+  "lat": 29.72171,
+  "lon": -95.38958,
+  "poligono": [
+   [
+    29.721874,
+    -95.389893
+   ],
+   [
+    29.721911,
+    -95.389821
+   ],
+   [
+    29.721546,
+    -95.389286
+   ],
+   [
+    29.721472,
+    -95.389356
+   ]
+  ],
+  "medidas": {
+   "largo_m": 65,
+   "ancho_m": 9,
+   "modulos_fachada_visibles": 12,
+   "puertas_dobles": 5,
+   "peldanos": 8,
+   "alto_m_lidar_2001": 11.1,
+   "detalle_alturas": "cubierta a 11,1 m; puntos altos 12,4 m"
+  },
+  "materiales": "muro cortina de vidrio oscuro con perfilería metálica, bandas horizontales rosas, marquesina inclinada de vidrio sobre las puertas; interior con columnas rosadas y cerchas vistas",
+  "colores": {
+   "vidrio": "#2e3d4a",
+   "perfileria": "#3f6f72",
+   "bandas": "#b98278",
+   "columnas": "#c08d80"
+  },
+  "rotulos": [
+   "BURKE BAKER PLANETARIUM / THE FRIEDKIN THEATER (interior, foto 2013)",
+   "COCKRELL BUTTERFLY CENTER (interior, foto 2013)"
+  ],
+  "estado_1994": "si",
+  "fecha_construccion": "entre 1983 y 1994",
+  "fuente": "Ortofotos 17/02/1983 y 23/01/1995; fotos Commons 2005, 2012, 2013",
+  "notas": "Los colores y la carpintería salen de fotos posteriores a 1994. Las pancartas de las fotos son posteriores: no copiarlas."
+ },
+ {
+  "id": "planetario_burke_baker",
+  "nombre": "Burke Baker Planetarium (cúpula)",
+  "tipo": "cupula",
+  "lat": 29.721498,
+  "lon": -95.389723,
+  "medidas": {
+   "diametro_m": 26,
+   "alto_m_lidar_2001": 12.0,
+   "detalle_alturas": "coronación de la cúpula a 12 m"
+  },
+  "materiales": "cúpula de paneles con retícula, unida a la galería de entrada; base de piedra oscura en la puerta interior",
+  "colores": {
+   "cupula": "#8c9aa8",
+   "base": "#4d4b48"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1964 o 1969 según fuente",
+  "fuente": "Ortofotos 17/02/1983 y 23/01/1995; foto Commons de la entrada del planetario (2013)",
+  "notas": "Centro y diámetro medidos en la ortofoto."
+ },
+ {
+  "id": "museo_tambor_norte",
+  "nombre": "Gran volumen circular norte (uso sin identificar)",
+  "tipo": "edificio",
+  "lat": 29.722441,
+  "lon": -95.389448,
+  "medidas": {
+   "diametro_m": 39,
+   "alto_m_lidar_2001": 8.5,
+   "detalle_alturas": "cubierta a 8,5-9 m"
+  },
+  "materiales": "cubierta circular lisa con punto central",
+  "colores": {
+   "cubierta_1995": "#d8cdd4",
+   "cubierta_1983": "#8d9184"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "anterior a 1983",
+  "fuente": "Ortofotos NHAP 17/02/1983 y 1995-96",
+  "notas": "Está en las dos aéreas. No se sabe qué es (¿depósito, sala?). Altura sin medir: comprobar con lidar 2001."
+ },
+ {
+  "id": "museo_bloque_noreste",
+  "nombre": "Bloque noreste (aparcamiento del museo según OSM)",
+  "tipo": "edificio",
+  "lat": 29.72214,
+  "lon": -95.38901,
+  "poligono": [
+   [
+    29.72242,
+    -95.389007
+   ],
+   [
+    29.722233,
+    -95.388703
+   ],
+   [
+    29.721857,
+    -95.389014
+   ],
+   [
+    29.722032,
+    -95.389318
+   ]
+  ],
+  "medidas": {
+   "largo_m": 52,
+   "ancho_m": 35,
+   "alto_m_lidar_2001": 17.0,
+   "detalle_alturas": "entre 15 y 18 m; puntos altos 22 m"
+  },
+  "materiales": "cubierta clara con ranuras y casetones",
+  "colores": {
+   "cubierta": "#dfe3e4",
+   "muro": "#cfcabd"
+  },
+  "estado_1994": "dudoso",
+  "fecha_construccion": "entre 17/02/1983 y 23/01/1995",
+  "fuente": "Ortofoto de 23/01/1995; OpenStreetMap (hoy: parking garage)",
+  "notas": "El volumen existe en 1995; su uso como aparcamiento en 1994 no está probado."
+ },
+ {
+  "id": "mariposario_cockrell",
+  "nombre": "Cockrell Butterfly Center",
+  "tipo": "cono_de_vidrio",
+  "lat": 29.722177,
+  "lon": -95.390309,
+  "medidas": {
+   "diametro_base_m": 32,
+   "alto_m": 21.3,
+   "diametro_boca_superior_m_estimado": 20,
+   "paneles": 600,
+   "alto_m_lidar_2001": 22.0,
+   "detalle_alturas": "coronación a 22 m, coherente con los 70 pies publicados"
+  },
+  "forma": "cono truncado con la boca inclinada; cara principal orientada al suroeste",
+  "materiales": "600 vidrios, ninguno rectangular, sobre cerchas de acero radiales; dentro, cascada de 12-15 m y selva",
+  "colores": {
+   "vidrio": "#9fc0cc",
+   "perfileria": "#e4e6e4"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "abierto en julio de 1994",
+  "fuente": "Christian Science Monitor, 7-2-1995 (70 pies de alto, 105 de diámetro, 600 paneles); ortofoto de 23/01/1995; foto Commons ButterflyArea (2003)",
+  "notas": "AISC Modern Steel 1997 da 75 pies (22,9 m). Remodelado en 2007 y 2023."
+ },
+ {
+  "id": "reloj_sol_cockrell",
+  "nombre": "Cockrell Sundial y su estanque",
+  "tipo": "reloj_de_sol",
+  "lat": 29.721231,
+  "lon": -95.389247,
+  "medidas": {
+   "diametro_plaza_m": 19,
+   "alto_gnomon_m_estimado": 6,
+   "angulo_gnomon_grados": 29.72
+  },
+  "materiales": "cuadrante horizontal de granito; gnomon tetraédrico de granito negro pulido con bola plateada de tres orificios; líneas horarias negras con números romanos, línea parda del mediodía, curvas mensuales y analema plateados; lámina de agua y surtidores alrededor, gradas curvas",
+  "colores": {
+   "gnomon": "#0f1115",
+   "dial": "#e4e2dc",
+   "bola": "#c9ccd0",
+   "linea_mediodia": "#7a5236"
+  },
+  "rotulos": [
+   "WEST y demás puntos cardinales en los bloques piramidales (foto posterior)",
+   "Virginia and Ernest Cockrell, Jr. Memorial Sundial"
+  ],
+  "estado_1994": "si",
+  "fecha_construccion": "septiembre de 1989",
+  "fuente": "Rice Space Institute, HMNS_Sundial_Info.pdf; sundials.co; ortofoto de 23/01/1995; fotos Commons 2005-2009",
+  "notas": "Los surtidores y gradas se ven en fotos posteriores."
+ },
+ {
+  "id": "plaza_entrada",
+  "nombre": "Plaza de entrada del museo",
+  "tipo": "pavimento",
+  "lat": 29.72135,
+  "lon": -95.38935,
+  "materiales": "adoquín rosado con cuadrícula gris, escalinata de granito, barandillas metálicas, bancos de hormigón, jardineras",
+  "colores": {
+   "adoquin": "#b98a7c",
+   "cuadricula": "#85827e",
+   "peldanos": "#c9c6c0"
+  },
+  "estado_1994": "dudoso",
+  "fuente": "Fotos Commons 2005 y 2012",
+  "notas": "El dibujo del pavimento no está probado para 1994."
+ },
+ {
+  "id": "dinosaurio_exterior",
+  "nombre": "Dinosaurio exterior",
+  "tipo": "escultura",
+  "estado_1994": "dudoso",
+  "fuente": "Búsqueda web del 24-12-2026 y fotos 2005-2012",
+  "notas": "No se ha encontrado prueba de ningún dinosaurio al aire libre en 1994. No modelarlo sin foto."
+ },
+ {
+  "id": "monumento_sam_houston",
+  "nombre": "Sam Houston Monument",
+  "tipo": "estatua_ecuestre_sobre_arco",
+  "lat": 29.721567,
+  "lon": -95.390947,
+  "medidas": {
+   "figura_bronce_m": {
+    "alto": 6.1,
+    "largo": 6.1,
+    "ancho": 2.7
+   },
+   "arco_granito_m": {
+    "alto": 7.6,
+    "ancho": 5.5,
+    "fondo": 2.7
+   }
+  },
+  "materiales": "arco de granito gris con cornisa y friso, talla de Frank Teich; jinete de bronce oscuro que señala con el brazo, caballo con una mano levantada; montículo de césped y escalinata",
+  "colores": {
+   "granito": "#c4c3bd",
+   "bronce": "#2f3330"
+  },
+  "rotulos": [
+   "HOUSTON en el costado del arco (inscripción completa sin transcribir)"
+  ],
+  "estado_1994": "si",
+  "fecha_construccion": "inaugurado el 16-8-1925, escultor Enrico Cerracchio",
+  "fuente": "Wikipedia; World Heritage USA; fotos Commons 2008 y 2013; ortofoto de 23/01/1995",
+  "notas": "Los bolardos verdes y el adoquinado de la foto de 2008 no están probados para 1994."
+ },
+ {
+  "id": "glorieta_sam_houston",
+  "nombre": "Glorieta del monumento",
+  "tipo": "glorieta",
+  "lat": 29.721567,
+  "lon": -95.390947,
+  "medidas": {
+   "diametro_exterior_calzada_m": 100,
+   "diametro_cesped_m": 83,
+   "diametro_paseo_circular_interior_m": 39,
+   "ancho_paseo_norte_sur_m": 11
+  },
+  "materiales": "calzada clara, césped, paseo central norte-sur; coches aparcados en el arco sur; cuatro manchas de arbolado o setos simétricos",
+  "colores": {
+   "cesped": "#6f7a45",
+   "paseo": "#a7a49c"
+  },
+  "estado_1994": "si",
+  "fuente": "Ortofoto de 23/01/1995 (TxGIO), medidas sobre píxel de 1 m",
+  "notas": "En enero el césped se ve apagado."
+ },
+ {
+  "id": "fuente_mecom",
+  "nombre": "Mecom Fountain",
+  "tipo": "fuente",
+  "lat": 29.724032,
+  "lon": -95.390943,
+  "medidas": {
+   "largo_vaso_m": 57,
+   "ancho_vaso_m": 25,
+   "surtidores_principales": 3,
+   "centros_surtidores": [
+    [
+     29.724185,
+     -95.390826
+    ],
+    [
+     29.724032,
+     -95.390943
+    ],
+    [
+     29.723869,
+     -95.391077
+    ]
+   ]
+  },
+  "materiales": "vaso alargado de hormigón en dos niveles, surtidor central alto con corona de chorros y dos menores en los extremos; anillo de césped y calzada alrededor",
+  "colores": {
+   "hormigon": "#d3c6ab",
+   "agua": "#5d8a94"
+  },
+  "rotulos": [
+   "MECOM FOUNTAIN en letras oscuras en el canto del vaso"
+  ],
+  "estado_1994": "si",
+  "fecha_construccion": "1964, Eugene Werlin",
+  "fuente": "Wikipedia; ortofoto de 23/01/1995; foto Commons (41913)",
+  "notas": "Alterada en 2016: rótulo y acabados de las fotos recientes no probados para 1994."
+ },
+ {
+  "id": "garden_center_pabellon",
+  "nombre": "Houston Garden Center",
+  "tipo": "edificio",
+  "lat": 29.72167,
+  "lon": -95.388,
+  "poligono": [
+   [
+    29.721747,
+    -95.388102
+   ],
+   [
+    29.721751,
+    -95.387906
+   ],
+   [
+    29.721589,
+    -95.387902
+   ],
+   [
+    29.721585,
+    -95.388098
+   ]
+  ],
+  "medidas": {
+   "ancho_m": 19,
+   "fondo_m": 18,
+   "plantas": 1,
+   "alto_m_estimado": 5
+  },
+  "materiales": "pabellón de una planta con columnas de estilo clásico y muchas ventanas, sala de reuniones y exposiciones; cubierta oscura, planta en U en la aérea",
+  "colores": {
+   "cubierta": "#4a4c4c",
+   "muro": "sin dato"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1941, proyecto de William Ward Watkin (1938); cerrado en 2013",
+  "fuente": "Living New Deal; búsqueda web; ortofoto de 23/01/1995",
+  "notas": "Living New Deal lo sitúa en 29.72087,-95.38653 (1500 Hermann Dr); la forma digitalizada es la construcción visible en la aérea y su identificación es dudosa. No se ha visto foto."
+ },
+ {
+  "id": "garden_center_fuente",
+  "nombre": "Fuente circular del jardín del Garden Center",
+  "tipo": "fuente_o_parterre",
+  "lat": 29.721619,
+  "lon": -95.3877,
+  "medidas": {
+   "diametro_m": 15
+  },
+  "estado_1994": "si",
+  "fuente": "Ortofoto de 23/01/1995",
+  "notas": "Anillo claro; que tenga agua no está probado."
+ },
+ {
+  "id": "garden_center_rosaleda",
+  "nombre": "Rosaleda y jardines del Garden Center",
+  "tipo": "jardin",
+  "lat": 29.72087,
+  "lon": -95.38653,
+  "estado_1994": "dudoso",
+  "fuente": "Living New Deal; ortofoto de 23/01/1995",
+  "notas": "En la aérea hay paseos curvos concéntricos al este del aparcamiento semicircular y sendas radiales alrededor del pabellón. Cuál era la rosaleda no está probado."
+ },
+ {
+  "id": "estatuas_garden_center",
+  "nombre": "Estatuas del jardín (Dawn, 1971, Helen Journeay; Lillian Schnitzer Fountain, 1875)",
+  "tipo": "escultura",
+  "lat": 29.72078,
+  "lon": -95.38724,
+  "estado_1994": "dudoso",
+  "fecha_construccion": "Dawn 1971",
+  "fuente": "Búsqueda web; OpenStreetMap (posiciones actuales)",
+  "notas": "Dawn se instaló en la entrada del Garden Center; la posición de hoy es la de los Centennial Gardens. Gandhi (2004), Martin Luther King (2007) y Confucio (2009) NO existían."
+ },
+ {
+  "id": "pabellon_amistad",
+  "nombre": "Friendship Pavilion (regalo de Taipéi)",
+  "tipo": "pabellon",
+  "lat": 29.72026,
+  "lon": -95.38723,
+  "medidas": {
+   "diametro_m": 10
+  },
+  "estado_1994": "dudoso",
+  "fecha_construccion": "colocado en el Garden Center en 1978",
+  "fuente": "Hermann Park Conservancy vía búsqueda web; OpenStreetMap",
+  "notas": "Estaba en el Garden Center; la posición actual puede no ser la de 1994."
+ },
+ {
+  "id": "aparcamiento_semicircular",
+  "nombre": "Aparcamiento en semicírculo al sur del Garden Center",
+  "tipo": "aparcamiento",
+  "lat": 29.720822,
+  "lon": -95.387367,
+  "medidas": {
+   "radio_exterior_m": 68,
+   "ancho_calzada_m": 30
+  },
+  "materiales": "asfalto claro, coches, centro con montículo de césped y árboles",
+  "estado_1994": "si",
+  "fuente": "Ortofoto de 23/01/1995",
+  "notas": "Sirve al Miller Outdoor Theatre y al museo."
+ },
+ {
+  "id": "warwick_towers",
+  "nombre": "Warwick Towers, 1111 Hermann Drive",
+  "tipo": "torres_gemelas",
+  "lat": 29.7237,
+  "lon": -95.38945,
+  "medidas": {
+   "plantas": 30,
+   "alto_m_estimado": 100
+  },
+  "materiales": "hormigón blanco con huecos en retícula regular",
+  "colores": {
+   "fachada": "#e2ded3",
+   "vidrio": "#4a525a"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1982-1984",
+  "fuente": "SkyscraperPage, HAR, warwicktowers.com (dice 33 plantas); foto Commons TMC1.JPG (2007)",
+  "notas": "El height=14 de OSM es erróneo. Número de huecos sin contar en detalle."
+ },
+ {
+  "id": "hotel_warwick",
+  "nombre": "Hotel Warwick (hoy Hotel ZaZa), junto a la fuente Mecom",
+  "tipo": "edificio",
+  "lat": 29.72415,
+  "lon": -95.39014,
+  "medidas": {
+   "plantas_estimadas": 12
+  },
+  "materiales": "ladrillo rojizo con esquinas y cornisas claras",
+  "colores": {
+   "ladrillo": "#a8604a",
+   "piedra": "#ddd3c2"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1925",
+  "fuente": "OpenStreetMap (start_date); búsqueda web (Mecom lo compró en 1962); foto TMC1.JPG",
+  "notas": "Atribuir a este hotel el edificio de ladrillo de la foto es interpretación. Rótulo de 1994 sin comprobar."
+ },
+ {
+  "id": "torre_parklane",
+  "nombre": "The Parklane",
+  "tipo": "torre",
+  "lat": 29.71898,
+  "lon": -95.38338,
+  "medidas": {
+   "plantas": 35
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1983",
+  "fuente": "Búsqueda web (promotora Tema Development); OpenStreetMap",
+  "notas": "Materiales y color sin documentar."
+ },
+ {
+  "id": "torre_1400_hermann",
+  "nombre": "1400 Hermann",
+  "tipo": "torre",
+  "medidas": {
+   "plantas": 17
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1957",
+  "fuente": "apartments.com, HAR, highrises.com",
+  "notas": "Posición exacta sin fijar."
+ },
+ {
+  "id": "park_plaza_hospital",
+  "nombre": "Park Plaza Hospital, 1313 Hermann Drive",
+  "tipo": "hospital",
+  "estado_1994": "si",
+  "fecha_construccion": "abierto hacia 1975",
+  "fuente": "DoctorHelps y descripción de HCA en Yelp",
+  "notas": "Plantas, fachada y rótulo de 1994 sin documentar. Posición: dirección postal."
+ },
+ {
+  "id": "childrens_museum",
+  "nombre": "Children's Museum of Houston, 1500 Binz",
+  "tipo": "museo",
+  "lat": 29.72259,
+  "lon": -95.38524,
+  "estado_1994": "si",
+  "fecha_construccion": "noviembre de 1992, Venturi y Scott Brown",
+  "fuente": "cmhouston.org y Wikipedia vía búsqueda web",
+  "notas": "Ampliado en 2007: usar la planta de la aérea de 1995, no la de OSM."
+ },
+ {
+  "id": "hermann_professional",
+  "nombre": "Hermann Professional Building (Medical Center)",
+  "tipo": "torre",
+  "medidas": {
+   "plantas": 15
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1949",
+  "fuente": "Rice Design Alliance; Texas Historical Commission (torre de 14 plantas)",
+  "notas": "Color y posición sin fijar."
+ },
+ {
+  "id": "scurlock_tower",
+  "nombre": "Scurlock Tower",
+  "tipo": "torre",
+  "lat": 29.7107,
+  "lon": -95.40064,
+  "medidas": {
+   "plantas": 21
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1980",
+  "fuente": "Houston Methodist, historia; OpenStreetMap",
+  "notas": "Telón de fondo lejano."
+ },
+ {
+  "id": "smith_tower",
+  "nombre": "Smith Tower (Methodist)",
+  "tipo": "torre",
+  "lat": 29.71142,
+  "lon": -95.40004,
+  "medidas": {
+   "plantas": 26
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1988-1989",
+  "fuente": "Rice Design Alliance; Skyscraper Center; OpenStreetMap",
+  "notas": "El height=112 de OSM sirve de referencia."
+ },
+ {
+  "id": "stlukes_medical_tower",
+  "nombre": "St. Luke's Medical Tower (O'Quinn)",
+  "tipo": "torre",
+  "lat": 29.70924,
+  "lon": -95.40204,
+  "medidas": {
+   "plantas": "25-29 según fuente"
+  },
+  "estado_1994": "si",
+  "fecha_construccion": "1990-1991",
+  "fuente": "Kendall/Heaton; Rice Design Alliance; OpenStreetMap",
+  "notas": "Silueta y colores a documentar con foto."
+ },
+ {
+  "id": "centennial_gardens",
+  "nombre": "McGovern Centennial Gardens",
+  "tipo": "jardin",
+  "estado_1994": "no",
+  "fecha_construccion": "2014",
+  "fuente": "Wikipedia; Living New Deal",
+  "notas": "No modelar."
+ },
+ {
+  "id": "ampliacion_paleontologia_2012",
+  "nombre": "Ampliación de paleontología (Morian Hall)",
+  "tipo": "edificio",
+  "estado_1994": "no",
+  "fecha_construccion": "2012",
+  "fuente": "Linbeck / Melton vía búsqueda web",
+  "notas": "No modelar; la huella actual de OSM incluye esta ampliación."
+ },
+ {
+  "id": "calle_hermann_drive",
+  "nombre": "Hermann Drive",
+  "tipo": "calle",
+  "lineas": [
+   [
+    [
+     29.723935,
+     -95.3907332
+    ],
+    [
+     29.723881,
+     -95.3906252
+    ],
+    [
+     29.7238315,
+     -95.3905331
+    ],
+    [
+     29.7236552,
+     -95.3902056
+    ],
+    [
+     29.7236409,
+     -95.3901791
+    ],
+    [
+     29.7236027,
+     -95.3901081
+    ]
+   ],
+   [
+    [
+     29.7236027,
+     -95.3901081
+    ],
+    [
+     29.723583,
+     -95.3900747
+    ],
+    [
+     29.7235442,
+     -95.3900085
+    ]
+   ],
+   [
+    [
+     29.7235442,
+     -95.3900085
+    ],
+    [
+     29.7235194,
+     -95.389967
+    ],
+    [
+     29.7235036,
+     -95.3899405
+    ],
+    [
+     29.7231593,
+     -95.389364
+    ],
+    [
+     29.7231268,
+     -95.389311
+    ],
+    [
+     29.7231075,
+     -95.3892761
+    ],
+    [
+     29.7230702,
+     -95.3892177
+    ],
+    [
+     29.7228434,
+     -95.3888184
+    ],
+    [
+     29.7226561,
+     -95.3885082
+    ],
+    [
+     29.722637,
+     -95.3884766
+    ],
+    [
+     29.7225915,
+     -95.3884008
+    ],
+    [
+     29.7225093,
+     -95.3882639
+    ],
+    [
+     29.7224904,
+     -95.3882324
+    ],
+    [
+     29.722467,
+     -95.3881917
+    ],
+    [
+     29.7220957,
+     -95.3875473
+    ],
+    [
+     29.7220494,
+     -95.3874689
+    ],
+    [
+     29.7219997,
+     -95.387387
+    ],
+    [
+     29.7218118,
+     -95.3870775
+    ],
+    [
+     29.7215949,
+     -95.3867203
+    ],
+    [
+     29.7215499,
+     -95.386646
+    ],
+    [
+     29.721497,
+     -95.3865583
+    ],
+    [
+     29.7212874,
+     -95.3862202
+    ],
+    [
+     29.7211745,
+     -95.3860281
+    ],
+    [
+     29.7210903,
+     -95.3858897
+    ],
+    [
+     29.7210563,
+     -95.3858332
+    ],
+    [
+     29.7209883,
+     -95.3857233
+    ],
+    [
+     29.7209456,
+     -95.3856538
+    ],
+    [
+     29.720543,
+     -95.3849959
+    ],
+    [
+     29.720488,
+     -95.384906
+    ],
+    [
+     29.7204435,
+     -95.3848429
+    ],
+    [
+     29.720398,
+     -95.384778
+    ],
+    [
+     29.720238,
+     -95.384625
+    ],
+    [
+     29.720075,
+     -95.3845073
+    ],
+    [
+     29.720051,
+     -95.38449
+    ],
+    [
+     29.7190234,
+     -95.3839651
+    ],
+    [
+     29.718395,
+     -95.383644
+    ],
+    [
+     29.718181,
+     -95.383514
+    ],
+    [
+     29.717903,
+     -95.3833
+    ],
+    [
+     29.7175699,
+     -95.3830047
+    ],
+    [
+     29.7174883,
+     -95.3829054
+    ],
+    [
+     29.717358,
+     -95.382747
+    ],
+    [
+     29.7172767,
+     -95.3826424
+    ],
+    [
+     29.717106,
+     -95.382369
+    ],
+    [
+     29.7170791,
+     -95.3823205
+    ],
+    [
+     29.716924,
+     -95.382041
+    ],
+    [
+     29.716809,
+     -95.381789
+    ],
+    [
+     29.716708,
+     -95.381506
+    ],
+    [
+     29.7166948,
+     -95.3814657
+    ],
+    [
+     29.7166151,
+     -95.3812218
+    ],
+    [
+     29.7165654,
+     -95.3810704
+    ],
+    [
+     29.716518,
+     -95.380925
+    ]
+   ]
+  ],
+  "estado_1994": "dudoso",
+  "fuente": "OpenStreetMap, consulta del 24-12-2026",
+  "notas": "Trazado y sentidos de hoy; contrastar con la ortofoto de 1995. No copiar la vía del tranvía ni el mobiliario actual."
+ },
+ {
+  "id": "calle_san_jacinto_street",
+  "nombre": "San Jacinto Street",
+  "tipo": "calle",
+  "lineas": [
+   [
+    [
+     29.7219151,
+     -95.3919679
+    ],
+    [
+     29.7221605,
+     -95.3917431
+    ],
+    [
+     29.722306,
+     -95.3915575
+    ],
+    [
+     29.7223728,
+     -95.3914331
+    ],
+    [
+     29.7223882,
+     -95.3913991
+    ],
+    [
+     29.7224287,
+     -95.3913098
+    ],
+    [
+     29.7224386,
+     -95.3912768
+    ],
+    [
+     29.722452,
+     -95.3912374
+    ],
+    [
+     29.722488,
+     -95.3911129
+    ]
+   ],
+   [
+    [
+     29.72395,
+     -95.3885823
+    ],
+    [
+     29.7239941,
+     -95.3885473
+    ],
+    [
+     29.724045,
+     -95.3885068
+    ],
+    [
+     29.7246969,
+     -95.3879709
+    ],
+    [
+     29.7247785,
+     -95.3879064
+    ],
+    [
+     29.7248444,
+     -95.3878543
+    ],
+    [
+     29.7256242,
+     -95.3872375
+    ],
+    [
+     29.7262094,
+     -95.3867645
+    ],
+    [
+     29.7262238,
+     -95.3867528
+    ],
+    [
+     29.7267262,
+     -95.3863609
+    ],
+    [
+     29.7267632,
+     -95.386332
+    ],
+    [
+     29.7267945,
+     -95.3863076
+    ],
+    [
+     29.7268067,
+     -95.3862978
+    ],
+    [
+     29.7274293,
+     -95.385801
+    ],
+    [
+     29.7274888,
+     -95.3857537
+    ],
+    [
+     29.7275559,
+     -95.3857002
+    ],
+    [
+     29.7280882,
+     -95.3852755
+    ],
+    [
+     29.7283029,
+     -95.3851033
+    ],
+    [
+     29.7286044,
+     -95.3848616
+    ],
+    [
+     29.7286532,
+     -95.3848225
+    ],
+    [
+     29.7287084,
+     -95.384779
+    ],
+    [
+     29.7291355,
+     -95.3844373
+    ],
+    [
+     29.729311,
+     -95.3843042
+    ],
+    [
+     29.7293728,
+     -95.3842554
+    ],
+    [
+     29.7294295,
+     -95.3842108
+    ],
+    [
+     29.7299412,
+     -95.3838075
+    ]
+   ],
+   [
+    [
+     29.722488,
+     -95.3911129
+    ],
+    [
+     29.7225397,
+     -95.3909383
+    ],
+    [
+     29.7225682,
+     -95.3908422
+    ]
+   ],
+   [
+    [
+     29.7225682,
+     -95.3908422
+    ],
+    [
+     29.7225808,
+     -95.3907891
+    ],
+    [
+     29.7226904,
+     -95.3903265
+    ],
+    [
+     29.7227569,
+     -95.3900499
+    ],
+    [
+     29.7228239,
+     -95.3898051
+    ],
+    [
+     29.722888,
+     -95.3896241
+    ],
+    [
+     29.7229852,
+     -95.3894437
+    ],
+    [
+     29.7230481,
+     -95.3893512
+    ],
+    [
+     29.7231075,
+     -95.3892761
+    ],
+    [
+     29.7231773,
+     -95.3891917
+    ],
+    [
+     29.7232873,
+     -95.3890842
+    ],
+    [
+     29.7238861,
+     -95.3886328
+    ],
+    [
+     29.72395,
+     -95.3885823
+    ]
+   ]
+  ],
+  "estado_1994": "dudoso",
+  "fuente": "OpenStreetMap, consulta del 24-12-2026",
+  "notas": "Trazado y sentidos de hoy; contrastar con la ortofoto de 1995. No copiar la vía del tranvía ni el mobiliario actual."
+ },
+ {
+  "id": "calle_caroline_street",
+  "nombre": "Caroline Street",
+  "tipo": "calle",
+  "lineas": [
+   [
+    [
+     29.7269233,
+     -95.3847871
+    ],
+    [
+     29.7269846,
+     -95.3847388
+    ],
+    [
+     29.7272294,
+     -95.3845452
+    ],
+    [
+     29.7275154,
+     -95.3843192
+    ],
+    [
+     29.7280924,
+     -95.3838727
+    ],
+    [
+     29.7287505,
+     -95.3833651
+    ],
+    [
+     29.7288084,
+     -95.3833204
+    ],
+    [
+     29.7288585,
+     -95.3832806
+    ],
+    [
+     29.7293679,
+     -95.3828752
+    ],
+    [
+     29.7299597,
+     -95.3824042
+    ],
+    [
+     29.7304175,
+     -95.3820289
+    ],
+    [
+     29.7305713,
+     -95.3819028
+    ],
+    [
+     29.730678,
+     -95.3818153
+    ],
+    [
+     29.73127,
+     -95.3813455
+    ],
+    [
+     29.7318304,
+     -95.3809002
+    ]
+   ],
+   [
+    [
+     29.7320618,
+     -95.380924
+    ],
+    [
+     29.731917,
+     -95.3810395
+    ],
+    [
+     29.7314966,
+     -95.3813656
+    ],
+    [
+     29.7313537,
+     -95.3814764
+    ],
+    [
+     29.7308289,
+     -95.3818943
+    ],
+    [
+     29.7307529,
+     -95.3819465
+    ],
+    [
+     29.7300216,
+     -95.3825096
+    ],
+    [
+     29.7294345,
+     -95.3829849
+    ],
+    [
+     29.7289263,
+     -95.383397
+    ],
+    [
+     29.7288781,
+     -95.383436
+    ],
+    [
+     29.7288194,
+     -95.3834824
+    ],
+    [
+     29.7281674,
+     -95.3839977
+    ],
+    [
+     29.7275927,
+     -95.3844519
+    ],
+    [
+     29.7270896,
+     -95.3848323
+    ],
+    [
+     29.7270645,
+     -95.3848512
+    ],
+    [
+     29.7269936,
+     -95.3849048
+    ],
+    [
+     29.7269317,
+     -95.3849556
+    ],
+    [
+     29.7262987,
+     -95.3854745
+    ],
+    [
+     29.7257139,
+     -95.3859366
+    ]
+   ],
+   [
+    [
+     29.7225915,
+     -95.3884008
+    ],
+    [
+     29.7224896,
+     -95.3884773
+    ],
+    [
+     29.7223537,
+     -95.3885794
+    ],
+    [
+     29.7222236,
+     -95.3886324
+    ],
+    [
+     29.7221993,
+     -95.3886423
+    ],
+    [
+     29.722106,
+     -95.3886741
+    ],
+    [
+     29.721919,
+     -95.3887273
+    ]
+   ],
+   [
+    [
+     29.721919,
+     -95.3887273
+    ],
+    [
+     29.7216756,
+     -95.3888024
+    ],
+    [
+     29.7215864,
+     -95.3888164
+    ],
+    [
+     29.7214963,
+     -95.3888245
+    ],
+    [
+     29.7212573,
+     -95.3888212
+    ],
+    [
+     29.7211803,
+     -95.3888211
+    ],
+    [
+     29.7210903,
+     -95.3888312
+    ],
+    [
+     29.7209822,
+     -95.3888562
+    ],
+    [
+     29.7209518,
+     -95.3888648
+    ],
+    [
+     29.7208493,
+     -95.3888944
+    ]
+   ],
+   [
+    [
+     29.721919,
+     -95.3887273
+    ],
+    [
+     29.7220671,
+     -95.3886095
+    ],
+    [
+     29.7221464,
+     -95.3885553
+    ],
+    [
+     29.7223118,
+     -95.3884292
+    ],
+    [
+     29.7223838,
+     -95.3883689
+    ],
+    [
+     29.7224092,
+     -95.3883476
+    ],
+    [
+     29.7225093,
+     -95.3882639
+    ]
+   ],
+   [
+    [
+     29.7257139,
+     -95.3859366
+    ],
+    [
+     29.7255768,
+     -95.3860459
+    ],
+    [
+     29.7252133,
+     -95.3863321
+    ],
+    [
+     29.7251953,
+     -95.3863465
+    ],
+    [
+     29.7251577,
+     -95.3863761
+    ],
+    [
+     29.7250851,
+     -95.3864336
+    ],
+    [
+     29.725041,
+     -95.3864681
+    ],
+    [
+     29.7244054,
+     -95.3869706
+    ],
+    [
+     29.724341,
+     -95.3870215
+    ],
+    [
+     29.7242753,
+     -95.3870734
+    ],
+    [
+     29.7242073,
+     -95.387127
+    ],
+    [
+     29.7234887,
+     -95.3876953
+    ],
+    [
+     29.7234418,
+     -95.3877321
+    ],
+    [
+     29.7233893,
+     -95.3877742
+    ],
+    [
+     29.7227105,
+     -95.38831
+    ],
+    [
+     29.7226757,
+     -95.3883375
+    ],
+    [
+     29.7225915,
+     -95.3884008
+    ]
+   ],
+   [
+    [
+     29.7225093,
+     -95.3882639
+    ],
+    [
+     29.722593,
+     -95.3881937
+    ],
+    [
+     29.7226946,
+     -95.3881169
+    ],
+    [
+     29.7233081,
+     -95.387635
+    ],
+    [
+     29.72336,
+     -95.3875958
+    ],
+    [
+     29.7234081,
+     -95.3875565
+    ],
+    [
+     29.7240822,
+     -95.3870157
+    ],
+    [
+     29.7241256,
+     -95.3869809
+    ],
+    [
+     29.7241887,
+     -95.3869303
+    ]
+   ],
+   [
+    [
+     29.7241887,
+     -95.3869303
+    ],
+    [
+     29.7242536,
+     -95.3868776
+    ],
+    [
+     29.7243287,
+     -95.3868216
+    ],
+    [
+     29.7246201,
+     -95.3865953
+    ],
+    [
+     29.7249348,
+     -95.3863534
+    ],
+    [
+     29.7249556,
+     -95.3863373
+    ],
+    [
+     29.7250076,
+     -95.3863039
+    ],
+    [
+     29.7250895,
+     -95.3862546
+    ],
+    [
+     29.7251294,
+     -95.3862301
+    ],
+    [
+     29.7256374,
+     -95.3858074
+    ],
+    [
+     29.7262239,
+     -95.3853532
+    ],
+    [
+     29.7268408,
+     -95.3848539
+    ],
+    [
+     29.7268633,
+     -95.3848356
+    ],
+    [
+     29.7269233,
+     -95.3847871
+    ]
+   ]
+  ],
+  "estado_1994": "dudoso",
+  "fuente": "OpenStreetMap, consulta del 24-12-2026",
+  "notas": "Trazado y sentidos de hoy; contrastar con la ortofoto de 1995. No copiar la vía del tranvía ni el mobiliario actual."
+ },
+ {
+  "id": "calle_fannin_street",
+  "nombre": "Fannin Street",
+  "tipo": "calle",
+  "lineas": [
+   [
+    [
+     29.7219765,
+     -95.3920979
+    ],
+    [
+     29.721503,
+     -95.3924794
+    ],
+    [
+     29.7207926,
+     -95.3930907
+    ]
+   ],
+   [
+    [
+     29.7244465,
+     -95.3894059
+    ],
+    [
+     29.7244056,
+     -95.3894804
+    ],
+    [
+     29.7237045,
+     -95.3900178
+    ],
+    [
+     29.723683,
+     -95.3900369
+    ],
+    [
+     29.7236027,
+     -95.3901081
+    ]
+   ],
+   [
+    [
+     29.7228581,
+     -95.3911059
+    ],
+    [
+     29.7227703,
+     -95.391246
+    ],
+    [
+     29.7226989,
+     -95.3913661
+    ],
+    [
+     29.7225766,
+     -95.3915431
+    ],
+    [
+     29.7223576,
+     -95.3917805
+    ],
+    [
+     29.7221597,
+     -95.3919548
+    ],
+    [
+     29.7219765,
+     -95.3920979
+    ]
+   ],
+   [
+    [
+     29.7236027,
+     -95.3901081
+    ],
+    [
+     29.7235205,
+     -95.3901763
+    ],
+    [
+     29.7234839,
+     -95.3902087
+    ],
+    [
+     29.7233499,
+     -95.3903495
+    ],
+    [
+     29.7232393,
+     -95.3904702
+    ],
+    [
+     29.7231252,
+     -95.3906298
+    ],
+    [
+     29.7230988,
+     -95.3906746
+    ],
+    [
+     29.7230462,
+     -95.3907613
+    ],
+    [
+     29.7229988,
+     -95.3908511
+    ]
+   ],
+   [
+    [
+     29.7229988,
+     -95.3908511
+    ],
+    [
+     29.7228581,
+     -95.3911059
+    ]
+   ],
+   [
+    [
+     29.7274628,
+     -95.3869879
+    ],
+    [
+     29.727322,
+     -95.3870973
+    ],
+    [
+     29.7272672,
+     -95.3871401
+    ]
+   ],
+   [
+    [
+     29.7308598,
+     -95.384292
+    ],
+    [
+     29.7308046,
+     -95.3843357
+    ],
+    [
+     29.730441,
+     -95.384624
+    ],
+    [
+     29.7299341,
+     -95.3850248
+    ],
+    [
+     29.7298688,
+     -95.3850765
+    ],
+    [
+     29.7297974,
+     -95.3851341
+    ],
+    [
+     29.7293602,
+     -95.3854873
+    ],
+    [
+     29.7292042,
+     -95.3856133
+    ],
+    [
+     29.729155,
+     -95.385653
+    ],
+    [
+     29.7291001,
+     -95.3856952
+    ],
+    [
+     29.7290101,
+     -95.3857643
+    ],
+    [
+     29.728585,
+     -95.386091
+    ],
+    [
+     29.728322,
+     -95.386302
+    ],
+    [
+     29.7280633,
+     -95.3865095
+    ],
+    [
+     29.727988,
+     -95.38657
+    ],
+    [
+     29.7279197,
+     -95.3866241
+    ],
+    [
+     29.7274628,
+     -95.3869879
+    ]
+   ],
+   [
+    [
+     29.7152741,
+     -95.3963761
+    ],
+    [
+     29.7153588,
+     -95.3963107
+    ],
+    [
+     29.7161828,
+     -95.3956744
+    ],
+    [
+     29.7163695,
+     -95.3955384
+    ],
+    [
+     29.716586,
+     -95.3953807
+    ],
+    [
+     29.7169186,
+     -95.3951837
+    ],
+    [
+     29.71699,
+     -95.3951414
+    ],
+    [
+     29.7174991,
+     -95.3948967
+    ],
+    [
+     29.7183117,
+     -95.3945875
+    ],
+    [
+     29.7186177,
+     -95.3944396
+    ],
+    [
+     29.7192126,
+     -95.3940953
+    ],
+    [
+     29.719431,
+     -95.3939417
+    ],
+    [
+     29.7202683,
+     -95.3932824
+    ],
+    [
+     29.7219151,
+     -95.3919679
+    ]
+   ],
+   [
+    [
+     29.726723,
+     -95.387575
+    ],
+    [
+     29.726354,
+     -95.38786
+    ],
+    [
+     29.7261878,
+     -95.3879884
+    ],
+    [
+     29.726108,
+     -95.38805
+    ],
+    [
+     29.7253505,
+     -95.3886788
+    ],
+    [
+     29.7252817,
+     -95.3887359
+    ]
+   ],
+   [
+    [
+     29.7252817,
+     -95.3887359
+    ],
+    [
+     29.725199,
+     -95.3888022
+    ],
+    [
+     29.7245001,
+     -95.3893629
+    ],
+    [
+     29.7244465,
+     -95.3894059
+    ]
+   ],
+   [
+    [
+     29.7272672,
+     -95.3871401
+    ],
+    [
+     29.7271984,
+     -95.3871951
+    ],
+    [
+     29.726723,
+     -95.387575
+    ]
+   ],
+   [
+    [
+     29.7204152,
+     -95.3933944
+    ],
+    [
+     29.7204017,
+     -95.3934042
+    ],
+    [
+     29.71956,
+     -95.3940374
+    ],
+    [
+     29.7186762,
+     -95.3945845
+    ],
+    [
+     29.7183499,
+     -95.3947329
+    ],
+    [
+     29.7176496,
+     -95.3949964
+    ],
+    [
+     29.7173411,
+     -95.3951299
+    ],
+    [
+     29.717028,
+     -95.3952954
+    ],
+    [
+     29.7165041,
+     -95.3956308
+    ],
+    [
+     29.7161937,
+     -95.3958486
+    ],
+    [
+     29.7158984,
+     -95.3960839
+    ],
+    [
+     29.7157855,
+     -95.3961739
+    ]
+   ],
+   [
+    [
+     29.720614,
+     -95.3932444
+    ],
+    [
+     29.7204152,
+     -95.3933944
+    ]
+   ],
+   [
+    [
+     29.7207926,
+     -95.3930907
+    ],
+    [
+     29.720614,
+     -95.3932444
+    ]
+   ]
+  ],
+  "estado_1994": "dudoso",
+  "fuente": "OpenStreetMap, consulta del 24-12-2026",
+  "notas": "Trazado y sentidos de hoy; contrastar con la ortofoto de 1995. No copiar la vía del tranvía ni el mobiliario actual."
+ },
+ {
+  "id": "calle_main_street",
+  "nombre": "Main Street",
+  "tipo": "calle",
+  "lineas": [
+   [
+    [
+     29.7206625,
+     -95.3937472
+    ],
+    [
+     29.7205963,
+     -95.3937986
+    ],
+    [
+     29.7205001,
+     -95.3938754
+    ]
+   ],
+   [
+    [
+     29.7238185,
+     -95.3913004
+    ],
+    [
+     29.7237018,
+     -95.3913382
+    ],
+    [
+     29.7235079,
+     -95.3914661
+    ],
+    [
+     29.7231796,
+     -95.391726
+    ],
+    [
+     29.7229006,
+     -95.3919452
+    ],
+    [
+     29.7226187,
+     -95.3921714
+    ],
+    [
+     29.7219413,
+     -95.3926989
+    ],
+    [
+     29.720813,
+     -95.393629
+    ]
+   ],
+   [
+    [
+     29.7242662,
+     -95.3906408
+    ],
+    [
+     29.7244167,
+     -95.390608
+    ],
+    [
+     29.724532,
+     -95.3905461
+    ],
+    [
+     29.7245832,
+     -95.3904998
+    ],
+    [
+     29.7246343,
+     -95.3904535
+    ],
+    [
+     29.7249328,
+     -95.3902122
+    ],
+    [
+     29.7249942,
+     -95.3901622
+    ]
+   ],
+   [
+    [
+     29.7249067,
+     -95.3903706
+    ],
+    [
+     29.7246994,
+     -95.3905432
+    ],
+    [
+     29.724512,
+     -95.3906895
+    ],
+    [
+     29.7244444,
+     -95.3907726
+    ],
+    [
+     29.7244202,
+     -95.3908188
+    ]
+   ],
+   [
+    [
+     29.7205883,
+     -95.3936669
+    ],
+    [
+     29.7206114,
+     -95.3936503
+    ]
+   ],
+   [
+    [
+     29.7243077,
+     -95.3910744
+    ],
+    [
+     29.7242743,
+     -95.3911155
+    ],
+    [
+     29.7242069,
+     -95.3911831
+    ],
+    [
+     29.7241235,
+     -95.3912434
+    ],
+    [
+     29.7240568,
+     -95.3912789
+    ],
+    [
+     29.7239858,
+     -95.3913032
+    ],
+    [
+     29.7238987,
+     -95.3913111
+    ],
+    [
+     29.7238185,
+     -95.3913004
+    ]
+   ],
+   [
+    [
+     29.723675,
+     -95.3911061
+    ],
+    [
+     29.723704,
+     -95.391039
+    ],
+    [
+     29.7237449,
+     -95.3909616
+    ],
+    [
+     29.7237929,
+     -95.390882
+    ],
+    [
+     29.7238709,
+     -95.3907922
+    ],
+    [
+     29.723935,
+     -95.3907332
+    ],
+    [
+     29.7240633,
+     -95.3906665
+    ],
+    [
+     29.7241746,
+     -95.3906294
+    ],
+    [
+     29.7242662,
+     -95.3906408
+    ]
+   ],
+   [
+    [
+     29.7244202,
+     -95.3908188
+    ],
+    [
+     29.7243736,
+     -95.3909556
+    ],
+    [
+     29.7243077,
+     -95.3910744
+    ]
+   ],
+   [
+    [
+     29.7158734,
+     -95.3973991
+    ],
+    [
+     29.7160342,
+     -95.3972726
+    ],
+    [
+     29.7167502,
+     -95.396705
+    ],
+    [
+     29.7172358,
+     -95.3963206
+    ],
+    [
+     29.7184812,
+     -95.3953348
+    ],
+    [
+     29.7201097,
+     -95.3940458
+    ]
+   ],
+   [
+    [
+     29.720813,
+     -95.393629
+    ],
+    [
+     29.720761,
+     -95.3936698
+    ],
+    [
+     29.720742,
+     -95.3936848
+    ],
+    [
+     29.7206625,
+     -95.3937472
+    ]
+   ],
+   [
+    [
+     29.7206114,
+     -95.3936503
+    ],
+    [
+     29.7206868,
+     -95.3935889
+    ],
+    [
+     29.7207559,
+     -95.3935326
+    ],
+    [
+     29.7218937,
+     -95.3926258
+    ],
+    [
+     29.7225775,
+     -95.3920899
+    ],
+    [
+     29.7231348,
+     -95.3916425
+    ],
+    [
+     29.7234562,
+     -95.3913818
+    ]
+   ],
+   [
+    [
+     29.7205001,
+     -95.3938754
+    ],
+    [
+     29.7185345,
+     -95.3954275
+    ],
+    [
+     29.7164479,
+     -95.397075
+    ]
+   ],
+   [
+    [
+     29.7236266,
+     -95.3911813
+    ],
+    [
+     29.723675,
+     -95.3911061
+    ]
+   ],
+   [
+    [
+     29.7234562,
+     -95.3913818
+    ],
+    [
+     29.7235751,
+     -95.3912564
+    ],
+    [
+     29.7236266,
+     -95.3911813
+    ]
+   ],
+   [
+    [
+     29.7201097,
+     -95.3940458
+    ],
+    [
+     29.7204456,
+     -95.3937799
+    ],
+    [
+     29.7205155,
+     -95.3937245
+    ],
+    [
+     29.7205323,
+     -95.3937113
+    ],
+    [
+     29.7205883,
+     -95.3936669
+    ]
+   ],
+   [
+    [
+     29.729383,
+     -95.386741
+    ],
+    [
+     29.7292491,
+     -95.3868898
+    ],
+    [
+     29.7285936,
+     -95.387432
+    ],
+    [
+     29.7285327,
+     -95.3874802
+    ],
+    [
+     29.7284922,
+     -95.387513
+    ],
+    [
+     29.7279353,
+     -95.3879595
+    ],
+    [
+     29.727305,
+     -95.3884442
+    ],
+    [
+     29.7272202,
+     -95.3885094
+    ],
+    [
+     29.726945,
+     -95.3887211
+    ],
+    [
+     29.7267336,
+     -95.3888908
+    ],
+    [
+     29.7261094,
+     -95.3894092
+    ],
+    [
+     29.7259176,
+     -95.3895476
+    ],
+    [
+     29.7258995,
+     -95.3895615
+    ],
+    [
+     29.7258048,
+     -95.389636
+    ]
+   ],
+   [
+    [
+     29.7249942,
+     -95.3901622
+    ],
+    [
+     29.7253875,
+     -95.3898637
+    ],
+    [
+     29.7256585,
+     -95.3896583
+    ],
+    [
+     29.7256888,
+     -95.3896353
+    ],
+    [
+     29.7257694,
+     -95.3895728
+    ]
+   ],
+   [
+    [
+     29.7258048,
+     -95.389636
+    ],
+    [
+     29.725727,
+     -95.3896989
+    ],
+    [
+     29.7254289,
+     -95.3899434
+    ],
+    [
+     29.7250556,
+     -95.3902487
+    ],
+    [
+     29.7249865,
+     -95.3903053
+    ],
+    [
+     29.7249067,
+     -95.3903706
+    ]
+   ],
+   [
+    [
+     29.7257694,
+     -95.3895728
+    ],
+    [
+     29.7258571,
+     -95.389505
+    ],
+    [
+     29.7260848,
+     -95.3893288
+    ],
+    [
+     29.7263023,
+     -95.3891341
+    ],
+    [
+     29.7266146,
+     -95.3888722
+    ],
+    [
+     29.7266868,
+     -95.3888143
+    ],
+    [
+     29.7267669,
+     -95.38875
+    ],
+    [
+     29.7269162,
+     -95.388642
+    ],
+    [
+     29.7271848,
+     -95.3884405
+    ],
+    [
+     29.7272236,
+     -95.3884114
+    ],
+    [
+     29.7272726,
+     -95.388375
+    ],
+    [
+     29.7277919,
+     -95.3879887
+    ],
+    [
+     29.727851,
+     -95.387941
+    ],
+    [
+     29.7279039,
+     -95.3879001
+    ],
+    [
+     29.7282177,
+     -95.3876399
+    ],
+    [
+     29.7284488,
+     -95.3874478
+    ],
+    [
+     29.7284936,
+     -95.3874104
+    ],
+    [
+     29.7285535,
+     -95.3873644
+    ],
+    [
+     29.7290984,
+     -95.3869236
+    ],
+    [
+     29.729383,
+     -95.386741
+    ]
+   ]
+  ],
+  "estado_1994": "dudoso",
+  "fuente": "OpenStreetMap, consulta del 24-12-2026",
+  "notas": "Trazado y sentidos de hoy; contrastar con la ortofoto de 1995. No copiar la vía del tranvía ni el mobiliario actual."
+ },
+ {
+  "id": "calle_montrose_boulevard",
+  "nombre": "Montrose Boulevard",
+  "tipo": "calle",
+  "lineas": [
+   [
+    [
+     29.7244202,
+     -95.3908188
+    ],
+    [
+     29.7244557,
+     -95.390879
+    ],
+    [
+     29.7244814,
+     -95.3909151
+    ],
+    [
+     29.7244871,
+     -95.3909209
+    ],
+    [
+     29.7245122,
+     -95.3909462
+    ],
+    [
+     29.724541,
+     -95.3909671
+    ],
+    [
+     29.7245927,
+     -95.3909844
+    ],
+    [
+     29.7247094,
+     -95.3910142
+    ]
+   ],
+   [
+    [
+     29.7247094,
+     -95.3910142
+    ],
+    [
+     29.7245496,
+     -95.3910287
+    ],
+    [
+     29.7244519,
+     -95.3910397
+    ],
+    [
+     29.724429,
+     -95.3910479
+    ],
+    [
+     29.7243077,
+     -95.3910744
+    ]
+   ],
+   [
+    [
+     29.7266445,
+     -95.3910354
+    ],
+    [
+     29.7265307,
+     -95.3910342
+    ],
+    [
+     29.7262509,
+     -95.3910311
+    ],
+    [
+     29.7262197,
+     -95.3910307
+    ],
+    [
+     29.7261695,
+     -95.3910307
+    ]
+   ],
+   [
+    [
+     29.7257172,
+     -95.391017
+    ],
+    [
+     29.7247094,
+     -95.3910142
+    ]
+   ],
+   [
+    [
+     29.7285568,
+     -95.3910564
+    ],
+    [
+     29.7281188,
+     -95.3910472
+    ],
+    [
+     29.7277518,
+     -95.3910476
+    ],
+    [
+     29.727331,
+     -95.391043
+    ],
+    [
+     29.7269558,
+     -95.3910388
+    ],
+    [
+     29.7266445,
+     -95.3910354
+    ]
+   ],
+   [
+    [
+     29.7260629,
+     -95.3910305
+    ],
+    [
+     29.7260054,
+     -95.3910298
+    ],
+    [
+     29.7259836,
+     -95.3910295
+    ],
+    [
+     29.7257172,
+     -95.391017
+    ]
+   ],
+   [
+    [
+     29.7261695,
+     -95.3910307
+    ],
+    [
+     29.7260629,
+     -95.3910305
+    ]
+   ]
+  ],
+  "estado_1994": "dudoso",
+  "fuente": "OpenStreetMap, consulta del 24-12-2026",
+  "notas": "Trazado y sentidos de hoy; contrastar con la ortofoto de 1995. No copiar la vía del tranvía ni el mobiliario actual."
+ },
+ {
+  "id": "calle_binz_street",
+  "nombre": "Binz Street",
+  "tipo": "calle",
+  "lineas": [
+   [
+    [
+     29.7247785,
+     -95.3879064
+    ],
+    [
+     29.7247477,
+     -95.3878572
+    ],
+    [
+     29.7247129,
+     -95.387799
+    ],
+    [
+     29.7245786,
+     -95.3875763
+    ],
+    [
+     29.7244727,
+     -95.3874007
+    ],
+    [
+     29.7243331,
+     -95.3871695
+    ],
+    [
+     29.7243061,
+     -95.3871248
+    ],
+    [
+     29.7242753,
+     -95.3870734
+    ],
+    [
+     29.7241887,
+     -95.3869303
+    ],
+    [
+     29.7241718,
+     -95.3869017
+    ],
+    [
+     29.7241565,
+     -95.3868761
+    ],
+    [
+     29.7237621,
+     -95.3862167
+    ],
+    [
+     29.7237154,
+     -95.3861386
+    ],
+    [
+     29.7236736,
+     -95.3860704
+    ],
+    [
+     29.7232549,
+     -95.3853787
+    ],
+    [
+     29.7232194,
+     -95.3853201
+    ],
+    [
+     29.7231748,
+     -95.3852465
+    ],
+    [
+     29.722981,
+     -95.3849291
+    ],
+    [
+     29.7227754,
+     -95.3845875
+    ],
+    [
+     29.7227584,
+     -95.3845593
+    ],
+    [
+     29.7227241,
+     -95.3845025
+    ],
+    [
+     29.7226543,
+     -95.3843852
+    ],
+    [
+     29.7226271,
+     -95.3843394
+    ],
+    [
+     29.7226117,
+     -95.3843135
+    ],
+    [
+     29.7224483,
+     -95.3840387
+    ],
+    [
+     29.7222112,
+     -95.3836397
+    ],
+    [
+     29.7221728,
+     -95.3835753
+    ],
+    [
+     29.7221375,
+     -95.3835185
+    ],
+    [
+     29.7219701,
+     -95.3832524
+    ],
+    [
+     29.7217143,
+     -95.3828439
+    ],
+    [
+     29.7216813,
+     -95.3827923
+    ],
+    [
+     29.7216527,
+     -95.3827413
+    ],
+    [
+     29.7206302,
+     -95.3810208
+    ],
+    [
+     29.7202543,
+     -95.3804041
+    ],
+    [
+     29.7200589,
+     -95.3800836
+    ]
+   ],
+   [
+    [
+     29.7249155,
+     -95.3881281
+    ],
+    [
+     29.7248064,
+     -95.3879507
+    ],
+    [
+     29.7247785,
+     -95.3879064
+    ]
+   ],
+   [
+    [
+     29.7250658,
+     -95.3883778
+    ],
+    [
+     29.7252266,
+     -95.3886435
+    ],
+    [
+     29.7252485,
+     -95.3886802
+    ],
+    [
+     29.7252817,
+     -95.3887359
+    ]
+   ],
+   [
+    [
+     29.7255855,
+     -95.389254
+    ],
+    [
+     29.7256517,
+     -95.389367
+    ]
+   ],
+   [
+    [
+     29.7249613,
+     -95.3882052
+    ],
+    [
+     29.7249155,
+     -95.3881281
+    ]
+   ],
+   [
+    [
+     29.7252817,
+     -95.3887359
+    ],
+    [
+     29.7253272,
+     -95.3888134
+    ],
+    [
+     29.7255855,
+     -95.389254
+    ]
+   ],
+   [
+    [
+     29.7256517,
+     -95.389367
+    ],
+    [
+     29.7257007,
+     -95.3894452
+    ],
+    [
+     29.7257229,
+     -95.389486
+    ],
+    [
+     29.7257694,
+     -95.3895728
+    ]
+   ],
+   [
+    [
+     29.7249613,
+     -95.3882052
+    ],
+    [
+     29.7250658,
+     -95.3883778
+    ]
+   ]
+  ],
+  "estado_1994": "dudoso",
+  "fuente": "OpenStreetMap, consulta del 24-12-2026",
+  "notas": "Trazado y sentidos de hoy; contrastar con la ortofoto de 1995. No copiar la vía del tranvía ni el mobiliario actual."
+ },
+ {
+  "id": "calle_hermann_circle_drive",
+  "nombre": "Hermann Circle Drive",
+  "tipo": "calle",
+  "lineas": [
+   [
+    [
+     29.7210244,
+     -95.3910686
+    ],
+    [
+     29.7210229,
+     -95.3911179
+    ],
+    [
+     29.721012,
+     -95.3911872
+    ],
+    [
+     29.7209742,
+     -95.3913277
+    ],
+    [
+     29.7209582,
+     -95.3913696
+    ],
+    [
+     29.7207,
+     -95.392042
+    ],
+    [
+     29.7206494,
+     -95.3921336
+    ],
+    [
+     29.7204964,
+     -95.3924106
+    ],
+    [
+     29.7201866,
+     -95.3928458
+    ],
+    [
+     29.7200521,
+     -95.3930001
+    ],
+    [
+     29.7198844,
+     -95.3931924
+    ],
+    [
+     29.7197056,
+     -95.3933636
+    ],
+    [
+     29.7194773,
+     -95.3935823
+    ],
+    [
+     29.7194508,
+     -95.3936076
+    ],
+    [
+     29.7190841,
+     -95.3939424
+    ],
+    [
+     29.7188731,
+     -95.3940957
+    ],
+    [
+     29.718171,
+     -95.394458
+    ],
+    [
+     29.7174723,
+     -95.3947493
+    ]
+   ]
+  ],
+  "estado_1994": "dudoso",
+  "fuente": "OpenStreetMap, consulta del 24-12-2026",
+  "notas": "Trazado y sentidos de hoy; contrastar con la ortofoto de 1995. No copiar la vía del tranvía ni el mobiliario actual."
+ },
+ {
+  "id": "calle_hermann_museum_circle",
+  "nombre": "Hermann Museum Circle",
+  "tipo": "calle",
+  "lineas": [
+   [
+    [
+     29.7184115,
+     -95.3818159
+    ],
+    [
+     29.7183991,
+     -95.3817526
+    ],
+    [
+     29.7184063,
+     -95.3816882
+    ],
+    [
+     29.7184321,
+     -95.3816305
+    ],
+    [
+     29.7184734,
+     -95.3815864
+    ],
+    [
+     29.7185253,
+     -95.3815612
+    ],
+    [
+     29.7185816,
+     -95.3815578
+    ],
+    [
+     29.7186355,
+     -95.3815768
+    ],
+    [
+     29.7186806,
+     -95.3816158
+    ],
+    [
+     29.7187114,
+     -95.3816701
+    ],
+    [
+     29.7187242,
+     -95.3817333
+    ],
+    [
+     29.7187176,
+     -95.3817977
+    ],
+    [
+     29.7186923,
+     -95.3818557
+    ],
+    [
+     29.7186514,
+     -95.3819003
+    ],
+    [
+     29.7186122,
+     -95.381922
+    ],
+    [
+     29.7185694,
+     -95.3819311
+    ],
+    [
+     29.7185261,
+     -95.3819267
+    ],
+    [
+     29.7184854,
+     -95.3819094
+    ],
+    [
+     29.7184414,
+     -95.38187
+    ],
+    [
+     29.7184115,
+     -95.3818159
+    ]
+   ],
+   [
+    [
+     29.7174883,
+     -95.3829054
+    ],
+    [
+     29.7175514,
+     -95.3828313
+    ],
+    [
+     29.7179566,
+     -95.3823556
+    ],
+    [
+     29.7180478,
+     -95.3822473
+    ],
+    [
+     29.7181358,
+     -95.3821432
+    ],
+    [
+     29.7184115,
+     -95.3818159
+    ]
+   ],
+   [
+    [
+     29.7184854,
+     -95.3819094
+    ],
+    [
+     29.7180311,
+     -95.3824529
+    ],
+    [
+     29.7176392,
+     -95.3829217
+    ],
+    [
+     29.7175699,
+     -95.3830047
+    ]
+   ]
+  ],
+  "estado_1994": "no",
+  "fuente": "OpenStreetMap, consulta del 24-12-2026",
+  "notas": "Trazado y sentidos de hoy; contrastar con la ortofoto de 1995. No copiar la vía del tranvía ni el mobiliario actual. REVISIÓN: en la ortofoto de 23/01/1995 no hay calle ahí: el trazado cruza naves. No construirla."
+ }
+]

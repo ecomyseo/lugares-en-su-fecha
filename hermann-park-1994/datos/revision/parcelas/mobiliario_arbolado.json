@@ -1,0 +1,65 @@
+{
+ "id": "mobiliario_arbolado",
+ "buscado": [
+  "farolas, bancos, papeleras, letreros",
+  "especies documentadas"
+ ],
+ "encontrado": [
+  {
+   "que": "Tres tipos de alumbrado: báculo alto de brazo curvo (glorieta de Sam Houston); poste alto recto con luminaria en la cabeza (aparcamiento grande del zoo); postes delgados junto al lago.",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Cartel de obra: tablero blanco sobre dos postes, «HERMANN PARK IMPROVEMENTS / PHASE II CONSTRUCTION» (provisional, de 1983: no ponerlo en 1994).",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Verja alta de tela metálica a lo largo de Hermann Drive desde San Jacinto hacia el este; aceras solo a tramos.",
+   "enlace": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Drexel Turner, Cite (Rice Design Alliance), pp. 24-27"
+  },
+  {
+   "que": "Robles de Virginia en hilera simple a los lados del paseo del estanque; pinos al oeste.",
+   "enlace": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Drexel Turner, Cite (Rice Design Alliance), pp. 24-27"
+  },
+  {
+   "que": "200 robles plantados por las War Mothers a lo largo de Outer Belt Drive (1920).",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "primavera de 1983 (fotos de diciembre de 1982 y febrero de 1983)",
+   "autor": "Stephen Fox, Cite, pp. 18-21; fotos de Paul Hester y Harper Leiper"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "En el aparcamiento grande los postes son rectos y altos, distintos del báculo curvo.",
+   "donde": "aparcamiento del zoo y del golf",
+   "prueba": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf (1983)",
+   "que_hacer": "Usar ese modelo en los aparcamientos."
+  },
+  {
+   "que": "Verja alta de tela metálica en Hermann Drive.",
+   "donde": "borde norte, de San Jacinto al este",
+   "prueba": "https://offcite.rice.edu/2010/02/FromLesstoMoore_Turner_Cite3.pdf (1983)",
+   "que_hacer": "Poner la verja si falta."
+  }
+ ],
+ "sin_prueba": [
+  "Bancos, papeleras y letreros permanentes de 1994",
+  "Ciprés de los pantanos y especies árbol a árbol",
+  "Número y sitio exacto de farolas y postes; altura de la verja y dónde acaba hacia el este"
+ ],
+ "cambiado": [
+  "Ocho báculos de brazo curvo alrededor de la glorieta de Sam Houston (r = 53 m).",
+  "27 postes rectos altos en retícula de 36 m en el aparcamiento grande.",
+  "Verja de tela metálica de 2,4 m (253 tramos de 3 m) en el lado sur de Hermann Drive, de x = 22 a x = 632, abierta en calles y paseos.",
+  "Bancos, farolas y papeleras apartados al borde de los paseos del calco."
+ ],
+ "revision_1981": "Fecha cambiada a octubre de 1981: ver datos/cambios_1981_edificios.json. Lo encontrado de 1994-1995 en esta ficha ya no manda."
+}

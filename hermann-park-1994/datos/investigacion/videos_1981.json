@@ -1,0 +1,310 @@
+{
+ "nota": "El primero lo vio la sesión principal; los demás están sin ver. «anotado_antes» viene de fotos.json.",
+ "videos": [
+  {
+   "enlace": "https://texasarchive.org/2016_05697",
+   "anio": "1981",
+   "dice_mostrar": "Houston Zoo (película familiar Parish; la segunda parte es un desfile en Beaumont)",
+   "prioridad": 1,
+   "visto": "sí, parte del zoo entera, por la sesión principal (no por este agente)",
+   "aviso": "Película muy oscura y virada a azul: colores no fiables. Manda sobre 1985-1991.",
+   "segundos": {
+    "0:02-0:10": "Camello a la sombra bajo árboles altos y densos",
+    "0:14-0:24": "Fuente de beber infantil en forma de cabeza de león (unos 1,3 m), ante una pared de troncos o tablas verticales, suelo claro amplio",
+    "0:28-0:46": "Corral de cebras: malla de simple torsión con puntas retorcidas y tubo oscuro; cobertizo abierto de cubierta casi plana, puntales y panel de tablas claras; tierra",
+    "0:50-0:54": "Bisonte tras la misma malla, caseta de tablas claras, tronco tumbado, malla baja al fondo",
+    "0:56-0:76": "Elefante asiático ante empalizada de troncos oscuros de unas dos veces el lomo; foso oscuro con bordillo claro; murete bajo de hormigón; terraza con barandilla y público",
+    "0:82-0:88": "Muro de ladrillo de llagas marcadas, rótulo «Reptiles» en letras sueltas claras, dos yucas; cubierta o hueco en curva a la izquierda",
+    "0:94-1:12": "Gato manchado (parece ocelote) en recinto interior de paredes claras con malla"
+   }
+  },
+  {
+   "enlace": "https://youtu.be/4Azy5IRIdzc?t=35",
+   "anio": "1985-03-09 (el título dice 1984.03.09)",
+   "dice_mostrar": "Bill Block: pinar desde el tren",
+   "anotado_antes": "Pinos de fuste desnudo, césped ralo, vallas",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/4Azy5IRIdzc?t=130",
+   "anio": "1985-03-09 (el título dice 1984.03.09)",
+   "dice_mostrar": "Bill Block: eje del estanque y obelisco",
+   "anotado_antes": "Obelisco, estanque y torres desde el tren",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/4Azy5IRIdzc?t=145",
+   "anio": "1985-03-09 (el título dice 1984.03.09)",
+   "dice_mostrar": "Bill Block: lago y pasarela",
+   "anotado_antes": "Pasarela de madera sobre el brazo noroeste, surtidor",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/4Azy5IRIdzc?t=200",
+   "anio": "1985-03-09 (el título dice 1984.03.09)",
+   "dice_mostrar": "Bill Block: lago desde el oeste",
+   "anotado_antes": "Orilla con césped hasta el bordillo, árboles deshojados",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/4Azy5IRIdzc?t=240",
+   "anio": "1985-03-09 (el título dice 1984.03.09)",
+   "dice_mostrar": "Bill Block: puente del tren, patos y muelles",
+   "anotado_antes": "Puente de madera, ánades blancos, barandillas",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/4Azy5IRIdzc?t=300",
+   "anio": "1985-03-09 (el título dice 1984.03.09)",
+   "dice_mostrar": "Bill Block: terraza con mesas redondas y jaulas del zoo",
+   "anotado_antes": "Mesas de picnic redondas, malla alta, bordillos curvos",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/4Azy5IRIdzc?t=400",
+   "anio": "1985-03-09 (el título dice 1984.03.09)",
+   "dice_mostrar": "Bill Block: zoo infantil",
+   "anotado_antes": "Empalizada de postes de madera, suelo de tierra, cabras",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=10",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block: estación y locomotora del tren pequeño",
+   "anotado_antes": "Locomotora de juguete, andén cubierto por marquesina plana",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=270",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block: arbolado al pasar y rótulo del teatro",
+   "anotado_antes": "Pinos, robles, torre, rótulo Miller Outdoor Theatre",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=316",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block: tren entre los pinos",
+   "anotado_antes": "Vagones rojos y azules; pabellón de cubierta oscura detrás",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=340",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block: lago con el teatro del planetario y la torre",
+   "anotado_antes": "Patines, camino claro junto a la orilla, edificio circular de cubierta clara",
+   "prioridad": 2,
+   "visto": "sí, fotogramas mirados por la sesión principal el 25/12/2026",
+   "se_ve": "Orilla con paseo de hormigón claro y barandilla metálica de tubo; al otro lado, árboles sin hoja, una torre oscura y una cubierta circular clara.",
+   "aviso": "1989 es posterior a la obra del lago (1981-82): barandilla, bordillo y pasarela pueden ser de la obra y no se copian sin otra prueba."
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=365",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block: pasarela de arco sobre el brazo",
+   "anotado_antes": "Pasarela metálica o de madera en arco, surtidor",
+   "prioridad": 2,
+   "visto": "sí, fotogramas mirados por la sesión principal el 25/12/2026",
+   "se_ve": "Delante, puente bajo de madera sobre pilotes; detrás, pasarela en arco con barandilla de madera oscura; surtidor al fondo; orilla de césped con bordillo claro de hormigón.",
+   "aviso": "1989 es posterior a la obra del lago (1981-82): barandilla, bordillo y pasarela pueden ser de la obra y no se copian sin otra prueba."
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=405",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block: musgo español y pradera",
+   "anotado_antes": "Robles con Tillandsia, pradera, torre de balcones blancos",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=450",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block: puente del tren y patos",
+   "anotado_antes": "Puente con postes de madera, tren cruzando, bordillo del lago",
+   "prioridad": 2,
+   "visto": "sí, fotogramas mirados por la sesión principal el 25/12/2026",
+   "se_ve": "Puente del tren con barandilla de madera rojiza de postes y largueros; monumento blanco detrás; coches aparcados al fondo.",
+   "aviso": "1989 es posterior a la obra del lago (1981-82): barandilla, bordillo y pasarela pueden ser de la obra y no se copian sin otra prueba."
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=495",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block: patines de pedales y camino entre pinos",
+   "anotado_antes": "Patines azules, camino de hormigón serpenteante, aseos portátiles",
+   "prioridad": 2,
+   "visto": "sí, fotogramas mirados por la sesión principal el 25/12/2026",
+   "se_ve": "Patín azul, plano y ancho, con chalecos naranjas; bordillo claro, franja de césped y senda de hormigón paralela a la orilla.",
+   "aviso": "1989 es posterior a la obra del lago (1981-82): barandilla, bordillo y pasarela pueden ser de la obra y no se copian sin otra prueba."
+  },
+  {
+   "enlace": "https://youtu.be/vUgQiHIf4Ls?t=525",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block: locomotora 982 con su verja",
+   "anotado_antes": "Locomotora negra con número 982, verja de hierro, escalera, borde de hormigón al agua",
+   "prioridad": 2,
+   "visto": "sí, fotogramas mirados por la sesión principal el 25/12/2026",
+   "se_ve": "Senda de hormigón entre troncos altos de pino; suelo arenoso con hojas; aseos portátiles azules.",
+   "aviso": "1989 es posterior a la obra del lago (1981-82): barandilla, bordillo y pasarela pueden ser de la obra y no se copian sin otra prueba."
+  },
+  {
+   "enlace": "https://youtu.be/YTSXQor87OY?t=20",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block (zoo): fachada del acuario Kipp",
+   "anotado_antes": "Entrada con rótulo en frontis claro",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/YTSXQor87OY?t=90",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block (zoo): explanada y taquillas",
+   "anotado_antes": "Pavimento terroso, árboles jóvenes",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/YTSXQor87OY?t=145",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block (zoo): leones marinos y roca artificial",
+   "anotado_antes": "Roca artificial, estanque",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/YTSXQor87OY?t=180",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block (zoo): jirafas y estanque verde de caimanes",
+   "anotado_antes": "Casa de jirafas de paredes lisas claras, malla, estanque",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/YTSXQor87OY?t=400",
+   "anio": "1989-03-11",
+   "dice_mostrar": "Bill Block (zoo): paseo cubierto y césped",
+   "anotado_antes": "Marquesina plana sobre pilares, césped, árboles pequeños",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/v2VqcayfIZA?t=10",
+   "anio": "1986",
+   "dice_mostrar": "James Syrett (zoo): escultura de elefante y edificio de cubierta prismática",
+   "anotado_antes": "Escultura metálica parda, muro beige, cubierta oscura nervada",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/v2VqcayfIZA?t=125",
+   "anio": "1986",
+   "dice_mostrar": "James Syrett (zoo): plaza con arriates circulares y piscina de focas",
+   "anotado_antes": "Arriates con bordillo curvo claro, piscina turquesa",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/v2VqcayfIZA?t=250",
+   "anio": "1986",
+   "dice_mostrar": "James Syrett (zoo): monos colobos y jirafas",
+   "anotado_antes": "Jaulas de barrotes, casa de jirafas beige",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/v2VqcayfIZA?t=375",
+   "anio": "1986",
+   "dice_mostrar": "James Syrett (zoo): elefantes ante empalizada",
+   "anotado_antes": "Troncos verticales, cartel",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/v2VqcayfIZA?t=500",
+   "anio": "1986",
+   "dice_mostrar": "James Syrett (zoo): piscina de hipopótamos",
+   "anotado_antes": "Piscina azul claro, barandilla tubular blanca",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/v2VqcayfIZA?t=625",
+   "anio": "1986",
+   "dice_mostrar": "James Syrett (zoo): bisontes, escultura de fauces y paseos",
+   "anotado_antes": "Fuente en forma de león, camino ocre con setos y palmitos",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/v2VqcayfIZA?t=750",
+   "anio": "1986",
+   "dice_mostrar": "James Syrett (zoo): rótulo Children's Zoo y corrales",
+   "anotado_antes": "Rótulo verde oscuro con letras blancas, vallas de tablas amarillentas",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/rPKJVMPSkBg?t=0",
+   "anio": "1991-10-19 (el título dice 1990)",
+   "dice_mostrar": "Vídeo doméstico zoo, parte 3: casa de primates",
+   "anotado_antes": "Jaulas curvas de barrotes, muros crema",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/rPKJVMPSkBg?t=90",
+   "anio": "1991-10-19 (el título dice 1990)",
+   "dice_mostrar": "Vídeo doméstico zoo, parte 3: pradera de jirafas",
+   "anotado_antes": "Césped seco, rocalla blanca, malla metálica, arbolado",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/rPKJVMPSkBg?t=135",
+   "anio": "1991-10-19 (el título dice 1990)",
+   "dice_mostrar": "Vídeo doméstico zoo, parte 3: tortugas y pilar de ladrillo",
+   "anotado_antes": "Ladrillo beige",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/rPKJVMPSkBg?t=225",
+   "anio": "1991-10-19 (el título dice 1990)",
+   "dice_mostrar": "Vídeo doméstico zoo, parte 3: patio de elefantes",
+   "anotado_antes": "Barandilla de postes claros y cables, caseta gris, muro de piedra",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/rPKJVMPSkBg?t=340",
+   "anio": "1991-10-19 (el título dice 1990)",
+   "dice_mostrar": "Vídeo doméstico zoo, parte 3: puesto de refrescos",
+   "anotado_antes": "Carta Coca-Cola roja y blanca",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/rPKJVMPSkBg?t=360",
+   "anio": "1991-10-19 (el título dice 1990)",
+   "dice_mostrar": "Vídeo doméstico zoo, parte 3: rocas artificiales y leopardo de las nieves",
+   "anotado_antes": "Roca estratificada ocre, vidrio",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/qGcAcGh1YUU?t=260",
+   "anio": "1990 (solo título)",
+   "dice_mostrar": "Amanda Beatty (zoo): salas interiores de pequeños mamíferos",
+   "anotado_antes": "Vitrinas de fondo verde azulado",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/qGcAcGh1YUU?t=380",
+   "anio": "1990 (solo título)",
+   "dice_mostrar": "Amanda Beatty (zoo): jirafas, caimanes y elefantes",
+   "anotado_antes": "Césped, malla, edificio gris",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/qGcAcGh1YUU?t=760",
+   "anio": "1990 (solo título)",
+   "dice_mostrar": "Amanda Beatty (zoo): rinocerontes y felinos",
+   "anotado_antes": "Postes y cable, suelo rojizo, paredes de roca",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/ItHZQop8OJs?t=0",
+   "anio": "1985-10-19",
+   "dice_mostrar": "Roger Baron (zoo): plaza de entrada con fuente y palomas",
+   "anotado_antes": "Bordillo amarillo, arriates, rótulo en muro de ladrillo",
+   "prioridad": 2
+  },
+  {
+   "enlace": "https://youtu.be/ItHZQop8OJs?t=50",
+   "anio": "1985-10-19",
+   "dice_mostrar": "Roger Baron (zoo): jaula de aves y monos",
+   "anotado_antes": "Barrotes verticales altos",
+   "prioridad": 2
+  }
+ ]
+}

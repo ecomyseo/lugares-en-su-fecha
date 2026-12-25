@@ -1,0 +1,7 @@
+[
+ {"tema": "arriates del paseo sur del lago", "duda": "La aérea del 23/01/1995 enseña dos óvalos oscuros entre el paseo ondulado y el paseo recto. Se han puesto como arriates con mantillo y matas; qué plantas llevaban no se ve.", "como_resolver": "Foto a pie de la entrada del zoo o del lago anterior a 1995."},
+ {"tema": "disco blanco del jardín del museo", "duda": "Círculo blanco de unos 10 m en (208, 100), dentro de un recinto con setos junto a Hermann Drive. En el láser de 2001 ya no está. No se sabe qué era y no se ha construido.", "como_resolver": "Foto o plano del museo de 1990-1995."},
+ {"tema": "laberinto del centro de jardinería", "duda": "Trazo claro en zigzag en (302..318, 36..45). Se ha puesto como senda de 1,4 m; podría ser un bordillo o un banco corrido.", "como_resolver": "Plano del Garden Center o foto anterior a 1995."},
+ {"tema": "mancha blanca del jardín japonés", "duda": "Forma muy clara de 4 x 13 m en (-158, -305), al borde del estanque. Puede ser grava, la cascada o una cubierta. Sin construir.", "como_resolver": "Planos de Ken Nakajima (1992) o foto de 1992-1994."},
+ {"tema": "calles de alrededor", "duda": "El eje sale de OpenStreetMap y solo se pinta donde la aérea de 1995 enseña firme (datos/suelo/barrio_1995.json guarda cuánto se ve de cada una). Los anchos son los habituales de cada clase de calle, no medidos una a una.", "como_resolver": "Medir sobre la aérea las que se vean desde el parque."}
+]

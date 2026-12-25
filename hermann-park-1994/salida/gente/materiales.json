@@ -1,0 +1,61 @@
+{
+ "gente_a0": {
+  "tipo": "opaco",
+  "color": "tex/gente_a0.png",
+  "normal": "tex/gente_a0_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_a1": {
+  "tipo": "opaco",
+  "color": "tex/gente_a1.png",
+  "normal": "tex/gente_a1_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_a2": {
+  "tipo": "opaco",
+  "color": "tex/gente_a2.png",
+  "normal": "tex/gente_a2_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_pelo": {
+  "tipo": "recortado",
+  "color": "tex/gente_pelo.png",
+  "rugosidad": 0.7,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_perro_blanco_0": {
+  "tipo": "opaco",
+  "color": "tex/perro_blanco_0.png",
+  "rugosidad": 0.85,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_perro_canela_0": {
+  "tipo": "opaco",
+  "color": "tex/perro_canela_0.png",
+  "rugosidad": 0.85,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_perro_negro_0": {
+  "tipo": "opaco",
+  "color": "tex/perro_negro_0.png",
+  "rugosidad": 0.85,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_perro_negro_1": {
+  "tipo": "opaco",
+  "color": "tex/perro_negro_1.png",
+  "rugosidad": 0.85,
+  "metal": 0,
+  "color_vertice": true
+ }
+}

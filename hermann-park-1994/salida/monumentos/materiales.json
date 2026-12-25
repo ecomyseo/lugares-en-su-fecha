@@ -1,0 +1,82 @@
+{
+ "monumentos_agua": {
+  "tipo": "agua",
+  "color": [
+   0.03,
+   0.06,
+   0.06
+  ]
+ },
+ "monumentos_nombre_houston": {
+  "tipo": "recortado",
+  "color": "tex/nombre_houston.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.7
+ },
+ "monumentos_nombre_sam": {
+  "tipo": "recortado",
+  "color": "tex/nombre_sam.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.7
+ },
+ "monumentos_mecom": {
+  "tipo": "recortado",
+  "color": "tex/mecom.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.7
+ },
+ "monumentos_dowling": {
+  "tipo": "recortado",
+  "color": "tex/dowling.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.7
+ },
+ "monumentos_perennes": {
+  "tipo": "recortado",
+  "color": "tex/perennes.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.7
+ },
+ "monumentos_hermann": {
+  "tipo": "recortado",
+  "color": "tex/hermann.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.7
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "zona": "Zoo, golf, tren miniatura, parque infantil de 1990 y Museo de Ciencias (lo hallado en esta ronda)",
+ "buscado": [
+  "zoo: fechas de edificios",
+  "golf: renovación y hoyos",
+  "tren: fecha y estación",
+  "parque infantil de 1990",
+  "Museo: explanada y fachadas"
+ ],
+ "hallado": [
+  {
+   "dato": "Zoo oficialmente abierto el 30 de abril de 1922 en terreno donado por George Hermann",
+   "fecha": "1922",
+   "fuente_url": "https://en.wikipedia.org/wiki/Houston_Zoo",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Brown Education Center dedicado en abril de 1988",
+   "fecha": "abril de 1988",
+   "fuente_url": "https://en.wikipedia.org/wiki/Houston_Zoo",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Recintos de león africano, tigre indochino y felinos pequeños terminados",
+   "fecha": "1985-1988",
+   "fuente_url": "https://issuu.com/houstonzoo/docs/centennialbook_digital",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Primer cobro de entrada al zoo",
+   "fecha": "enero de 1989",
+   "fuente_url": "https://issuu.com/houstonzoo/docs/centennialbook_digital",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Campo de golf municipal, diseñado por Carlton Gipson; renovación de 1999 (posterior)",
+   "fecha": "1922; 1999",
+   "fuente_url": "https://en.wikipedia.org/wiki/Hermann_Park_Golf_Course",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Sprayground de Hermann Park cerca del Playground For All Children, abierto",
+   "fecha": "1990",
+   "fuente_url": "https://houstontx.gov/parks/waterspraygrounds.html",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Buddy Carruth Playground for All Children abierto",
+   "fecha": "1995 (no sirve como estado de 1994; no es el de 1990)",
+   "fuente_url": "https://houstontx.gov/parks/playgrounds-spraygrounds.html",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Tren miniatura: fuentes dan 1954 o 1957 como inicio; locomotora 982 dedicada en el parque",
+   "fecha": "1954 o 1957 (conflicto)",
+   "fuente_url": "https://www.waymarking.com/waymarks/WMYYF_Hermann_Park_Houston_TX",
+   "seguridad": "sin prueba"
+  }
+ ],
+ "falta": [
+  "Fechas de la rebaja del Playground for All Children y del sprayground en 1994 (las URL de la ciudad no se abrieron: 404 o redirección)",
+  "Recorrido, numeración y greens del golf de 1994",
+  "Estación y vía del tren de 1994",
+  "Explanada, reloj de sol, vallas y arbolado del Museo de Ciencias",
+  "Fachadas del zoo, taquillas y plano de 1980-1994",
+  "Campo de prácticas"
+ ],
+ "nota": "Las URL del zoo, golf y tren se vieron en resultados de búsqueda; no se abrieron las páginas. Por eso todo sale como sin prueba.",
+ "id": "zoo_golf_museo_tren_infantil",
+ "encontrado": [
+  {
+   "que": "El campo de golf se rehízo (Carlton Gipson) y se abrió en octubre de 1999, con casa club y campo de prácticas nuevos en Almeda con South MacGregor: nada de eso existía en 1994.",
+   "enlace": "http://georgekessler.org/images/hermann/FHP_Plan.pdf",
+   "fecha": "hacia 2000 (describe obras posteriores a 1995)",
+   "autor": "Friends of Hermann Park, Action Plan 2000"
+  },
+  {
+   "que": "El Hermann Park Clubhouse (1933) es de estilo colonial español, junto al campo de golf.",
+   "enlace": "https://offcite.rice.edu/2010/02/BigParkLittlePlans_Fox_Cite3.pdf",
+   "fecha": "primavera de 1983 (fotos de diciembre de 1982 y febrero de 1983)",
+   "autor": "Stephen Fox, Cite, pp. 18-21; fotos de Paul Hester y Harper Leiper"
+  },
+  {
+   "que": "Foto de un edificio blanco de estuco con arcos, cubierta de teja de poca pendiente y palmitas en un parterre curvo delante (sin rótulo; se toma por la casa club).",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "Merendero o pabellón abierto de cubierta a cuatro aguas sobre pilares, con chimenea (sin rótulo de sitio).",
+   "enlace": "https://offcite.rice.edu/2010/02/CiteSeeingHermannPark_Hester_Cite3.pdf",
+   "fecha": "primavera de 1983",
+   "autor": "Paul Hester (dos detalles de Douglas Harvey), Cite, pp. 22-23"
+  },
+  {
+   "que": "La entrada oeste del zoo, con taquillas, es del año 2000: no poner.",
+   "enlace": "http://georgekessler.org/images/hermann/FHP_Plan.pdf",
+   "fecha": "hacia 2000 (describe obras posteriores a 1995)",
+   "autor": "Friends of Hermann Park, Action Plan 2000"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "No hay casa club ni campo de prácticas en la esquina de Almeda con South MacGregor en 1994.",
+   "donde": "golf",
+   "prueba": "http://georgekessler.org/images/hermann/FHP_Plan.pdf",
+   "que_hacer": "Comprobar que no se ha puesto."
+  }
+ ],
+ "sin_prueba": [
+  "Sitio del merendero de la foto",
+  "Recorrido y tarjeta de los 18 hoyos de 1994",
+  "Zoo: uso de las cubiertas añadidas",
+  "Zoo: paseos bajo el arbolado denso del sur y del zoo infantil",
+  "Zoo: uso de la fila de casetas del extremo oeste (x -185, y -875 a -955)"
+ ],
+ "cambiado": [
+  "Zoo: paseos y recintos recalcados sobre aérea del 23/01/1995 (datos/base/orto_1995), con la de 1983 como apoyo (paseo oeste, ramales del suroeste, leones, osos, elefantes, felinos, jardín de flamencos, estanque de aves).",
+  "Zoo: añadidas cubiertas visibles en 1995 (dos marquesinas junto al estanque y cobertizos al este)."
+ ],
+ "video_1981": {
+  "enlace": "https://texasarchive.org/2016_05697",
+  "visto_por": "sesión principal",
+  "segundos": {
+   "0:02-0:10": "Camello a la sombra bajo árboles altos y densos",
+   "0:14-0:24": "Fuente de beber infantil en forma de cabeza de león (unos 1,3 m), ante una pared de troncos o tablas verticales, suelo claro amplio",
+   "0:28-0:46": "Corral de cebras: malla de simple torsión con puntas retorcidas y tubo oscuro; cobertizo abierto de cubierta casi plana, puntales y panel de tablas claras; tierra",
+   "0:50-0:54": "Bisonte tras la misma malla, caseta de tablas claras, tronco tumbado, malla baja al fondo",
+   "0:56-0:76": "Elefante asiático ante empalizada de troncos oscuros de unas dos veces el lomo; foso oscuro con bordillo claro; murete bajo de hormigón; terraza con barandilla y público",
+   "0:82-0:88": "Muro de ladrillo de llagas marcadas, rótulo «Reptiles» en letras sueltas claras, dos yucas; cubierta o hueco en curva a la izquierda",
+   "0:94-1:12": "Gato manchado (parece ocelote) en recinto interior de paredes claras con malla"
+  },
+  "cambiado": [
+   "Patio de elefantes: empalizada, foso y murete",
+   "Corrales: malla de torsión y cobertizos abiertos",
+   "Casa de reptiles: ladrillo, rótulo y yucas"
+  ]
+ }
+}

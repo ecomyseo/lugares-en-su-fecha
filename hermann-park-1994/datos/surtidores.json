@@ -1,0 +1,117 @@
+{
+ "_fuente": {
+  "lago": "Sitio: aérea de 1981 (PBworks, «Hermann Park History»); en 1982 se desplazó algo al oeste. Alto y forma (sin prueba de 1981): ortofoto del 23/01/1995 y vídeos de Bill Block de 09/03/1985 (2:19) y 11/03/1989 (6:14).",
+  "mecom": "Jay C. Henry, 01/08/1986, MavMatrix 2411: tres cúpulas con chorro central; medidas sacadas en proporción al vaso.",
+  "reloj_sol": "Quitados el 25/12/2026: el reloj de sol es de 1989 y el escenario es octubre de 1981."
+ },
+ "surtidores": [
+  {
+   "id": "lago",
+   "p": [
+    -58.5,
+    -474,
+    11.72
+   ],
+   "alto": 11.6,
+   "caida": 0.32,
+   "viento": 202,
+   "deriva": 7,
+   "gotas": 7000,
+   "grosor": 0.15,
+   "lago": 3.2
+  },
+  {
+   "id": "mecom_cupula_centro",
+   "p": [
+    2.6,
+    270.3,
+    14.55
+   ],
+   "alto": 1.9,
+   "caida": 0.35,
+   "radio": 3.4,
+   "bocas": 24,
+   "abre": 4.1,
+   "viento": 202,
+   "deriva": 0.2,
+   "gotas": 7920,
+   "grosor": 0.12
+  },
+  {
+   "id": "mecom_centro",
+   "p": [
+    2.6,
+    270.3,
+    15.17
+   ],
+   "alto": 7.4,
+   "caida": 0.9,
+   "viento": 202,
+   "deriva": 1.2,
+   "gotas": 2200,
+   "grosor": 0.13
+  },
+  {
+   "id": "mecom_cupula_norte",
+   "p": [
+    14.0,
+    286.73,
+    14.55
+   ],
+   "alto": 1.5,
+   "caida": 0.35,
+   "radio": 1.9,
+   "bocas": 14,
+   "abre": 3.0,
+   "viento": 202,
+   "deriva": 0.2,
+   "gotas": 4620,
+   "grosor": 0.12
+  },
+  {
+   "id": "mecom_norte",
+   "p": [
+    14.0,
+    286.73,
+    15.17
+   ],
+   "alto": 4.4,
+   "caida": 0.9,
+   "viento": 202,
+   "deriva": 1.2,
+   "gotas": 1300,
+   "grosor": 0.13
+  },
+  {
+   "id": "mecom_cupula_sur",
+   "p": [
+    -8.8,
+    253.87,
+    14.55
+   ],
+   "alto": 1.5,
+   "caida": 0.35,
+   "radio": 1.9,
+   "bocas": 14,
+   "abre": 3.0,
+   "viento": 202,
+   "deriva": 0.2,
+   "gotas": 4620,
+   "grosor": 0.12
+  },
+  {
+   "id": "mecom_sur",
+   "p": [
+    -8.8,
+    253.87,
+    15.17
+   ],
+   "alto": 4.4,
+   "caida": 0.9,
+   "viento": 202,
+   "deriva": 1.2,
+   "gotas": 1300,
+   "grosor": 0.13
+  }
+ ]
+}

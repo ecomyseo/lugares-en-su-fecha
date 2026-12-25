@@ -1,0 +1,2650 @@
+{
+ "calles": [
+  {
+   "osm": "way/15284486",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.95
+  },
+  {
+   "osm": "way/15286281",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.81
+  },
+  {
+   "osm": "way/15319696",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.94
+  },
+  {
+   "osm": "way/15322272",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.89
+  },
+  {
+   "osm": "way/15323545",
+   "nombre": null,
+   "clase": "residential",
+   "firme_1995": 0.86
+  },
+  {
+   "osm": "way/15323547",
+   "nombre": null,
+   "clase": "residential",
+   "firme_1995": 0.88
+  },
+  {
+   "osm": "way/15333923",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.67
+  },
+  {
+   "osm": "way/15340868",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.91
+  },
+  {
+   "osm": "way/15345553",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/15353712",
+   "nombre": "Camden Drive",
+   "clase": "residential",
+   "firme_1995": 0.74
+  },
+  {
+   "osm": "way/15354532",
+   "nombre": "Chenevert Street",
+   "clase": "residential",
+   "firme_1995": 0.43
+  },
+  {
+   "osm": "way/15354928",
+   "nombre": "Chartres Street",
+   "clase": "residential",
+   "firme_1995": 0.71
+  },
+  {
+   "osm": "way/15362562",
+   "nombre": null,
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/15364251",
+   "nombre": "Remington Lane",
+   "clase": "residential",
+   "firme_1995": 0.46
+  },
+  {
+   "osm": "way/15365269",
+   "nombre": "MD Anderson Boulevard",
+   "clase": "unclassified",
+   "firme_1995": 0.93
+  },
+  {
+   "osm": "way/15367472",
+   "nombre": "Taub Road",
+   "clase": "unclassified",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/15368351",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.97
+  },
+  {
+   "osm": "way/15369110",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/15383183",
+   "nombre": "Lamar Fleming Street",
+   "clase": "residential",
+   "firme_1995": 0.88
+  },
+  {
+   "osm": "way/15386062",
+   "nombre": "Moursund Street",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/15398171",
+   "nombre": "Austin Street",
+   "clase": "residential",
+   "firme_1995": 0.43
+  },
+  {
+   "osm": "way/15398906",
+   "nombre": null,
+   "clase": "secondary_link",
+   "firme_1995": 0.4
+  },
+  {
+   "osm": "way/15398907",
+   "nombre": null,
+   "clase": "secondary_link",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/15401686",
+   "nombre": "Sunset Boulevard",
+   "clase": "secondary",
+   "firme_1995": 0.67
+  },
+  {
+   "osm": "way/15403678",
+   "nombre": "Ewing Street",
+   "clase": "unclassified",
+   "firme_1995": 0.95
+  },
+  {
+   "osm": "way/15405534",
+   "nombre": "Zoo Circle Drive",
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/15405931",
+   "nombre": "Main Street",
+   "clase": "primary",
+   "firme_1995": 0.71
+  },
+  {
+   "osm": "way/15407276",
+   "nombre": "Bowden Street",
+   "clase": "residential",
+   "firme_1995": 0.47
+  },
+  {
+   "osm": "way/15412267",
+   "nombre": "Grand Boulevard",
+   "clase": "unclassified",
+   "firme_1995": 0.96
+  },
+  {
+   "osm": "way/15412482",
+   "nombre": "Binz Street",
+   "clase": "secondary",
+   "firme_1995": 0.88
+  },
+  {
+   "osm": "way/15413339",
+   "nombre": "Dora Street",
+   "clase": "residential",
+   "firme_1995": 0.43
+  },
+  {
+   "osm": "way/15414249",
+   "nombre": "Longfellow Lane",
+   "clase": "residential",
+   "firme_1995": 0.4
+  },
+  {
+   "osm": "way/15426261",
+   "nombre": "Hermann Drive",
+   "clase": "residential",
+   "firme_1995": 0.84
+  },
+  {
+   "osm": "way/15426264",
+   "nombre": "Hermann Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.68
+  },
+  {
+   "osm": "way/15430088",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/15439622",
+   "nombre": "Taub Loop",
+   "clase": "service",
+   "firme_1995": 0.85
+  },
+  {
+   "osm": "way/15446796",
+   "nombre": "Ross Sterling Street",
+   "clase": "unclassified",
+   "firme_1995": 0.64
+  },
+  {
+   "osm": "way/15452977",
+   "nombre": "Crawford Street",
+   "clase": "residential",
+   "firme_1995": 0.9
+  },
+  {
+   "osm": "way/15453736",
+   "nombre": "Shadow Lawn Street",
+   "clase": "residential",
+   "firme_1995": 0.42
+  },
+  {
+   "osm": "way/15455262",
+   "nombre": "Shadow Lawn Street",
+   "clase": "residential",
+   "firme_1995": 0.67
+  },
+  {
+   "osm": "way/30037745",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 0.93
+  },
+  {
+   "osm": "way/43667542",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.98
+  },
+  {
+   "osm": "way/43667544",
+   "nombre": "Zoo Circle Drive",
+   "clase": "service",
+   "firme_1995": 0.96
+  },
+  {
+   "osm": "way/43667554",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.82
+  },
+  {
+   "osm": "way/45776248",
+   "nombre": "Ewing Street",
+   "clase": "residential",
+   "firme_1995": 0.87
+  },
+  {
+   "osm": "way/45781451",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.92
+  },
+  {
+   "osm": "way/45822000",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/45822022",
+   "nombre": "Hermann Museum Circle",
+   "clase": "service",
+   "firme_1995": 0.67
+  },
+  {
+   "osm": "way/51730610",
+   "nombre": "Bates",
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/51730611",
+   "nombre": "Moursund Street",
+   "clase": "tertiary",
+   "firme_1995": 0.5
+  },
+  {
+   "osm": "way/51730617",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/51993407",
+   "nombre": "Hermann Park Court",
+   "clase": "residential",
+   "firme_1995": 0.86
+  },
+  {
+   "osm": "way/60825897",
+   "nombre": null,
+   "clase": "primary_link",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/60826068",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.65
+  },
+  {
+   "osm": "way/86356081",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/86356627",
+   "nombre": "South MacGregor Way",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/90304270",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 0.79
+  },
+  {
+   "osm": "way/98237189",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 0.55
+  },
+  {
+   "osm": "way/98237207",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/103902802",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 0.57
+  },
+  {
+   "osm": "way/104937275",
+   "nombre": "Caroline Street",
+   "clase": "unclassified",
+   "firme_1995": 0.82
+  },
+  {
+   "osm": "way/104937312",
+   "nombre": "Caroline Street",
+   "clase": "unclassified",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/104937348",
+   "nombre": "Caroline Street",
+   "clase": "unclassified",
+   "firme_1995": 0.86
+  },
+  {
+   "osm": "way/104937591",
+   "nombre": "Crawford Street",
+   "clase": "residential",
+   "firme_1995": 0.69
+  },
+  {
+   "osm": "way/104939446",
+   "nombre": "Calumet Street",
+   "clase": "residential",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/104942598",
+   "nombre": "Oakdale Street",
+   "clase": "residential",
+   "firme_1995": 0.82
+  },
+  {
+   "osm": "way/104947578",
+   "nombre": "San Jacinto Street",
+   "clase": "primary",
+   "firme_1995": 0.82
+  },
+  {
+   "osm": "way/106294887",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.93
+  },
+  {
+   "osm": "way/106294891",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/106294899",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/106294905",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.69
+  },
+  {
+   "osm": "way/106294906",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/106294922",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/106294930",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/106294931",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/106294932",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.78
+  },
+  {
+   "osm": "way/106294962",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/106965249",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/144551064",
+   "nombre": "North MacGregor Way",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/160272170",
+   "nombre": "Braeswood Boulevard",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/160272171",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/208250325",
+   "nombre": "Moursund Street",
+   "clase": "tertiary",
+   "firme_1995": 0.91
+  },
+  {
+   "osm": "way/208250326",
+   "nombre": "Braeswood Boulevard",
+   "clase": "secondary",
+   "firme_1995": 0.94
+  },
+  {
+   "osm": "way/208250327",
+   "nombre": "Braeswood Boulevard",
+   "clase": "secondary",
+   "firme_1995": 0.92
+  },
+  {
+   "osm": "way/217680403",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/217682281",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.73
+  },
+  {
+   "osm": "way/218455264",
+   "nombre": null,
+   "clase": "primary_link",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/231661083",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.94
+  },
+  {
+   "osm": "way/252388674",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388675",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388676",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388680",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388681",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388682",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.91
+  },
+  {
+   "osm": "way/252388683",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388685",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388686",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388687",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388688",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/252388795",
+   "nombre": "Hermann Lake Drive",
+   "clase": "service",
+   "firme_1995": 0.87
+  },
+  {
+   "osm": "way/252652053",
+   "nombre": "Zoo Circle Drive",
+   "clase": "service",
+   "firme_1995": 0.75
+  },
+  {
+   "osm": "way/253624090",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 0.4
+  },
+  {
+   "osm": "way/255487609",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.67
+  },
+  {
+   "osm": "way/266861042",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.61
+  },
+  {
+   "osm": "way/276748336",
+   "nombre": "La Branch Street",
+   "clase": "tertiary",
+   "firme_1995": 0.52
+  },
+  {
+   "osm": "way/276766799",
+   "nombre": "Southmore Boulevard",
+   "clase": "secondary",
+   "firme_1995": 0.9
+  },
+  {
+   "osm": "way/283185410",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.6
+  },
+  {
+   "osm": "way/283185411",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.83
+  },
+  {
+   "osm": "way/286834038",
+   "nombre": "Hermann Park Court",
+   "clase": "residential",
+   "firme_1995": 0.52
+  },
+  {
+   "osm": "way/286834040",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.79
+  },
+  {
+   "osm": "way/286834042",
+   "nombre": "Hermann Park Court",
+   "clase": "residential",
+   "firme_1995": 0.48
+  },
+  {
+   "osm": "way/288862062",
+   "nombre": "Montrose Boulevard",
+   "clase": "secondary",
+   "firme_1995": 0.55
+  },
+  {
+   "osm": "way/288862065",
+   "nombre": "Montrose Boulevard",
+   "clase": "secondary",
+   "firme_1995": 0.69
+  },
+  {
+   "osm": "way/307023099",
+   "nombre": "Southmore Boulevard",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/307023101",
+   "nombre": "Southmore Boulevard",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/307859075",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 0.83
+  },
+  {
+   "osm": "way/307859076",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/307859077",
+   "nombre": "San Jacinto Street",
+   "clase": "primary",
+   "firme_1995": 0.48
+  },
+  {
+   "osm": "way/307859078",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.92
+  },
+  {
+   "osm": "way/307859443",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/307859445",
+   "nombre": "Hermann Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.84
+  },
+  {
+   "osm": "way/307870410",
+   "nombre": "Calumet Street",
+   "clase": "residential",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/307981586",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/307981587",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.89
+  },
+  {
+   "osm": "way/307981588",
+   "nombre": "San Jacinto Street",
+   "clase": "primary",
+   "firme_1995": 0.88
+  },
+  {
+   "osm": "way/308417463",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 0.5
+  },
+  {
+   "osm": "way/308417467",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 0.69
+  },
+  {
+   "osm": "way/317027847",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.52
+  },
+  {
+   "osm": "way/319343327",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/319343331",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/319344204",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/320521665",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.81
+  },
+  {
+   "osm": "way/331380122",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/331380123",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/331380126",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.92
+  },
+  {
+   "osm": "way/361088498",
+   "nombre": "Calumet Street",
+   "clase": "residential",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/361088499",
+   "nombre": "Calumet Street",
+   "clase": "residential",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/366843837",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.91
+  },
+  {
+   "osm": "way/366890430",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/383806996",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.92
+  },
+  {
+   "osm": "way/419483141",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/419483143",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.75
+  },
+  {
+   "osm": "way/422719101",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/422719106",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/422719113",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/422719117",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/422719124",
+   "nombre": "Binz Street",
+   "clase": "secondary",
+   "firme_1995": 0.58
+  },
+  {
+   "osm": "way/422719125",
+   "nombre": "Braeswood Boulevard",
+   "clase": "secondary",
+   "firme_1995": 0.86
+  },
+  {
+   "osm": "way/422719149",
+   "nombre": "Holcombe Boulevard",
+   "clase": "primary",
+   "firme_1995": 0.93
+  },
+  {
+   "osm": "way/422719150",
+   "nombre": "Holcombe Boulevard",
+   "clase": "primary",
+   "firme_1995": 0.51
+  },
+  {
+   "osm": "way/422719175",
+   "nombre": "North MacGregor Way",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/423501469",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 0.62
+  },
+  {
+   "osm": "way/425214709",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.86
+  },
+  {
+   "osm": "way/425214710",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.95
+  },
+  {
+   "osm": "way/425455791",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/425456527",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.86
+  },
+  {
+   "osm": "way/425467594",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/425467596",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/425467598",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/425467601",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/425467603",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/425502769",
+   "nombre": "MD Anderson Boulevard",
+   "clase": "unclassified",
+   "firme_1995": 0.64
+  },
+  {
+   "osm": "way/425502770",
+   "nombre": "MD Anderson Boulevard",
+   "clase": "unclassified",
+   "firme_1995": 0.73
+  },
+  {
+   "osm": "way/425502771",
+   "nombre": "MD Anderson Boulevard",
+   "clase": "unclassified",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/425502773",
+   "nombre": "MD Anderson Boulevard",
+   "clase": "unclassified",
+   "firme_1995": 0.94
+  },
+  {
+   "osm": "way/425690000",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/425690001",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/425690002",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/426617843",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.64
+  },
+  {
+   "osm": "way/426617845",
+   "nombre": null,
+   "clase": "primary_link",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/448503356",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.85
+  },
+  {
+   "osm": "way/448503358",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.85
+  },
+  {
+   "osm": "way/448503359",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.87
+  },
+  {
+   "osm": "way/448503360",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/448505111",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.83
+  },
+  {
+   "osm": "way/496959154",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/557603584",
+   "nombre": null,
+   "clase": "primary_link",
+   "firme_1995": 0.6
+  },
+  {
+   "osm": "way/557603586",
+   "nombre": "Main Street",
+   "clase": "primary",
+   "firme_1995": 0.96
+  },
+  {
+   "osm": "way/597490042",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 0.96
+  },
+  {
+   "osm": "way/597490044",
+   "nombre": "Binz Street",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/597528748",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/597528752",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/597528757",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 0.64
+  },
+  {
+   "osm": "way/598235113",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 0.6
+  },
+  {
+   "osm": "way/598235144",
+   "nombre": "Main Street",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/599468862",
+   "nombre": "Braeswood Boulevard",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/599468864",
+   "nombre": "Braeswood Boulevard",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/599468865",
+   "nombre": "Moursund Street",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/599468866",
+   "nombre": "Braeswood Boulevard",
+   "clase": "secondary",
+   "firme_1995": 0.75
+  },
+  {
+   "osm": "way/599468875",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 0.83
+  },
+  {
+   "osm": "way/599468876",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 0.6
+  },
+  {
+   "osm": "way/612617510",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/612617511",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/612617514",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.95
+  },
+  {
+   "osm": "way/612617515",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.94
+  },
+  {
+   "osm": "way/612617516",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/618701719",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/649417092",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/662767544",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/662767550",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/670471053",
+   "nombre": "Prospect Street",
+   "clase": "residential",
+   "firme_1995": 0.6
+  },
+  {
+   "osm": "way/727771899",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.7
+  },
+  {
+   "osm": "way/737529305",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/751427179",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 0.6
+  },
+  {
+   "osm": "way/751463327",
+   "nombre": "Moursund Street",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/755862211",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.9
+  },
+  {
+   "osm": "way/756143919",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/756143920",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.83
+  },
+  {
+   "osm": "way/763058845",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/765422993",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.93
+  },
+  {
+   "osm": "way/765422994",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/765573819",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.73
+  },
+  {
+   "osm": "way/765573820",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.9
+  },
+  {
+   "osm": "way/778809906",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.93
+  },
+  {
+   "osm": "way/778809907",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.9
+  },
+  {
+   "osm": "way/779540450",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/779540451",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/784656815",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.96
+  },
+  {
+   "osm": "way/798381704",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.69
+  },
+  {
+   "osm": "way/805993113",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.62
+  },
+  {
+   "osm": "way/836061207",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/836061209",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/858830567",
+   "nombre": "Taub Road",
+   "clase": "unclassified",
+   "firme_1995": 0.94
+  },
+  {
+   "osm": "way/870285876",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/894217153",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.94
+  },
+  {
+   "osm": "way/903688860",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.94
+  },
+  {
+   "osm": "way/908543307",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.65
+  },
+  {
+   "osm": "way/917415813",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.82
+  },
+  {
+   "osm": "way/917684726",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.95
+  },
+  {
+   "osm": "way/946640432",
+   "nombre": null,
+   "clase": "primary_link",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/962266918",
+   "nombre": "Braeswood Boulevard",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/979717931",
+   "nombre": "San Jacinto Street",
+   "clase": "primary",
+   "firme_1995": 0.73
+  },
+  {
+   "osm": "way/993758847",
+   "nombre": "Braeswood Boulevard",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/995172091",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 0.63
+  },
+  {
+   "osm": "way/998284339",
+   "nombre": "Main Street",
+   "clase": "primary",
+   "firme_1995": 0.62
+  },
+  {
+   "osm": "way/1001682782",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 0.79
+  },
+  {
+   "osm": "way/1020196883",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.73
+  },
+  {
+   "osm": "way/1020200746",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1020200747",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1029242246",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 0.5
+  },
+  {
+   "osm": "way/1031574246",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 0.75
+  },
+  {
+   "osm": "way/1031574247",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1034750386",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.85
+  },
+  {
+   "osm": "way/1034750387",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1042542771",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/1042572795",
+   "nombre": "Cambridge Street",
+   "clase": "tertiary",
+   "firme_1995": 0.41
+  },
+  {
+   "osm": "way/1051472512",
+   "nombre": "MacGregor Drive",
+   "clase": "secondary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1051768112",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1051768113",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1051768114",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 0.95
+  },
+  {
+   "osm": "way/1051768115",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1051768116",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1051768117",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1051768118",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1059785625",
+   "nombre": "Fannin Street",
+   "clase": "primary",
+   "firme_1995": 0.81
+  },
+  {
+   "osm": "way/1064800043",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.92
+  },
+  {
+   "osm": "way/1064800044",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 0.89
+  },
+  {
+   "osm": "way/1065502151",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1065502152",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.92
+  },
+  {
+   "osm": "way/1065502153",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1065502155",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1086807422",
+   "nombre": "La Branch Street",
+   "clase": "tertiary",
+   "firme_1995": 0.71
+  },
+  {
+   "osm": "way/1086807423",
+   "nombre": "Calumet Street",
+   "clase": "residential",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1086807424",
+   "nombre": "Crawford Street",
+   "clase": "residential",
+   "firme_1995": 0.58
+  },
+  {
+   "osm": "way/1086807425",
+   "nombre": "Calumet Street",
+   "clase": "residential",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1086807427",
+   "nombre": "Calumet Street",
+   "clase": "residential",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1086807428",
+   "nombre": "Crawford Street",
+   "clase": "residential",
+   "firme_1995": 0.64
+  },
+  {
+   "osm": "way/1086807429",
+   "nombre": "Calumet Street",
+   "clase": "residential",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1104527583",
+   "nombre": null,
+   "clase": "tertiary",
+   "firme_1995": 0.67
+  },
+  {
+   "osm": "way/1123226928",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 0.81
+  },
+  {
+   "osm": "way/1123226937",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1123227131",
+   "nombre": "Almeda Road",
+   "clase": "primary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1139142413",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.71
+  },
+  {
+   "osm": "way/1139142414",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.92
+  },
+  {
+   "osm": "way/1139142415",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1149116109",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1149116111",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.71
+  },
+  {
+   "osm": "way/1149116112",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1216715354",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.93
+  },
+  {
+   "osm": "way/1278648265",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1278652089",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1278995299",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1314558804",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1314558805",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1344823473",
+   "nombre": "Hermann Park Drive",
+   "clase": "tertiary",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1344973647",
+   "nombre": null,
+   "clase": "primary_link",
+   "firme_1995": 0.89
+  },
+  {
+   "osm": "way/1355725299",
+   "nombre": "Yoakum Boulevard",
+   "clase": "residential",
+   "firme_1995": 0.42
+  },
+  {
+   "osm": "way/1355725300",
+   "nombre": "Bayard Lane",
+   "clase": "residential",
+   "firme_1995": 0.83
+  },
+  {
+   "osm": "way/1355725303",
+   "nombre": "Jackson Street",
+   "clase": "residential",
+   "firme_1995": 0.64
+  },
+  {
+   "osm": "way/1356520958",
+   "nombre": "Chenevert Street",
+   "clase": "residential",
+   "firme_1995": 0.84
+  },
+  {
+   "osm": "way/1356520959",
+   "nombre": "Jackson Street",
+   "clase": "residential",
+   "firme_1995": 0.72
+  },
+  {
+   "osm": "way/1389715361",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.8
+  },
+  {
+   "osm": "way/1389715362",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1410977274",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1410977275",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1410977278",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1410977279",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.63
+  },
+  {
+   "osm": "way/1431013684",
+   "nombre": "Zoo Circle Drive",
+   "clase": "service",
+   "firme_1995": 0.88
+  },
+  {
+   "osm": "way/1431013685",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.77
+  },
+  {
+   "osm": "way/1436430475",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.7
+  },
+  {
+   "osm": "way/1457388078",
+   "nombre": "Bates Avenue",
+   "clase": "unclassified",
+   "firme_1995": 0.48
+  },
+  {
+   "osm": "way/1457483319",
+   "nombre": "South MacGregor Way",
+   "clase": "secondary",
+   "firme_1995": 0.6
+  },
+  {
+   "osm": "way/1460106264",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.79
+  },
+  {
+   "osm": "way/1460106265",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1460106266",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.96
+  },
+  {
+   "osm": "way/1506068349",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.83
+  },
+  {
+   "osm": "way/1506068350",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 1.0
+  },
+  {
+   "osm": "way/1506068354",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.83
+  },
+  {
+   "osm": "way/1561268087",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.93
+  },
+  {
+   "osm": "way/1563033919",
+   "nombre": null,
+   "clase": "service",
+   "firme_1995": 0.62
+  }
+ ],
+ "zonas": [
+  {
+   "m2": 373,
+   "luz": 177,
+   "centro": [
+    932.0,
+    -1653.8
+   ]
+  },
+  {
+   "m2": 408,
+   "luz": 182,
+   "centro": [
+    168.2,
+    -1638.4
+   ]
+  },
+  {
+   "m2": 1761,
+   "luz": 161,
+   "centro": [
+    131.9,
+    -1643.3
+   ]
+  },
+  {
+   "m2": 843,
+   "luz": 147,
+   "centro": [
+    -337.5,
+    -1598.6
+   ]
+  },
+  {
+   "m2": 1114,
+   "luz": 175,
+   "centro": [
+    -403.4,
+    -1595.7
+   ]
+  },
+  {
+   "m2": 272,
+   "luz": 107,
+   "centro": [
+    -280.0,
+    -1566.0
+   ]
+  },
+  {
+   "m2": 425,
+   "luz": 135,
+   "centro": [
+    695.2,
+    -1571.9
+   ]
+  },
+  {
+   "m2": 1785,
+   "luz": 139,
+   "centro": [
+    -69.5,
+    -1565.2
+   ]
+  },
+  {
+   "m2": 306,
+   "luz": 122,
+   "centro": [
+    -343.3,
+    -1540.5
+   ]
+  },
+  {
+   "m2": 530,
+   "luz": 138,
+   "centro": [
+    286.0,
+    -1529.3
+   ]
+  },
+  {
+   "m2": 260,
+   "luz": 135,
+   "centro": [
+    -287.2,
+    -1490.4
+   ]
+  },
+  {
+   "m2": 328,
+   "luz": 118,
+   "centro": [
+    -249.5,
+    -1484.6
+   ]
+  },
+  {
+   "m2": 256,
+   "luz": 117,
+   "centro": [
+    -273.3,
+    -1472.8
+   ]
+  },
+  {
+   "m2": 290,
+   "luz": 129,
+   "centro": [
+    -124.4,
+    -1458.3
+   ]
+  },
+  {
+   "m2": 438,
+   "luz": 121,
+   "centro": [
+    728.6,
+    -1449.2
+   ]
+  },
+  {
+   "m2": 384,
+   "luz": 108,
+   "centro": [
+    -398.5,
+    -1448.2
+   ]
+  },
+  {
+   "m2": 1319,
+   "luz": 107,
+   "centro": [
+    498.8,
+    -1486.2
+   ]
+  },
+  {
+   "m2": 393,
+   "luz": 150,
+   "centro": [
+    626.0,
+    -1415.8
+   ]
+  },
+  {
+   "m2": 453,
+   "luz": 120,
+   "centro": [
+    -300.0,
+    -1421.2
+   ]
+  },
+  {
+   "m2": 287,
+   "luz": 100,
+   "centro": [
+    -492.9,
+    -1416.2
+   ]
+  },
+  {
+   "m2": 253,
+   "luz": 118,
+   "centro": [
+    -398.1,
+    -1396.8
+   ]
+  },
+  {
+   "m2": 415,
+   "luz": 111,
+   "centro": [
+    921.2,
+    -1382.4
+   ]
+  },
+  {
+   "m2": 347,
+   "luz": 153,
+   "centro": [
+    617.9,
+    -1347.9
+   ]
+  },
+  {
+   "m2": 741,
+   "luz": 109,
+   "centro": [
+    539.8,
+    -1363.5
+   ]
+  },
+  {
+   "m2": 492,
+   "luz": 137,
+   "centro": [
+    -283.7,
+    -1293.2
+   ]
+  },
+  {
+   "m2": 3629,
+   "luz": 155,
+   "centro": [
+    -389.0,
+    -1324.4
+   ]
+  },
+  {
+   "m2": 460,
+   "luz": 113,
+   "centro": [
+    -396.0,
+    -1269.8
+   ]
+  },
+  {
+   "m2": 1717,
+   "luz": 146,
+   "centro": [
+    948.4,
+    -1293.2
+   ]
+  },
+  {
+   "m2": 537,
+   "luz": 140,
+   "centro": [
+    -306.0,
+    -1275.3
+   ]
+  },
+  {
+   "m2": 466,
+   "luz": 150,
+   "centro": [
+    -186.7,
+    -1270.8
+   ]
+  },
+  {
+   "m2": 261,
+   "luz": 118,
+   "centro": [
+    926.2,
+    -1254.8
+   ]
+  },
+  {
+   "m2": 2194,
+   "luz": 116,
+   "centro": [
+    -461.6,
+    -1263.7
+   ]
+  },
+  {
+   "m2": 304,
+   "luz": 108,
+   "centro": [
+    978.5,
+    -1218.1
+   ]
+  },
+  {
+   "m2": 604,
+   "luz": 155,
+   "centro": [
+    -318.9,
+    -1220.3
+   ]
+  },
+  {
+   "m2": 934,
+   "luz": 125,
+   "centro": [
+    -398.6,
+    -1213.3
+   ]
+  },
+  {
+   "m2": 832,
+   "luz": 131,
+   "centro": [
+    923.6,
+    -1196.8
+   ]
+  },
+  {
+   "m2": 261,
+   "luz": 137,
+   "centro": [
+    -392.6,
+    -1179.5
+   ]
+  },
+  {
+   "m2": 767,
+   "luz": 108,
+   "centro": [
+    -438.5,
+    -1183.3
+   ]
+  },
+  {
+   "m2": 299,
+   "luz": 101,
+   "centro": [
+    -492.6,
+    -1165.5
+   ]
+  },
+  {
+   "m2": 456,
+   "luz": 105,
+   "centro": [
+    -453.5,
+    -1149.6
+   ]
+  },
+  {
+   "m2": 364,
+   "luz": 136,
+   "centro": [
+    815.2,
+    -1153.1
+   ]
+  },
+  {
+   "m2": 593,
+   "luz": 140,
+   "centro": [
+    873.5,
+    -1087.6
+   ]
+  },
+  {
+   "m2": 387,
+   "luz": 132,
+   "centro": [
+    839.9,
+    -1091.4
+   ]
+  },
+  {
+   "m2": 886,
+   "luz": 138,
+   "centro": [
+    -305.8,
+    -1081.6
+   ]
+  },
+  {
+   "m2": 282,
+   "luz": 121,
+   "centro": [
+    813.0,
+    -1040.1
+   ]
+  },
+  {
+   "m2": 425,
+   "luz": 167,
+   "centro": [
+    -297.0,
+    -1025.4
+   ]
+  },
+  {
+   "m2": 1192,
+   "luz": 133,
+   "centro": [
+    704.4,
+    -1016.6
+   ]
+  },
+  {
+   "m2": 467,
+   "luz": 145,
+   "centro": [
+    981.8,
+    -955.3
+   ]
+  },
+  {
+   "m2": 752,
+   "luz": 151,
+   "centro": [
+    908.7,
+    -940.6
+   ]
+  },
+  {
+   "m2": 293,
+   "luz": 110,
+   "centro": [
+    -336.8,
+    -912.8
+   ]
+  },
+  {
+   "m2": 6007,
+   "luz": 129,
+   "centro": [
+    -441.7,
+    -941.9
+   ]
+  },
+  {
+   "m2": 339,
+   "luz": 144,
+   "centro": [
+    904.5,
+    -872.6
+   ]
+  },
+  {
+   "m2": 1147,
+   "luz": 129,
+   "centro": [
+    -330.5,
+    -872.3
+   ]
+  },
+  {
+   "m2": 471,
+   "luz": 123,
+   "centro": [
+    -390.8,
+    -810.1
+   ]
+  },
+  {
+   "m2": 272,
+   "luz": 122,
+   "centro": [
+    -489.1,
+    -522.3
+   ]
+  },
+  {
+   "m2": 403,
+   "luz": 107,
+   "centro": [
+    926.7,
+    -415.1
+   ]
+  },
+  {
+   "m2": 390,
+   "luz": 113,
+   "centro": [
+    991.2,
+    -287.6
+   ]
+  },
+  {
+   "m2": 1622,
+   "luz": 140,
+   "centro": [
+    760.0,
+    -291.3
+   ]
+  },
+  {
+   "m2": 7811,
+   "luz": 141,
+   "centro": [
+    866.9,
+    -332.3
+   ]
+  },
+  {
+   "m2": 258,
+   "luz": 117,
+   "centro": [
+    998.5,
+    -254.8
+   ]
+  },
+  {
+   "m2": 660,
+   "luz": 140,
+   "centro": [
+    939.7,
+    -254.6
+   ]
+  },
+  {
+   "m2": 382,
+   "luz": 118,
+   "centro": [
+    1003.8,
+    -228.7
+   ]
+  },
+  {
+   "m2": 354,
+   "luz": 138,
+   "centro": [
+    -436.7,
+    -38.2
+   ]
+  },
+  {
+   "m2": 273,
+   "luz": 162,
+   "centro": [
+    698.0,
+    -13.6
+   ]
+  },
+  {
+   "m2": 984,
+   "luz": 153,
+   "centro": [
+    471.2,
+    -14.5
+   ]
+  },
+  {
+   "m2": 721,
+   "luz": 136,
+   "centro": [
+    515.0,
+    -15.9
+   ]
+  },
+  {
+   "m2": 264,
+   "luz": 131,
+   "centro": [
+    -342.9,
+    39.3
+   ]
+  },
+  {
+   "m2": 983,
+   "luz": 129,
+   "centro": [
+    495.5,
+    29.5
+   ]
+  },
+  {
+   "m2": 1439,
+   "luz": 112,
+   "centro": [
+    416.5,
+    96.0
+   ]
+  },
+  {
+   "m2": 274,
+   "luz": 166,
+   "centro": [
+    514.3,
+    118.8
+   ]
+  },
+  {
+   "m2": 756,
+   "luz": 138,
+   "centro": [
+    888.3,
+    109.9
+   ]
+  },
+  {
+   "m2": 285,
+   "luz": 113,
+   "centro": [
+    383.2,
+    138.5
+   ]
+  },
+  {
+   "m2": 2943,
+   "luz": 144,
+   "centro": [
+    567.4,
+    116.8
+   ]
+  },
+  {
+   "m2": 1568,
+   "luz": 167,
+   "centro": [
+    457.0,
+    137.5
+   ]
+  },
+  {
+   "m2": 398,
+   "luz": 108,
+   "centro": [
+    815.5,
+    164.8
+   ]
+  },
+  {
+   "m2": 938,
+   "luz": 166,
+   "centro": [
+    496.5,
+    170.2
+   ]
+  },
+  {
+   "m2": 361,
+   "luz": 122,
+   "centro": [
+    642.9,
+    188.4
+   ]
+  },
+  {
+   "m2": 3484,
+   "luz": 124,
+   "centro": [
+    255.2,
+    183.5
+   ]
+  },
+  {
+   "m2": 548,
+   "luz": 115,
+   "centro": [
+    418.9,
+    196.6
+   ]
+  },
+  {
+   "m2": 282,
+   "luz": 127,
+   "centro": [
+    182.7,
+    211.6
+   ]
+  },
+  {
+   "m2": 287,
+   "luz": 111,
+   "centro": [
+    390.8,
+    234.4
+   ]
+  },
+  {
+   "m2": 1137,
+   "luz": 154,
+   "centro": [
+    421.0,
+    241.2
+   ]
+  },
+  {
+   "m2": 428,
+   "luz": 145,
+   "centro": [
+    470.3,
+    272.6
+   ]
+  },
+  {
+   "m2": 1450,
+   "luz": 113,
+   "centro": [
+    173.5,
+    266.0
+   ]
+  },
+  {
+   "m2": 1513,
+   "luz": 155,
+   "centro": [
+    80.1,
+    274.9
+   ]
+  },
+  {
+   "m2": 596,
+   "luz": 132,
+   "centro": [
+    429.0,
+    301.5
+   ]
+  },
+  {
+   "m2": 5936,
+   "luz": 128,
+   "centro": [
+    316.9,
+    282.2
+   ]
+  },
+  {
+   "m2": 704,
+   "luz": 131,
+   "centro": [
+    506.6,
+    351.6
+   ]
+  },
+  {
+   "m2": 264,
+   "luz": 114,
+   "centro": [
+    370.8,
+    354.6
+   ]
+  },
+  {
+   "m2": 417,
+   "luz": 121,
+   "centro": [
+    -466.2,
+    362.8
+   ]
+  },
+  {
+   "m2": 339,
+   "luz": 138,
+   "centro": [
+    487.5,
+    376.4
+   ]
+  },
+  {
+   "m2": 437,
+   "luz": 133,
+   "centro": [
+    926.5,
+    382.3
+   ]
+  },
+  {
+   "m2": 431,
+   "luz": 137,
+   "centro": [
+    287.5,
+    381.2
+   ]
+  },
+  {
+   "m2": 503,
+   "luz": 144,
+   "centro": [
+    842.2,
+    387.9
+   ]
+  },
+  {
+   "m2": 466,
+   "luz": 120,
+   "centro": [
+    673.7,
+    384.6
+   ]
+  },
+  {
+   "m2": 331,
+   "luz": 116,
+   "centro": [
+    750.6,
+    399.1
+   ]
+  },
+  {
+   "m2": 473,
+   "luz": 143,
+   "centro": [
+    294.6,
+    401.9
+   ]
+  },
+  {
+   "m2": 254,
+   "luz": 147,
+   "centro": [
+    277.8,
+    407.7
+   ]
+  }
+ ]
+}
