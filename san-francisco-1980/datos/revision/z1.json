@@ -1,0 +1,644 @@
+{
+ "fotos": [
+  {
+   "f": "https://www.sfmemory.org/Display/sfm005-01291",
+   "ano": "1974 (octubre)",
+   "fiable": "alta",
+   "camara": {
+    "s": 100,
+    "t": -12,
+    "alto": 1.7,
+    "mira": {
+     "s": 101,
+     "t": 31,
+     "alto": 8
+    },
+    "fov_h": 70
+   },
+   "se_ve": "Fachada de California de la mansión de frente, color: cuatro plátanos de acera, cedro, arbustos, flores rojas y seto tras la verja, escalinata con pasamanos, farolas de globo, bandera, señal de aparcamiento, coches. Nueva."
+  },
+  {
+   "f": "https://www.sfmemory.org/Display/sfm005-00851",
+   "ano": "1971 (septiembre)",
+   "fiable": "media",
+   "camara": {
+    "s": 158,
+    "t": -13,
+    "alto": 1.7,
+    "mira": {
+     "s": 120,
+     "t": 35,
+     "alto": 8
+    },
+    "fov_h": 68
+   },
+   "se_ve": "Esquina California-Mason: plátanos de California, Mason sin árboles, arbustos altos, farola con semáforo y caja peatonal, placas, bordillo rojo, señales y caja oscura en la acera de Mason. Anterior a 1975: vale para lo permanente. Citada ya en la investigación."
+  },
+  {
+   "f": "https://www.sfmemory.org/Display/sfm005-01290",
+   "ano": "1974 (octubre)",
+   "fiable": "alta",
+   "camara": {
+    "s": 44,
+    "t": 58,
+    "alto": 1.6,
+    "mira": {
+     "s": -42,
+     "t": 39,
+     "alto": 18
+    },
+    "fov_h": 40
+   },
+   "se_ve": "Fuente de las Tortugas, losetas de colores, bancos corridos, seto alto, farol, caseta, árboles de copa oscura, Cathedral House y la catedral."
+  },
+  {
+   "f": "https://www.sfmemory.org/Display/sfm008-00270",
+   "ano": "1964 (mayo)",
+   "fiable": "media",
+   "camara": {
+    "s": 39,
+    "t": 61,
+    "alto": 1.5,
+    "mira": {
+     "s": -40,
+     "t": -20,
+     "alto": 8
+    },
+    "fov_h": 45
+   },
+   "se_ve": "Fuente de cerca, seto, banco, caseta, Masonic con su relieve y un arbolillo ante el muro. Anterior a 1975."
+  },
+  {
+   "f": "https://www.sfmemory.org/Display/sfm005-00038",
+   "ano": "hacia 1960",
+   "fiable": "baja",
+   "camara": {
+    "s": 190,
+    "t": -60,
+    "alto": 90,
+    "mira": {
+     "s": 50,
+     "t": 40,
+     "alto": 0
+    },
+    "fov_h": 55
+   },
+   "se_ve": "Aérea oblicua: jardín de la mansión con arriates rojos y coníferas, hileras de árboles en la acera de Taylor, parque, catedral, palmera tras Cathedral House."
+  },
+  {
+   "f": "referencia/iglesias/Contextual_view_from_east-southeast_showing_cathedral_house_and_cathedral_in_rea.jpg",
+   "ano": "HABS, hacia 1993 (por los coches)",
+   "fiable": "media",
+   "camara": {
+    "s": 15,
+    "t": 40,
+    "alto": 4,
+    "mira": {
+     "s": -30,
+     "t": 55,
+     "alto": 7
+    },
+    "fov_h": 75
+   },
+   "se_ve": "Acera de Taylor del parque con plátanos desmochados y seto bajo, escalinata antigua de la catedral, árbol columnar y Cathedral House. Posterior a 1982: solo confirma lo que ya se ve en 1960."
+  },
+  {
+   "f": "referencia/iglesias/Crocker_fence_along_Taylor_Street_oblique_view_from_northeast_-_Grace_Cathedral_.jpg",
+   "ano": "HABS, hacia 1993",
+   "fiable": "baja",
+   "camara": {
+    "s": -8,
+    "t": 100,
+    "alto": 1.6,
+    "mira": {
+     "s": -12,
+     "t": 70,
+     "alto": 2
+    },
+    "fov_h": 60
+   },
+   "se_ve": "Verja Crocker sobre muro de granito, árboles de acera y cedro que asoma. Solo lo permanente."
+  },
+  {
+   "f": "referencia/iglesias/Contextual_view_from_northwest_-_Grace_Cathedral_George_William_Gibbs_Memorial_H.jpg",
+   "ano": "HABS, hacia 1993",
+   "fiable": "baja",
+   "camara": {
+    "s": -60,
+    "t": 110,
+    "alto": 8,
+    "mira": {
+     "s": 20,
+     "t": -20,
+     "alto": 15
+    },
+    "fov_h": 60
+   },
+   "se_ve": "Aparcamiento norte del recinto con caseta, palmera, pino y rótulo HOTEL HUNTINGTON. Solo lo permanente."
+  },
+  {
+   "f": "referencia/parque/Huntington_Park_-_San_Francisco_CA_-_DSC02445.JPG",
+   "ano": "2015",
+   "fiable": "baja",
+   "camara": {
+    "s": 42,
+    "t": -28,
+    "alto": 16,
+    "mira": {
+     "s": 35,
+     "t": 55,
+     "alto": 2
+    },
+    "fov_h": 70
+   },
+   "se_ve": "Moderna: solo sirve para ver que la hilera de plátanos de Taylor y los setos siguen."
+  }
+ ],
+ "diferencias": [
+  {
+   "id": "z1-001",
+   "que": "No hay ningún árbol en la acera de California ante la mansión; en la época había cuatro plátanos de copa densa y redonda",
+   "s": 100,
+   "t": 10.5,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recortes de medio cuerpo izquierdo y derecho; https://www.sfmemory.org/Display/sfm005-00851",
+   "ano_prueba": "1974 y 1971",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Plátanos a s 85, 96, 107 y 117 (coinciden con el censo CA-ARB-055, 053, 081 y 038), t 10,5. Alto 7 m, copa de 5 m desde 2 m del suelo, tronco claro de 0,30 m, hoja verde oscura. Mata baja de 0,6 m al pie. Los CA-ARB de s 128 (t 11) probablemente también: comprobar en la aérea de 1981.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-002",
+   "que": "Jardín de la mansión pelado: falta el seto recortado corrido detrás de la verja de California",
+   "s": 85,
+   "t": 14.5,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte izquierdo; https://www.sfmemory.org/Display/sfm005-00038",
+   "ano_prueba": "1974",
+   "pieza": "mansion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Seto verde oscuro de 1,0-1,2 m de alto y 0,8 m de fondo, a t 14,6, de s 72 a 95 y de s 106 a 135 (la verja está a t 13,3).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-003",
+   "que": "Falta el cedro (deodara) a la derecha de la escalinata",
+   "s": 107,
+   "t": 23,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte derecho, x 390-780; https://www.sfmemory.org/Display/sfm005-00038",
+   "ano_prueba": "1974",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Conífera de ramas colgantes, 9 m de alto, 5 m de ancho en la base, verde grisáceo oscuro, s 107, t 23. En 1960 se ven dos juntas (segunda hacia s 109, t 28).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-004",
+   "que": "Faltan los arbustos grandes redondos a la izquierda de la escalinata",
+   "s": 90,
+   "t": 21,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte izquierdo, x 475-1000",
+   "ano_prueba": "1974",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Dos o tres matas tipo laurel de 3-3,5 m de alto y 3 m de ancho en s 88-94, t 19-24; pasan claramente por encima de la verja.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-005",
+   "que": "Falta la fila de arbustos y cipreses al pie de las fachadas sur (este de la escalinata) y este (Mason)",
+   "s": 118,
+   "t": 29,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-00038 recorte inferior derecho; https://www.sfmemory.org/Display/sfm005-00851 recorte derecho",
+   "ano_prueba": "1960 y 1971",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Matas redondas de 2,5-3,5 m al pie del muro (s 110-122, t 28-31), dos coníferas oscuras de 5 m en el arranque del ala este (s 119-123, t 33-39), matas de 3-4 m a lo largo de Mason (s 130-133, t 30-55) y un seto alto en arco al norte del ala (s 131, t 62-70, 3 m).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-006",
+   "que": "Acera de Taylor del lado del parque sin árboles: había una hilera de plátanos desmochados",
+   "s": 6.8,
+   "t": 50,
+   "prueba": "referencia/iglesias/Contextual_view_from_east-southeast_showing_cathedral_house_and_cathedral_in_rea.jpg (primer término); https://www.sfmemory.org/Display/sfm005-00038 recorte izquierdo; referencia/parque/Huntington_Park_-_San_Francisco_CA_-_DSC02445.JPG",
+   "ano_prueba": "1960, hacia 1993 (y 2015); no hay foto de 1975-1982 a pie",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Inventario PQ-133 a PQ-142: s 6,8, t 13,6 a 94,7 cada 9 m. Plátano desmochado: tronco claro moteado de 0,30 m, cabeza a 2,8 m, ramas cortas y gruesas con muñones, alto 4-4,5 m, con alcorque. Mirar en la aérea de 1981.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-007",
+   "que": "Faltan las flores rojas/rosas que se ven por encima y a través de la verja",
+   "s": 85,
+   "t": 14.2,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte izquierdo (s 80-90) y extremo derecho; arriates rojos en https://www.sfmemory.org/Display/sfm005-00038",
+   "ano_prueba": "1974 (y 1960)",
+   "pieza": "mansion",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Arriate de 0,4 m de ancho entre verja y seto, matas de 0,35-0,5 m con flor roja rosada (#c0424a) sobre verde, s 72-95 y 106-135; también bordeando el césped oeste (contorno s 73-95, t 15-40).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-008",
+   "que": "Seto del anillo de la plaza, tras los bancos, demasiado bajo (módulo de 1,2 m)",
+   "s": 28,
+   "t": 57,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-01290 recorte central; https://www.sfmemory.org/Display/sfm008-00270",
+   "ano_prueba": "1974 (y 1964)",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 4,
+   "arreglo": "PQ-022 a PQ-025: subir a 1,8 m, recortado plano, verde casi negro, sin huecos, por detrás del respaldo de los bancos.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-009",
+   "que": "Falta la señal de aparcamiento en la acera de California ante la mansión",
+   "s": 116,
+   "t": 10.3,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-01291 extremo derecho",
+   "ano_prueba": "1974",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Poste fino de acero algo inclinado, chapa blanca vertical de 0,30 x 0,60 m con letras rojas, borde inferior a 2,2 m, s 116, t 10,3.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-010",
+   "que": "Esquina California-Mason: la farola de cuello largo, el semáforo y la caja peatonal van en un solo poste en la esquina (hoy farola a s 130 y semáforo aparte)",
+   "s": 137.5,
+   "t": 10.5,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recorte izquierdo",
+   "ano_prueba": "1971",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "Poste oscuro de unos 9 m en (137,5; 10,5) con brazo curvo de 2,5 m hacia la calzada y cabeza de cobra, semáforo vertical de tres lentes a 4 m y caja peatonal de dos pantallas rojas a 2,9 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-011",
+   "que": "Bordillo pintado de rojo en la esquina noroeste de California con Mason",
+   "s": 138,
+   "t": 10,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recortes",
+   "ano_prueba": "1971",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Canto y 0,15 m de la cara superior en rojo gastado (#8e3a30), unos 6 m a cada lado del chaflán.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-012",
+   "que": "Plátanos de California ante la catedral (IG-TY059 a 067) sin colocar y sin foto de época",
+   "s": -60,
+   "t": 10,
+   "prueba": "censo e inventario; ninguna foto hallada de 1975-1982 de esa acera",
+   "ano_prueba": "",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "s -22, -31, -39, -47, -63, -77, -85, -115, -129 a t 10: mirar en la aérea de 1981 antes de poner.",
+   "estado": "sin prueba"
+  },
+  {
+   "id": "z1-013",
+   "que": "Ficus en bola ante el Huntington y plátanos ante 1055 California (SA-022 a 027) sin colocar",
+   "s": 35,
+   "t": -10,
+   "prueba": "solo censo y fotos modernas",
+   "ano_prueba": "",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "s 17, 25, 33, 41 (ficus) y 54, 70 (plátanos), t -10. Mirar en la aérea de 1981; ninguna foto a pie de la época enseña la acera sur.",
+   "estado": "sin prueba"
+  },
+  {
+   "id": "z1-014",
+   "que": "Placas CALIFORNIA / MASON: poste fino propio con dos láminas blancas cruzadas y remate",
+   "s": 138.5,
+   "t": 11.5,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recorte derecho",
+   "ano_prueba": "1971",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Poste de 3,2 m junto al pilar de esquina: lámina CALIFORNIA arriba, MASON debajo, blancas con letra negra, bolita de remate. Comprobar la pieza placa_mason.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-015",
+   "que": "Falta en la acera de Mason una caja/poste oscuro a la altura del segundo paño de verja",
+   "s": 138.3,
+   "t": 17,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recorte derecho, junto al descapotable rojo",
+   "ano_prueba": "1971",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Prisma verde muy oscuro de 0,35 x 0,35 x 1,5 m a s 138,3, t 17.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-016",
+   "que": "Faltan las señales de aparcamiento de la acera de Mason",
+   "s": 138.5,
+   "t": 24,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recorte derecho",
+   "ano_prueba": "1971",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Chapa blanca con rojo (0,30 x 0,55 m, a 2,8 m) en t 24 y otra pequeña blanca en t 45, sobre postes finos.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-017",
+   "que": "Escalinata de la mansión: en la foto el pasamanos baja casi por el centro y hay otro junto al zócalo derecho; puestos dos simétricos a ±2,3 m del eje",
+   "s": 101.5,
+   "t": 19,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte derecho",
+   "ano_prueba": "1974",
+   "pieza": "mansion",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Un pasamanos metálico oscuro a s 100,5 en todo el tramo bajo y otro pegado al muro derecho (s 103,5). Verificar contra la foto antes de cambiar.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-018",
+   "que": "Palmeras canarias tras Cathedral House (IG-AP049/050) sin colocar",
+   "s": -36,
+   "t": 93,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-00038 (palmera a la derecha de Cathedral House); referencia/iglesias/Contextual_view_from_northwest_-_Grace_Cathedral_George_William_Gibbs_Memorial_H.jpg",
+   "ano_prueba": "1960 y hacia 1993",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Dos Phoenix canariensis de 8-9 m, copa de 6 m, en s -40 y -32, t 93. Confirmar en la aérea de 1981.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z1-019",
+   "que": "Macetones con olivos de la terraza de Cathedral House (IG-CH017-019) sin colocar",
+   "s": -28,
+   "t": 50,
+   "prueba": "referencia/iglesias/East_Taylor_Street_and_south_elevations_perspective_view_from_southwest_-_Grace_.jpg",
+   "ano_prueba": "hacia 1993",
+   "pieza": "catedral",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Tres cubas redondas claras de 1,2 m de diámetro y 0,8 m de alto con árbol de 3 m, s -28, t 43, 50 y 56.",
+   "estado": "sin prueba"
+  },
+  {
+   "id": "z1-020",
+   "que": "Olivos en jardinera de la terraza del Masonic (IG-MA081-083) sin colocar",
+   "s": -42,
+   "t": -15,
+   "prueba": "https://www.sfmemory.org/Display/sfm008-00270 (arbolillo ante el muro, a la izquierda); fotos modernas",
+   "ano_prueba": "1964",
+   "pieza": "masonic",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "s -33, -42, -51, t -15, 3 m de alto, copa rala gris verdosa.",
+   "estado": "sin prueba"
+  },
+  {
+   "id": "z1-021",
+   "que": "Palomas posadas en el borde de la copa de la Fuente de las Tortugas",
+   "s": 34.2,
+   "t": 56,
+   "prueba": "https://www.sfmemory.org/Display/sfm005-01290 recorte central",
+   "ano_prueba": "1974",
+   "pieza": "parque",
+   "tipo": "falta",
+   "gravedad": 1,
+   "arreglo": "Cuatro o cinco palomas de 0,3 m en la copa superior.",
+   "estado": "abierta"
+  }
+ ],
+ "tramos": [
+  {
+   "s0": -145,
+   "s1": -125,
+   "lado": "norte",
+   "repasado": "Catedral y recinto: solo aérea de 1960 desde lejos y HABS de hacia 1993 (lado de Taylor); árboles de la aérea de 1981 ya puestos.",
+   "sin_prueba": "La acera de California y la fachada sur del recinto: ninguna foto de 1975-1982 (árboles, portales, farolas, tapas, bordillo)."
+  },
+  {
+   "s0": -125,
+   "s1": -105,
+   "lado": "norte",
+   "repasado": "Catedral y recinto: solo aérea de 1960 desde lejos y HABS de hacia 1993 (lado de Taylor); árboles de la aérea de 1981 ya puestos.",
+   "sin_prueba": "La acera de California y la fachada sur del recinto: ninguna foto de 1975-1982 (árboles, portales, farolas, tapas, bordillo)."
+  },
+  {
+   "s0": -105,
+   "s1": -85,
+   "lado": "norte",
+   "repasado": "Catedral y recinto: solo aérea de 1960 desde lejos y HABS de hacia 1993 (lado de Taylor); árboles de la aérea de 1981 ya puestos.",
+   "sin_prueba": "La acera de California y la fachada sur del recinto: ninguna foto de 1975-1982 (árboles, portales, farolas, tapas, bordillo)."
+  },
+  {
+   "s0": -85,
+   "s1": -65,
+   "lado": "norte",
+   "repasado": "Catedral y recinto: solo aérea de 1960 desde lejos y HABS de hacia 1993 (lado de Taylor); árboles de la aérea de 1981 ya puestos.",
+   "sin_prueba": "La acera de California y la fachada sur del recinto: ninguna foto de 1975-1982 (árboles, portales, farolas, tapas, bordillo)."
+  },
+  {
+   "s0": -65,
+   "s1": -45,
+   "lado": "norte",
+   "repasado": "Catedral y recinto: solo aérea de 1960 desde lejos y HABS de hacia 1993 (lado de Taylor); árboles de la aérea de 1981 ya puestos.",
+   "sin_prueba": "La acera de California y la fachada sur del recinto: ninguna foto de 1975-1982 (árboles, portales, farolas, tapas, bordillo)."
+  },
+  {
+   "s0": -45,
+   "s1": -25,
+   "lado": "norte",
+   "repasado": "Catedral y recinto: solo aérea de 1960 desde lejos y HABS de hacia 1993 (lado de Taylor); árboles de la aérea de 1981 ya puestos.",
+   "sin_prueba": "La acera de California y la fachada sur del recinto: ninguna foto de 1975-1982 (árboles, portales, farolas, tapas, bordillo)."
+  },
+  {
+   "s0": -25,
+   "s1": -5,
+   "lado": "norte",
+   "repasado": "Catedral y recinto: solo aérea de 1960 desde lejos y HABS de hacia 1993 (lado de Taylor); árboles de la aérea de 1981 ya puestos.",
+   "sin_prueba": "La acera de California y la fachada sur del recinto: ninguna foto de 1975-1982 (árboles, portales, farolas, tapas, bordillo)."
+  },
+  {
+   "s0": -5,
+   "s1": 15,
+   "lado": "norte",
+   "repasado": "Parque: árboles de la aérea de 1981 todos puestos; fuente, bancos oeste, seto y losetas contra 1974; hilera de Taylor contra 1960, HABS y 2015.",
+   "sin_prueba": "La acera de California ante el parque a pie de calle; bancos este; farolas salvo la del noroeste; Cushman."
+  },
+  {
+   "s0": 15,
+   "s1": 35,
+   "lado": "norte",
+   "repasado": "Parque: árboles de la aérea de 1981 todos puestos; fuente, bancos oeste, seto y losetas contra 1974; hilera de Taylor contra 1960, HABS y 2015.",
+   "sin_prueba": "La acera de California ante el parque a pie de calle; bancos este; farolas salvo la del noroeste; Cushman."
+  },
+  {
+   "s0": 35,
+   "s1": 55,
+   "lado": "norte",
+   "repasado": "Parque: árboles de la aérea de 1981 todos puestos; fuente, bancos oeste, seto y losetas contra 1974; hilera de Taylor contra 1960, HABS y 2015.",
+   "sin_prueba": "La acera de California ante el parque a pie de calle; bancos este; farolas salvo la del noroeste; Cushman."
+  },
+  {
+   "s0": 55,
+   "s1": 75,
+   "lado": "norte",
+   "repasado": "Parque: árboles de la aérea de 1981 todos puestos; fuente, bancos oeste, seto y losetas contra 1974; hilera de Taylor contra 1960, HABS y 2015.",
+   "sin_prueba": "La acera de California ante el parque a pie de calle; bancos este; farolas salvo la del noroeste; Cushman."
+  },
+  {
+   "s0": 75,
+   "s1": 95,
+   "lado": "norte",
+   "repasado": "Mansión: fachada, verja, acera y jardín contra 1974 y 1971 (árboles, arbustos, flores, señal, pasamanos).",
+   "sin_prueba": "Alcorques y tapas de la acera (tapados por los coches); jardín detrás de la casa y lado de Sacramento."
+  },
+  {
+   "s0": 95,
+   "s1": 115,
+   "lado": "norte",
+   "repasado": "Mansión: fachada, verja, acera y jardín contra 1974 y 1971 (árboles, arbustos, flores, señal, pasamanos).",
+   "sin_prueba": "Alcorques y tapas de la acera (tapados por los coches); jardín detrás de la casa y lado de Sacramento."
+  },
+  {
+   "s0": 115,
+   "s1": 135,
+   "lado": "norte",
+   "repasado": "Mansión: fachada, verja, acera y jardín contra 1974 y 1971 (árboles, arbustos, flores, señal, pasamanos).",
+   "sin_prueba": "Alcorques y tapas de la acera (tapados por los coches); jardín detrás de la casa y lado de Sacramento."
+  },
+  {
+   "s0": 135,
+   "s1": 150,
+   "lado": "norte",
+   "repasado": "Esquina de Mason contra 1971 (farola, semáforo, placas, bordillo rojo).",
+   "sin_prueba": "Estado de 1979-1982 de la esquina y suelo de la acera."
+  },
+  {
+   "s0": -145,
+   "s1": -125,
+   "lado": "sur",
+   "repasado": "Masonic y manzana sur oeste de Taylor: solo el relieve y el muro en la foto de 1964.",
+   "sin_prueba": "Acera, jardineras, portales y vados del Masonic, 1021 y 1045 entre 1975 y 1982."
+  },
+  {
+   "s0": -125,
+   "s1": -105,
+   "lado": "sur",
+   "repasado": "Masonic y manzana sur oeste de Taylor: solo el relieve y el muro en la foto de 1964.",
+   "sin_prueba": "Acera, jardineras, portales y vados del Masonic, 1021 y 1045 entre 1975 y 1982."
+  },
+  {
+   "s0": -105,
+   "s1": -85,
+   "lado": "sur",
+   "repasado": "Masonic y manzana sur oeste de Taylor: solo el relieve y el muro en la foto de 1964.",
+   "sin_prueba": "Acera, jardineras, portales y vados del Masonic, 1021 y 1045 entre 1975 y 1982."
+  },
+  {
+   "s0": -85,
+   "s1": -65,
+   "lado": "sur",
+   "repasado": "Masonic y manzana sur oeste de Taylor: solo el relieve y el muro en la foto de 1964.",
+   "sin_prueba": "Acera, jardineras, portales y vados del Masonic, 1021 y 1045 entre 1975 y 1982."
+  },
+  {
+   "s0": -65,
+   "s1": -45,
+   "lado": "sur",
+   "repasado": "Masonic y manzana sur oeste de Taylor: solo el relieve y el muro en la foto de 1964.",
+   "sin_prueba": "Acera, jardineras, portales y vados del Masonic, 1021 y 1045 entre 1975 y 1982."
+  },
+  {
+   "s0": -45,
+   "s1": -25,
+   "lado": "sur",
+   "repasado": "Masonic y manzana sur oeste de Taylor: solo el relieve y el muro en la foto de 1964.",
+   "sin_prueba": "Acera, jardineras, portales y vados del Masonic, 1021 y 1045 entre 1975 y 1982."
+  },
+  {
+   "s0": -25,
+   "s1": -5,
+   "lado": "sur",
+   "repasado": "Masonic y manzana sur oeste de Taylor: solo el relieve y el muro en la foto de 1964.",
+   "sin_prueba": "Acera, jardineras, portales y vados del Masonic, 1021 y 1045 entre 1975 y 1982."
+  },
+  {
+   "s0": -5,
+   "s1": 15,
+   "lado": "sur",
+   "repasado": "Huntington, 1055 y Morsehead: ninguna foto de la época a pie; solo censo y modernas.",
+   "sin_prueba": "Árboles, jardineras, toldos, banderas, escaparates, bordillo y tapas de toda la acera."
+  },
+  {
+   "s0": 15,
+   "s1": 35,
+   "lado": "sur",
+   "repasado": "Huntington, 1055 y Morsehead: ninguna foto de la época a pie; solo censo y modernas.",
+   "sin_prueba": "Árboles, jardineras, toldos, banderas, escaparates, bordillo y tapas de toda la acera."
+  },
+  {
+   "s0": 35,
+   "s1": 55,
+   "lado": "sur",
+   "repasado": "Huntington, 1055 y Morsehead: ninguna foto de la época a pie; solo censo y modernas.",
+   "sin_prueba": "Árboles, jardineras, toldos, banderas, escaparates, bordillo y tapas de toda la acera."
+  },
+  {
+   "s0": 55,
+   "s1": 75,
+   "lado": "sur",
+   "repasado": "Huntington, 1055 y Morsehead: ninguna foto de la época a pie; solo censo y modernas.",
+   "sin_prueba": "Árboles, jardineras, toldos, banderas, escaparates, bordillo y tapas de toda la acera."
+  },
+  {
+   "s0": 75,
+   "s1": 95,
+   "lado": "sur",
+   "repasado": "Huntington, 1055 y Morsehead: ninguna foto de la época a pie; solo censo y modernas.",
+   "sin_prueba": "Árboles, jardineras, toldos, banderas, escaparates, bordillo y tapas de toda la acera."
+  },
+  {
+   "s0": 95,
+   "s1": 115,
+   "lado": "sur",
+   "repasado": "Huntington, 1055 y Morsehead: ninguna foto de la época a pie; solo censo y modernas.",
+   "sin_prueba": "Árboles, jardineras, toldos, banderas, escaparates, bordillo y tapas de toda la acera."
+  },
+  {
+   "s0": 115,
+   "s1": 135,
+   "lado": "sur",
+   "repasado": "Huntington, 1055 y Morsehead: ninguna foto de la época a pie; solo censo y modernas.",
+   "sin_prueba": "Árboles, jardineras, toldos, banderas, escaparates, bordillo y tapas de toda la acera."
+  },
+  {
+   "s0": 135,
+   "s1": 150,
+   "lado": "sur",
+   "repasado": "Cruce de Mason: la foto de 1971 enseña el paso de peatones y los raíles.",
+   "sin_prueba": "La esquina suroeste (Mark Hopkins es de z2)."
+  }
+ ]
+}

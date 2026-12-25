@@ -1,0 +1,18 @@
+{
+ "id": "old_st_marys_grant",
+ "buscado": [
+  "planta y fotos de la acera de Grant"
+ ],
+ "encontrado": [
+  {
+   "que": "Macetones con arbolito ante la iglesia",
+   "enlace": "https://www.flickr.com/photos/127850938@N05/49899506587/",
+   "fecha": "1979",
+   "autor": "Craig Sanders"
+  }
+ ],
+ "cambiado": "old_st_marys/gen.py: quitados cinco macetones vacíos que duplicaban a los de mobiliario; quedan seis con su laurel.",
+ "sin_prueba": [
+  "Especie exacta del arbolito (puesto como laurel)."
+ ]
+}

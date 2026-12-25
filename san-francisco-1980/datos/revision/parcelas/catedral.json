@@ -1,0 +1,87 @@
+{
+ "id": "catedral",
+ "buscado": [
+  "fotos 1976-1991 del costado de California y del rótulo (SF Memory, Commons, Flickr, web)",
+  "planos de plantación del recinto (web): nada"
+ ],
+ "encontrado": [
+  {
+   "que": "Hilera de árboles de copa redonda en el costado de California",
+   "enlace": "https://sfmemory.org/Display/sfm005-00525",
+   "fecha": "1970-09",
+   "autor": "desconocido, cortesía de David Gallagher"
+  },
+  {
+   "que": "HABS CA-2352-A: plátanos podados y rótulo ante el muro de California",
+   "enlace": "https://www.loc.gov/item/ca1806",
+   "fecha": "hacia 1993",
+   "autor": "HABS (dominio público)"
+  },
+  {
+   "que": "Dos hileras de arbolitos",
+   "enlace": "https://sfmemory.org/Display/sfm005-00038",
+   "fecha": "hacia 1960",
+   "autor": "SF Memory"
+  }
+ ],
+ "cambiado": "vegetacion/colocar.py: diez plátanos podados (una sola hilera) en t 10, s -124 a -43. El árbol alto junto a Cathedral House ya estaba (AT-01, 13 m, aérea de 1982).",
+ "sin_prueba": [
+  "La hilera se deduce por continuidad 1970-1993: no hay foto a pie de 1976-1991.",
+  "La segunda hilera (solo hacia 1960) no se pone.",
+  "IG-CH022: el rótulo solo consta en HABS, hacia 1993; se deja, marcado como no probado."
+ ],
+ "revision_fachadas_2026_12_25": {
+  "buscado": "Rosetón, enjutas, vidrieras, costado de California y Cathedral House contra las fotos ya reunidas (no se ha buscado en la web).",
+  "encontrado": [
+   {
+    "que": "Tracería del rosetón: doce pétalos alrededor del óculo y doce círculos lobulados que se tocan",
+    "enlace": "fotos-epoca/san-francisco-1980/2009/2009-0723-CA-005-GraceCathedral.jpg",
+    "fecha": "2009",
+    "autor": "ficha en fotos-epoca/indice.csv"
+   },
+   {
+    "que": "Enjutas con un escudo dentro de un cuadrifolio; Cathedral House coincide en vanos y luces",
+    "enlace": "referencia/iglesias/Cathedral_house_and_crocker_fence_Taylor_Street_east_elevation_-_Grace_Cathedral.jpg",
+    "fecha": "1993",
+    "autor": "HABS CA-2352-A"
+   }
+  ],
+  "cambiado": [
+   "Tracería del rosetón rehecha",
+   "Enjutas en piedra (salían negras) con escudo y cuadrifolio",
+   "Vidrieras: paños de color más grandes y visibles, vidrio menos espejo",
+   "Cathedral House: el recerco de las ventanas se conserva en el nivel 1"
+  ],
+  "sin_prueba": [
+   "Colores de los paños de las vidrieras vistos desde fuera en 1980 (son supuestos).",
+   "Las dos fotos son posteriores a 1991: solo valen para la forma, que ya existía."
+  ]
+ },
+ "revision_fachadas_2026_12_25_segunda": {
+  "buscado": "Color de la vidriera de Loire (web y Wikimedia Commons); costado de Sacramento, ábside, Diocesan House, colegio y niveles 1 y 2 en render.",
+  "encontrado": [
+   {
+    "que": "Vidrio facetado (dalle de verre): piezas angulosas, junta oscura gruesa, azules y turquesas con rojo, oro y blanco. Foto de dentro; no consta que sea del rosetón",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stained_glass_(2204261583).jpg",
+    "fecha": "2008-01-10",
+    "autor": "istolethetv, CC BY 2.0"
+   },
+   {
+    "que": "Rosetón «Canticle of the Sun», vidrio facetado de Gabriel Loire, 1964",
+    "enlace": "https://gracecathedral.org/the-cathedrals-treasures/",
+    "fecha": "sin fecha",
+    "autor": "Grace Cathedral (solo visto en el resumen del buscador)"
+   }
+  ],
+  "cambiado": [
+   "Aros y lóbulos redondos y con bisel en el nivel 0, la mitad de lados en el 1",
+   "Vidrio en piezas que siguen cada pétalo; lancetas emplomadas en piezas irregulares",
+   "Muros sin rendijas en el nivel 1 ni boquetes por aligerado",
+   "Cortes junto a los huecos: fuera las franjas negras de Cathedral House",
+   "Cuerpo sur de la Diocesan House retrasado: tapaba sus ventanas"
+  ],
+  "sin_prueba": [
+   "Dibujo y color de cada pieza del rosetón visto desde fuera."
+  ]
+ }
+}

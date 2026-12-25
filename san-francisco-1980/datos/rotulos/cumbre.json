@@ -1,0 +1,938 @@
+[
+ {
+  "id": "RC-001",
+  "tipo": "rotulo",
+  "texto": "HOTEL / MARK / HOPKINS",
+  "que_es": "Nombre del hotel en el tímpano del arco central de la entrada",
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada (California con Mason)",
+  "s": 180.0,
+  "t": -32.0,
+  "x": -104.0,
+  "y": -45.4,
+  "altura_m": 7.0,
+  "ancho_m": 2.4,
+  "alto_m": 2.2,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo crema #e8e4d8, letras gris oscuro #3a3a38",
+  "letra": "romana con serifas, mayúsculas, tres líneas centradas",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974, entrada del Mark Hopkins vista de frente",
+    "url": "https://sfmemory.org/Display/sfm005-01292",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974, entrada vista desde Mason con las banderas",
+    "url": "https://sfmemory.org/Display/sfm005-01294",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "ano": 2009,
+    "que": "Commons, fachada del Mark Hopkins: tímpanos acristalados sin rótulo y otra marquesina",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Parte de la fachada; el hotel conserva la composición. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Visto en 1974 y ya cambiado en 2009: falta foto de 1979-82."
+ },
+ {
+  "id": "RC-002",
+  "tipo": "placa",
+  "texto": "(sin letras: escudo con monograma)",
+  "que_es": "Dos escudos ornamentales en los tímpanos laterales",
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada (California con Mason)",
+  "s": 180.0,
+  "t": -32.0,
+  "x": -104.0,
+  "y": -45.4,
+  "altura_m": 7.0,
+  "ancho_m": 1.8,
+  "alto_m": 1.6,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo crema #e8e4d8, escudo gris #55544e",
+  "letra": "escudo barroco con corona y monograma",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974, entrada del Mark Hopkins vista de frente",
+    "url": "https://sfmemory.org/Display/sfm005-01292",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "ano": 2009,
+    "que": "Commons, fachada del Mark Hopkins: tímpanos acristalados sin rótulo y otra marquesina",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Uno a cada lado del rótulo central. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Visto en 1974 y ya cambiado en 2009: falta foto de 1979-82."
+ },
+ {
+  "id": "RC-003",
+  "tipo": "marquesina",
+  "texto": "(escudo en el arco central y cartelas en los laterales, sin letras legibles)",
+  "que_es": "Marquesina de entrada de tres arcos",
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada (California con Mason)",
+  "s": 178.0,
+  "t": -32.0,
+  "x": -106.0,
+  "y": -45.7,
+  "altura_m": 4.2,
+  "ancho_m": 14.0,
+  "alto_m": 1.6,
+  "colocacion": "toldo",
+  "colores": "blanco #eeece6 con ribete y remate negros #1a1a1a",
+  "letra": "tres arcos rebajados con pináculo negro sobre cada uno",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974, entrada del Mark Hopkins vista de frente",
+    "url": "https://sfmemory.org/Display/sfm005-01292",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974, entrada vista desde Mason con las banderas",
+    "url": "https://sfmemory.org/Display/sfm005-01294",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "ano": 2009,
+    "que": "Commons, fachada del Mark Hopkins: tímpanos acristalados sin rótulo y otra marquesina",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Debajo: tres puertas doradas, alfombras rojo oscuro en los peldaños y dos arbolitos en maceteros con escudo. Patio de ladrillo rojo #8e4038. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Visto en 1974 y ya cambiado en 2009: falta foto de 1979-82."
+ },
+ {
+  "id": "RC-004",
+  "tipo": "placa",
+  "texto": "HOTEL / MARK / HOPKINS / (dos o tres líneas pequeñas ilegibles)",
+  "que_es": "Dos placas en las pilastras entre las puertas",
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada (California con Mason)",
+  "s": 178.0,
+  "t": -32.0,
+  "x": -106.0,
+  "y": -45.7,
+  "altura_m": 1.8,
+  "ancho_m": 0.6,
+  "alto_m": 0.8,
+  "colocacion": "plano a la fachada",
+  "colores": "placa blanca #e6e3da, letras oscuras #2e2e2c",
+  "letra": "romana pequeña centrada",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974, entrada del Mark Hopkins vista de frente",
+    "url": "https://sfmemory.org/Display/sfm005-01292",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "ano": 2009,
+    "que": "Commons, fachada del Mark Hopkins: tímpanos acristalados sin rótulo y otra marquesina",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Las líneas de abajo no se leen. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Visto en 1974 y ya cambiado en 2009: falta foto de 1979-82."
+ },
+ {
+  "id": "RC-005",
+  "tipo": "bandera",
+  "texto": "HOTEL MARK HOPKINS / monograma MH",
+  "que_es": "Bandera propia del hotel",
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada, junto a Mason",
+  "s": 164.0,
+  "t": -24.0,
+  "x": -121.1,
+  "y": -40.1,
+  "altura_m": 8.0,
+  "ancho_m": 2.4,
+  "alto_m": 1.5,
+  "colocacion": "poste",
+  "colores": "azul celeste #2b8fc0, monograma azul marino #14213d, letras blancas",
+  "letra": "monograma entrelazado en un hexágono y el nombre debajo en mayúsculas romanas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974, entrada vista desde Mason con las banderas",
+    "url": "https://sfmemory.org/Display/sfm005-01294",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "En 1974 ondea; el diseño de 1980 no está comprobado. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano."
+ },
+ {
+  "id": "RC-006",
+  "tipo": "bandera",
+  "texto": "CALIFORNIA (bandera del estado) y bandera de EE. UU.",
+  "que_es": "Banderas en mástiles sobre la balaustrada",
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada, junto a Mason",
+  "s": 166.0,
+  "t": -20.0,
+  "x": -119.8,
+  "y": -35.8,
+  "altura_m": 8.0,
+  "ancho_m": 2.4,
+  "alto_m": 1.5,
+  "colocacion": "poste",
+  "colores": "blanco, franja roja #b3242b, oso pardo #7a5230, estrella roja",
+  "letra": "la del estado de California; la de EE. UU. más al oeste",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974, entrada vista desde Mason con las banderas",
+    "url": "https://sfmemory.org/Display/sfm005-01294",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano."
+ },
+ {
+  "id": "RC-007",
+  "tipo": "rotulo",
+  "texto": "?ON (final de un rótulo de azotea; posiblemente HUNTINGTON)",
+  "que_es": "Letras sueltas sobre estructura en una azotea, con bandera de EE. UU. al lado",
+  "edificio": "Hotel Huntington, 1075 California (identificación deducida)",
+  "fachada": "azotea",
+  "s": 30.0,
+  "t": -30.0,
+  "x": -252.4,
+  "y": -67.9,
+  "altura_m": 62.0,
+  "ancho_m": 14.0,
+  "alto_m": 3.0,
+  "colocacion": "azotea",
+  "colores": "letras rojizas con armazón oscuro",
+  "letra": "mayúsculas de palo seco sobre celosía",
+  "luz": "no se sabe (la fuente de hoy habla de neón rojo)",
+  "visto_en": [
+   {
+    "ano": 1960,
+    "que": "Diapositiva de 1960 desde el Mark Hopkins hacia el noroeste: asoman las dos últimas letras en el borde izquierdo",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1960,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "Solo se ven dos letras. Prensa de 2026 dice que el neón rojo del Huntington está desde 1949, pero no hay foto de 1979-82 abierta."
+ },
+ {
+  "id": "RC-008",
+  "tipo": "rotulo",
+  "texto": "PARKING (con flecha)",
+  "que_es": "Rótulo del aparcamiento del auditorio",
+  "edificio": "Masonic Memorial Temple, 1111 California",
+  "fachada": "California o Taylor (por confirmar)",
+  "s": -20.0,
+  "t": -40.0,
+  "x": -300.1,
+  "y": -85.9,
+  "altura_m": 4.0,
+  "ancho_m": 3.0,
+  "alto_m": 0.7,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo blanco, letras verdes #1f6b45",
+  "letra": "palo seco estrecha, mayúsculas, con flecha a la izquierda",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "Diapositiva de octubre de 1961: fachada con relieve, muro blanco y entrada del garaje",
+    "url": "https://sfmemory.org/Display/sfm005-00692",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Debajo, en el vano, un cartel de tarifas «PARKING» y texto rojo ilegible. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano."
+ },
+ {
+  "id": "RC-009",
+  "tipo": "placa",
+  "texto": "DEDICATED TO OUR MASONIC BRETHREN WHO DIED IN THE CAUSE OF FREEDOM",
+  "que_es": "Gran relieve del auditorio: cuatro figuras y filas de figuras alrededor de un globo, con inscripción",
+  "edificio": "Masonic Memorial Temple, 1111 California",
+  "fachada": "California o Taylor (por confirmar)",
+  "s": -20.0,
+  "t": -35.0,
+  "x": -300.9,
+  "y": -81.0,
+  "altura_m": 14.0,
+  "ancho_m": 12.0,
+  "alto_m": 4.0,
+  "colocacion": "plano a la fachada",
+  "colores": "mármol gris claro #c9cace; figuras blancas sobre mosaico rojizo y dorado #a8704a; fila de figuras sobre gris #9a9a9c",
+  "letra": "relieve escultórico",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "Diapositiva de octubre de 1961",
+    "url": "https://sfmemory.org/Display/sfm005-00692",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "ano": 2012,
+    "que": "referencia/iglesias/Masonic_Temple.jpg (foto moderna; año aproximado): mismo relieve, se lee la inscripción",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "licencia": "ver referencia/iglesias/indice.json"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "La inscripción se lee en la foto moderna; el relieve es el mismo que en 1961."
+ },
+ {
+  "id": "RC-010",
+  "tipo": "fachada",
+  "texto": "(sin rótulo)",
+  "que_es": "Frente a California: pilares de mármol blanco, muro cortina de vidrio, puertas metálicas y escalinata de granito oscuro",
+  "edificio": "Masonic Memorial Temple, 1111 California",
+  "fachada": "California",
+  "s": -35.0,
+  "t": -18.0,
+  "x": -318.4,
+  "y": -66.6,
+  "altura_m": 0.0,
+  "ancho_m": 30.0,
+  "alto_m": 14.0,
+  "colocacion": "plano a la fachada",
+  "colores": "mármol blanco #dfe3e6, escalinata #1e2430",
+  "letra": "sin letras",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "Diapositiva de octubre de 1961 (borrosa)",
+    "url": "https://sfmemory.org/Display/sfm005-00693",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "A los lados, dos pequeñas vitrinas enmarcadas; no se ve cartelera grande. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano."
+ },
+ {
+  "id": "RC-011",
+  "tipo": "bandera",
+  "texto": "(bandera de EE. UU. y otras en mástiles inclinados)",
+  "que_es": "Banderas en la fachada del hotel sobre California, cerca de Powell",
+  "edificio": "Hotel Stanford Court, 905 California",
+  "fachada": "California",
+  "s": 275.0,
+  "t": -12.5,
+  "x": -13.5,
+  "y": -10.6,
+  "altura_m": 8.0,
+  "ancho_m": 2.2,
+  "alto_m": 1.4,
+  "colocacion": "poste",
+  "colores": "barras y estrellas; mástiles claros con bola",
+  "letra": "sin letras",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Al menos tres mástiles; la segunda bandera apenas asoma. Muro almohadillado claro con enredadera. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano."
+ },
+ {
+  "id": "RC-012",
+  "tipo": "rotulo",
+  "texto": "CABLE CAR / SIGNAL / ONLY",
+  "que_es": "Letrero de la garita",
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 300.4,
+  "t": -10.4,
+  "x": 11.2,
+  "y": -4.4,
+  "altura_m": 1.7,
+  "ancho_m": 0.8,
+  "alto_m": 0.7,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo negro #141414, letras crema #e6dfc4",
+  "letra": "palo seco pintada, tres líneas, la última subrayada",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RC-013",
+  "tipo": "placa",
+  "texto": "emblema enroscado (parece una letra omega o una cinta)",
+  "que_es": "Emblema pintado en un paño de la garita",
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 300.4,
+  "t": -9.8,
+  "x": 11.1,
+  "y": -3.8,
+  "altura_m": 1.6,
+  "ancho_m": 0.5,
+  "alto_m": 0.3,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo granate #5a1a22, emblema plata #c9c9b8",
+  "letra": "cinta retorcida",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público"
+   },
+   {
+    "ano": 0,
+    "que": "Roger Puta, garita de Powell y California, sin fecha de toma en el índice (subida en 2016)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26359375264).jpg",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RC-014",
+  "tipo": "rotulo",
+  "texto": "(cartel con dibujo en la ventana central, ilegible)",
+  "que_es": "Lámina o aviso en el paño central de ventanas",
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 300.4,
+  "t": -10.4,
+  "x": 11.2,
+  "y": -4.4,
+  "altura_m": 2.4,
+  "ancho_m": 0.8,
+  "alto_m": 0.5,
+  "colocacion": "plano a la fachada",
+  "colores": "claro con figuras oscuras",
+  "letra": "no se distingue",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": false,
+  "nota": "Se ve que hay un cartel, no lo que dice."
+ },
+ {
+  "id": "RC-015",
+  "tipo": "rotulo",
+  "texto": "POWELL",
+  "que_es": "Placa de calle con número pequeño encima",
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 298.9,
+  "t": -9.4,
+  "x": 9.6,
+  "y": -3.7,
+  "altura_m": 3.6,
+  "ancho_m": 0.9,
+  "alto_m": 0.25,
+  "colocacion": "poste",
+  "colores": "blanco con letras negras",
+  "letra": "palo seco mayúsculas espaciadas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RC-016",
+  "tipo": "rotulo",
+  "texto": "NO LEFT TURN (y símbolo de giro prohibido)",
+  "que_es": "Señal de tráfico de la esquina",
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 303.4,
+  "t": -9.4,
+  "x": 14.0,
+  "y": -3.0,
+  "altura_m": 2.2,
+  "ancho_m": 0.6,
+  "alto_m": 0.9,
+  "colocacion": "poste",
+  "colores": "blanco, letras negras, círculo y barra",
+  "letra": "letra de señal estadounidense",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público"
+   },
+   {
+    "ano": 0,
+    "que": "Roger Puta, garita de Powell y California, sin fecha de toma en el índice (subida en 2016)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26359375264).jpg",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "La foto de Puta muestra además STOP y «CABLE CARS EXCEPTED» en el mismo poste; en 1981 ya hay semáforos."
+ },
+ {
+  "id": "RC-017",
+  "tipo": "rotulo",
+  "texto": "STOP / CABLE CARS EXCEPTED",
+  "que_es": "Stop con placa de excepción para los tranvías",
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 303.4,
+  "t": -9.4,
+  "x": 14.0,
+  "y": -3.0,
+  "altura_m": 1.9,
+  "ancho_m": 0.75,
+  "alto_m": 1.1,
+  "colocacion": "poste",
+  "colores": "stop rojo #9b1c31; placa blanca con letras negras",
+  "letra": "letra de señal estadounidense",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 0,
+    "que": "Roger Puta, garita de Powell y California, sin fecha de toma en el índice (subida en 2016)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26359375264).jpg",
+    "licencia": "dominio público"
+   },
+   {
+    "ano": 1974,
+    "que": "SFMTA, carrete del 26 de julio de 1974 (foto m1876_17), California con Powell hacia el este",
+    "url": "https://www.sfmta.com/blog/today-history-trip-down-california-street-july-26-1974",
+    "licencia": "con derechos (SFMTA): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "STOP visible en julio de 1974; en la foto de 1981 hay semáforos."
+ },
+ {
+  "id": "RC-018",
+  "tipo": "valla",
+  "texto": "...HERE! / (subtítulo y tres líneas ilegibles)",
+  "que_es": "Cartel del aparcamiento de detrás de la garita",
+  "edificio": "Aparcamiento al este de la garita, California con Powell",
+  "fachada": "California",
+  "s": 309.0,
+  "t": -14.0,
+  "x": 20.3,
+  "y": -6.6,
+  "altura_m": 3.0,
+  "ancho_m": 1.8,
+  "alto_m": 2.2,
+  "colocacion": "poste",
+  "colores": "cabecera oscura con letras claras; cuerpo claro con letras oscuras",
+  "letra": "palo seco gruesa",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": false,
+  "nota": "Solo se lee «HERE!». Coincide con PS-009 del inventario de Powell-Stockton. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano."
+ },
+ {
+  "id": "RC-019",
+  "tipo": "vehiculo",
+  "texto": "EXAMINER / TODAY'S NEWS TODAY!",
+  "que_es": "Camión de reparto del diario San Francisco Examiner",
+  "edificio": "Calzada, California con Powell",
+  "fachada": "California",
+  "s": 290.0,
+  "t": -5.0,
+  "x": 0.1,
+  "y": -0.8,
+  "altura_m": 1.6,
+  "ancho_m": 3.0,
+  "alto_m": 2.0,
+  "colocacion": "plano a la fachada",
+  "colores": "caja de color medio con letras blancas",
+  "letra": "palo seco ancha, mayúsculas espaciadas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1974,
+    "que": "SFMTA, carrete del 26 de julio de 1974 (foto m1876_17), California con Powell hacia el este",
+    "url": "https://www.sfmta.com/blog/today-history-trip-down-california-street-july-26-1974",
+    "licencia": "con derechos (SFMTA): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Vehículo de paso: sirve como tipo de camión de la época."
+ },
+ {
+  "id": "RC-020",
+  "tipo": "vehiculo",
+  "texto": "DEWAR'S / \"White Label\"",
+  "que_es": "Anuncio lateral de whisky en el tranvía 60 de California",
+  "edificio": "Tranvía / calzada",
+  "fachada": "California",
+  "s": 280.0,
+  "t": -2.0,
+  "x": -10.3,
+  "y": 0.5,
+  "altura_m": 1.3,
+  "ancho_m": 2.4,
+  "alto_m": 0.6,
+  "colocacion": "plano a la fachada",
+  "colores": "crema con letras oscuras y un gaitero escocés",
+  "letra": "serif mayúsculas; marca entre comillas en cursiva",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974, tranvía 60 entre Powell y Stockton",
+    "url": "https://sfmemory.org/Display/sfm005-01298",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Móvil: la posición es solo orientativa."
+ },
+ {
+  "id": "RC-021",
+  "tipo": "vehiculo",
+  "texto": "MARKET ST. CHINATOWN, NOB HILL & VAN NESS AVE. VIA CALIFORNIA ST. / 60 / SAN FRANCISCO MUNICIPAL RY",
+  "que_es": "Letreros propios de los tranvías de California",
+  "edificio": "Tranvía / calzada",
+  "fachada": "California",
+  "s": 220.0,
+  "t": -2.0,
+  "x": -69.5,
+  "y": -9.3,
+  "altura_m": 1.3,
+  "ancho_m": 2.4,
+  "alto_m": 0.6,
+  "colocacion": "plano a la fachada",
+  "colores": "rojo #8b1e22 con letras doradas #d9b25a; faldón crema",
+  "letra": "mayúsculas con serifa doradas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1974,
+    "que": "Diapositiva de octubre de 1974",
+    "url": "https://sfmemory.org/Display/sfm005-01298",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Móvil: la posición es solo orientativa."
+ },
+ {
+  "id": "RC-022",
+  "tipo": "vehiculo",
+  "texto": "The expensive beer. / CARLSBERG",
+  "que_es": "Anuncio de cerveza en el tranvía 49 de California",
+  "edificio": "Tranvía / calzada",
+  "fachada": "California",
+  "s": 160.0,
+  "t": -2.0,
+  "x": -128.7,
+  "y": -19.0,
+  "altura_m": 1.3,
+  "ancho_m": 2.4,
+  "alto_m": 0.6,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo negro, letras blancas",
+  "letra": "serif fina en minúsculas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Roger Puta, 25 de agosto de 1967, California con Powell (referencia/powell_stockton)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Móvil: la posición es solo orientativa."
+ },
+ {
+  "id": "RC-023",
+  "tipo": "vehiculo",
+  "texto": "You have to stay in touch, when you listen to / People-to-People Radio / KGO RADIO 81",
+  "que_es": "Anuncio de radio en el testero del tranvía 508 de Powell",
+  "edificio": "Tranvía / calzada",
+  "fachada": "California",
+  "s": 100.0,
+  "t": -2.0,
+  "x": -187.9,
+  "y": -28.8,
+  "altura_m": 1.3,
+  "ancho_m": 2.4,
+  "alto_m": 0.6,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo negro, letras blancas",
+  "letra": "palo seco muy gruesa",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Roger Puta, 25 de agosto de 1967, California con Powell (referencia/powell_stockton)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Móvil: la posición es solo orientativa."
+ },
+ {
+  "id": "RC-024",
+  "tipo": "vehiculo",
+  "texto": "...S Shuttle Service / ...NATIONAL CONVENTION",
+  "que_es": "Pancarta del servicio de los Elks en un tranvía sobre ruedas",
+  "edificio": "Tranvía / calzada",
+  "fachada": "California",
+  "s": 40.0,
+  "t": -2.0,
+  "x": -247.1,
+  "y": -38.6,
+  "altura_m": 1.3,
+  "ancho_m": 2.4,
+  "alto_m": 0.6,
+  "colocacion": "plano a la fachada",
+  "colores": "blanco con letras azules",
+  "letra": "palo seco",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1970,
+    "que": "Diapositiva de 1970, California cerca de Taylor",
+    "url": "https://sfmemory.org/Display/sfm005-00274",
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1970,
+  "ultimo_ano": 1970,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Móvil: la posición es solo orientativa."
+ },
+ {
+  "id": "RC-025",
+  "tipo": "rotulo",
+  "texto": "K / S / F / O  + «dial 560»",
+  "que_es": "Banderola vertical de la emisora de radio KSFO, con estudios en el Fairmont",
+  "edificio": "Hotel Fairmont, anexo este, 950 California (ACERA NORTE, otra zona)",
+  "fachada": "California",
+  "s": 278.0,
+  "t": 12.0,
+  "x": -14.5,
+  "y": 14.0,
+  "altura_m": 10.0,
+  "ancho_m": 1.2,
+  "alto_m": 6.5,
+  "colocacion": "perpendicular",
+  "colores": "cajas blancas #e8e8e4 con letras negras; placa «dial 560» azul oscuro",
+  "letra": "cuatro cajas cuadradas apiladas, palo seco gruesa",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1960,
+    "que": "Bay Area Radio Hall of Fame, «KSFO Radio, San Francisco, Fairmont Hotel, circa 1960»",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "con derechos: solo mirada y citada"
+   },
+   {
+    "ano": 1967,
+    "que": "Roger Puta, 25 de agosto de 1967, California con Powell (referencia/powell_stockton)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1967,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Los estudios siguieron en el Fairmont hasta diciembre de 1983 (Wikipedia), pero no se ha abierto ninguna foto de 1979-82 con el rótulo. En la de 1981 el cartel de la Tonga tapa esa parte."
+ },
+ {
+  "id": "RC-026",
+  "tipo": "rotulo",
+  "texto": "FOLLOW THE / RED • LINE / AND KSFO",
+  "que_es": "Cartelera de letras móviles bajo la banderola",
+  "edificio": "Hotel Fairmont, anexo este, 950 California (ACERA NORTE, otra zona)",
+  "fachada": "California",
+  "s": 278.0,
+  "t": 12.0,
+  "x": -14.5,
+  "y": 14.0,
+  "altura_m": 4.0,
+  "ancho_m": 2.4,
+  "alto_m": 1.2,
+  "colocacion": "perpendicular",
+  "colores": "panel blanco con letras negras",
+  "letra": "letras de marquesina",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1960,
+    "que": "Bay Area Radio Hall of Fame, «KSFO Radio, San Francisco, Fairmont Hotel, circa 1960»",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "con derechos: solo mirada y citada"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1960,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Mensaje de temporada de hacia 1960."
+ },
+ {
+  "id": "RC-027",
+  "tipo": "rotulo",
+  "texto": "Fairmont / TONGA ROOM",
+  "que_es": "Rótulo del bar Tonga Room, colgado con una fila de focos encima",
+  "edificio": "Hotel Fairmont, anexo este, 950 California (ACERA NORTE, otra zona)",
+  "fachada": "California",
+  "s": 250.0,
+  "t": 12.0,
+  "x": -42.2,
+  "y": 9.5,
+  "altura_m": 5.0,
+  "ancho_m": 2.6,
+  "alto_m": 1.6,
+  "colocacion": "perpendicular",
+  "colores": "fondo negro, «Fairmont» blanco, «TONGA» rojo #b03a3a, filete blanco",
+  "letra": "«Fairmont» en cursiva caligráfica; «TONGA» en letra de bambú inclinada",
+  "luz": "focos",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Roger Puta, 25 de agosto de 1967, California con Powell (referencia/powell_stockton)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "dominio público"
+   },
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1967,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Seguro que la zona del Fairmont ya lo recoge: unificar."
+ }
+]

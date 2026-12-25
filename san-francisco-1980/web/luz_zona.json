@@ -1,0 +1,136 @@
+{
+ "nombre": "california_1980",
+ "salida": "D:/dev/san-francisco-1980/salida",
+ "web": "D:/dev/san-francisco-1980/web",
+ "centro": [
+  58.5,
+  13.9,
+  55.0
+ ],
+ "sol": {
+  "azimut": 242.64,
+  "altura": 39.0
+ },
+ "exposicion": 1.0,
+ "niebla_densidad": 9e-05,
+ "niebla_altura": 260,
+ "marco": {
+  "origen": [
+   -345.34969463394094,
+   -57.07074769450039
+  ],
+  "cos": 0.9866050392715328,
+  "sen": 0.1631272401655145,
+  "perfil": {
+   "f": "luz/perfil.bin",
+   "origen": [
+    -180.0,
+    -140.0
+   ],
+   "paso": 4.0,
+   "n": [
+    262,
+    71
+   ]
+  },
+  "calle": {
+   "desde": -12,
+   "hasta": 728,
+   "paso": 24,
+   "mitad": 12.6
+  }
+ },
+ "foco": [
+  58.5,
+  13.9
+ ],
+ "radio_detalle": 99999,
+ "radio_arboles": 99999,
+ "radio_obra": 99999,
+ "pieza_arboles": "vegetacion",
+ "nivel_obra": 1,
+ "piezas": {
+  "catedral": "",
+  "cesped": "",
+  "fairmont": "",
+  "fondo": "",
+  "gente": "",
+  "kearny": "",
+  "mansion": "",
+  "mark_stanford": "",
+  "masonic": "",
+  "mobiliario": "",
+  "old_st_marys": "",
+  "parque": "",
+  "plaza": "",
+  "powell_stockton": "",
+  "provisional": "",
+  "stockton_grant": "",
+  "suelo": "",
+  "vegetacion": "",
+  "vehiculos": ""
+ },
+ "rejillas": [
+  {
+   "nombre": "cerca",
+   "desde": [
+    -24,
+    -20,
+    0.5
+   ],
+   "hasta": [
+    732,
+    20.5,
+    25
+   ],
+   "paso": [
+    3,
+    1.5,
+    1.75
+   ]
+  },
+  {
+   "nombre": "manzanas",
+   "desde": [
+    -150,
+    -108,
+    0.8
+   ],
+   "hasta": [
+    812,
+    110,
+    20.8
+   ],
+   "paso": [
+    6.5,
+    4,
+    2.5
+   ]
+  },
+  {
+   "nombre": "ciudad",
+   "desde": [
+    -176,
+    -136,
+    4
+   ],
+   "hasta": [
+    856,
+    136,
+    104
+   ],
+   "paso": [
+    16,
+    12,
+    10
+   ]
+  }
+ ],
+ "muestras": {
+  "cerca": 128,
+  "manzanas": 96,
+  "ciudad": 96
+ },
+ "vistas": {},
+ "puntos": {}
+}

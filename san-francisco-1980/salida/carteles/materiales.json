@@ -1,0 +1,45 @@
+{
+ "carteles_a1": {
+  "tipo": "opaco",
+  "color": "tex/carteles_a1.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "carteles_a2": {
+  "tipo": "opaco",
+  "color": "tex/carteles_a2.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "carteles_a3": {
+  "tipo": "opaco",
+  "color": "tex/carteles_a3.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "carteles_r1": {
+  "tipo": "recortado",
+  "color": "tex/carteles_r1.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "corte": 0.5,
+  "color_vertice": true
+ },
+ "carteles_pintura": {
+  "tipo": "opaco",
+  "color": "tex/pintura.png",
+  "rugosidad": 0.5,
+  "metal": 0.15,
+  "color_vertice": true
+ },
+ "carteles_vidrio": {
+  "tipo": "opaco",
+  "color": "tex/pintura.png",
+  "rugosidad": 0.12,
+  "metal": 0.0,
+  "color_vertice": true
+ }
+}

@@ -1,0 +1,1064 @@
+{
+ "nombre": "California Street, 1980",
+ "desvio": 0.36,
+ "centro": [
+  58.5,
+  13.9,
+  55.0
+ ],
+ "radios": {
+  "detalle": 520,
+  "medio": 1400
+ },
+ "sol": {
+  "azimut": 243.0,
+  "altura": 39.0,
+  "azimut_cuadricula": 242.64,
+  "momento_utc": "1980-09-06T23:00:00Z"
+ },
+ "inicio": [
+  -216.72,
+  -19.82,
+  87.89
+ ],
+ "limite": [
+  [
+   436.28,
+   33.82
+  ],
+  [
+   418.52,
+   30.89
+  ],
+  [
+   413.3,
+   60.94
+  ],
+  [
+   355.87,
+   51.19
+  ],
+  [
+   361.04,
+   18.34
+  ],
+  [
+   383.04,
+   21.73
+  ],
+  [
+   388.3,
+   -8.57
+  ],
+  [
+   424.35,
+   -2.86
+  ],
+  [
+   428.27,
+   -21.98
+  ],
+  [
+   427.24,
+   -24.94
+  ],
+  [
+   426.09,
+   -25.64
+  ],
+  [
+   397.35,
+   -31.15
+  ],
+  [
+   331.25,
+   -42.08
+  ],
+  [
+   330.39,
+   -38.42
+  ],
+  [
+   323.73,
+   -39.52
+  ],
+  [
+   309.7,
+   43.81
+  ],
+  [
+   294.2,
+   40.99
+  ],
+  [
+   299.14,
+   11.15
+  ],
+  [
+   288.29,
+   9.35
+  ],
+  [
+   283.06,
+   39.4
+  ],
+  [
+   158.26,
+   18.77
+  ],
+  [
+   162.99,
+   -11.36
+  ],
+  [
+   146.22,
+   -14.14
+  ],
+  [
+   140.99,
+   15.91
+  ],
+  [
+   13.23,
+   -5.21
+  ],
+  [
+   17.96,
+   -35.34
+  ],
+  [
+   1.18,
+   -38.12
+  ],
+  [
+   -4.04,
+   -8.07
+  ],
+  [
+   -64.22,
+   -18.02
+  ],
+  [
+   -53.86,
+   -80.67
+  ],
+  [
+   -55.59,
+   -80.95
+  ],
+  [
+   -66.19,
+   -18.34
+  ],
+  [
+   -87.41,
+   -21.85
+  ],
+  [
+   -87.0,
+   -25.84
+  ],
+  [
+   -105.05,
+   -28.57
+  ],
+  [
+   -104.27,
+   -34.78
+  ],
+  [
+   -106.74,
+   -38.22
+  ],
+  [
+   -108.18,
+   -37.2
+  ],
+  [
+   -111.14,
+   -37.68
+  ],
+  [
+   -111.55,
+   -38.26
+  ],
+  [
+   -111.35,
+   -39.49
+  ],
+  [
+   -112.38,
+   -40.93
+  ],
+  [
+   -113.61,
+   -41.13
+  ],
+  [
+   -114.02,
+   -41.71
+  ],
+  [
+   -113.82,
+   -42.94
+  ],
+  [
+   -114.64,
+   -44.09
+  ],
+  [
+   -115.88,
+   -44.3
+  ],
+  [
+   -116.29,
+   -44.87
+  ],
+  [
+   -115.8,
+   -47.83
+  ],
+  [
+   -114.4,
+   -48.61
+  ],
+  [
+   -117.28,
+   -52.64
+  ],
+  [
+   -122.42,
+   -53.74
+  ],
+  [
+   -119.77,
+   -71.29
+  ],
+  [
+   -122.73,
+   -71.78
+  ],
+  [
+   -125.1,
+   -59.0
+  ],
+  [
+   -143.85,
+   -62.1
+  ],
+  [
+   -149.07,
+   -32.05
+  ],
+  [
+   -274.37,
+   -52.76
+  ],
+  [
+   -269.64,
+   -82.9
+  ],
+  [
+   -290.36,
+   -86.32
+  ],
+  [
+   -295.29,
+   -56.48
+  ],
+  [
+   -298.79,
+   -56.8
+  ],
+  [
+   -302.7,
+   -33.12
+  ],
+  [
+   -350.06,
+   -40.95
+  ],
+  [
+   -363.72,
+   41.68
+  ],
+  [
+   -313.2,
+   50.28
+  ],
+  [
+   -314.17,
+   57.72
+  ],
+  [
+   -293.46,
+   61.15
+  ],
+  [
+   -292.03,
+   54.04
+  ],
+  [
+   -241.18,
+   62.19
+  ],
+  [
+   -241.5,
+   65.69
+  ],
+  [
+   -233.11,
+   67.07
+  ],
+  [
+   -218.76,
+   -18.23
+  ],
+  [
+   -153.15,
+   -7.38
+  ],
+  [
+   -160.81,
+   40.51
+  ],
+  [
+   -142.35,
+   43.82
+  ],
+  [
+   -148.11,
+   77.07
+  ],
+  [
+   -134.58,
+   79.56
+  ],
+  [
+   -132.09,
+   64.52
+  ],
+  [
+   -130.04,
+   64.35
+  ],
+  [
+   -127.92,
+   51.52
+  ],
+  [
+   -130.1,
+   50.91
+  ],
+  [
+   -129.61,
+   47.95
+  ],
+  [
+   -134.99,
+   46.81
+  ],
+  [
+   -133.45,
+   34.39
+  ],
+  [
+   -132.55,
+   30.49
+  ],
+  [
+   -127.12,
+   31.38
+  ],
+  [
+   -126.59,
+   29.7
+  ],
+  [
+   -124.12,
+   30.11
+  ],
+  [
+   -121.84,
+   16.29
+  ],
+  [
+   -124.22,
+   15.39
+  ],
+  [
+   -121.08,
+   -2.08
+  ],
+  [
+   -8.12,
+   16.6
+  ],
+  [
+   -13.5,
+   50.68
+  ],
+  [
+   3.27,
+   53.45
+  ],
+  [
+   9.15,
+   19.45
+  ],
+  [
+   67.85,
+   29.16
+  ],
+  [
+   62.96,
+   60.28
+  ],
+  [
+   69.87,
+   61.42
+  ],
+  [
+   75.25,
+   30.38
+  ],
+  [
+   136.91,
+   40.58
+  ],
+  [
+   132.51,
+   68.74
+  ],
+  [
+   149.28,
+   71.51
+  ],
+  [
+   154.18,
+   43.43
+  ],
+  [
+   278.99,
+   64.07
+  ],
+  [
+   271.65,
+   109.99
+  ],
+  [
+   282.5,
+   111.78
+  ],
+  [
+   290.33,
+   65.94
+  ],
+  [
+   409.22,
+   85.6
+  ],
+  [
+   404.82,
+   113.76
+  ],
+  [
+   422.57,
+   116.7
+  ],
+  [
+   427.18,
+   88.83
+  ],
+  [
+   428.21,
+   88.74
+  ],
+  [
+   432.29,
+   64.08
+  ],
+  [
+   431.34,
+   63.67
+  ]
+ ],
+ "vistas": [
+  {
+   "nombre": "salida",
+   "titulo": "California Street desde Huntington Park",
+   "pos": [
+    -216.72,
+    -19.82,
+    89.54
+   ],
+   "mira": [
+    8.97,
+    6.75,
+    71.43
+   ],
+   "fov": 44.5,
+   "fov_h": 72
+  },
+  {
+   "nombre": "haer",
+   "titulo": "Hacia la bahía desde Nob Hill, como en la foto de septiembre de 1981",
+   "pos": [
+    -68.64,
+    -2.02,
+    82.25
+   ],
+   "mira": [
+    8.97,
+    6.75,
+    73.43
+   ],
+   "fov": 26.2,
+   "fov_h": 45
+  },
+  {
+   "nombre": "mansion",
+   "titulo": "La casa: la mansión Flood",
+   "pos": [
+    -185.6,
+    -36.36,
+    89.31
+   ],
+   "mira": [
+    -192.75,
+    6.85,
+    95.65
+   ],
+   "fov": 44.5,
+   "fov_h": 72
+  },
+  {
+   "nombre": "verja",
+   "titulo": "La verja de bronce",
+   "pos": [
+    -205.87,
+    -18.02,
+    89.48
+   ],
+   "mira": [
+    -195.41,
+    -13.86,
+    89.46
+   ],
+   "fov": 40.1,
+   "fov_h": 66
+  },
+  {
+   "nombre": "parque",
+   "titulo": "Huntington Park y la Fuente de las Tortugas",
+   "pos": [
+    -271.34,
+    -2.09,
+    92.23
+   ],
+   "mira": [
+    -262.14,
+    17.67,
+    92.0
+   ],
+   "fov": 40.1,
+   "fov_h": 66
+  },
+  {
+   "nombre": "catedral",
+   "titulo": "Grace Cathedral desde el parque",
+   "pos": [
+    -277.94,
+    -17.37,
+    91.53
+   ],
+   "mira": [
+    -335.46,
+    -6.61,
+    113.95
+   ],
+   "fov": 47.4,
+   "fov_h": 76
+  },
+  {
+   "nombre": "garita",
+   "titulo": "La garita de Powell y el garaje del indio",
+   "pos": [
+    -8.21,
+    -5.82,
+    74.82
+   ],
+   "mira": [
+    40.2,
+    1.78,
+    72.06
+   ],
+   "fov": 36.0,
+   "fov_h": 60
+  },
+  {
+   "nombre": "fairmont",
+   "titulo": "El Fairmont y la torre de KSFO",
+   "pos": [
+    24.64,
+    -2.21,
+    73.04
+   ],
+   "mira": [
+    -26.68,
+    26.2,
+    98.3
+   ],
+   "fov": 47.4,
+   "fov_h": 76
+  },
+  {
+   "nombre": "stockton",
+   "titulo": "Chinatown desde Stockton, como en la foto de mayo de 1983",
+   "pos": [
+    157.27,
+    41.61,
+    53.6
+   ],
+   "mira": [
+    275.03,
+    52.77,
+    36.56
+   ],
+   "fov": 36.0,
+   "fov_h": 60
+  },
+  {
+   "nombre": "cruce_grant",
+   "titulo": "Grant con California, como en la foto de agosto de 1979",
+   "pos": [
+    270.0,
+    46.37,
+    33.25
+   ],
+   "mira": [
+    345.56,
+    55.31,
+    28.68
+   ],
+   "fov": 29.4,
+   "fov_h": 50
+  },
+  {
+   "nombre": "pagodas",
+   "titulo": "Las dos pagodas",
+   "pos": [
+    294.68,
+    56.53,
+    31.13
+   ],
+   "mira": [
+    265.65,
+    48.18,
+    41.43
+   ],
+   "fov": 52.1,
+   "fov_h": 82
+  },
+  {
+   "nombre": "iglesia",
+   "titulo": "Old St. Mary's",
+   "pos": [
+    285.57,
+    44.18,
+    31.39
+   ],
+   "mira": [
+    304.48,
+    76.9,
+    36.08
+   ],
+   "fov": 47.4,
+   "fov_h": 76
+  },
+  {
+   "nombre": "plaza",
+   "titulo": "La entrada de la plaza St. Mary's, con el palo de los altavoces",
+   "pos": [
+    308.73,
+    51.25,
+    29.59
+   ],
+   "mira": [
+    327.42,
+    17.85,
+    36.18
+   ],
+   "fov": 44.5,
+   "fov_h": 72
+  },
+  {
+   "nombre": "sun_yat_sen",
+   "titulo": "Sun Yat-sen, en la plaza",
+   "pos": [
+    334.0,
+    14.88,
+    31.86
+   ],
+   "mira": [
+    326.55,
+    4.13,
+    33.52
+   ],
+   "fov": 37.3,
+   "fov_h": 62
+  },
+  {
+   "nombre": "porter",
+   "titulo": "La esquina de Grant en agosto de 1979 (Jon Porter)",
+   "pos": [
+    276.0,
+    46.85,
+    32.51
+   ],
+   "mira": [
+    346.7,
+    48.4,
+    30.58
+   ],
+   "fov": 30.7,
+   "fov_h": 52
+  },
+  {
+   "nombre": "porter_kearny",
+   "titulo": "California desde Kearny en 1979 (Jon Porter)",
+   "pos": [
+    422.5,
+    55.87,
+    28.68
+   ],
+   "mira": [
+    295.25,
+    53.07,
+    35.49
+   ],
+   "fov": 17.1,
+   "fov_h": 30
+  },
+  {
+   "nombre": "welsh_a",
+   "titulo": "Bajando de Stockton en mayo de 1983 (Tim Welsh)",
+   "pos": [
+    153.84,
+    37.8,
+    53.93
+   ],
+   "mira": [
+    403.77,
+    71.02,
+    9.69
+   ],
+   "fov": 32.6,
+   "fov_h": 55
+  },
+  {
+   "nombre": "welsh_b",
+   "titulo": "La acera sur en mayo de 1983 (Tim Welsh)",
+   "pos": [
+    163.77,
+    20.69,
+    53.25
+   ],
+   "mira": [
+    403.45,
+    72.99,
+    9.69
+   ],
+   "fov": 32.6,
+   "fov_h": 55
+  },
+  {
+   "nombre": "escalera",
+   "titulo": "La escalera en chaflán de St. Mary's Square",
+   "pos": [
+    307.0,
+    49.44,
+    29.83
+   ],
+   "mira": [
+    323.84,
+    39.56,
+    31.9
+   ],
+   "fov": 40.1,
+   "fov_h": 66
+  },
+  {
+   "nombre": "reloj_oeste",
+   "titulo": "El reloj del oeste de Old St. Mary's",
+   "pos": [
+    278.15,
+    52.27,
+    31.82
+   ],
+   "mira": [
+    299.55,
+    76.08,
+    46.05
+   ],
+   "fov": 29.4,
+   "fov_h": 50
+  },
+  {
+   "nombre": "fairmont_entrada",
+   "titulo": "La explanada del Fairmont en Mason",
+   "pos": [
+    -138.58,
+    -8.11,
+    88.95
+   ],
+   "mira": [
+    -126.65,
+    17.78,
+    91.21
+   ],
+   "fov": 44.5,
+   "fov_h": 72
+  },
+  {
+   "nombre": "cenital_plaza",
+   "titulo": "St. Mary's Square a vista de pájaro",
+   "pos": [
+    342.53,
+    6.16,
+    125.0
+   ],
+   "mira": [
+    342.21,
+    8.13,
+    29.99
+   ],
+   "fov": 32.6,
+   "fov_h": 55
+  },
+  {
+   "nombre": "cenital_parque",
+   "titulo": "Huntington Park a vista de pájaro",
+   "pos": [
+    -262.11,
+    15.65,
+    185.78
+   ],
+   "mira": [
+    -262.44,
+    17.63,
+    90.79
+   ],
+   "fov": 32.6,
+   "fov_h": 55
+  },
+  {
+   "nombre": "kearny",
+   "titulo": "Cuesta arriba desde Kearny",
+   "pos": [
+    423.84,
+    78.39,
+    16.08
+   ],
+   "mira": [
+    305.11,
+    54.71,
+    34.38
+   ],
+   "fov": 36.0,
+   "fov_h": 60
+  }
+ ],
+ "recorridos": [
+  {
+   "nombre": "acera norte, de Huntington Park a Kearny",
+   "puntos": [
+    [
+     -223.46,
+     -21.95
+    ],
+    [
+     -155.39,
+     -10.69
+    ],
+    [
+     -140.59,
+     -8.24
+    ],
+    [
+     -12.36,
+     13.16
+    ],
+    [
+     7.37,
+     16.42
+    ],
+    [
+     66.57,
+     26.21
+    ],
+    [
+     141.55,
+     38.61
+    ],
+    [
+     153.39,
+     40.57
+    ],
+    [
+     278.69,
+     61.28
+    ],
+    [
+     291.51,
+     63.4
+    ],
+    [
+     402.01,
+     81.67
+    ]
+   ],
+   "desde": 87.88,
+   "acaba": 15.56
+  },
+  {
+   "nombre": "acera sur, de vuelta",
+   "puntos": [
+    [
+     405.41,
+     61.15
+    ],
+    [
+     346.21,
+     51.36
+    ],
+    [
+     318.91,
+     44.82
+    ],
+    [
+     287.01,
+     41.58
+    ],
+    [
+     156.78,
+     20.04
+    ],
+    [
+     142.97,
+     17.76
+    ],
+    [
+     12.74,
+     -3.77
+    ],
+    [
+     -4.04,
+     -6.55
+    ],
+    [
+     -137.23,
+     -28.57
+    ],
+    [
+     -277.33,
+     -51.73
+    ]
+   ],
+   "desde": 15.66,
+   "acaba": 88.17
+  }
+ ],
+ "solidos": [],
+ "fabrica": {
+  "radios": {
+   "*": 99999
+  },
+  "fuera": [
+   "carteles/carteles_grant_antes"
+  ],
+  "niveles": {
+   "vegetacion/": [
+    30,
+    95
+   ],
+   "mobiliario/": [
+    28,
+    80
+   ]
+  },
+  "cortes": [
+   45,
+   150
+  ],
+  "celdas": [
+   72,
+   288,
+   1600
+  ],
+  "tope_objeto": 12000,
+  "alcance_por_radio": 260,
+  "instanciar": [
+   "vegetacion/",
+   "mobiliario/farola",
+   "mobiliario/parquimetro",
+   "mansion/"
+  ],
+  "suelo": [
+   "suelo/",
+   "catedral/catedral_suelo",
+   "catedral/catedral_escalinata",
+   "fairmont/pabellon_jardin",
+   "fairmont/jardineras",
+   "mansion/escalinata",
+   "mansion/jardin",
+   "mark_stanford/mark_patios",
+   "parque/suelo_parque",
+   "plaza/cespedes",
+   "plaza/jardineras",
+   "vegetacion/jardin"
+  ],
+  "alturas": {
+   "medio": 700,
+   "mallas": [
+    "suelo/",
+    "catedral/catedral_suelo",
+    "catedral/catedral_escalinata",
+    "fairmont/pabellon_jardin",
+    "fairmont/jardineras",
+    "mansion/escalinata",
+    "mansion/jardin",
+    "mark_stanford/mark_patios",
+    "parque/suelo_parque",
+    "plaza/cespedes",
+    "plaza/jardineras",
+    "vegetacion/jardin",
+    "fondo/fondo_suelo"
+   ]
+  },
+  "troncos": {
+   "mallas": [
+    "vegetacion/"
+   ],
+   "radio": 0.2,
+   "alto_min": 3
+  },
+  "vetos": [],
+  "rampas": [],
+  "recortes": [],
+  "matas": [
+   "mata_cerca_a",
+   "mata_cerca_b",
+   "mata_lejos_a",
+   "mata_lejos_b"
+  ],
+  "texel": {
+   "min": 0.0022,
+   "por_metro": 0.0016,
+   "lado_sin_uso": 256,
+   "normal_suelo": 0.6,
+   "rugosidad": 0.5
+  },
+  "rejillas_alfa": {}
+ }
+}

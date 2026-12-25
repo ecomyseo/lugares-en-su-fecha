@@ -1,0 +1,2606 @@
+[
+ {
+  "id": "CA-GAR-001",
+  "tipo": "garita",
+  "nombre": "Torre de señales del cable car (Powell y California, esquina SE)",
+  "por": "PS-019"
+ },
+ {
+  "id": "CA-MAS-001",
+  "tipo": "mastil",
+  "nombre": "Mástil inclinado sobre el toldo de Canlis",
+  "por": "FM-162"
+ },
+ {
+  "id": "CA-TOL-001",
+  "tipo": "marquesina",
+  "nombre": "Toldo de Canlis (entrada de California del Fairmont)",
+  "por": "RO-014"
+ },
+ {
+  "id": "CA-SIR-001",
+  "tipo": "sirena",
+  "nombre": "Sirena de defensa civil, Grant-Quincy, acera sur",
+  "por": "PZ-112"
+ },
+ {
+  "id": "FM-165",
+  "tipo": "farola",
+  "nombre": "Farola de brazo largo ante el Fairmont",
+  "por": "CA-FAR-001"
+ },
+ {
+  "id": "PS-025",
+  "tipo": "semaforo",
+  "nombre": "Semáforo de Powell al sur de la garita",
+  "por": "CA-SEM-012"
+ },
+ {
+  "id": "CA-FAR-007",
+  "tipo": "farola",
+  "nombre": "Farola California sur s=520",
+  "por": "SG-037"
+ },
+ {
+  "id": "SG-033",
+  "tipo": "farola",
+  "nombre": "Farola de dragón, esquina NE",
+  "por": "IG-SM129"
+ },
+ {
+  "id": "CA-DRA-001",
+  "tipo": "farola",
+  "nombre": "Farola de dragón de Grant Avenue, esquina NO",
+  "por": "SG-031"
+ },
+ {
+  "id": "CA-DRA-002",
+  "tipo": "farola",
+  "nombre": "Farola de dragón de Grant Avenue, esquina NE",
+  "por": "IG-SM129"
+ },
+ {
+  "id": "CA-DRA-003",
+  "tipo": "farola",
+  "nombre": "Farola de dragón de Grant Avenue, esquina SO",
+  "por": "SG-032"
+ },
+ {
+  "id": "CA-DRA-004",
+  "tipo": "farola",
+  "nombre": "Farola de dragón de Grant Avenue, esquina SE",
+  "por": "SG-034"
+ },
+ {
+  "id": "CA-SEM-017",
+  "tipo": "semaforo",
+  "nombre": "Semáforo NO de California con Grant",
+  "por": "SG-038"
+ },
+ {
+  "id": "CA-SEM-018",
+  "tipo": "semaforo",
+  "nombre": "Semáforo NE de California con Grant",
+  "por": "SG-040"
+ },
+ {
+  "id": "CA-SEM-019",
+  "tipo": "semaforo",
+  "nombre": "Semáforo SO de California con Grant",
+  "por": "SG-039"
+ },
+ {
+  "id": "CA-SEM-020",
+  "tipo": "semaforo",
+  "nombre": "Semáforo SE de California con Grant",
+  "por": "SG-041"
+ },
+ {
+  "id": "SA-096",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, esquina de Taylor",
+  "por": "serie CA-FAR"
+ },
+ {
+  "id": "SA-097",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, junto al Huntington",
+  "por": "serie CA-FAR"
+ },
+ {
+  "id": "SA-098",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, ante el aparcamiento",
+  "por": "serie CA-FAR"
+ },
+ {
+  "id": "SA-099",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, esquina SE de Mason",
+  "por": "serie CA-FAR"
+ },
+ {
+  "id": "SA-100",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, ante el Stanford Court",
+  "por": "serie CA-FAR"
+ },
+ {
+  "id": "SG-090",
+  "tipo": "via_tranvia",
+  "nombre": "Vía del cable car de California (sur)",
+  "por": "CA-VIA"
+ },
+ {
+  "id": "SG-091",
+  "tipo": "via_tranvia",
+  "nombre": "Vía del cable car de California (norte)",
+  "por": "CA-VIA"
+ },
+ {
+  "id": "SA-094",
+  "tipo": "pavimento",
+  "nombre": "Acera sur de California, de Taylor a Mason",
+  "por": "CA-ACE"
+ },
+ {
+  "id": "SA-095",
+  "tipo": "pavimento",
+  "nombre": "Acera sur de California, de Mason a Powell",
+  "por": "CA-ACE"
+ },
+ {
+  "id": "FM-171",
+  "tipo": "pavimento",
+  "nombre": "Acera de California del Fairmont",
+  "por": "CA-ACE"
+ },
+ {
+  "id": "CA-PAR-001",
+  "tipo": "parada",
+  "nombre": "Parada de cable car Powell oeste",
+  "por": "de forma desconocida y en el eje de la vía"
+ },
+ {
+  "id": "PZ-092",
+  "tipo": "juego_infantil",
+  "nombre": "Zona de columpios del lado este",
+  "por": "no sale en la foto aérea de 1981"
+ },
+ {
+  "id": "PZ-045",
+  "tipo": "banco",
+  "nombre": "Banco 12",
+  "por": "no sale en la foto aérea de 1981"
+ },
+ {
+  "id": "PZ-046",
+  "tipo": "banco",
+  "nombre": "Banco 13",
+  "por": "no sale en la foto aérea de 1981"
+ },
+ {
+  "id": "PZ-047",
+  "tipo": "banco",
+  "nombre": "Banco 14",
+  "por": "no sale en la foto aérea de 1981"
+ },
+ {
+  "id": "PZ-048",
+  "tipo": "banco",
+  "nombre": "Banco 15",
+  "por": "no sale en la foto aérea de 1981"
+ },
+ {
+  "id": "PZ-049",
+  "tipo": "banco",
+  "nombre": "Banco 16",
+  "por": "no sale en la foto aérea de 1981"
+ },
+ {
+  "id": "PZ-030",
+  "tipo": "parterre",
+  "nombre": "Jardinera elevada 8",
+  "por": "no sale en la foto aérea de 1981"
+ },
+ {
+  "id": "IG-MA080",
+  "tipo": "rotulo",
+  "nombre": "Rótulo de aparcamiento público",
+  "por": "RO-001"
+ },
+ {
+  "id": "IG-MA071",
+  "tipo": "rotulo",
+  "nombre": "Inscripción conmemorativa",
+  "por": "RO-003"
+ },
+ {
+  "id": "SA-008",
+  "tipo": "rotulo",
+  "nombre": "Rótulo de cubierta HOTEL HUNTINGTON",
+  "por": "RO-005"
+ },
+ {
+  "id": "SA-050",
+  "tipo": "marquesina",
+  "nombre": "Marquesina de puerta del Mark Hopkins: INTER-CONTINENTAL",
+  "por": "RO-007"
+ },
+ {
+  "id": "SA-040",
+  "tipo": "bandera",
+  "nombre": "Bandera de EE. UU. (patio, lado California)",
+  "por": "RO-008"
+ },
+ {
+  "id": "FM-164",
+  "tipo": "rotulo",
+  "nombre": "Disco o rótulo vertical junto al toldo de Canlis'",
+  "por": "RO-016"
+ },
+ {
+  "id": "FM-166",
+  "tipo": "senal",
+  "nombre": "Señal de aparcamiento en la acera",
+  "por": "RO-019"
+ },
+ {
+  "id": "CA-ROT-001",
+  "tipo": "rotulo",
+  "nombre": "Rótulo colgante Fairmont / Tonga",
+  "por": "RO-023"
+ },
+ {
+  "id": "SA-070",
+  "tipo": "bandera",
+  "nombre": "Bandera de EE. UU. sobre la entrada del Stanford Court",
+  "por": "RO-024"
+ },
+ {
+  "id": "CA-PER-001",
+  "tipo": "quiosco",
+  "nombre": "Expendedor de periódicos 1, NO de Powell",
+  "por": "RO-030"
+ },
+ {
+  "id": "CA-VEH-001",
+  "tipo": "vehiculo",
+  "nombre": "Cable car de California n.º 56",
+  "por": "RO-031"
+ },
+ {
+  "id": "PS-023",
+  "tipo": "rotulo",
+  "nombre": "Placa de calle «POWELL»",
+  "por": "RO-045"
+ },
+ {
+  "id": "PS-024",
+  "tipo": "senal",
+  "nombre": "Señal «no girar a la izquierda» (SE)",
+  "por": "RO-046"
+ },
+ {
+  "id": "PS-009",
+  "tipo": "rotulo",
+  "nombre": "Cartel de aparcamiento junto a la garita",
+  "por": "RO-051"
+ },
+ {
+  "id": "CA-ROT-002",
+  "tipo": "rotulo",
+  "nombre": "Rótulo vertical COGSWELL COLLEGE Est. 1887",
+  "por": "RO-064"
+ },
+ {
+  "id": "SG-019",
+  "tipo": "rotulo",
+  "nombre": "Placa blanca saliente junto al portal",
+  "por": "RO-067"
+ },
+ {
+  "id": "SG-022",
+  "tipo": "rotulo",
+  "nombre": "Pintura mural antigua SING FAT en la medianera oeste",
+  "por": "RO-070"
+ },
+ {
+  "id": "SG-021",
+  "tipo": "rotulo",
+  "nombre": "Rótulo rojo colgante de 717 California",
+  "por": "RO-071"
+ },
+ {
+  "id": "SG-025",
+  "tipo": "rotulo",
+  "nombre": "Caja luminosa roja saliente del Sing Chong",
+  "por": "RO-078"
+ },
+ {
+  "id": "CA-PER-004",
+  "tipo": "quiosco",
+  "nombre": "Expendedor de periódicos 1, NO de Grant",
+  "por": "RO-080"
+ },
+ {
+  "id": "SG-027",
+  "tipo": "rotulo",
+  "nombre": "Placa vertical roja con caracteres dorados",
+  "por": "RO-082"
+ },
+ {
+  "id": "SG-026",
+  "tipo": "rotulo",
+  "nombre": "Panel azul con langosta",
+  "por": "RO-083"
+ },
+ {
+  "id": "SG-029",
+  "tipo": "rotulo",
+  "nombre": "Rótulo vertical SING CHONG",
+  "por": "RO-084"
+ },
+ {
+  "id": "SG-028",
+  "tipo": "rotulo",
+  "nombre": "Neón vertical CATHAY HOUSE",
+  "por": "RO-085"
+ },
+ {
+  "id": "SG-030",
+  "tipo": "rotulo",
+  "nombre": "Rótulo Far East Cafe (631 Grant)",
+  "por": "RO-086"
+ },
+ {
+  "id": "SG-042",
+  "tipo": "senal",
+  "nombre": "Placa de calle GRANT / 都板街",
+  "por": "RO-089"
+ },
+ {
+  "id": "SG-043",
+  "tipo": "senal",
+  "nombre": "Placa de calle CALIFORNIA",
+  "por": "RO-090"
+ },
+ {
+  "id": "IG-SM111",
+  "tipo": "rotulo",
+  "nombre": "Rótulo «Paulist Library / Catholic Information» (Grant)",
+  "por": "RO-093"
+ },
+ {
+  "id": "IG-SM093",
+  "tipo": "rotulo",
+  "nombre": "Placa «Son, observe the time»",
+  "por": "RO-099"
+ },
+ {
+  "id": "IG-SM095",
+  "tipo": "rotulo",
+  "nombre": "Inscripción «Hail, full of grace»",
+  "por": "RO-100"
+ },
+ {
+  "id": "MF-067",
+  "tipo": "pavimento",
+  "nombre": "Acera de California ante la mansión",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-050",
+  "tipo": "via_tranvia",
+  "nombre": "California, vía norte: carril A",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-051",
+  "tipo": "via_tranvia",
+  "nombre": "California, vía norte: ranura del cable",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-052",
+  "tipo": "via_tranvia",
+  "nombre": "California, vía norte: carril B",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-053",
+  "tipo": "via_tranvia",
+  "nombre": "California, vía sur: carril A",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-054",
+  "tipo": "via_tranvia",
+  "nombre": "California, vía sur: ranura del cable",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-055",
+  "tipo": "via_tranvia",
+  "nombre": "California, vía sur: carril B",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-062",
+  "tipo": "via_tranvia",
+  "nombre": "Placas y juntas del cruce de Powell con California",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-063",
+  "tipo": "pavimento",
+  "nombre": "Calzada de California, Powell-Stockton",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-064",
+  "tipo": "pavimento",
+  "nombre": "Acera norte de California",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "PS-065",
+  "tipo": "pavimento",
+  "nombre": "Acera sur de California",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "SG-047",
+  "tipo": "tapa",
+  "nombre": "Rejilla de desagüe junto al paso de Grant",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "SG-084",
+  "tipo": "pavimento",
+  "nombre": "Paso de peatones de Grant, lado oeste",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "SG-085",
+  "tipo": "pavimento",
+  "nombre": "Paso de peatones de Grant, lado este",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "SG-086",
+  "tipo": "pavimento",
+  "nombre": "Paso de peatones de California, lado oeste",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "SG-087",
+  "tipo": "pavimento",
+  "nombre": "Paso de peatones de California, norte",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "SG-088",
+  "tipo": "pavimento",
+  "nombre": "Acera norte",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "SG-089",
+  "tipo": "pavimento",
+  "nombre": "Acera sur",
+  "por": "calzada y aceras de «calle»"
+ },
+ {
+  "id": "FM-172",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-011"
+ },
+ {
+  "id": "FM-173",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-018"
+ },
+ {
+  "id": "FM-174",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-030"
+ },
+ {
+  "id": "FM-175",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-032"
+ },
+ {
+  "id": "FM-176",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-033"
+ },
+ {
+  "id": "FM-177",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-035"
+ },
+ {
+  "id": "FM-178",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-038"
+ },
+ {
+  "id": "FM-179",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-039"
+ },
+ {
+  "id": "FM-180",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-053"
+ },
+ {
+  "id": "FM-181",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-032"
+ },
+ {
+  "id": "FM-182",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "por": "CA-PQM-018"
+ },
+ {
+  "id": "PZ-114",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro California 1",
+  "por": "CA-PQM-005"
+ },
+ {
+  "id": "PZ-115",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro California 2",
+  "por": "CA-PQM-004"
+ },
+ {
+  "id": "PZ-116",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro California 3",
+  "por": "CA-PQM-042"
+ },
+ {
+  "id": "PZ-117",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro California 4",
+  "por": "CA-PQM-012"
+ },
+ {
+  "id": "PZ-118",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro California 5",
+  "por": "CA-PQM-041"
+ },
+ {
+  "id": "PZ-119",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro California 6",
+  "por": "CA-PQM-002"
+ },
+ {
+  "id": "SA-064",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro ante el Mark Hopkins",
+  "por": "CA-PQM-037"
+ },
+ {
+  "id": "SA-065",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro ante el Mark Hopkins",
+  "por": "CA-PQM-036"
+ },
+ {
+  "id": "SA-066",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro ante el Mark Hopkins",
+  "por": "CA-PQM-034"
+ },
+ {
+  "id": "SA-067",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro ante el Mark Hopkins",
+  "por": "CA-PQM-054"
+ },
+ {
+  "id": "SG-054",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07470",
+  "por": "CA-PQM-001"
+ },
+ {
+  "id": "SG-055",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07400",
+  "por": "CA-PQM-003"
+ },
+ {
+  "id": "SG-056",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07080",
+  "por": "CA-PQM-006"
+ },
+ {
+  "id": "SG-057",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07120",
+  "por": "CA-PQM-007"
+ },
+ {
+  "id": "SG-058",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07190",
+  "por": "CA-PQM-009"
+ },
+ {
+  "id": "SG-059",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07180",
+  "por": "CA-PQM-010"
+ },
+ {
+  "id": "SG-060",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07140",
+  "por": "CA-PQM-014"
+ },
+ {
+  "id": "SG-061",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07040",
+  "por": "CA-PQM-015"
+ },
+ {
+  "id": "SG-062",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07340",
+  "por": "CA-PQM-016"
+ },
+ {
+  "id": "SG-063",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07330",
+  "por": "CA-PQM-017"
+ },
+ {
+  "id": "SG-064",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07290",
+  "por": "CA-PQM-019"
+ },
+ {
+  "id": "SG-065",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07320",
+  "por": "CA-PQM-020"
+ },
+ {
+  "id": "SG-066",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07160",
+  "por": "CA-PQM-021"
+ },
+ {
+  "id": "SG-067",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07090",
+  "por": "CA-PQM-026"
+ },
+ {
+  "id": "SG-068",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07060",
+  "por": "CA-PQM-027"
+ },
+ {
+  "id": "SG-069",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07170",
+  "por": "CA-PQM-028"
+ },
+ {
+  "id": "SG-070",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07350",
+  "por": "CA-PQM-029"
+ },
+ {
+  "id": "SG-071",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07480",
+  "por": "CA-PQM-031"
+ },
+ {
+  "id": "SG-072",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07070",
+  "por": "CA-PQM-045"
+ },
+ {
+  "id": "SG-073",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07370",
+  "por": "CA-PQM-046"
+ },
+ {
+  "id": "SG-074",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07390",
+  "por": "CA-PQM-047"
+ },
+ {
+  "id": "SG-075",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07420",
+  "por": "CA-PQM-048"
+ },
+ {
+  "id": "SG-076",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07280",
+  "por": "CA-PQM-049"
+ },
+ {
+  "id": "SG-077",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07430",
+  "por": "CA-PQM-050"
+ },
+ {
+  "id": "SG-078",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07440",
+  "por": "CA-PQM-051"
+ },
+ {
+  "id": "SG-079",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07450",
+  "por": "CA-PQM-052"
+ },
+ {
+  "id": "SG-080",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07210",
+  "por": "CA-PQM-059"
+ },
+ {
+  "id": "SG-081",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07220",
+  "por": "CA-PQM-060"
+ },
+ {
+  "id": "SG-082",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07250",
+  "por": "CA-PQM-061"
+ },
+ {
+  "id": "SG-083",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07270",
+  "por": "CA-PQM-062"
+ },
+ {
+  "id": "CA-SEM-012",
+  "tipo": "semaforo",
+  "nombre": "Semáforo SE de California con Powell",
+  "por": "PS-021"
+ },
+ {
+  "id": "CA-SEM-007",
+  "tipo": "semaforo",
+  "nombre": "Semáforo SO de California con Mason",
+  "por": "SA-102"
+ },
+ {
+  "id": "CA-SEM-008",
+  "tipo": "semaforo",
+  "nombre": "Semáforo SE de California con Mason",
+  "por": "SA-103"
+ },
+ {
+  "id": "CA-SEM-011",
+  "tipo": "semaforo",
+  "nombre": "Semáforo SO de California con Powell",
+  "por": "SA-104"
+ },
+ {
+  "id": "CA-ARB-001",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135302, 840 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-002",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135312, 864 California St | Tree 3)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-003",
+  "tipo": "arbol",
+  "nombre": "Southern Magnolia (censo 143461, 799 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-004",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134617, 950 California St | Tree 4)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-005",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134628, 1000 California St | Tree 10)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-006",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134629, 1000 California St | Tree 11)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-007",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135303, 840 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-008",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 128367, 843 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-009",
+  "tipo": "arbol",
+  "nombre": "Glossy Privet (censo 96007, 999 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-010",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 2811, 1075 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-011",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 2810, 1075 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-012",
+  "tipo": "arbol",
+  "nombre": "Maidenhair Tree (censo 65419, 790 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-013",
+  "tipo": "arbol",
+  "nombre": "Southern Magnolia (censo 143465, 799 California St | Tree 5)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-014",
+  "tipo": "arbol",
+  "nombre": "Little Gem Magnolia (censo 128365, 845 California St | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-015",
+  "tipo": "arbol",
+  "nombre": "Chinese Banyan (censo 128369, 843 California St | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-016",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 143426, 650 CALIFORNIA ST | Tree 3)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-017",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135307, 862 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-018",
+  "tipo": "arbol",
+  "nombre": "New Zealand Xmas Tree (censo 131641, 633 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-019",
+  "tipo": "arbol",
+  "nombre": "Southern Magnolia (censo 143462, 799 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-020",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135310, 864 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-021",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 143425, 650 CALIFORNIA ST | Tree 2)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-022",
+  "tipo": "arbol",
+  "nombre": "Southern Magnolia (censo 143468, 735 California St | Tree 8)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-023",
+  "tipo": "arbol",
+  "nombre": "Planting Site (plant) (censo 54805, 875 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-024",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 65164, 851 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-025",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 2803, 1055 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-026",
+  "tipo": "arbol",
+  "nombre": "Glossy Privet (censo 96010, 999 California St | Tree 5)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-027",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 110803, 950 CALIFORNIA ST | Tree 7)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-028",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 53874, 901 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-029",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 110798, 950 CALIFORNIA ST | Tree 2)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-030",
+  "tipo": "arbol",
+  "nombre": "Glossy Privet (censo 96006, 999 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-031",
+  "tipo": "arbol",
+  "nombre": "Southern Magnolia (censo 143463, 799 California St | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-032",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 2813, 1075 California St | Tree 4)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-033",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135300, 814 California St | Tree 1)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-034",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 128368, 843 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-035",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135299, 812 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-036",
+  "tipo": "arbol",
+  "nombre": "New Zealand Xmas Tree (censo 131642, 633 California St | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-037",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 127685, 901 California St | Tree 5)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-038",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 2797, 1000 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-039",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134627, 1000 California St | Tree 9)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-040",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134623, 950 California St | Tree 12)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-041",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 128364, 851 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-042",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 110796, 950 CALIFORNIA ST | Tree 1)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-043",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134624, 950 California St | Tree 13)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-044",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 127683, 901 California St | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-045",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 143424, 650 CALIFORNIA ST | Tree 1)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-046",
+  "tipo": "arbol",
+  "nombre": "Glossy Privet (censo 96009, 999 California St | Tree 4)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-047",
+  "tipo": "arbol",
+  "nombre": "Victorian Box (censo 133196, 633 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-048",
+  "tipo": "arbol",
+  "nombre": "Chinese Elm (censo 143455, 717 CALIFORNIA ST | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-049",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 143437, 770 CALIFORNIA ST | Tree 1)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-050",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135305, 842 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-051",
+  "tipo": "arbol",
+  "nombre": "Southern Magnolia (censo 143467, 799 California St | Tree 7)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-052",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135311, 864 California St | Tree 2)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-053",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 2799, 1000 California St | Tree 4)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-054",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 86970, 901 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-055",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 2800, 1000 California St | Tree 5)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-056",
+  "tipo": "arbol",
+  "nombre": "Southern Magnolia (censo 143466, 799 California St | Tree 6)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-057",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134618, 950 California St | Tree 5)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-058",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 2796, 1000 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-059",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 143422, 600 CALIFORNIA ST | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-060",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134625, 950 California St | Tree 14)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-061",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134630, 1000 California St | Tree 12)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-062",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134619, 950 California St | Tree 6)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-063",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 143420, 600 CALIFORNIA ST | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-064",
+  "tipo": "arbol",
+  "nombre": "Southern Magnolia (censo 143464, 799 California St | Tree 4)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-065",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134626, 1000 California St | Tree 8)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-066",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134620, 950 California St | Tree 9)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-067",
+  "tipo": "arbol",
+  "nombre": "Glossy Privet (censo 96008, 999 California St | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-068",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 2801, 1000 California St | Tree 6)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-069",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135298, 812 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-070",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 2802, 1055 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-071",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 127684, 901 California St | Tree 4)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-072",
+  "tipo": "arbol",
+  "nombre": "Southern Magnolia (censo 143469, 745 California St | Tree 9)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-073",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 143439, 660 CALIFORNIA ST | Tree 2)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-074",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135309, 862 California St | Tree 4)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-075",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 110799, 950 CALIFORNIA ST | Tree 3)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-076",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135301, 814 California St | Tree 2)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-077",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 2812, 1075 California St | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-078",
+  "tipo": "arbol",
+  "nombre": "Chinese Elm (censo 143454, 717 CALIFORNIA ST | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-079",
+  "tipo": "arbol",
+  "nombre": "Glossy Privet (censo 96011, 999 California St | Tree 6)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-080",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134607, 940 Taylor St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-081",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 2798, 1000 California St | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-082",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 143438, 660 CALIFORNIA ST | Tree 1)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-083",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 104097, 950 California St | Tree 8)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-084",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135308, 862 California St | Tree 3)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-085",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 63590, 845 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-086",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135306, 862 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-087",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 143423, 600 CALIFORNIA ST | Tree 4)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-088",
+  "tipo": "arbol",
+  "nombre": "Maidenhair Tree (censo 143453, 790 CALIFORNIA ST | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-089",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134621, 950 California St | Tree 10)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-090",
+  "tipo": "arbol",
+  "nombre": "Planting Site (plant) (censo 121003, 875 California St | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-091",
+  "tipo": "arbol",
+  "nombre": "Indian Laurel Fig Tree 'Green Gem' (censo 143421, 600 CALIFORNIA ST | Tree 2)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-092",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 135304, 842 California St | Tree 1)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-093",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 134622, 950 California St | Tree 11)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "CA-ARB-094",
+  "tipo": "arbol",
+  "nombre": "Sycamore, London Plane (censo 33266, 1000 California St | Tree 7)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-095",
+  "tipo": "arbol",
+  "nombre": "Árbol de 1974 (esquina NO de Powell, visto en 1974)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "CA-ARB-096",
+  "tipo": "arbol",
+  "nombre": "Árbol de 1974 (ante la casa parroquial de Old St. Mary's, visto en 1974)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-CH017",
+  "tipo": "arbol",
+  "nombre": "Olivo 1 en macetón redondo de la terraza",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-CH018",
+  "tipo": "arbol",
+  "nombre": "Olivo 2 en macetón redondo de la terraza",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-CH019",
+  "tipo": "arbol",
+  "nombre": "Olivo 3 en macetón redondo de la terraza",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-CH026",
+  "tipo": "arbol",
+  "nombre": "Árbol joven delante del muro del rótulo",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-CH028",
+  "tipo": "arbol",
+  "nombre": "Árbol grande al sur de Cathedral House",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "IG-CH031",
+  "tipo": "arbol",
+  "nombre": "Conífera joven del jardín de Taylor",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-CH032",
+  "tipo": "arbol",
+  "nombre": "Cedro deodara al norte de Cathedral House",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-CH033",
+  "tipo": "arbol",
+  "nombre": "Árbol caducifolio entre Cathedral House y Diocesan House",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-AP049",
+  "tipo": "arbol",
+  "nombre": "Palmera canaria este de la puerta 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-AP050",
+  "tipo": "arbol",
+  "nombre": "Palmera canaria este de la puerta 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-AP053",
+  "tipo": "arbol",
+  "nombre": "Pino del aparcamiento",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY057",
+  "tipo": "arbol",
+  "nombre": "Plátano joven de la acera de Taylor (tramo norte)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY059",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY060",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY061",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 3",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY062",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 4",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY063",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 5",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY064",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 6",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY065",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 7",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY066",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 8",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-TY067",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 9",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-MA081",
+  "tipo": "arbol",
+  "nombre": "Olivo de la terraza del Masonic 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-MA082",
+  "tipo": "arbol",
+  "nombre": "Olivo de la terraza del Masonic 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-MA083",
+  "tipo": "arbol",
+  "nombre": "Olivo de la terraza del Masonic 3",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-SM133",
+  "tipo": "arbol",
+  "nombre": "Magnolia junto a la puerta este",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-SM134",
+  "tipo": "arbol",
+  "nombre": "Árbol denso del costado de Grant 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "IG-SM135",
+  "tipo": "arbol",
+  "nombre": "Árbol denso del costado de Grant 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-061",
+  "tipo": "arbol",
+  "nombre": "Árbol redondo grande del césped sureste (parece magnolio)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-062",
+  "tipo": "arbol",
+  "nombre": "Árbol redondo del césped suroeste",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-063",
+  "tipo": "arbol",
+  "nombre": "Conífera recortada junto al ala este",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-069",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-070",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-071",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-072",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-073",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-074",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-075",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-076",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-077",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-078",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-079",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-080",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-081",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-082",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-083",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-084",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "FM-085",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-086",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-087",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-088",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-089",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-090",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-091",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "MF-092",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-093",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-094",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-095",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-153",
+  "tipo": "arbol",
+  "nombre": "Ciprés alto junto al pórtico",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "FM-154",
+  "tipo": "arbol",
+  "nombre": "Ciprés alto junto al pórtico",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-103",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 1",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-104",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 2",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-105",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 3",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-106",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 4",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-107",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 5",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-108",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 0, oeste",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-109",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-110",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-111",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 3",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-112",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 4",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-113",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 5",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-114",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa noreste interior",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-115",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa oeste 1",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-116",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa oeste 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-117",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa oeste 3",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-118",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa oeste 4",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-119",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa noroeste 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-120",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa noroeste 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-121",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa noroeste 3",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-122",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa norte",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-123",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa tras la caseta",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-124",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño interior suroeste (OSM)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-125",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño interior sur",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-126",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño interior sureste",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-127",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño interior este",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PQ-128",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-129",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-130",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 3",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-131",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 4",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-132",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 5",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-133",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-134",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-135",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 3",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-136",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 4",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-137",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 5",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-138",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 6",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-139",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 7",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-140",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 8",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-141",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 9",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-142",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 10",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-143",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-144",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-145",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 3",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-146",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 4",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PQ-147",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 5",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-050",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-051",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-052",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 3",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-053",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 4",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-054",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 5",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-055",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 6",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-056",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 7",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-057",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 8",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-058",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 9",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-059",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 10",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-060",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 11",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-061",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 12",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-062",
+  "tipo": "arbol",
+  "nombre": "Hilera de Quincy, árbol 13",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-063",
+  "tipo": "arbol",
+  "nombre": "Árbol junto a la zona de columpios",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-064",
+  "tipo": "arbol",
+  "nombre": "Árbol jardinera este",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-065",
+  "tipo": "arbol",
+  "nombre": "Árbol centro-este",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-066",
+  "tipo": "arbol",
+  "nombre": "Árbol grande del centro-norte, copa amarillenta",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-067",
+  "tipo": "arbol",
+  "nombre": "Árbol grande central",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PZ-068",
+  "tipo": "arbol",
+  "nombre": "Árbol centro-sur A",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PZ-069",
+  "tipo": "arbol",
+  "nombre": "Árbol centro-sur B",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-070",
+  "tipo": "arbol",
+  "nombre": "Árbol sur, cerca de los aseos",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-071",
+  "tipo": "arbol",
+  "nombre": "Árbol sur, contra Pine",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-072",
+  "tipo": "arbol",
+  "nombre": "Árbol del parterre en S",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PZ-073",
+  "tipo": "arbol",
+  "nombre": "Árbol borde de Pine A",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-074",
+  "tipo": "arbol",
+  "nombre": "Árbol césped triangular",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-075",
+  "tipo": "arbol",
+  "nombre": "Árbol Pine, parte este A",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-076",
+  "tipo": "arbol",
+  "nombre": "Árbol Pine, parte este B",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-077",
+  "tipo": "arbol",
+  "nombre": "Árbol California A",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-078",
+  "tipo": "arbol",
+  "nombre": "Árbol California-Quincy B",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PZ-079",
+  "tipo": "arbol",
+  "nombre": "Árbol California-Quincy C",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PZ-080",
+  "tipo": "arbol",
+  "nombre": "Árbol Quincy norte",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PZ-081",
+  "tipo": "arbol",
+  "nombre": "Árbol Quincy norte 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-082",
+  "tipo": "arbol",
+  "nombre": "Árbol Quincy, junto al eje",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-083",
+  "tipo": "arbol",
+  "nombre": "Árbol Quincy sur",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-084",
+  "tipo": "arbol",
+  "nombre": "Árbol rincón Pine-Quincy",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-085",
+  "tipo": "arbol",
+  "nombre": "Árbol arbolillo junto al juego",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-086",
+  "tipo": "arbol",
+  "nombre": "Magnolia A",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-087",
+  "tipo": "arbol",
+  "nombre": "Magnolia B",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PZ-088",
+  "tipo": "arbol",
+  "nombre": "Magnolia C",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-028",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa densa tras la garita (lado Powell)",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PS-029",
+  "tipo": "arbol",
+  "nombre": "Árbol de la acera sur hacia 851-845",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "PS-033",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-034",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-035",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-036",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-037",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-038",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-039",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-040",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-041",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-042",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-043",
+  "tipo": "arbol",
+  "nombre": "Alcorque con plátano (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-044",
+  "tipo": "arbol",
+  "nombre": "Alcorque con ficus (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-045",
+  "tipo": "arbol",
+  "nombre": "Alcorque con ficus (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-046",
+  "tipo": "arbol",
+  "nombre": "Alcorque con magnolio (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-047",
+  "tipo": "arbol",
+  "nombre": "Alcorque con ficus (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-048",
+  "tipo": "arbol",
+  "nombre": "Alcorque con ficus (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "PS-049",
+  "tipo": "arbol",
+  "nombre": "Alcorque con ficus (inventario actual)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SG-048",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño 1 ante el Sing Fat",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "SG-049",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño 2 ante el Sing Fat",
+  "por": "sustituido por el árbol del plano"
+ },
+ {
+  "id": "SG-051",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra junto a 770",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SG-052",
+  "tipo": "arbol",
+  "nombre": "Ginkgo 1",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SG-053",
+  "tipo": "arbol",
+  "nombre": "Ginkgo 2",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-022",
+  "tipo": "arbol",
+  "nombre": "Ficus recortado en bola ante el Huntington",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-023",
+  "tipo": "arbol",
+  "nombre": "Ficus recortado en bola ante el Huntington",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-024",
+  "tipo": "arbol",
+  "nombre": "Ficus recortado en bola ante el Huntington",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-025",
+  "tipo": "arbol",
+  "nombre": "Ficus recortado en bola ante el Huntington",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-026",
+  "tipo": "arbol",
+  "nombre": "Plátano desmochado ante 1055 California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-027",
+  "tipo": "arbol",
+  "nombre": "Plátano desmochado ante 1055 California",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-058",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-059",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-060",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-061",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-062",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-063",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-076",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-077",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-078",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-079",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-080",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-081",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-082",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-083",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-084",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-085",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-086",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-087",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-088",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "SA-089",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "por": "no sale en la foto aérea de 1981 ni en una foto a pie de la época"
+ },
+ {
+  "id": "201006.0086700",
+  "tipo": "edificio",
+  "nombre": "901 945 SACRAMENTO ST",
+  "por": "obra de 1982"
+ },
+ {
+  "id": "201006.0016468",
+  "tipo": "edificio",
+  "nombre": "901 945 SACRAMENTO ST",
+  "por": "obra de 1982"
+ },
+ {
+  "id": "201006.0017320",
+  "tipo": "edificio",
+  "nombre": "151 161 JOICE ST",
+  "por": "obra de 1982"
+ },
+ {
+  "id": "201006.0017961",
+  "tipo": "edificio",
+  "nombre": "901 945 SACRAMENTO ST",
+  "por": "obra de 1982"
+ },
+ {
+  "id": "201006.0019917",
+  "tipo": "edificio",
+  "nombre": "901 945 SACRAMENTO ST",
+  "por": "obra de 1982"
+ },
+ {
+  "id": "201006.0001925",
+  "tipo": "edificio",
+  "nombre": "600 628 CALIFORNIA ST",
+  "por": "obra de 1991"
+ },
+ {
+  "id": "201006.0075829",
+  "tipo": "edificio",
+  "nombre": "901 945 SACRAMENTO ST",
+  "por": "obra de 1982"
+ },
+ {
+  "id": "201006.0022791",
+  "tipo": "edificio",
+  "nombre": ", 1018 1020 PINE ST",
+  "por": "obra de 2008"
+ }
+]

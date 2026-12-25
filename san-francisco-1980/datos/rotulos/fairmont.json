@@ -1,0 +1,536 @@
+[
+ {
+  "id": "RF-001",
+  "tipo": "toldo",
+  "texto": "Canlis'",
+  "que_es": "Restaurante Canlis del Fairmont: marquesina de lona hasta la acera con el nombre en el costado",
+  "edificio": "Fairmont Hotel, 950 Mason / California St",
+  "fachada": "California",
+  "s": 185.0,
+  "t": 11.5,
+  "x": -106.2,
+  "y": -1.6,
+  "altura_m": 3.6,
+  "ancho_m": 4.0,
+  "alto_m": 1.3,
+  "colocacion": "toldo",
+  "colores": "lona blanca #e8e6df; letras claras perfiladas en oscuro; faldón con borde oscuro (foto en blanco y negro, color sin saber)",
+  "letra": "cursiva de pincel inclinada, C grande con bucle y apóstrofo final",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "licencia": "Dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Las fechas 1965-1985 del restaurante salen solo de un resumen de buscador, sin abrir la fuente. Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-002",
+  "tipo": "rotulo",
+  "texto": "(letrero redondo, texto ilegible)",
+  "que_es": "Disco oscuro en el extremo de la marquesina de Canlis, visto de canto",
+  "edificio": "Fairmont Hotel, 950 Mason / California St",
+  "fachada": "California",
+  "s": 185.0,
+  "t": 10.0,
+  "x": -106.0,
+  "y": -3.1,
+  "altura_m": 3.6,
+  "ancho_m": 1.2,
+  "alto_m": 1.4,
+  "colocacion": "perpendicular",
+  "colores": "fondo negro #15130f con letras o aro claro",
+  "letra": "no legible: se ve de canto",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "licencia": "Dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": false,
+  "nota": "Probablemente repite el nombre, pero no se lee. Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-003",
+  "tipo": "bandera",
+  "texto": "",
+  "que_es": "Asta inclinada con pomo sobre la marquesina de Canlis (no se ve bandera izada)",
+  "edificio": "Fairmont Hotel, 950 Mason / California St",
+  "fachada": "California",
+  "s": 183.0,
+  "t": 12.5,
+  "x": -108.3,
+  "y": -1.0,
+  "altura_m": 5.5,
+  "ancho_m": 2.5,
+  "alto_m": 0.1,
+  "colocacion": "perpendicular",
+  "colores": "metal claro #c9c9c4",
+  "letra": "sin texto",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "licencia": "Dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-004",
+  "tipo": "rotulo",
+  "texto": "Fairmont / Tonga Room",
+  "que_es": "Rótulo en bandera de la Tonga Room, el bar y restaurante polinesio del hotel",
+  "edificio": "Fairmont Hotel, 950 Mason / California St",
+  "fachada": "California",
+  "s": 215.0,
+  "t": 12.5,
+  "x": -76.8,
+  "y": 4.2,
+  "altura_m": 6.5,
+  "ancho_m": 2.4,
+  "alto_m": 1.6,
+  "colocacion": "perpendicular",
+  "colores": "fondo negro #141414, filete claro; «Fairmont» blanco #f2efe6; «Tonga Room» rojo anaranjado #c8432f; visera dorada #c9a23c arriba",
+  "letra": "«Fairmont» en caligrafía inglesa con la t final prolongada; «Tonga Room» en letra tiki irregular como de bambú",
+  "luz": "bombillas o focos bajo la visera (no se sabe si encendidos)",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "Dominio público"
+   },
+   {
+    "ano": 1981,
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "licencia": "Dominio público"
+   },
+   {
+    "ano": 1960,
+    "que": "Foto del Bay Area Radio Museum desde California; fecha aproximada (hacia 1956-1962)",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "En 1981 las ramas tapan «Room»; el texto completo y el color son de 1967. Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-005",
+  "tipo": "rotulo",
+  "texto": "K / S / F / O",
+  "que_es": "Banderola vertical de la emisora KSFO 560, con estudios dentro del Fairmont de febrero de 1955 a diciembre de 1983",
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 235.5,
+  "t": 12.5,
+  "x": -56.5,
+  "y": 7.6,
+  "altura_m": 6.0,
+  "ancho_m": 1.1,
+  "alto_m": 6.0,
+  "colocacion": "perpendicular",
+  "colores": "cuatro cajas blancas #e9e8e2 separadas, una por letra; letras negras #161616 con filete interior",
+  "letra": "mayúsculas de palo seco gruesas y redondeadas, una por caja, apiladas",
+  "luz": "no se sabe (las letras parecen llevar tubo de neón; sin confirmar)",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "Dominio público"
+   },
+   {
+    "ano": 1960,
+    "que": "Postal en color del Fairmont y la torre con las letras KSFO; fecha probable finales de los 50 o principios de los 60",
+    "url": "https://bayarearadio.org/ksfo-2/ksfo_fairmont-hotel-pc",
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   },
+   {
+    "ano": 1960,
+    "que": "Foto del Bay Area Radio Museum desde California; fecha aproximada (hacia 1956-1962)",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1967,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "La emisora seguía allí en 1980, pero no se ha abierto ninguna foto del letrero posterior a 1967; en la HAER de 1981 no se distingue. Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-006",
+  "tipo": "placa",
+  "texto": "dial 560",
+  "que_es": "Placa bajo las letras de KSFO con la frecuencia",
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 235.5,
+  "t": 12.5,
+  "x": -56.5,
+  "y": 7.6,
+  "altura_m": 5.3,
+  "ancho_m": 1.1,
+  "alto_m": 0.6,
+  "colocacion": "perpendicular",
+  "colores": "fondo azul oscuro #1d2440, letras blancas",
+  "letra": "«dial» pequeño en minúscula y «560» grande",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "Dominio público"
+   },
+   {
+    "ano": 1960,
+    "que": "Foto del Bay Area Radio Museum desde California; fecha aproximada (hacia 1956-1962)",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1967,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-007",
+  "tipo": "marquesina",
+  "texto": "FOLLOW THE / RED LINE / AND KSFO",
+  "que_es": "Tablero de anuncios de letras cambiables bajo la banderola de KSFO",
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 235.5,
+  "t": 12.5,
+  "x": -56.5,
+  "y": 7.6,
+  "altura_m": 4.0,
+  "ancho_m": 2.2,
+  "alto_m": 1.2,
+  "colocacion": "perpendicular",
+  "colores": "fondo blanco #efede6, letras negras",
+  "letra": "mayúsculas de palo seco de tablero",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1960,
+    "que": "Foto del Bay Area Radio Museum desde California; fecha aproximada (hacia 1956-1962)",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1960,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Mensaje de campaña de esos años; en 1967 ya no se ve el tablero. Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-008",
+  "tipo": "placa",
+  "texto": "PREVENT / RUNAWAYS / CURB WHEELS / PARK IN GEAR / SET BRAKES",
+  "que_es": "Señal municipal de aparcamiento en cuesta, en poste junto al hotel",
+  "edificio": "Acera del Fairmont en California",
+  "fachada": "California",
+  "s": 212.0,
+  "t": 10.0,
+  "x": -79.3,
+  "y": 1.3,
+  "altura_m": 2.4,
+  "ancho_m": 0.6,
+  "alto_m": 0.6,
+  "colocacion": "poste",
+  "colores": "fondo blanco #e8e8e0, letras verde oscuro #2f4a35",
+  "letra": "palo seco en mayúsculas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "Dominio público"
+   }
+  ],
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "Las líneas pequeñas se leen a medias. Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-009",
+  "tipo": "placa",
+  "texto": "TOW AWAY / ZONE",
+  "que_es": "Señal de retirada con grúa delante del anexo",
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 226.0,
+  "t": 10.0,
+  "x": -65.5,
+  "y": 3.6,
+  "altura_m": 2.4,
+  "ancho_m": 0.5,
+  "alto_m": 0.4,
+  "colocacion": "poste",
+  "colores": "fondo blanco, letras rojas #b3282d",
+  "letra": "palo seco en mayúsculas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "Dominio público"
+   }
+  ],
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-010",
+  "tipo": "placa",
+  "texto": "(señal de aparcamiento) ... / P.M.",
+  "que_es": "Señal de horario de aparcamiento en la acera del hotel",
+  "edificio": "Acera del Fairmont en California",
+  "fachada": "California",
+  "s": 200.0,
+  "t": 10.0,
+  "x": -91.2,
+  "y": -0.7,
+  "altura_m": 2.3,
+  "ancho_m": 0.4,
+  "alto_m": 0.8,
+  "colocacion": "poste",
+  "colores": "fondo blanco, letras oscuras",
+  "letra": "palo seco en mayúsculas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "licencia": "Dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": false,
+  "nota": "Solo se leen «P.M.» y trozos sueltos. Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-011",
+  "tipo": "fachada",
+  "texto": "",
+  "que_es": "Anexo de estudios: terracota o piedra clara, cinco o más huecos altos con frontón y ménsulas, cornisa con balaustrada y dos arbolitos delante",
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 226.0,
+  "t": 13.8,
+  "x": -66.1,
+  "y": 7.3,
+  "altura_m": 0.0,
+  "ancho_m": 20.0,
+  "alto_m": 11.0,
+  "colocacion": "plano a la fachada",
+  "colores": "crema grisáceo #d9d8cc, carpintería oscura #2c2a28",
+  "letra": "sin texto",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "Dominio público"
+   },
+   {
+    "ano": 1960,
+    "que": "Postal en color del Fairmont y la torre con las letras KSFO; fecha probable finales de los 50 o principios de los 60",
+    "url": "https://bayarearadio.org/ksfo-2/ksfo_fairmont-hotel-pc",
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   },
+   {
+    "ano": 1960,
+    "que": "Foto del Bay Area Radio Museum desde California; fecha aproximada (hacia 1956-1962)",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1967,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "No se ve ventanal de estudio a la calle en ninguna de las fotos abiertas. Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-012",
+  "tipo": "fachada",
+  "texto": "",
+  "que_es": "Pabellón de la azotea con cubierta curva y terraza con balaustrada sobre el anexo y el cuerpo de la esquina",
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 240.0,
+  "t": 18.0,
+  "x": -53.0,
+  "y": 13.7,
+  "altura_m": 13.0,
+  "ancho_m": 10.0,
+  "alto_m": 6.0,
+  "colocacion": "azotea",
+  "colores": "cubierta oscura #55504a, muro claro #cfccc2",
+  "letra": "sin texto",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "licencia": "Dominio público"
+   },
+   {
+    "ano": 1960,
+    "que": "Postal en color del Fairmont y la torre con las letras KSFO; fecha probable finales de los 50 o principios de los 60",
+    "url": "https://bayarearadio.org/ksfo-2/ksfo_fairmont-hotel-pc",
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Posición, altura y medidas estimadas sobre la foto (no medidas)."
+ },
+ {
+  "id": "RF-013",
+  "tipo": "fachada",
+  "texto": "",
+  "que_es": "Cuerpo bajo de la esquina de Powell: muro casi ciego de ladrillo o placa gris con una fila de huecos pequeños arriba",
+  "edificio": "Fairmont, podio de la torre, California con Powell",
+  "fachada": "California",
+  "s": 258.0,
+  "t": 14.2,
+  "x": -34.6,
+  "y": 12.9,
+  "altura_m": 0.0,
+  "ancho_m": 45.0,
+  "alto_m": 14.0,
+  "colocacion": "plano a la fachada",
+  "colores": "gris #8d8b86 a la sombra (en la postal, gris claro)",
+  "letra": "sin texto",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "Dominio público"
+   },
+   {
+    "ano": 1960,
+    "que": "Postal en color del Fairmont y la torre con las letras KSFO; fecha probable finales de los 50 o principios de los 60",
+    "url": "https://bayarearadio.org/ksfo-2/ksfo_fairmont-hotel-pc",
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1967,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "Las fotos modernas lo muestran igual de ciego, pero no hay foto abierta de 1979-1982 que lo enseñe."
+ },
+ {
+  "id": "RF-014",
+  "tipo": "vehiculo",
+  "texto": "You have to stay in touch, / when you listen to / People- / to-People / Radio / KGO RADIO 81",
+  "que_es": "Anuncio de la emisora KGO en el costado de un tranvía de cable",
+  "edificio": "Tranvía de cable (línea de Powell)",
+  "fachada": "vehículo",
+  "s": 285.0,
+  "t": 3.0,
+  "x": -6.2,
+  "y": 6.3,
+  "altura_m": 1.0,
+  "ancho_m": 1.0,
+  "alto_m": 1.0,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo negro, letras blancas con las letras «o» de colores",
+  "letra": "palo seco negrita, tipo Helvetica",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "Dominio público"
+   }
+  ],
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Publicidad de temporada de 1967: no usar en 1980 tal cual."
+ },
+ {
+  "id": "RF-015",
+  "tipo": "vehiculo",
+  "texto": "The expensive beer. / CARLSBERG",
+  "que_es": "Anuncio de cerveza en el costado del tranvía de cable 49 de California Street",
+  "edificio": "Tranvía de cable 49 (línea de California)",
+  "fachada": "vehículo",
+  "s": 240.0,
+  "t": 3.0,
+  "x": -50.6,
+  "y": -1.1,
+  "altura_m": 1.2,
+  "ancho_m": 1.8,
+  "alto_m": 0.6,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo negro, letras blancas",
+  "letra": "serifa apretada",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1967,
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "licencia": "Dominio público"
+   }
+  ],
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Publicidad de 1967. El testero del coche dice «Van Ness Ave., California & Market Streets»."
+ }
+]

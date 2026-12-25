@@ -1,0 +1,53 @@
+{
+ "masonic_marmol": {
+  "tipo": "opaco",
+  "color": "tex/marmol.png",
+  "normal": "tex/marmol_n.png",
+  "rugosidad": 0.38,
+  "color_vertice": true,
+  "lado_m": 6.0,
+  "media": [
+   0.7722,
+   0.7799,
+   0.7646
+  ]
+ },
+ "masonic_mosaico": {
+  "tipo": "opaco",
+  "color": "tex/mosaico.png",
+  "normal": "tex/mosaico_n.png",
+  "rugosidad": 0.45,
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "media": [
+   0.536,
+   0.536,
+   0.536
+  ]
+ },
+ "masonic_vidriera": {
+  "tipo": "opaco",
+  "color": "tex/vidriera.png",
+  "rugosidad": 0.08,
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.0499,
+   0.0449,
+   0.0415
+  ]
+ },
+ "masonic_hiedra": {
+  "tipo": "opaco",
+  "color": "tex/hiedra.png",
+  "normal": "tex/hiedra_n.png",
+  "rugosidad": 0.7,
+  "color_vertice": true,
+  "lado_m": 1.4,
+  "media": [
+   0.0339,
+   0.0848,
+   0.0156
+  ]
+ }
+}

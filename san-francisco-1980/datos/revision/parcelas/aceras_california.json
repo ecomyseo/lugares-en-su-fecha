@@ -1,0 +1,41 @@
+{
+ "id": "aceras_california",
+ "buscado": [
+  "censo DPW con fechas de plantación",
+  "historia del arbolado (SPUR, Friends of the Urban Forest)",
+  "SF Memory 1970-1974"
+ ],
+ "encontrado": [
+  {
+   "que": "El censo DPW no trae fecha de plantación en ningún árbol de California de 550 a 1120 ni de Powell 780-850",
+   "enlace": "https://data.sfgov.org/d/tkzw-k3nq (copia local datos/base/arboles_calle.geojson)",
+   "fecha": "actual",
+   "autor": "DPW"
+  },
+  {
+   "que": "Especies de hoy por portal: Ficus 600; Metrosideros y Pittosporum 633; Magnolia 735, 745 y 799; Ginkgo 790; plátano 812-864, 950, 1000, 1055 y 1100; Ficus 843-851, 901 y 1075; Ligustrum 999; Magnolia 'Little Gem' de FUF en 845",
+   "enlace": "https://data.sfgov.org/d/tkzw-k3nq (copia local datos/base/arboles_calle.geojson)",
+   "fecha": "actual",
+   "autor": "DPW"
+  },
+  {
+   "que": "Contexto general: plantación municipal en los años 1950-1970 y parada en 1981; no fecha ningún tramo de California",
+   "enlace": "https://www.friendsoftheurbanforest.org/post/a-brief-history-of-san-francisco-s-urban-forest y https://www.foundsf.org/Friends_of_the_Urban_Forest",
+   "fecha": "sin fecha",
+   "autor": "FUF y FoundSF"
+  },
+  {
+   "que": "Árboles sin hoja ante Old St. Mary's: caducifolios",
+   "enlace": "https://sfmemory.org/Display/sfm003-00405",
+   "fecha": "1972",
+   "autor": "SF Memory"
+  }
+ ],
+ "diferencias": [],
+ "cambiado": [],
+ "sin_prueba": [
+  "Fecha de plantación de cualquier árbol de la calle: no hallada.",
+  "Especie en 1980 más allá de lo que ya dice datos/revision/especies.json; el censo de hoy no prueba la de entonces.",
+  "Ninguna foto de 1976-1991 nueva de las aceras."
+ ]
+}

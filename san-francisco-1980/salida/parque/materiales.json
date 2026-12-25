@@ -1,0 +1,95 @@
+{
+ "parque_losetas": {
+  "tipo": "opaco",
+  "color": "tex/parque_losetas.png",
+  "normal": "tex/parque_losetas_n.png",
+  "color_vertice": true,
+  "lado_m": 3.6,
+  "media": [
+   0.32363151689593456,
+   0.26524258773095755,
+   0.22402011721044723
+  ],
+  "rugosidad": 0.82,
+  "variacion": 0.3
+ },
+ "parque_firme": {
+  "tipo": "opaco",
+  "color": "tex/parque_firme.png",
+  "normal": "tex/parque_firme_n.png",
+  "color_vertice": true,
+  "lado_m": 2.0,
+  "media": [
+   0.5985465287493265,
+   0.5971420387637424,
+   0.5950443671957508
+  ],
+  "rugosidad": 0.9,
+  "variacion": 0.4
+ },
+ "parque_cesped": {
+  "tipo": "suelo",
+  "a": "cesped_a",
+  "b": "cesped_b",
+  "ea": 0.53,
+  "eb": 0.42,
+  "me": 0.34,
+  "hojas": 0.2,
+  "macro": 0.6,
+  "Brillo": 0.15,
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "media": [
+   0.1355,
+   0.1161,
+   0.0322
+  ]
+ },
+ "parque_bronce": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.38,
+  "metal": 0.55
+ },
+ "parque_agua": {
+  "tipo": "agua",
+  "color": [
+   0.035,
+   0.05,
+   0.038
+  ],
+  "lado_m": 1,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.05
+ },
+ "parque_chorro": {
+  "tipo": "vidrio",
+  "color": [
+   0.8,
+   0.86,
+   0.9
+  ],
+  "lado_m": 1,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.08
+ }
+}

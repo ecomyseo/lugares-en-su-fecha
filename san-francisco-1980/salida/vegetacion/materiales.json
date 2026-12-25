@@ -1,0 +1,30 @@
+{
+ "veg_hoja": {
+  "tipo": "hoja",
+  "color": "tex/arboles.png",
+  "normal": "tex/arboles_n.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "variacion": 0.18,
+  "chispa": 1.0,
+  "tinte": [
+   0.72,
+   0.74,
+   0.72
+  ]
+ },
+ "veg_lejos": {
+  "tipo": "hoja",
+  "color": "tex/lejos.png",
+  "normal": "tex/lejos_n.png",
+  "rugosidad": 0.8,
+  "metal": 0.0,
+  "variacion": 0.18,
+  "lamina": true,
+  "tinte": [
+   0.72,
+   0.74,
+   0.72
+  ]
+ }
+}

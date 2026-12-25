@@ -1,0 +1,14 @@
+{
+ "mark_vidriera": {
+  "tipo": "opaco",
+  "color": "tex/vidriera.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.30355546239262265,
+   0.22488312577159114,
+   0.10669965247277842
+  ],
+  "rugosidad": 0.12
+ }
+}

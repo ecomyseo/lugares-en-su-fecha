@@ -1,0 +1,86 @@
+{
+ "mallas": {
+  "mark_hopkins": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "mark_patios": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "mark_muros": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "stanford_court": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "mark_hopkins": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "mark_patios": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "mark_muros": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "stanford_court": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,632 @@
+[
+ {
+  "id": "RT-001",
+  "tipo": "rotulo",
+  "texto": "FLYING A / (estrella blanca con alas) / SERVICE (letra pequeña, lectura dudosa)",
+  "que_es": "LA A CON ALAS: gasolina Flying A (Associated/Tidewater) del garaje de 875 California",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 322.0,
+  "t": -11.9,
+  "x": 32.78,
+  "y": -2.38,
+  "altura_m": 5.0,
+  "ancho_m": 1.8,
+  "alto_m": 1.6,
+  "colocacion": "perpendicular",
+  "colores": "disco rojo anaranjado #c4461f, estrella y alas #f2efe6, borde blanco",
+  "letra": "disco con una estrella blanca de cinco puntas cuya figura recuerda una A, con dos alas horizontales que sobresalen del disco; FLYING arriba en arco",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1963,
+    "que": "Fotograma de Good Neighbor Sam (rodada en 1963, estrenada en 1964): el Thunderbird gira en Powell ante el garaje",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "ano": 1967,
+    "que": "Fotograma de la serie Ironside (episodio de 1967-68): California abajo desde delante del Fairmont",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1963,
+  "ultimo_ano": 1967,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "No se ve en la HAER de septiembre de 1981. El texto pequeño del disco no se lee bien. Altura y tamaño estimados sobre el fotograma."
+ },
+ {
+  "id": "RT-002",
+  "tipo": "rotulo",
+  "texto": "ROLLS / GARAGE",
+  "que_es": "Nombre del garaje en los años 60 (antes Crest Garage)",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 319.0,
+  "t": -13.0,
+  "x": 30.0,
+  "y": -3.96,
+  "altura_m": 10.5,
+  "ancho_m": 2.4,
+  "alto_m": 1.3,
+  "colocacion": "azotea",
+  "colores": "fondo amarillo #f2d21b, letras negras #111111",
+  "letra": "palo seco negrita, dos líneas",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "Diapositiva de 1961 bajando California desde Powell (montaje antes/después)",
+    "url": "https://sfinfilm.com/2020/07/23/from-the-ferry-to-van-ness/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "ano": 1963,
+    "que": "Fotograma de Good Neighbor Sam (rodada en 1963, estrenada en 1964): el Thunderbird gira en Powell ante el garaje",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "ano": 1967,
+    "que": "Fotograma de la serie Ironside (episodio de 1967-68): California abajo desde delante del Fairmont",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1967,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Sobre armazón metálico en la azotea, contra la medianera. No se ve en la HAER de 1981."
+ },
+ {
+  "id": "RT-003",
+  "tipo": "rotulo",
+  "texto": "PARKING",
+  "que_es": "Flecha de aparcamiento del Rolls Garage",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 318.5,
+  "t": -12.5,
+  "x": 29.42,
+  "y": -3.55,
+  "altura_m": 8.8,
+  "ancho_m": 3.6,
+  "alto_m": 1.1,
+  "colocacion": "azotea",
+  "colores": "flecha crema #f1e6c8 con borde naranja, letras rojas #b8261c",
+  "letra": "palo seco ancha en mayúsculas dentro de una flecha que baja hacia la entrada",
+  "luz": "no se sabe (parece llevar tubos de neón)",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "Diapositiva de 1961 bajando California desde Powell (montaje antes/después)",
+    "url": "https://sfinfilm.com/2020/07/23/from-the-ferry-to-van-ness/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "ano": 1963,
+    "que": "Fotograma de Good Neighbor Sam (rodada en 1963, estrenada en 1964): el Thunderbird gira en Powell ante el garaje",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "ano": 1967,
+    "que": "Fotograma de la serie Ironside (episodio de 1967-68): California abajo desde delante del Fairmont",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1967,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "No se ve en la HAER de 1981."
+ },
+ {
+  "id": "RT-004",
+  "tipo": "rotulo",
+  "texto": "ROLLS GARAGE",
+  "que_es": "Cajón pequeño detrás de la flecha",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 320.0,
+  "t": -13.0,
+  "x": 30.98,
+  "y": -3.8,
+  "altura_m": 9.6,
+  "ancho_m": 1.8,
+  "alto_m": 0.9,
+  "colocacion": "azotea",
+  "colores": "marco rojo #b5301f, letras blancas",
+  "letra": "palo seco condensada",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "Diapositiva de 1961 bajando California desde Powell (montaje antes/después)",
+    "url": "https://sfinfilm.com/2020/07/23/from-the-ferry-to-van-ness/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RT-005",
+  "tipo": "rotulo",
+  "texto": "CHEVRON / GAS STATION",
+  "que_es": "Gasolina Chevron que vendía el Crest Garage",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 319.0,
+  "t": -12.8,
+  "x": 29.97,
+  "y": -3.76,
+  "altura_m": 10.5,
+  "ancho_m": 2.2,
+  "alto_m": 1.4,
+  "colocacion": "azotea",
+  "colores": "fondo rojo anaranjado #c8451e, letras blancas",
+  "letra": "mayúsculas de palo seco; galón encima",
+  "luz": "neón probable",
+  "visto_en": [
+   {
+    "ano": 1950,
+    "que": "Foto en color de c. 1950 (coches de la época; año aproximado) mirando al este en Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "ano": 1945,
+    "que": "Foto en blanco y negro de los años 40 (año aproximado) del garaje desde Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1945,
+  "ultimo_ano": 1950,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Anterior a la Flying A."
+ },
+ {
+  "id": "RT-006",
+  "tipo": "rotulo",
+  "texto": "U / DRIVE",
+  "que_es": "Alquiler de coches sin conductor (U-Drive)",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 319.0,
+  "t": -12.8,
+  "x": 29.97,
+  "y": -3.76,
+  "altura_m": 11.8,
+  "ancho_m": 1.2,
+  "alto_m": 0.8,
+  "colocacion": "azotea",
+  "colores": "fondo naranja, letras blancas",
+  "letra": "mayúsculas; U grande arriba",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1950,
+    "que": "Foto en color de c. 1950 (coches de la época; año aproximado) mirando al este en Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1950,
+  "ultimo_ano": 1950,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Hay otro «U / DRIVE» pequeño colgado en la fachada, a unos 4 m."
+ },
+ {
+  "id": "RT-007",
+  "tipo": "neon",
+  "texto": "CREST / GARAGE",
+  "que_es": "Crest Garage",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 319.0,
+  "t": -12.5,
+  "x": 29.92,
+  "y": -3.47,
+  "altura_m": 8.5,
+  "ancho_m": 3.0,
+  "alto_m": 1.3,
+  "colocacion": "azotea",
+  "colores": "cajón oscuro rojo #6e1f18, letras crema",
+  "letra": "CREST pequeño en arco sobre GARAGE grande, con rayas a los lados",
+  "luz": "neón probable",
+  "visto_en": [
+   {
+    "ano": 1950,
+    "que": "Foto en color de c. 1950 (coches de la época; año aproximado) mirando al este en Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "ano": 1945,
+    "que": "Foto en blanco y negro de los años 40 (año aproximado) del garaje desde Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1945,
+  "ultimo_ano": 1950,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Un blog cita una View-Master de 1955 con rótulo rojo de «Crest Auto Center»; no abierta."
+ },
+ {
+  "id": "RT-008",
+  "tipo": "rotulo",
+  "texto": "ATLAS TIRES & BATTERIES",
+  "que_es": "Neumáticos y baterías Atlas (marca de las gasolineras Chevron)",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 323.0,
+  "t": -11.7,
+  "x": 33.73,
+  "y": -2.02,
+  "altura_m": 6.0,
+  "ancho_m": 4.5,
+  "alto_m": 0.4,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo oscuro, letras claras (foto en blanco y negro)",
+  "letra": "mayúsculas de palo seco",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1945,
+    "que": "Foto en blanco y negro de los años 40 (año aproximado) del garaje desde Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1945,
+  "ultimo_ano": 1945,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RT-009",
+  "tipo": "rotulo",
+  "texto": "PARKING",
+  "que_es": "Placa sobre la puerta de coches del Crest Garage",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 318.5,
+  "t": -11.7,
+  "x": 29.29,
+  "y": -2.76,
+  "altura_m": 5.4,
+  "ancho_m": 1.8,
+  "alto_m": 0.4,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo oscuro, letras claras",
+  "letra": "mayúsculas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1945,
+    "que": "Foto en blanco y negro de los años 40 (año aproximado) del garaje desde Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1945,
+  "ultimo_ano": 1945,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RT-010",
+  "tipo": "rotulo",
+  "texto": "CREST / GARAGE (GARAGE en vertical)",
+  "que_es": "Primer rótulo del garaje, años 20",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 320.0,
+  "t": -12.3,
+  "x": 30.87,
+  "y": -3.11,
+  "altura_m": 7.0,
+  "ancho_m": 0.9,
+  "alto_m": 5.0,
+  "colocacion": "perpendicular",
+  "colores": "fondo oscuro, letras claras",
+  "letra": "banderola vertical con coronilla; CREST horizontal arriba",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1927,
+    "que": "Foto de los años 20 (año aproximado) con un coche subiendo California",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1927,
+  "ultimo_ano": 1927,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RT-011",
+  "tipo": "fachada",
+  "texto": "",
+  "que_es": "Planta baja del garaje en 1963: muro blanco con cornisa y plaquetas naranjas, cuatro ventanas altas de lamas y puerta de coches al oeste",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 327.0,
+  "t": -11.7,
+  "x": 37.68,
+  "y": -1.37,
+  "altura_m": 0.0,
+  "ancho_m": 21.9,
+  "alto_m": 8.0,
+  "colocacion": "plano a la fachada",
+  "colores": "muro #e8e8ea, remate #c4612f, huecos #3a3a3a",
+  "letra": "sin letras legibles",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1963,
+    "que": "Fotograma de Good Neighbor Sam (rodada en 1963, estrenada en 1964): el Thunderbird gira en Powell ante el garaje",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1963,
+  "ultimo_ano": 1963,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "En 2016 seguía el volumen, pintado ocre. Cómo estaba pintado en 1980 no se ha visto de cerca."
+ },
+ {
+  "id": "RT-012",
+  "tipo": "rotulo",
+  "texto": "PARK HERE! / (debajo, renglones que no se leen)",
+  "que_es": "Cartel de aparcamiento junto a la garita de Powell, solar de 770 Powell / garaje",
+  "edificio": "Solar de 770 Powell, esquina sureste",
+  "fachada": "Powell",
+  "s": 320.4,
+  "t": -13.0,
+  "x": 31.38,
+  "y": -3.73,
+  "altura_m": 4.0,
+  "ancho_m": 2.0,
+  "alto_m": 2.2,
+  "colocacion": "plano a la fachada",
+  "colores": "blanco con franja superior oscura (foto en blanco y negro)",
+  "letra": "mayúsculas gruesas en la franja, texto pequeño debajo",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, detrás de la torre de señales",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "licencia": "dominio público"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Mismo objeto que PS-009 y CA-SEN-003 del inventario. Solo «…RK HERE!» se lee con claridad; el color no se conoce."
+ },
+ {
+  "id": "RT-013",
+  "tipo": "rotulo",
+  "texto": "K / S / F / O (vertical) / dial 560",
+  "que_es": "LA RADIO DEL FAIRMONT: emisora KSFO, estudios en el hotel de 1955 a 1983",
+  "edificio": "Anexo del hotel Fairmont, 950 California",
+  "fachada": "California",
+  "s": 272.0,
+  "t": 13.0,
+  "x": -20.61,
+  "y": 14.03,
+  "altura_m": 6.5,
+  "ancho_m": 1.1,
+  "alto_m": 5.0,
+  "colocacion": "perpendicular",
+  "colores": "cajones blancos #f4f4f0 con letras negras; placa azul #1d2f8f con «dial 560» en blanco",
+  "letra": "cuatro cajones cuadrados apilados, letra de palo seco muy gruesa",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1960,
+    "que": "Foto del anexo del Fairmont, c. 1960, Bay Area Radio Museum",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "ano": 1963,
+    "que": "Good Neighbor Sam, color",
+    "url": "https://sfinfilm.com/2015/11/02/nob-hill-3/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "ano": 1967,
+    "que": "Ironside: se ve bajo el rótulo de la Tonga Room",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1967,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "La emisora seguía allí en 1980 (se fue a finales de 1983). En la HAER de 1981 el sitio queda tapado por los árboles y el rótulo de la Tonga Room: no se puede confirmar ni negar."
+ },
+ {
+  "id": "RT-014",
+  "tipo": "marquesina",
+  "texto": "FOLLOW THE / RED - LINE / AND KSFO",
+  "que_es": "Cartelera de la KSFO bajo el rótulo vertical",
+  "edificio": "Anexo del hotel Fairmont, 950 California",
+  "fachada": "California",
+  "s": 272.0,
+  "t": 13.0,
+  "x": -20.61,
+  "y": 14.03,
+  "altura_m": 3.5,
+  "ancho_m": 2.6,
+  "alto_m": 1.4,
+  "colocacion": "perpendicular",
+  "colores": "fondo blanco, letras negras (foto en blanco y negro)",
+  "letra": "letras de cartelera de quita y pon",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1960,
+    "que": "Foto del anexo del Fairmont, c. 1960",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1960,
+  "en_1980": "no",
+  "seguro": false,
+  "nota": "Mensaje cambiante: solo consta en esa foto."
+ },
+ {
+  "id": "RT-015",
+  "tipo": "neon",
+  "texto": "LIQUOR (vertical)",
+  "que_es": "Licorería donde hoy está el garaje del Fairmont, esquina noroeste con Powell",
+  "edificio": "Licorería, esquina noroeste de California con Powell",
+  "fachada": "California",
+  "s": 283.0,
+  "t": 13.0,
+  "x": -9.76,
+  "y": 15.82,
+  "altura_m": 4.5,
+  "ancho_m": 0.6,
+  "alto_m": 3.0,
+  "colocacion": "perpendicular",
+  "colores": "no se sabe (blanco y negro)",
+  "letra": "mayúsculas apiladas",
+  "luz": "neón probable",
+  "visto_en": [
+   {
+    "ano": 1960,
+    "que": "Foto c. 1960 del Bay Area Radio Museum",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1960,
+  "ultimo_ano": 1960,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "En 1963 ya estaba el muro de ladrillo gris del edificio actual."
+ },
+ {
+  "id": "RT-016",
+  "tipo": "placa",
+  "texto": "AAA (emblema ovalado, lectura dudosa)",
+  "que_es": "Placa de taller aprobado por el automóvil club en el muro del garaje",
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 324.0,
+  "t": -11.7,
+  "x": 34.72,
+  "y": -1.86,
+  "altura_m": 3.0,
+  "ancho_m": 0.6,
+  "alto_m": 0.6,
+  "colocacion": "plano a la fachada",
+  "colores": "blanco y azul oscuro",
+  "letra": "emblema con letra A",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "Diapositiva de 1961 bajando California desde Powell (montaje antes/después)",
+    "url": "https://sfinfilm.com/2020/07/23/from-the-ferry-to-van-ness/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "Muy pequeña en la diapositiva."
+ },
+ {
+  "id": "RT-017",
+  "tipo": "rotulo",
+  "texto": "SLIPPERY / WHEN WET / KEEP [ON/OFF] / CAR TRACKS",
+  "que_es": "Señal de tráfico de piso resbaladizo junto a las vías",
+  "edificio": "Acera sur en Powell",
+  "fachada": "California",
+  "s": 298.0,
+  "t": -9.0,
+  "x": 8.63,
+  "y": -3.44,
+  "altura_m": 3.0,
+  "ancho_m": 0.9,
+  "alto_m": 1.1,
+  "colocacion": "poste",
+  "colores": "amarillo #e0a800, letras negras",
+  "letra": "mayúsculas de señal de tráfico",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "Diapositiva de 1961 bajando California desde Powell (montaje antes/después)",
+    "url": "https://sfinfilm.com/2020/07/23/from-the-ferry-to-van-ness/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "Cortada por el borde de la foto; el texto completo es reconstrucción."
+ },
+ {
+  "id": "RT-018",
+  "tipo": "vehiculo",
+  "texto": "ACME / the beer with the / high I.Q. (Quencher)",
+  "que_es": "Anuncio de cerveza Acme en el costado del tranvía 507 de Powell-Mason",
+  "edificio": "Cruce de Powell con California",
+  "fachada": "Powell",
+  "s": 293.3,
+  "t": 0.0,
+  "x": 2.52,
+  "y": 4.67,
+  "altura_m": 1.3,
+  "ancho_m": 1.9,
+  "alto_m": 0.8,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo blanco, ACME en negro",
+  "letra": "ACME en capitales góticas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1943,
+    "que": "Foto de los años 40, tranvía de Market Street Railway (año aproximado)",
+    "url": "https://sfinfilm.com/2023/05/01/nob-hill-revisited-2023/",
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "primer_ano": 1943,
+  "ultimo_ano": 1943,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Muy anterior a 1980: no ponerlo."
+ }
+]

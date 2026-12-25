@@ -1,0 +1,37 @@
+{
+ "mansion_cesped": {
+  "color": "tex/mansion_cesped.png",
+  "rugosidad": 0.95,
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "media": [
+   0.49459416277681434,
+   0.49459416277681434,
+   0.4352428632435966
+  ]
+ },
+ "mansion_bronce": {
+  "tipo": "recortado",
+  "color": "tex/mansion_bronce.png",
+  "rugosidad": 0.55,
+  "color_vertice": true,
+  "lado_m": 1.4,
+  "media": [
+   0.22734363556455983,
+   0.383804882724048,
+   0.316350443797087
+  ]
+ },
+ "mansion_hoja": {
+  "tipo": "recortado",
+  "color": "tex/mansion_hoja.png",
+  "rugosidad": 0.9,
+  "color_vertice": true,
+  "lado_m": 0.5,
+  "media": [
+   0.4793403485860868,
+   0.4793403485860868,
+   0.4174701247111496
+  ]
+ }
+}

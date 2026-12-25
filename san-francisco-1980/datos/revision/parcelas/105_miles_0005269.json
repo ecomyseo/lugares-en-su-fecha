@@ -1,0 +1,24 @@
+{
+ "id": "105_miles_0005269",
+ "buscado": [
+  "láser USGS 2010, catastro y foto de 1974"
+ ],
+ "encontrado": [
+  {
+   "que": "Cubierta plana a 77 m en toda la huella (t 14-50); suelo al oeste de s 328",
+   "enlace": "datos/base/lidar_2010.npz",
+   "fecha": "2010",
+   "autor": "USGS"
+  },
+  {
+   "que": "Fachada blanca de dos plantas en la línea de calle",
+   "enlace": "https://sfmemory.org/Display/sfm005-01299",
+   "fecha": "1974-10",
+   "autor": "SF Memory"
+  }
+ ],
+ "cambiado": "Nada.",
+ "sin_prueba": [
+  "z5-009: el cuerpo bajo delantero leído en las aéreas de 1981-82 no casa con el láser ni con la foto de 1974."
+ ]
+}

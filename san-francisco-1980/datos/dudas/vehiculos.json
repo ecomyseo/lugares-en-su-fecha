@@ -1,0 +1,87 @@
+[
+ {
+  "que": "Anuncios de los tranvías en septiembre de 1980",
+  "por_que": "Los que constan son de 1964 (Jack Daniel's), 1971-75 (Macy's) y 1974 (Dewar's)",
+  "que_haria_falta": "Fotos en color de coches de California de 1979-1981 de costado"
+ },
+ {
+  "que": "Costado del tranvía de California (número de ventanas, paneles, letrero alto y faldón con «Municipal Railway»)",
+  "por_que": "La foto de 1979 es de frente; el costado sale de la diapositiva de 1974, de las medidas del museo y de fotos modernas",
+  "que_haria_falta": "Foto de costado de época"
+ },
+ {
+  "que": "Números 49, 57 y 60 en servicio ese día",
+  "por_que": "Vistos en otros años",
+  "que_haria_falta": "Registro de servicio de Muni"
+ },
+ {
+  "que": "Librea verde y ocre de los coches de Powell y sus anuncios en 1980",
+  "por_que": "La prueba es una postal sin año exacto; en la HAER están en blanco y negro",
+  "que_haria_falta": "Foto en color fechada"
+ },
+ {
+  "que": "Interior de los tranvías (bancos, mordaza, farolillos, pasamanos)",
+  "por_que": "Hecho de memoria de la disposición general y de lo que asoma en las fotos",
+  "que_haria_falta": "Fotos de interior de 1980"
+ },
+ {
+  "que": "Coches entre Taylor y Mason",
+  "por_que": "Sin parquímetros ni foto de 1981 de esa manzana; se ponen con menos densidad",
+  "que_haria_falta": "Aérea de 1981 ampliada o foto a pie"
+ },
+ {
+  "que": "Modelos, colores y puesto de cada coche aparcado",
+  "por_que": "Solo está probado que las aceras iban llenas; el reparto es por azar con semilla",
+  "que_haria_falta": "No es posible saberlo salvo foto de cada tramo"
+ },
+ {
+  "que": "Huecos ante hidrantes, paradas y toldos; vados sin inventariar",
+  "por_que": "Solo se respetan los que están en objetos.json y en cota.py",
+  "que_haria_falta": "Inventario de vados"
+ },
+ {
+  "que": "Solar PZ-135: las plazas pintadas por «plaza» no coinciden con las filas de coches leídas en la aérea de 1981",
+  "por_que": "«plaza» pinta en s 674,5, 690 y 697,5; las filas de datos/observado1981.json van en s 677, 683,6 y 696",
+  "que_haria_falta": "Releer el solar en la aérea de 1981 y pintar las rayas donde estén las filas"
+ },
+ {
+  "que": "Los solares AP-S1 y PZ-135 caen dentro de huellas de edificio actuales",
+  "por_que": "La aérea de 1981 enseña aparcamiento; la huella oficial es de hoy (63 coches)",
+  "que_haria_falta": "Nada mientras ninguna pieza levante el edificio de hoy"
+ },
+ {
+  "que": "Matrículas: tipografía y numeración",
+  "por_que": "Inventadas con el esquema 123 ABC; sin pegatinas de año",
+  "que_haria_falta": "Foto de matrículas de 1980"
+ },
+ {
+  "que": "Taxi Yellow Cab (RO-097) y furgón del Examiner (RO-035)",
+  "por_que": "La marca del taxi solo consta antes de 1979 y el furgón en 1974; carrocerías genéricas",
+  "que_haria_falta": "Fotos de 1980"
+ },
+ {
+  "que": "Coche patrulla SFPD",
+  "por_que": "No se ha puesto: no hay foto en las referencias, y el modelo disponible es de Nueva York",
+  "que_haria_falta": "Foto de un patrulla SFPD de 1980"
+ },
+ {
+  "que": "Paradas y puntos de campana del tráfico",
+  "por_que": "Puestos antes de cada cruce por criterio propio",
+  "que_haria_falta": "Horario o reglamento de Muni de 1980"
+ },
+ {
+  "que": "Autobús del Muni en las calles del recorrido",
+  "por_que": "No sale en ninguna de las fotos de las referencias miradas; no se ha puesto",
+  "que_haria_falta": "Foto de 1979-1981 de Stockton o Sacramento con un autobús"
+ },
+ {
+  "que": "Taxis de otras compañías (Luxor y demás) en 1980",
+  "por_que": "Sin foto ni documento de sus colores de entonces; solo se han puesto el amarillo y el granate 79 de la foto de 1983",
+  "que_haria_falta": "Fotos en color de taxis de San Francisco de 1980"
+ },
+ {
+  "que": "Ruedas que giren en los coches que circulan",
+  "por_que": "El motor común (moviles.js) mueve cada vehículo como una sola malla y no tiene piezas giratorias",
+  "que_haria_falta": "Soporte de ruedas en el motor"
+ }
+]

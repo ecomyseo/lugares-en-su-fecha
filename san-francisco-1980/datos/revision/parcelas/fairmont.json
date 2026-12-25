@@ -1,0 +1,56 @@
+{
+ "id": "fairmont",
+ "que": "Hotel Fairmont, piso de granito, y banderas de enfrente",
+ "fecha": "2026-12-25",
+ "buscado": [
+  "fotos de época y actuales del piso rústico y los ventanales",
+  "número de astas del Mark Hopkins y del Stanford Court",
+  "tienda de golosinas y puerta con muro de piedra en 1981"
+ ],
+ "encontrado": [
+  {
+   "que": "Rollos de granito cada 0,70 m, cinco rectos y cuatro hiladas dobladas hacia el arco, hilada lisa con recuadro entre medias, claves; zócalo de encofrado estriado",
+   "fuente": "HAER CA-12-4, Jet Lowe, septiembre de 1981",
+   "enlace": "https://www.loc.gov/pictures/item/ca1237/"
+  },
+  {
+   "que": "Alturas: pie de los ventanales 2,4 m, clave 6,5 m e imposta de 8,7 a 9,5 m sobre 88,0; cámara resuelta con las esquinas del edificio",
+   "fuente": "2009-0722-FairmontSF.jpg, Bobak Ha'Eri, 22/07/2009",
+   "enlace": "https://commons.wikimedia.org/wiki/File:2009-0722-FairmontSF.jpg"
+  },
+  {
+   "que": "Óculo redondo en el medio punto de cada ventanal, travesaños curvos y dos maineles",
+   "fuente": "captura aportada por el usuario el 25/12/2026 (actual; vale para la forma)"
+  },
+  {
+   "que": "Mark Hopkins: tres banderas en total, azul del hotel y California en Mason, EE. UU. en California",
+   "fuente": "diapositiva sfm005-01294, octubre de 1974, SF Memory",
+   "enlace": "https://sfmemory.org/Display/sfm005-01294"
+  },
+  {
+   "que": "Stanford Court: tres astas inclinadas sobre el arco, EE. UU. la más al este",
+   "fuente": "captura aportada por el usuario (actual) y HAER CA-12-4 (1981), donde se ve la de EE. UU."
+  },
+  {
+   "que": "Blum's, confitería con mostrador de bombones, abrió en el Fairmont en 1949; un lector la recuerda en los años 70; las tiendas cerraron en esa década",
+   "fuente": "https://restaurant-ingthroughhistory.com/2021/02/07/famous-in-its-day-blums/ ; https://www.sfgate.com/recipes/thebaker/article/THE-BAKER-Blum-s-Is-Gone-But-Not-Forgotten-2802477.php"
+  },
+  {
+   "que": "Puerta con muro de piedra irregular en California St., foto de 2008; en la HAER de septiembre de 1981 ahí está el toldo de Canlis' con el muro en sombra",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco)_2.JPG ; https://www.loc.gov/pictures/item/ca1237/"
+  }
+ ],
+ "cambiado": [
+  "piso de granito y ventanales rehechos (comun.py, historico.py)",
+  "zócalo de hormigón subido 2 m (anexos.py)",
+  "astas de sobra quitadas: dos del Mark Hopkins y dos del Stanford Court (carteles/gen.py)",
+  "muro de piedra irregular y puerta oscura de dos hojas bajo la marquesina de Canlis' (jardines.py, porche), con la forma de la foto de 2008; decisión del usuario del 25/12/2026",
+  "25/12, cuadros: césped, paseo y arriate triangular al sur de la entrada de Mason y dos paños de cubierta rojo teja (aéreas de 1981 y 1984, z5-007 y z5-008); fuera el arriate rectangular fm-J3."
+ ],
+ "sin_prueba": [
+  "texto y color de la bandera del Stanford Court en 1980",
+  "margen de unos 0,3 m en las alturas",
+  "Blum's abierta en 1981: sin prueba, lo probable es que ya hubiera cerrado; no se pone",
+  "muro de piedra de la puerta de California St. en 1981: probable (Canlis' 1965-1985), sin demostrar"
+ ]
+}

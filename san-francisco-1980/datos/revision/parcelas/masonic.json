@@ -1,0 +1,41 @@
+{
+ "id": "masonic",
+ "buscado": [
+  "fotos en color 1976-1991 (web, Commons, SF Memory): ninguna"
+ ],
+ "encontrado": [
+  {
+   "que": "Mármol blanco grisáceo y liso",
+   "enlace": "https://sfmemory.org/Display/sfm008-00270",
+   "fecha": "1964-05",
+   "autor": "SF Memory"
+  },
+  {
+   "que": "Fachada actual, mármol sin cambios",
+   "enlace": "referencia/iglesias/Masonic_Temple.jpg",
+   "fecha": "2012",
+   "autor": "MizuShinobi, CC BY-SA 3.0"
+  }
+ ],
+ "cambiado": "masonic: mármol más claro y con menos diferencia entre placas.",
+ "sin_prueba": [
+  "Tono de las ventanas: ninguna foto de época lo enseña; no se han tocado.",
+  "Planos originales: no hallados en la red."
+ ],
+ "revision_fachadas_2026_12_25": {
+  "buscado": "Friso, paño de ventanucos, pórtico y terraza, en render, contra la foto de 2012.",
+  "encontrado": [
+   {
+    "que": "El friso coincide (cuatro figuras, grupos tirando del globo)",
+    "enlace": "referencia/iglesias/Masonic_Temple.jpg",
+    "fecha": "2012",
+    "autor": "MizuShinobi, CC BY-SA 3.0"
+   }
+  ],
+  "cambiado": [],
+  "sin_prueba": [
+   "Fachada entre 1975 y 1991.",
+   "Huntington se ha mirado contra las fotos de 2009 y 2015 sin ver diferencias de vanos; 1055, 1045, 1021 y 1001 no tienen foto de época y no se han tocado."
+  ]
+ }
+}

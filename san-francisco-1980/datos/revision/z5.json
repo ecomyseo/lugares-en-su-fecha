@@ -1,0 +1,119 @@
+{
+ "nota": "Diferencias halladas por la sesión principal en las aéreas y en los informes de las piezas (24/12/2026, tarde).",
+ "diferencias": [
+  {
+   "id": "z5-001",
+   "s": 644.7,
+   "t": -84.2,
+   "pieza": "plaza",
+   "gravedad": 3,
+   "que": "Falta una jardinera cuadrada de unos 1,8 m con un arbolito: la copa AP-16 se ve en las aéreas de 1981 y 1987 y ningún arriate de 1956 queda debajo.",
+   "arreglo": "Añadir jardinera igual que I e I2 centrada en (644.7,-84.2) y escribirla en arriates.json con id I3 y clase jardinera."
+  },
+  {
+   "id": "z5-002",
+   "s": 35,
+   "t": 78,
+   "pieza": "parque",
+   "gravedad": 5,
+   "que": "La mitad norte del parque no son dos céspedes con camino central: en 1981 y 1982 es una explanada parda continua con una isla verde ovalada al noroeste y cuñas de césped junto al círculo.",
+   "arreglo": "Rehacer el suelo norte según datos/revision/parque_1981.json."
+  },
+  {
+   "id": "z5-003",
+   "s": 586.4,
+   "t": -10,
+   "pieza": "old_st_marys",
+   "gravedad": 3,
+   "que": "entorno() pone macetones propios en s 586,4 encima de los de mobiliario (salida/mobiliario/macetones.json).",
+   "arreglo": "Quitar los de entorno()."
+  },
+  {
+   "id": "z5-004",
+   "s": 570,
+   "t": 11,
+   "pieza": "stockton_grant",
+   "gravedad": 4,
+   "que": "Tres cajas blancas de expendedores de periódicos (oeste.py) plantadas en la calzada en la esquina noroeste de Grant.",
+   "arreglo": "Quitarlas: los expendedores son de mobiliario."
+  },
+  {
+   "id": "z5-005",
+   "s": 585.5,
+   "t": 11,
+   "pieza": "carteles",
+   "gravedad": 3,
+   "que": "Cajas de newspaper en s 585-586, t 11, sobre el semáforo NE de Grant, y en s 281 y 286 junto a la garita de Powell. RO-018 y RO-019 quedan a 3 m del TOW-AWAY de s 234 de mobiliario.",
+   "arreglo": "Quitar las cajas (son de mobiliario) y dejar una sola señal."
+  },
+  {
+   "id": "z5-006",
+   "s": 31,
+   "t": 10.8,
+   "pieza": "vegetacion",
+   "gravedad": 4,
+   "que": "Faltaban cinco árboles jóvenes en la acera ante Huntington Park (aéreas de 1982 y 1984).",
+   "arreglo": "Puestos en s 11.2, 21.1, 31.2, 40.9 y 51.5."
+  },
+  {
+   "id": "z5-007",
+   "s": 163,
+   "t": 25,
+   "pieza": "fairmont",
+   "tipo": "forma",
+   "gravedad": 5,
+   "estado": "abierta",
+   "prueba": "aéreas de 1981 y 1984 leídas con rejilla de 5 m",
+   "que": "La plazoleta de Mason no es un rectángulo de césped: al sur de la entrada hay un césped grande casi trapezoidal, un paseo de coches claro de unos 3 m que lo rodea por el sur y por el este pegado a la fachada, y al sur del paseo, contra California, un segundo arriate verde oscuro triangular alargado.",
+   "arreglo": "Leído en la aérea (s puede estar corrido +2,5 m hacia el este; encájalo entre la fachada y la acera de Mason conservando formas y proporciones): césped (156.3,19.3),(162,19.8),(166.2,21.6),(168,26),(167.5,32.5),(157,34); paseo de 2,5-3 m por su borde sur y este, que sale a Mason hacia (154,17); arriate del sur (161,13.2),(165,16),(171.3,16.8),(172,12.8). Árboles o arbustos altos en el borde norte del césped, t 32-36. Comprueba si al norte de la entrada se repite en espejo."
+  },
+  {
+   "id": "z5-008",
+   "s": 190,
+   "t": 20,
+   "pieza": "fairmont",
+   "tipo": "color",
+   "gravedad": 2,
+   "estado": "abierta",
+   "prueba": "aéreas de 1981 y 1984",
+   "que": "La cubierta del cuerpo principal es rojo teja (#b8604c) entre s 171 y 203, con un patio oscuro hacia s 186-195, t 17-24; entre s 205 y 238 es oscura, con una cúpula blanca de unos 10 m de diámetro en s 225, t 28 y un cuadrado blanco de unos 9 x 9 m en s 222, t 15.",
+   "arreglo": "Colores y cuerpos de la cubierta según la aérea."
+  },
+  {
+   "id": "z5-009",
+   "s": 336,
+   "t": 22,
+   "pieza": "powell_stockton",
+   "tipo": "forma",
+   "gravedad": 5,
+   "estado": "abierta",
+   "prueba": "aéreas de 1981 y 1982 con rejilla de 5 m",
+   "que": "Entre s 322 y 345 el juego levanta un edificio de una pieza desde t 15 hasta 52. En 1981 el cuerpo alto va de s 333 a 344 y empieza en t 28; delante, de t 14 a 27, hay un cuerpo bajo con cubierta parda rojiza (s 335-345); y entre s 322 y 333 hay jardín con árboles y la sombra del University Club.",
+   "arreglo": "Separar el cuerpo alto retranqueado, el cuerpo bajo delantero y el jardín lateral; contrastarlo con las fotos de 1979-1983 antes de cambiar alturas."
+  },
+  {
+   "id": "z5-010",
+   "s": 657,
+   "t": -28,
+   "pieza": "kearny",
+   "tipo": "color",
+   "gravedad": 3,
+   "estado": "abierta",
+   "prueba": "aéreas de 1956 a 1984 y cenital de 1987",
+   "que": "La azotea baja del International Building junto a la plaza (s 647-671, t -12 a -45) es de pavimento muy claro, casi blanco, con tres o cuatro jardineras o arbolitos sueltos; en el juego es oscura.",
+   "arreglo": "Pavimento claro #d8d2c4 con jardineras cuadradas; nada de cuerpos oscuros grandes."
+  },
+  {
+   "id": "z5-011",
+   "s": 609.5,
+   "t": -10.3,
+   "pieza": "plaza",
+   "tipo": "posición",
+   "gravedad": 4,
+   "estado": "abierta",
+   "prueba": "aérea de 1956",
+   "que": "La boca de la escalera en chaflán invade la calzada de Quincy, que se ha tenido que estrechar a 1,5 m.",
+   "arreglo": "El arranque va entero al este del bordillo este de Quincy (s mayor que 609): eje de arranque en (611.0,-10.6), y desde ahí la misma curva hasta (619.6,-21.9). Quincy conserva su ancho."
+  }
+ ]
+}

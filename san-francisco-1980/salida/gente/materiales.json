@@ -1,0 +1,65 @@
+{
+ "gente_a0": {
+  "tipo": "opaco",
+  "color": "tex/gente_a0.png",
+  "normal": "tex/gente_a0_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_a1": {
+  "tipo": "opaco",
+  "color": "tex/gente_a1.png",
+  "normal": "tex/gente_a1_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_a2": {
+  "tipo": "opaco",
+  "color": "tex/gente_a2.png",
+  "normal": "tex/gente_a2_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_a3": {
+  "tipo": "opaco",
+  "color": "tex/gente_a3.png",
+  "normal": "tex/gente_a3_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_a4": {
+  "tipo": "opaco",
+  "color": "tex/gente_a4.png",
+  "normal": "tex/gente_a4_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_a5": {
+  "tipo": "opaco",
+  "color": "tex/gente_a5.png",
+  "normal": "tex/gente_a5_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_a6": {
+  "tipo": "opaco",
+  "color": "tex/gente_a6.png",
+  "normal": "tex/gente_a6_n.png",
+  "rugosidad": 0.86,
+  "metal": 0,
+  "color_vertice": true
+ },
+ "gente_pelo": {
+  "tipo": "recortado",
+  "color": "tex/gente_pelo.png",
+  "rugosidad": 0.7,
+  "metal": 0,
+  "color_vertice": true
+ }
+}

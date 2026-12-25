@@ -1,0 +1,40 @@
+{
+  "id": "huntington_park",
+  "buscado": [
+    "historia del parque y de la Fuente de las Tortugas (NHA, marcadores, Wikipedia)",
+    "fotos y planos de plantación 1976-1991: sin resultados en búsqueda web",
+    "parterres, setos, bancos, juegos y árboles de 1980: sin fuente leída"
+  ],
+  "hallado": [
+    {
+      "dato": "Fuente de las Tortugas donada por los cuatro hijos Crocker a la ciudad en 1954 y colocada en el parque",
+      "fecha": "1954",
+      "fuente_url": "https://nobhillassociation.org/huntington-park/",
+      "seguridad": "probable"
+    },
+    {
+      "dato": "Restauración continua del parque por la Nob Hill Association con Recreation and Parks, empezada a finales de los 70",
+      "fecha": "finales de los años 70",
+      "fuente_url": "https://historicalmarkerproject.com/markers/HM1761_huntington-park-fountain-of-the-tortoises_San-Francisco-CA.html",
+      "seguridad": "probable"
+    },
+    {
+      "dato": "La Nob Hill Association adoptó el parque a comienzos de los años 70 (dato de su página de presentación, leído solo en el resumen de búsqueda)",
+      "fecha": "comienzos de los 70",
+      "fuente_url": "https://nobhillassociation.org/?p=100",
+      "seguridad": "probable"
+    },
+    {
+      "dato": "Se trazaron senderos por las terrazas, se plantaron árboles y se añadieron bancos (sin fecha)",
+      "fecha": "sin fecha",
+      "fuente_url": "https://nobhillassociation.org/?p=23",
+      "seguridad": "sin prueba"
+    }
+  ],
+  "falta": [
+    "Foto de 1976-1991 de parterres, setos, bancos, juegos y árboles",
+    "Plano de plantación o inventario de arbolado del parque",
+    "Fecha de la plantación de los árboles y de los bancos",
+    "Fecha de la Fuente de las Tortugas: solo consta la donación de 1954 y la restauración de 2001 (no afecta a 1980)"
+  ]
+}

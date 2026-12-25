@@ -1,0 +1,864 @@
+{
+ "fotos": [
+  {
+   "f": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano": "1979-08-03",
+   "fiable": "alta",
+   "camara": {
+    "s": 578,
+    "t": -4,
+    "alto": 2.0,
+    "mira": {
+     "s": 640,
+     "t": -13,
+     "alto": 6
+    },
+    "fov_h": 52
+   },
+   "se_ve": "Cruce de Grant mirando al este. Cámara ajustada con la farola de dragón SE, el poste de las bocinas y la torre de Fireman's Fund (horizonte y punto de fuga medidos; s ±4 m, t ±3 m). Esquina SE, buzón rojo de alarma, dos cabinas doradas, mástil gris con GRANT y semáforo, escalera y arbolado de la plaza (pino detrás, frondoso claro delante), fila de árboles y coches de la acera norte, marca amarilla XX en la vía, tapas y líneas de la calzada."
+  },
+  {
+   "f": "https://www.flickr.com/photos/127850938@N05/49873848131/",
+   "ano": "1979-08-03 (fecha de toma en Flickr; antes no constaba)",
+   "fiable": "alta",
+   "camara": {
+    "s": 745,
+    "t": -16,
+    "alto": 8,
+    "mira": {
+     "s": 640,
+     "t": 6,
+     "alto": 1
+    },
+    "fov_h": 45
+   },
+   "se_ve": "Desde el este de Kearny, en alto, mirando cuesta arriba (cámara estimada, no ajustada). Árboles grandes continuos en la acera norte, parquímetros, banderas, placa KEARNY 500, bajo del International con rótulo de banco, jardinera con arbustos, ONE WAY y señales en la esquina SO, cono, quiosco o marquesina con bombillas, coches aparcados."
+  },
+  {
+   "f": "https://www.flickr.com/photos/127850938@N05/49899506587/",
+   "ano": "1979-08-03 (fecha de toma en Flickr; antes no constaba)",
+   "fiable": "alta",
+   "camara": {
+    "s": 581,
+    "t": 0,
+    "alto": 1.6,
+    "mira": {
+     "s": 582,
+     "t": 60,
+     "alto": 2.5
+    },
+    "fov_h": 54
+   },
+   "se_ve": "Grant al norte desde el cruce. Macetones redondos con arbolito ante Old St. Mary's, hidrante blanco, cabina con tejadillo de pagoda, placa CALIFORNIA en la esquina NE, caja DONT WALK de letras rojas, bordillo rojo en las esquinas norte, caballete y papelera en la NO."
+  },
+  {
+   "f": "https://www.flickr.com/photos/127850938@N05/49898675463/",
+   "ano": "1979-08-03",
+   "fiable": "alta",
+   "camara": {
+    "s": 578,
+    "t": 6,
+    "alto": 1.6,
+    "mira": {
+     "s": 566,
+     "t": 14,
+     "alto": 10
+    },
+    "fov_h": 55
+   },
+   "se_ve": "Esquina del Sing Chong (zona z3); de z4 solo la farola NO con PLEASE NO LITTER."
+  },
+  {
+   "f": "referencia/usuario/54949525153_d559d174b3_o.png",
+   "ano": "c. 1979-1981",
+   "fiable": "media",
+   "camara": {
+    "s": 580,
+    "t": -12,
+    "alto": 1.6,
+    "mira": {
+     "s": 564,
+     "t": 14,
+     "alto": 12
+    },
+    "fov_h": 55
+   },
+   "se_ve": "Sing Chong entero (z3). Nada propio de z4."
+  },
+  {
+   "f": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+   "ano": "1983-05",
+   "fiable": "media",
+   "camara": {
+    "s": 440,
+    "t": -12,
+    "alto": 3,
+    "mira": {
+     "s": 640,
+     "t": 4,
+     "alto": 8
+    },
+    "fov_h": 50
+   },
+   "se_ve": "Desde 600 Stockton: copa continua en la acera norte de Grant hacia abajo, farolas cobra, señal de giro y caja amarilla de periódicos en la esquina NE, escalones, alcorque con bordillo."
+  },
+  {
+   "f": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg",
+   "ano": "1983-05",
+   "fiable": "media",
+   "camara": {
+    "s": 440,
+    "t": 8,
+    "alto": 2,
+    "mira": {
+     "s": 640,
+     "t": 0,
+     "alto": 8
+    },
+    "fov_h": 40
+   },
+   "se_ve": "Desde Stockton: rótulo blanco «PAR…» con flecha sobre la acera sur, poste de madera de las bocinas, buzón rojo de alarma, arbolado de la entrada de la plaza."
+  },
+  {
+   "f": "referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+   "ano": "1983-05",
+   "fiable": "media",
+   "camara": {
+    "s": 445,
+    "t": -10,
+    "alto": 3,
+    "mira": {
+     "s": 640,
+     "t": 2,
+     "alto": 6
+    },
+    "fov_h": 45
+   },
+   "se_ve": "Lo mismo más cerca; árboles de la acera norte y de la plaza, banderas, farolas. Las obras no se copian."
+  },
+  {
+   "f": "referencia/usuario/Grant_y_California_Old_St_Marys_1983_Tim_Welsh.jpg",
+   "ano": "finales de los 80",
+   "fiable": "baja",
+   "camara": {
+    "s": 581,
+    "t": 4,
+    "alto": 1.6,
+    "mira": {
+     "s": 582,
+     "t": 60,
+     "alto": 3
+    },
+    "fov_h": 50
+   },
+   "se_ve": "Grant al norte. No vale para rótulos, coches ni mobiliario; solo confirma que los macetones y la cabina de pagoda duraron."
+  },
+  {
+   "f": "https://sfinfilm.com/wp-content/uploads/2021/08/footstepsctownuse.jpg",
+   "ano": "atribuida a 1983 por su autor",
+   "fiable": "baja",
+   "camara": {
+    "s": 581,
+    "t": 4,
+    "alto": 1.6,
+    "mira": {
+     "s": 582,
+     "t": 60,
+     "alto": 3
+    },
+    "fov_h": 50
+   },
+   "se_ve": "La misma toma de Grant que la anterior (el autor la fecha en 1983) junto a una actual. Sin nada nuevo de California."
+  },
+  {
+   "f": "referencia/calle/HAER_CA-12-4_California_hacia_el_este_1981_mini.jpg",
+   "ano": "1981-09",
+   "fiable": "baja",
+   "camara": {
+    "s": 160,
+    "t": 8,
+    "alto": 8,
+    "mira": {
+     "s": 600,
+     "t": 0,
+     "alto": 0
+    },
+    "fov_h": 40
+   },
+   "se_ve": "La zona z4 queda a más de 400 m: no sirve para detalle."
+  }
+ ],
+ "diferencias": [
+  {
+   "id": "z4-001",
+   "que": "No están los macetones redondos de hormigón con arbolito de la acera este de Grant, ante Old St. Mary's: al menos seis en fila.",
+   "s": 587.7,
+   "t": 30,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/ recorte derecho (x 0,58-1; y 0,35-0,9)",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Macetones de 0,95 m de diámetro y 0,55 m de alto, gris #a8a69e, canto redondeado; arbolito de tronco fino (6 cm), 3 m de alto, copa redonda de 1,6 m. En el bordillo este de Grant (s aprox. 587,7), t aprox. 22, 26, 30, 34, 38 y 43.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-002",
+   "que": "Falta el poste rojo de alarma (casita con tejado a dos aguas) de la esquina SE de Grant.",
+   "s": 590.5,
+   "t": -9.6,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Poner el modelo «alarma» que ya existe: fuste rojo de base ancha, anillo claro, caja roja con tejadillo, 1,9 m. s 590,5, t -9,6.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-003",
+   "que": "Faltan las dos cabinas de teléfono de marco dorado junto a la fachada de 675 California.",
+   "s": 598,
+   "t": -11.6,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Dos cabinas de 0,9 x 0,9 x 2,3 m, marcos de latón #b79a52, lunas, franja blanca superior con rótulo, puerta plegable; s 596,8 y 597,8, pegadas al bordillo interior de la acera sur.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-004",
+   "que": "Los árboles de la acera norte son pequeños, ralos o recortados (plátano «formado», copa de 4 m, 6,8 m de alto). En 1979 son árboles grandes, de copa natural, densa y verde claro, que se tocan unos con otros.",
+   "s": 630,
+   "t": 10,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (mitad derecha); P79, recorte x 0-0,25 y 0,3-0,68; WS y WO centro",
+   "ano_prueba": "1979",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 5,
+   "arreglo": "Sustituir platano_formado_a y frondoso_m de s 596, 615, 618, 629, 644, 664 y 668 por árboles de porte natural: alto 9-10 m, copa 7-8 m, bajo de copa 3 m, tronco claro de 0,30 m, hoja pequeña verde #4f8a2e con brillos.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-005",
+   "que": "En la entrada de la plaza por Quincy falta el pino: detrás del frondoso claro hay una copa grande, oscura y de acículas que llega hasta media fachada del International.",
+   "s": 645,
+   "t": -20,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano_prueba": "1979",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 5,
+   "arreglo": "Cambiar AP-05, AP-06 y AP-07 (hoy frondoso_g) por pinos de copa ancha redondeada: alto 10-11 m sobre la losa, copa 9 m, verde oscuro #2f5a34. El de delante (AP-02 y AP-03) se queda frondoso, verde claro #5c9a2c, alto 7-8 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-006",
+   "que": "Faltan árboles en la acera norte: hay huecos de 15-20 m donde las fotos enseñan copa seguida.",
+   "s": 654,
+   "t": 10,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/; P79 fondo izquierdo",
+   "ano_prueba": "1979",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Añadir árboles iguales en t +10 a s 636 y 654 (alcorque entre parquímetros). Comprobar en la aérea de 1981 el número exacto de troncos.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-007",
+   "que": "Falta la señal ONE WAY en la farola de dragón de la esquina SE de Grant.",
+   "s": 585.4,
+   "t": -9.5,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Flecha blanca hacia la izquierda sobre negro, «ONE WAY» en negro dentro de la flecha, 0,9 x 0,3 m, a 2,9 m, mirando al oeste.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-008",
+   "que": "Placas de calle de Grant cambiadas de esquina: en la SE va GRANT / 都板街 con «← 600», y en la NE va CALIFORNIA / 加利福尼亞街 con su número de manzana encima. Ahora la SE tiene CALIFORNIA.",
+   "s": 587,
+   "t": -9,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg (GRANT en SE) y https://www.flickr.com/photos/127850938@N05/49899506587/ (CALIFORNIA en NE)",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 4,
+   "arreglo": "Placa blanca de letra negra con número encima y chapa china debajo: GRANT en el mástil SE; CALIFORNIA en el poste del semáforo NE (s 587, t +9).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-009",
+   "que": "Los bordillos de las esquinas norte de Grant están pintados de rojo.",
+   "s": 587,
+   "t": 9.5,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/ (NE y NO)",
+   "ano_prueba": "1979",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Pintar de rojo gastado #9a3328 la cara y el canto: unos 4 m por Grant y 2 m en el chaflán de las esquinas NE (s 587, t 10-15) y NO (s 576, t 10-15). En P79 también hay un tramo rojo corto en el extremo SE.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-010",
+   "que": "Falta el hidrante blanco de la esquina NE de Grant, al lado de la farola de dragón.",
+   "s": 587.6,
+   "t": 12.6,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Hidrante bajo de San Francisco blanco roto #dcd8ca con tapa amarillenta, 0,75 m, al norte de la farola.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-011",
+   "que": "Falta el mástil gris alto de la esquina SE de Grant con brazo y luminaria de cabeza de cobra sobre la calzada.",
+   "s": 588,
+   "t": -9.2,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg (poste junto a la placa GRANT, sube hasta el borde superior)",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Poste galvanizado #8d9195 de 9-10 m, brazo de 4 m hacia el norte-oeste con luminaria; el semáforo y la caja peatonal van en él.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-012",
+   "que": "Falta la marca amarilla de la vía al este de Grant: barra transversal entre carriles con dos equis encima.",
+   "s": 590,
+   "t": 1.6,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recorte x 0-0,5 y 0,64-1",
+   "ano_prueba": "1979",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Amarillo #d2a21c gastado: barra de 2,0 x 0,18 m atravesando la vía norte y dos «X» de 0,45 m, una a cada lado de la ranura, justo al oeste de la barra (lado del observador).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-013",
+   "que": "Falta la cabina de teléfono con tejadillo de pagoda junto a la iglesia, en Grant.",
+   "s": 590.5,
+   "t": 28,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/ (tejadillo rojo detrás de los macetones) y WG",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Cabina roja y negra de 0,9 x 0,9 x 2,6 m con tejado de pagoda rojo anaranjado de dos vuelos, junto al muro de la iglesia.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-014",
+   "que": "Los árboles AC-08 y AC-09, junto a la iglesia, son demasiado bajos (6 m).",
+   "s": 600,
+   "t": 14,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (copa que sube por encima del tejado de la nave) y P79 (árbol primero de la izquierda)",
+   "ano_prueba": "1979",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 4,
+   "arreglo": "Subir a 11-13 m, copa 8 m, frondoso denso verde medio.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-015",
+   "que": "La acera norte de Grant a Kearny no enseña árboles delante de Pacific Mutual; en las fotos la fila sigue casi hasta Kearny.",
+   "s": 685,
+   "t": 10,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg fondo (tronco claro lejano) y https://www.flickr.com/photos/127850938@N05/49873848131/",
+   "ano_prueba": "1979",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Uno o dos árboles en t +10, hacia s 678 y 692, alto 7 m, copa 5 m. Confirmar en la aérea de 1981 (medida de la foto con ±15 m).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-016",
+   "que": "Bajo del International Building en Kearny: falta el rótulo del banco («…NG … BANK LTD. / SAN FRANCISCO AGENCY», nombre incompleto en la foto, y cinco caracteres chinos).",
+   "s": 702,
+   "t": -13,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte x 0,02-0,22; y 0,42-0,62",
+   "ano_prueba": "1979",
+   "pieza": "carteles",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Letras de bronce oscuro sobre el paño claro de planta baja, a 2,2-2,8 m, ancho 3 m, mirando al este. No inventar el nombre completo: buscar la agencia en una guía de 1980 o dejar solo lo legible.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-017",
+   "que": "Faltan en la esquina de Kearny el ONE WAY (flecha a la derecha), la señal de estacionamiento blanca y roja de dos paneles y la cabeza de semáforo junto a ellas, en la acera sur.",
+   "s": 709,
+   "t": -9.8,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte x 0-0,52; y 0,3-1",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "En el poste gris de la esquina SO de Kearny: ONE WAY negro y blanco a 2,6 m, placa de estacionamiento de 0,35 x 0,8 m a su derecha.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-018",
+   "que": "Faltan el caballete de anuncios y la papelera roja de la esquina NO de Grant, junto a la farola del rótulo PLEASE NO LITTER.",
+   "s": 576,
+   "t": 12.5,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/ (izquierda)",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Caballete metálico blanco de 0,6 x 1,1 m con carteles y papelera/expositor rojo anaranjado de 0,5 x 1 m. Comprobar que no lo ponga ya la zona z3.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-019",
+   "que": "En el pavimento del cruce hay una línea blanca diagonal y otra curva que cruzan la mitad sureste, además de los pasos.",
+   "s": 584,
+   "t": -6,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recorte x 0,62-1; y 0,62-1",
+   "ano_prueba": "1979",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Raya blanca gastada de 0,15 m: diagonal desde el paso este hacia el suroeste, y arco que acompaña el giro a la esquina SE.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-020",
+   "que": "Falta la señal de giro (placa blanca con símbolo rojo) en el poste del semáforo NE de Grant y la caja amarilla de periódicos con un poste blanco a su lado.",
+   "s": 589,
+   "t": 9.5,
+   "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg recorte x 0,44-0,56; y 0,74-0,86; referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+   "ano_prueba": "1983",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Placa de 0,6 x 0,6 a 2,5 m; expendedor amarillo y bolardo blanco de 0,9 m en la acera NE. Prueba de 1983; la señal no se ve en 1979.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-021",
+   "que": "Faltan las matas verdes que asoman por detrás de la mejilla de la escalera y junto al barandal de la plaza.",
+   "s": 618,
+   "t": -15,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano_prueba": "1979",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Arbustos de 0,6-1 m pegados al lado este de la escalera, sobre la losa, a lo largo de unos 6 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-022",
+   "que": "Falta el árbol seco o podado, de ramas oscuras retorcidas, a ras de losa junto a la escalera de Quincy.",
+   "s": 620,
+   "t": -18,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recorte x 0,5-0,72; y 0,22-0,66",
+   "ano_prueba": "1979",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Arbolito sin hoja o de hoja escasa, 3 m, ramas retorcidas horizontales, corteza casi negra.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-023",
+   "que": "En lo alto de la escalera se ve una pieza larga horizontal de madera rojiza (banco o barandal) de cara a California y césped detrás.",
+   "s": 622,
+   "t": -17,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Banco largo o pasamanos de madera roja parda #7a3b28, 4 m, paralelo a California en el borde de la losa; césped a su espalda.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-024",
+   "que": "Faltan los escalones con barandilla y el murete de ladrillo de la acera norte entre la iglesia y el Hartford.",
+   "s": 628,
+   "t": 13.5,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte x 0,45-0,75; referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+   "ano_prueba": "1979",
+   "pieza": "kearny/old_st_marys",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Barandilla de tubo oscuro de 0,95 m en los escalones y murete bajo de ladrillo con seto de 0,5 m. Contrastar con lo que ya pone old_st_marys (casa parroquial).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-025",
+   "que": "Coches aparcados de la acera norte: la serie de 1979 desde Grant es camioneta pick-up negra, berlina europea gris azulada, berlina oscura con intermitentes naranjas, cupé grande verde oliva, Volkswagen Escarabajo amarillo y cupé blanco; ahora son al azar.",
+   "s": 635,
+   "t": 7.8,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recorte izquierdo",
+   "ano_prueba": "1979",
+   "pieza": "vehiculos",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "Fijar esos seis en ese orden desde s 619 hasta s 662, morro hacia el oeste como en la foto.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-026",
+   "que": "Rótulo blanco de PARKING con flecha volado sobre la acera sur, hacia el garaje.",
+   "s": 640,
+   "t": -10.5,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg y referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+   "ano_prueba": "1983",
+   "pieza": "carteles",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Bandera de 1,8 x 0,5 m a 4 m, blanca con «PARKING» negro y flecha a la derecha. Hoy solo está el rótulo plano de la boca (RO 640). Sin prueba de 1979.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-027",
+   "que": "Faltan las cajas o buzón oscuros en el bordillo norte junto a los árboles, hacia s 680.",
+   "s": 675,
+   "t": 9.5,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte junto a la camioneta amarilla",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Armario o expendedor verde muy oscuro 0,6 x 0,5 x 1,2 m en el bordillo.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-028",
+   "que": "Falta la jardinera con arbustos oscuros al pie del International, hacia Kearny.",
+   "s": 700,
+   "t": -12,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (izquierda)",
+   "ano_prueba": "1979",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Jardinera baja de 4 x 0,8 x 0,5 m con arbustos densos de 1,2 m, verde muy oscuro.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-029",
+   "que": "Falta la placa KEARNY con «500 →» en el poste de la esquina este de Kearny.",
+   "s": 722.5,
+   "t": 9,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (derecha)",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Placa blanca de letra negra 0,9 x 0,22 m con chapa de número encima, a 3 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-030",
+   "que": "Falta el quiosco o marquesina oscura con hilera de bombillas en la esquina de Kearny (abajo de la foto).",
+   "s": 724,
+   "t": -12,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (abajo, x 0,37-0,56)",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Cubierta plana negra de 2,5 x 1,2 m a 2,3 m sobre dos pies, bombillas en el canto. Uso no identificado; situar con ±6 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-031",
+   "que": "Tapas reales en la calzada del cruce: una grande redonda al norte de la vía norte y dos pequeñas junto al paso este; las del juego se reparten al azar.",
+   "s": 586,
+   "t": 5,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recortes inferiores",
+   "ano_prueba": "1979",
+   "pieza": "suelo",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Registro de 0,75 m en (s 588, t +5) y llaves de 0,25 m en (s 585, t -4) y (s 583, t -2).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-032",
+   "que": "Falta la señal de estacionamiento en un poste de la acera sur a media manzana.",
+   "s": 662,
+   "t": -9.8,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (poste a media distancia, izquierda)",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Placa blanca y roja 0,3 x 0,45 m a 2,4 m en poste galvanizado.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-033",
+   "que": "Hacia Kearny, en el bordillo norte, hay una pick-up amarillo mostaza y otra roja y blanca con capota.",
+   "s": 692,
+   "t": 7.8,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte derecho",
+   "ano_prueba": "1979",
+   "pieza": "vehiculos",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Fijar esas dos hacia s 688-700.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-034",
+   "que": "Árbol joven y estrecho, verde claro, en primer término junto a la esquina este de Kearny.",
+   "s": 724,
+   "t": 10,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (borde derecho)",
+   "ano_prueba": "1979",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Alto 7 m, copa 3 m. Posición ±8 m: cotejar con la aérea de 1981.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-035",
+   "que": "Registro redondo en mitad de Grant, al norte del paso.",
+   "s": 581.5,
+   "t": 18,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/",
+   "ano_prueba": "1979",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 1,
+   "arreglo": "Tapa de 0,75 m en el eje de Grant.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-036",
+   "que": "Falta un cono naranja en la acera sur junto a Kearny.",
+   "s": 704,
+   "t": -10.5,
+   "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 1,
+   "arreglo": "Cono de 0,7 m. Es objeto pasajero.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z4-037",
+   "que": "Planta de la plaza: céspedes, bordillos-asiento, 23 bancos, 7 farolas, jardineras, arenero y sombrillas salen de fotos modernas; no hay ninguna foto de 1975-1982 del interior.",
+   "s": 640,
+   "t": -50,
+   "prueba": "ninguna",
+   "ano_prueba": "",
+   "pieza": "plaza",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "Buscar en mano: OpenSFHistory (consta una foto «St. Mary's Square, Jul 1974» en NeighborhoodPhotos/Chinatown, que no carga por HTTP), San Francisco Public Library y la aérea de 1981 para céspedes y caminos.",
+   "estado": "sin prueba"
+  },
+  {
+   "id": "z4-038",
+   "que": "Altura del poste de las bocinas: de la foto salen entre 11,5 y 14 m según la distancia supuesta; el modelo mide unos 14,7 m.",
+   "s": 612.5,
+   "t": -10.2,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano_prueba": "1979",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Fijar la s del poste con la aérea de 1981 (sombra) y ajustar la altura; si s 612,5 es correcta, bajar a 12 m.",
+   "estado": "sin prueba"
+  }
+ ],
+ "tramos": [
+  {
+   "s0": 560,
+   "s1": 580,
+   "lado": "norte",
+   "repasado": "Esquina NO de Grant (farola, litter, bordillo rojo, caballete): Flickr 1979.",
+   "sin_prueba": "Sing Chong es de z3; suelo tapado por gente."
+  },
+  {
+   "s0": 560,
+   "s1": 580,
+   "lado": "sur",
+   "repasado": "Sing Fat es de z3; P79 no lo enseña (cámara por delante). 1983: rótulo yamato y señal.",
+   "sin_prueba": "Suelo de la acera (juntas, parches, tapas), bajos y escaparates a la altura de los ojos, papeleras y bocas de riego."
+  },
+  {
+   "s0": 580,
+   "s1": 600,
+   "lado": "norte",
+   "repasado": "Esquina NE: farola, placa, semáforo, hidrante, árbol, escalones (Flickr 1979, WS 1983).",
+   "sin_prueba": "Portada oeste de la iglesia tapada por las copas."
+  },
+  {
+   "s0": 580,
+   "s1": 600,
+   "lado": "sur",
+   "repasado": "562-574 y 675 California, cabinas, alarma, mástil, ONE WAY, toldo, carteles (P79).",
+   "sin_prueba": "Puertas y escaparates de 675 en sombra."
+  },
+  {
+   "s0": 600,
+   "s1": 620,
+   "lado": "norte",
+   "repasado": "Copas y coches (P79, FK).",
+   "sin_prueba": "Fachada de la iglesia bajo las copas; puerta, inscripciones y faroles sin ver en la época."
+  },
+  {
+   "s0": 600,
+   "s1": 620,
+   "lado": "sur",
+   "repasado": "Poste de bocinas, escalera de Quincy y arbolado (P79, WN).",
+   "sin_prueba": "Quincy Street: pavimento, vallas y fondo."
+  },
+  {
+   "s0": 620,
+   "s1": 640,
+   "lado": "norte",
+   "repasado": "Árboles, parquímetros, barandilla (FK, P79).",
+   "sin_prueba": "Casa parroquial: planta baja."
+  },
+  {
+   "s0": 620,
+   "s1": 640,
+   "lado": "sur",
+   "repasado": "Rótulo PARKING (1983), arbolado sobre el muro (P79).",
+   "sin_prueba": "Muro del garaje, boca de coches y zócalo: ninguna foto de la época."
+  },
+  {
+   "s0": 640,
+   "s1": 660,
+   "lado": "norte",
+   "repasado": "Árboles, banderas, base del Hartford (FK, WS).",
+   "sin_prueba": "Zócalo del Hartford a nivel de calle y su plaza."
+  },
+  {
+   "s0": 640,
+   "s1": 660,
+   "lado": "sur",
+   "repasado": "Copas de la plaza desde lejos.",
+   "sin_prueba": "Todo lo que hay a pie de acera."
+  },
+  {
+   "s0": 660,
+   "s1": 680,
+   "lado": "norte",
+   "repasado": "Árboles, caja oscura en el bordillo, coches (FK).",
+   "sin_prueba": "Suelo de la acera (juntas, parches, tapas), bajos y escaparates a la altura de los ojos, papeleras y bocas de riego."
+  },
+  {
+   "s0": 660,
+   "s1": 680,
+   "lado": "sur",
+   "repasado": "Señal en poste, coches, peatones (FK).",
+   "sin_prueba": "Unión del garaje con el International."
+  },
+  {
+   "s0": 680,
+   "s1": 700,
+   "lado": "norte",
+   "repasado": "Coches y posible árbol (FK, P79 lejano).",
+   "sin_prueba": "Planta baja de Pacific Mutual: ninguna foto."
+  },
+  {
+   "s0": 680,
+   "s1": 700,
+   "lado": "sur",
+   "repasado": "Jardinera y bajo del International (FK).",
+   "sin_prueba": "Puertas y vestíbulo."
+  },
+  {
+   "s0": 700,
+   "s1": 720,
+   "lado": "norte",
+   "repasado": "Cruce desde lejos (FK).",
+   "sin_prueba": "Esquina NO de Kearny: placa, semáforo y bajos tapados."
+  },
+  {
+   "s0": 700,
+   "s1": 720,
+   "lado": "sur",
+   "repasado": "Rótulo de banco, ONE WAY, señales, cono (FK).",
+   "sin_prueba": "Imbornales y vados."
+  },
+  {
+   "s0": 720,
+   "s1": 740,
+   "lado": "norte",
+   "repasado": "Placa KEARNY y árbol (FK); torre de Fireman's Fund (P79, ya puesta).",
+   "sin_prueba": "Planta baja de Fireman's Fund (solo foto del derribo, 1983)."
+  },
+  {
+   "s0": 720,
+   "s1": 740,
+   "lado": "sur",
+   "repasado": "Marquesina con bombillas (FK).",
+   "sin_prueba": "Bank of America a ras de calle."
+  },
+  {
+   "s0": 740,
+   "s1": 760,
+   "lado": "norte",
+   "repasado": "Nada.",
+   "sin_prueba": "Sin ninguna foto."
+  },
+  {
+   "s0": 740,
+   "s1": 760,
+   "lado": "sur",
+   "repasado": "Nada.",
+   "sin_prueba": "Sin ninguna foto."
+  },
+  {
+   "s0": 606,
+   "s1": 660,
+   "lado": "plaza, frente a California",
+   "repasado": "P79: pino, frondosos, árbol podado, escalera, césped, pieza de madera.",
+   "sin_prueba": "Bancos, farolas, jardineras y juegos."
+  },
+  {
+   "s0": 606,
+   "s1": 705,
+   "lado": "plaza, centro y sur (incluida la estatua), Pine y aparcamiento",
+   "repasado": "Solo la aérea de 1981 (copas y coches). Estatua existente desde 1937.",
+   "sin_prueba": "Ninguna foto a pie de 1975-1982: suelo, estatua y su entorno, memorial, bancos, juegos, jardineras, muro y verja de Pine."
+  },
+  {
+   "s0": 577,
+   "s1": 589,
+   "lado": "bocacalle Grant norte",
+   "repasado": "Flickr 1979: macetones, cabina, rótulos, coches.",
+   "sin_prueba": "Grant sur desde California (hacia Pine): ninguna foto."
+  },
+  {
+   "s0": 605,
+   "s1": 609,
+   "lado": "bocacalle Quincy",
+   "repasado": "Nada.",
+   "sin_prueba": "Sin foto de la época."
+  },
+  {
+   "s0": 711,
+   "s1": 723,
+   "lado": "bocacalle Kearny",
+   "repasado": "Flickr 1979, solo el borde del cruce.",
+   "sin_prueba": "Kearny al norte y al sur."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "vehiculos_pintura": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "rugosidad": 0.22
+ },
+ "vehiculos_madera": {
+  "tipo": "opaco",
+  "color": "tex/vehiculos_madera.png",
+  "color_vertice": true,
+  "rugosidad": 0.3
+ },
+ "vehiculos_hierro": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "rugosidad": 0.45,
+  "metal": 0.3
+ },
+ "vehiculos_laton": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "rugosidad": 0.3,
+  "metal": 1.0
+ },
+ "vehiculos_letras": {
+  "tipo": "opaco",
+  "color": "tex/vehiculos_letras.png",
+  "color_vertice": true,
+  "rugosidad": 0.34
+ },
+ "vehiculos_cristal": {
+  "tipo": "cristal"
+ },
+ "vehiculos_luna": {
+  "tipo": "luna",
+  "color": [
+   0.018,
+   0.024,
+   0.028
+  ],
+  "rugosidad": 0.14
+ },
+ "vehiculos_coche_diplomat": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_diplomat_r.png",
+  "color": "tex/vehiculos_coche_diplomat.png",
+  "normal": "tex/vehiculos_coche_diplomat_n.png"
+ },
+ "vehiculos_coche_fairmont": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_fairmont_r.png",
+  "color": "tex/vehiculos_coche_fairmont.png",
+  "normal": "tex/vehiculos_coche_fairmont_n.png"
+ },
+ "vehiculos_coche_cutlass": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_cutlass_r.png",
+  "color": "tex/vehiculos_coche_cutlass.png",
+  "normal": "tex/vehiculos_coche_cutlass_n.png"
+ },
+ "vehiculos_coche_newyorker": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_newyorker_r.png",
+  "color": "tex/vehiculos_coche_newyorker.png",
+  "normal": "tex/vehiculos_coche_newyorker_n.png"
+ },
+ "vehiculos_coche_matador": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_matador_r.png",
+  "color": "tex/vehiculos_coche_matador.png",
+  "normal": "tex/vehiculos_coche_matador_n.png"
+ },
+ "vehiculos_coche_monaco": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_monaco_r.png",
+  "color": "tex/vehiculos_coche_monaco.png",
+  "normal": "tex/vehiculos_coche_monaco_n.png"
+ },
+ "vehiculos_coche_ranchera": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_ranchera_r.png",
+  "color": "tex/vehiculos_coche_ranchera.png",
+  "normal": "tex/vehiculos_coche_ranchera_n.png"
+ },
+ "vehiculos_coche_madera": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_madera_r.png",
+  "color": "tex/vehiculos_coche_madera.png",
+  "normal": "tex/vehiculos_coche_madera_n.png"
+ },
+ "vehiculos_coche_datsun": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_datsun_r.png",
+  "color": "tex/vehiculos_coche_datsun.png",
+  "normal": "tex/vehiculos_coche_datsun_n.png"
+ },
+ "vehiculos_coche_escarabajo": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_escarabajo_r.png",
+  "color": "tex/vehiculos_coche_escarabajo.png",
+  "normal": "tex/vehiculos_coche_escarabajo_n.png"
+ },
+ "vehiculos_coche_elcamino": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_coche_elcamino_r.png",
+  "color": "tex/vehiculos_coche_elcamino.png",
+  "normal": "tex/vehiculos_coche_elcamino_n.png"
+ },
+ "vehiculos_furgon_volkswagen": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_furgon_volkswagen_r.png",
+  "color": "tex/vehiculos_furgon_volkswagen.png",
+  "normal": "tex/vehiculos_furgon_volkswagen_n.png"
+ },
+ "vehiculos_furgon_chevy": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_furgon_chevy_r.png",
+  "color": "tex/vehiculos_furgon_chevy.png",
+  "normal": "tex/vehiculos_furgon_chevy_n.png"
+ },
+ "vehiculos_camioneta_gmc": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_camioneta_gmc_r.png",
+  "color": "tex/vehiculos_camioneta_gmc.png",
+  "normal": "tex/vehiculos_camioneta_gmc_n.png"
+ },
+ "vehiculos_camion_reparto": {
+  "tipo": "opaco",
+  "rugosidad": "tex/vehiculos_camion_reparto_r.png",
+  "color": "tex/vehiculos_camion_reparto.png",
+  "normal": "tex/vehiculos_camion_reparto_n.png"
+ }
+}

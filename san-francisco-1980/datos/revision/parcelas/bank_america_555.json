@@ -1,0 +1,28 @@
+{
+  "id": "bank_america_555",
+  "buscado": [
+    "plaza, arbolado, Lawrence Halprin como paisajista de 555 California",
+    "TCLF Bank of America Plaza",
+    "PCAD 555 California"
+  ],
+  "hallado": [
+    {
+      "dato": "La ficha de TCLF sobre 'Bank of America Plaza' es el complejo de Los Ángeles (Bunker Hill, 1974, Peter Walker y SWA Group), no el edificio de San Francisco: no sirve como prueba para 555 California",
+      "fecha": "1974 (Los Ángeles)",
+      "fuente_url": "https://tclf.org/landscapes/bank-america-plaza",
+      "seguridad": "probado"
+    },
+    {
+      "dato": "PCAD lista a Halprin, Lawrence and Associates como firma de paisajismo del edificio de 555 California (construcción 1967-1969)",
+      "fecha": "1967-1969",
+      "fuente_url": "https://pcad.lib.washington.edu/building/964",
+      "seguridad": "probable"
+    }
+  ],
+  "falta": [
+    "Confirmar quién diseñó la plaza de 555 California (la búsqueda que lo atribuía a Halprin o a Walker venía de la ficha de Los Ángeles)",
+    "Foto de 1976-1991 de la plaza, del arbolado y de las jardineras",
+    "Planos de plantación de la plaza",
+    "Dato de árboles de 1980: no hay fuente leída"
+  ]
+}

@@ -1,0 +1,818 @@
+{
+ "nota": "Coordenadas de cámara estimadas a ojo con tres o más referencias; no se ha hecho resección numérica. La aérea de historicaerials no se ha mirado (la mira la sesión principal). No se ha visto el montaje actual salvo capturas/web/chinatown_desde_stockton.jpg y renders: lo que dependa de las mallas de edificios dice «comprobar».",
+ "fotos": [
+  {
+   "f": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg",
+   "ano": "1983",
+   "fiable": "alta",
+   "camara": {
+    "s": 448,
+    "t": 8,
+    "alto": 1.6,
+    "mira": {
+     "s": 700,
+     "t": 0,
+     "alto": 0
+    },
+    "fov_h": 55
+   },
+   "se_ve": "Acera norte Stockton-Grant: 790 (estuco gris almohadillado), 770 (portada española y escalera de incendios), plátano desmochado, solar 750, 720-726, Sing Chong; señal TOW-AWAY, parquímetros grises, farolas de cobra gris claro, bordillo rojo; acera sur con Yamato (dos banderolas), arbusto grande y 600 Stockton."
+  },
+  {
+   "f": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+   "ano": "1983",
+   "fiable": "alta",
+   "camara": {
+    "s": 455,
+    "t": -10.5,
+    "alto": 1.7,
+    "mira": {
+     "s": 700,
+     "t": 2,
+     "alto": 0
+    },
+    "fov_h": 55
+   },
+   "se_ve": "720-726 (flanco oeste y fachada), solar 750 con baranda y coche, farola gris con rombo de peatón, parquímetros, Cathay House, wax museum, acera sur con parquímetros y muro de 600 Stockton."
+  },
+  {
+   "f": "referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+   "ano": "1983",
+   "fiable": "alta",
+   "camara": {
+    "s": 462,
+    "t": -7,
+    "alto": 1.7,
+    "mira": {
+     "s": 700,
+     "t": 0,
+     "alto": 5
+    },
+    "fov_h": 42
+   },
+   "se_ve": "Como la anterior, más cerca: poste blanco en la esquina de Grant, arbolado ante Old St. Mary's, Yamato, parquímetros del sur."
+  },
+  {
+   "f": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+   "ano": "c. 1981",
+   "fiable": "alta",
+   "camara": {
+    "s": 195,
+    "t": 7,
+    "alto": 2.5,
+    "mira": {
+     "s": 450,
+     "t": -2,
+     "alto": 0
+    },
+    "fov_h": 40
+   },
+   "se_ve": "Cruce de Powell y manzana hasta Stockton: garita, muro y garaje del 875, edificio blanco con escaleras de incendios y piñones de pizarra, Cogswell, árbol tras la garita y junto al 845."
+  },
+  {
+   "f": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+   "ano": "1982",
+   "fiable": "alta",
+   "camara": {
+    "s": 581,
+    "t": 13,
+    "alto": 1.6,
+    "mira": {
+     "s": 530,
+     "t": -12,
+     "alto": 2
+    },
+    "fov_h": 55
+   },
+   "se_ve": "Esquina noroeste de Grant y acera sur: bordillo rojo en la curva, imbornal, caballete, farola de dragón, semáforo, Yamato, dos arbolitos y una maceta, portal de garaje de 600 Stockton."
+  },
+  {
+   "f": "referencia/usuario/54949525153_d559d174b3_o.png",
+   "ano": "1979-1981",
+   "fiable": "media",
+   "camara": {
+    "s": 583,
+    "t": -14,
+    "alto": 2,
+    "mira": {
+     "s": 567,
+     "t": 12,
+     "alto": 9
+    },
+    "fov_h": 52
+   },
+   "se_ve": "Sing Chong entero (imagen retocada): escalera de incendios verde agua, toldo CATHAY HOUSE, banderola y rótulos de bombillas del museo de cera, farola de cobra gris con placa CALIFORNIA, caballete, gente."
+  },
+  {
+   "f": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano": "1979",
+   "fiable": "alta",
+   "camara": {
+    "s": 565,
+    "t": -2,
+    "alto": 1.7,
+    "mira": {
+     "s": 700,
+     "t": 0,
+     "alto": 6
+    },
+    "fov_h": 50
+   },
+   "se_ve": "Casi todo es de z4; de z3 solo la calzada y las marcas amarillas en la vía junto a Grant."
+  },
+  {
+   "f": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+   "ano": "1975-1979 (postal de los 70)",
+   "fiable": "media",
+   "camara": {
+    "s": 291,
+    "t": 3,
+    "alto": 1.6,
+    "mira": {
+     "s": 301,
+     "t": -10,
+     "alto": 2.5
+    },
+    "fov_h": 35
+   },
+   "se_ve": "Garita granate y tostado de cerca: placa amarilla, semáforo de dos focos, luz redonda, dos emblemas de cinta, barandilla de carril, galones amarillos en la calzada, semáforos, POWELL, NO LEFT TURN, pancarta OPEN del 851."
+  },
+  {
+   "f": "https://www.flickr.com/photos/dpirmann/32761897573/",
+   "ano": "1975-1979 (hay un VW Rabbit)",
+   "fiable": "media",
+   "camara": {
+    "s": 370,
+    "t": -4,
+    "alto": 2.2,
+    "mira": {
+     "s": 600,
+     "t": 0,
+     "alto": 0
+    },
+    "fov_h": 35
+   },
+   "se_ve": "Desde Joice hacia la bahía: árboles grandes en la acera norte antes de 707 Stockton, 655 Stockton claro, señal PREVENT RUNAWAYS, Cogswell, árbol redondo ante Cogswell."
+  },
+  {
+   "f": "https://sfmemory.org/Display/sfm005-01299",
+   "ano": "1974 (octubre; un año antes del intervalo)",
+   "fiable": "media",
+   "camara": {
+    "s": 335,
+    "t": -10,
+    "alto": 1.6,
+    "mira": {
+     "s": 332,
+     "t": 14,
+     "alto": 5
+    },
+    "fov_h": 48
+   },
+   "se_ve": "Acera norte Powell-Joice de frente: tres árboles grandes ante el University Club, verja de Miles Street, casa blanca de dos plantas con zócalo negro, dos árboles más, casa de miradores gris con escalera roja, farola de cobra gris."
+  }
+ ],
+ "diferencias": [
+  {
+   "id": "z3-001",
+   "que": "Faltan los tres árboles grandes ante la fachada de California del University Club: dos de hoja ancha de copa densa y un pino o ciprés oscuro más alto detrás. Lo puesto son dos plátanos jóvenes de 3,3 m de copa (CA-ARB-002/052).",
+   "s": 310,
+   "t": 11,
+   "prueba": "https://sfmemory.org/Display/sfm005-01299 (mitad izquierda)",
+   "ano_prueba": "1974",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Plátanos o ficus en s 303 y 312, t 10,5: alto 7 m, copa 5,5 m, copa desde 2,2 m, verde oscuro #3f5a2c, sustituyendo a los dos pequeños. Pino/ciprés en s 317, t 12,5 (tras el bordillo del jardín): alto 9,5 m, copa 5 m, verde muy oscuro #2c4228. Confirmar con la aérea de 1981.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-002",
+   "que": "La acera norte entre Miles y Joice no tiene árboles en la acera: los dos leídos en la aérea (AC-01, AC-02) están en t 17, dentro de la línea de fachada.",
+   "s": 336,
+   "t": 10,
+   "prueba": "https://sfmemory.org/Display/sfm005-01299",
+   "ano_prueba": "1974",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 5,
+   "arreglo": "Plátano de copa densa en s 336, t 10 (alto 6,5 m, copa 4,5 m, tronco 25 cm); árbol esbelto de hoja menuda en s 347, t 10,5 (alto 7 m, copa 3 m); otro de hoja ancha en s 357, t 10,5 (alto 5,5 m, copa 3,5 m). Retirar o adelantar AC-01/02.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-003",
+   "que": "790 California sí se ve: estuco gris, zócalo almohadillado de llagas horizontales, ventana alta y estrecha con antepecho, cornisa sencilla sobre la planta baja. La investigación decía que no había foto.",
+   "s": 452,
+   "t": 12.7,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 0-550, y 0-2500",
+   "ano_prueba": "1983",
+   "pieza": "sg_790_california",
+   "tipo": "mal",
+   "gravedad": 5,
+   "arreglo": "Llagas cada 0,45 m hasta 5 m de alto en gris #8f8d8a; hueco de 0,9 x 2,6 m hundido; cornisa de 0,4 m; esquina viva.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-004",
+   "que": "Falta la señal TOW-AWAY / NO STOPPING / 4 TO 6 P.M. ante 790 California.",
+   "s": 456,
+   "t": 9.6,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 550-750, y 1380-1650",
+   "ano_prueba": "1983",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Poste galvanizado de 6 cm y 2,9 m, con el metro de abajo pintado de negro; chapa blanca 0,45 x 0,65 m: franja roja TOW-AWAY, «NO» en cuadro rojo + STOPPING, «4 TO 6 P.M.» en rojo y letra pequeña. Cara hacia el oeste.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-005",
+   "que": "770 California sí se ve: estuco gris claro, portada en arco labrada de estilo español, ventanas con rejas y adornos, arcos ciegos apuntados, puerta de servicio a la derecha y escalera de incendios clara con rellanos en todas las plantas.",
+   "s": 470,
+   "t": 12.7,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 550-1350, y 0-2500",
+   "ano_prueba": "1983",
+   "pieza": "sg_770_california",
+   "tipo": "mal",
+   "gravedad": 5,
+   "arreglo": "Portada de 3,2 x 5 m con arco de medio punto, jambas y arquivolta labradas; dos arcos apuntados estrechos a su derecha; puerta de 1,2 x 2,8 m; escalera de hierro pintado gris claro volada 1 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-006",
+   "que": "Las farolas de cobra entre Stockton y Grant y la de Joice están en verde negruzco; en las fotos son de acero galvanizado gris claro con cabeza gris.",
+   "s": 505,
+   "t": 9,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg; referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg; referencia/usuario/54949525153_d559d174b3_o.png; https://sfmemory.org/Display/sfm005-01299",
+   "ano_prueba": "1974-1983",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 5,
+   "arreglo": "Usar farola_cobra_gris (poste #8a8d8c, cabeza #b9bcb6) en todas las farola_cobra de s 320-590, a ambos lados.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-007",
+   "que": "Al oeste de la casa de miradores hay una casa de dos plantas blanca con zócalo negro, seis ventanitas en banda, cornisa oscura con canes y portal con reja; al lado, verja metálica de Miles Street sobre muro rosado.",
+   "s": 332,
+   "t": 13,
+   "prueba": "https://sfmemory.org/Display/sfm005-01299",
+   "ano_prueba": "1974",
+   "pieza": "provisional prov_PS-002 / prov_PS-003",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Fachada de 12 m: zócalo #2a2a2c hasta 3 m, cuerpo #e8e4da, banda de 6 ventanas de 0,6 x 0,9 m, cornisa 0,5 m #33302e; verja de 2 m en s 320-325.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-008",
+   "que": "851 California: en c. 1981 es una casa blanca alta con escaleras de incendios en dos columnas, piñones puntiagudos y mansarda de pizarra oscura, con la pancarta «OPEN / San Francisco Residence Club» colgada; no un volumen de 4 plantas liso.",
+   "s": 350,
+   "t": -12.7,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg x 1550-1900, y 2500-3400; https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+   "ano_prueba": "c. 1981",
+   "pieza": "provisional prov_PS-010",
+   "tipo": "mal",
+   "gravedad": 4,
+   "arreglo": "Tres piñones de 2 m con tejado #3c3a3a, escaleras negras, muro #e8e6e0; pancarta blanca 1,4 x 2,2 m con letras rojas. Cotejar cuál de las parcelas 851/845 es con la huella.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-009",
+   "que": "Falta la señal PREVENT RUNAWAYS / CURB WHEELS / PARK IN GEAR / SET BRAKE en la acera sur entre Joice y Stockton.",
+   "s": 385,
+   "t": -9.6,
+   "prueba": "https://www.flickr.com/photos/dpirmann/32761897573/ (derecha)",
+   "ano_prueba": "1975-1979",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Chapa blanca de 0,6 x 0,7 m con marco y letras negras, a 2,4 m de alto, sobre poste, cara hacia el oeste (cuesta arriba).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-010",
+   "que": "Los plátanos ante 814 California / 707 Stockton son arbolitos (AC-03/04, copa 3,4-4 m); en los años 70 eran árboles grandes y tupidos.",
+   "s": 400,
+   "t": 10,
+   "prueba": "https://www.flickr.com/photos/dpirmann/32761897573/ (izquierda)",
+   "ano_prueba": "1975-1979",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 4,
+   "arreglo": "En s 395 y 406, t 10: alto 7 m, copa 5,5 m, densa, desde 2,3 m, verde #466232.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-011",
+   "que": "655 Stockton en los años 70 es claro (gris azulado muy pálido), con escalera de incendios, imposta inclinada que sigue la cuesta y portal en arco en el extremo bajo; no gris carbón.",
+   "s": 413,
+   "t": -12.7,
+   "prueba": "https://www.flickr.com/photos/dpirmann/32761897573/ (derecha)",
+   "ano_prueba": "1975-1979",
+   "pieza": "provisional prov_PS-012",
+   "tipo": "mal",
+   "gravedad": 4,
+   "arreglo": "Muro #c9ccce, carpintería oscura, portal de medio punto de 2,2 x 3 m en s 425, escalera negra entre plantas 2 y 3.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-012",
+   "que": "Falta la baranda oscura del solar 750 a lo largo de la acera.",
+   "s": 494,
+   "t": 11.8,
+   "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg x 0-420, y 2250-2420",
+   "ano_prueba": "1983",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Barra horizontal negra de 0,12 m a 1,1 m de alto sobre postes cada 2 m, de s 485 a s 503 (hasta el vado), t 11,8; bolardo negro corto de 0,9 m junto a la entrada.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-013",
+   "que": "720-726: balcón corrido de hierro crema en celosía de aspas sobre la planta baja en el flanco oeste, parejas de balconcillos con colgantes de volutas en California, ventanas bajas con estor blanco y clave de piedra y balaustrada blanca bajo la ventana del extremo. Comprobar contra el modelo.",
+   "s": 532,
+   "t": 13,
+   "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg; referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+   "ano_prueba": "1983",
+   "pieza": "sg_720_california",
+   "tipo": "mal",
+   "gravedad": 4,
+   "arreglo": "Barandilla de 1 m en crema #e6e0cc con aspas; colgantes de 1,6 m bajo cada balconcillo; balaustrada de 2,5 x 0,9 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-014",
+   "que": "No hay ningún tramo de bordillo pintado de rojo en la zona.",
+   "s": 575,
+   "t": 9,
+   "prueba": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg esquina inferior derecha; referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 2050-2200, y 2500-2700",
+   "ano_prueba": "1982-1983",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Canto y 15 cm de losa en rojo gastado #9c3b33: curva de la esquina noroeste de Grant (s 572-578), junto a la boca de incendio (s 569-574, t 9) y a los lados del vado del solar 750 (s 498-503).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-015",
+   "que": "No hay personas: las fotos de la esquina de Grant muestran grupos de 8 a 12 esperando y cruzando, y gente en las aceras.",
+   "s": 576,
+   "t": 10,
+   "prueba": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg; referencia/usuario/54949525153_d559d174b3_o.png; referencia/usuario/54705032815_cd8632e91f_o.jpg",
+   "ano_prueba": "1979-1982",
+   "pieza": "gente",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Peatones con ropa de 1980 (vaqueros, chaleco rojo, chándal azul, camisetas): 8-10 en la esquina noroeste de Grant, 2-3 por tramo de 20 m en las aceras, pasajeros colgados en los cable cars.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-016",
+   "que": "En el cruce de Powell las marcas amarillas de soltar el cable son dos grandes galones en flecha, no una barra.",
+   "s": 297,
+   "t": 1.5,
+   "prueba": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg (mitad superior, abajo a la izquierda)",
+   "ano_prueba": "1975-1979",
+   "pieza": "suelo",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "Dos galones amarillos #d9a514 de 2 m de largo y 0,3 m de grueso, apuntando en el sentido de la marcha, sobre la vía delante de la garita; más letras blancas pintadas entre raíles.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-017",
+   "que": "La casa de miradores junto a Joice es gris claro con carpinterías oscuras, escalera de entrada y murete rojos y marquesina negra con placa blanca; no rosa y blanco (colores de 2016).",
+   "s": 355,
+   "t": 13,
+   "prueba": "https://sfmemory.org/Display/sfm005-01299 (derecha)",
+   "ano_prueba": "1974",
+   "pieza": "provisional prov_PS-003",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "Muro #c9c4b8, recercados #3a3a40, escalera y puertas #b02a22, marquesina 2,5 x 0,45 m negra.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-018",
+   "que": "El plátano ante 770 California es en 1983 un árbol desmochado «en cabeza de gato»: tronco pálido grueso con nudo, ramas cortas y copa estrecha con huecos. El puesto es una bola tupida y baja de 6,4 m de ancho.",
+   "s": 476,
+   "t": 9.8,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 1400-1850, y 1700-2600",
+   "ano_prueba": "1983",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "Tronco 40 cm, color #b9b2a0 con manchas, sin ramas hasta 3 m, nudo arriba; copa 3,2 m de ancho y 6 m de alto total. Alcorque cuadrado de 1,2 m a ras con hierbas.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-019",
+   "que": "Parquímetros rojos en la acera sur y en el norte junto a Grant: en las fotos en color todos son grises, poste galvanizado y cabeza gris plata.",
+   "s": 480,
+   "t": -9.7,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg; referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg; referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+   "ano_prueba": "1983",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "Cambiar las 6 instancias de parquimetro_rojo (s 460, 472, 493, 504 sur; 544 y 559 norte) por parquimetro.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-020",
+   "que": "Falta el rombo de peatones con plaquita en la farola del norte ante el solar 750, y su pegatina roja y blanca.",
+   "s": 500,
+   "t": 9,
+   "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg x 500-650, y 1900-2150; referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg",
+   "ano_prueba": "1983",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "En el poste de la farola de s 500-505: rombo de 0,75 m a 3,2 m, placa de 0,45 x 0,3 m debajo y cartel de 0,25 x 0,35 m a 2 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-021",
+   "que": "Faltan los vados: la acera llega a los garajes con el bordillo entero (cota.VADOS no tiene ninguno en z3).",
+   "s": 536,
+   "t": -9.3,
+   "prueba": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg (portal de 600 Stockton); referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg (solar 750)",
+   "ano_prueba": "1982-1983",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Vado de 5 m en s 536, t -9,3 (portal del garaje de 600 Stockton); de 4 m en s 500, t +9,3 (solar 750); revisar el del garaje de 875 (s 327) y el solar de 770 Powell (s 308) sobre la aérea.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-022",
+   "que": "Yamato tenía en 1983 dos banderolas naranjas con travesaño de torii, no una sola.",
+   "s": 563,
+   "t": -10.6,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 2700-3100, y 1850-2200",
+   "ano_prueba": "1983",
+   "pieza": "carteles",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Segunda banderola igual a RO-071 (1,4 x 1,4 m, trapecio más ancho abajo, naranja #e8641c, letras negras «yamato / JAPANESE RESTAURANT / & Sushi Bar») en s 563, t -10,6; la primera en s 548.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-023",
+   "que": "A la garita le faltan detalles de los años 70: placa amarilla SIGNALS GOVERN CABLE CARS ONLY, semáforo de dos focos en el paño de la calle, luz redonda, cartel en la ventana central y los emblemas son dos cintas doradas anchas, no un contorno fino. Comprobar contra el modelo actual.",
+   "s": 301,
+   "t": -10.4,
+   "prueba": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+   "ano_prueba": "1975-1979",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Placa 0,3 x 0,6 m amarilla #d9a514 a 2,6 m; dos focos de 0,2 m a 2,7 m; ojo de buey de 0,25 m; emblema de cinta rellena dorada #c2a04f de 0,55 x 0,25 m en los dos paños bajos laterales.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-024",
+   "que": "Faltan las matas al pie de 720 California, junto al solar 750.",
+   "s": 515,
+   "t": 12.5,
+   "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg x 1000-1300, y 2350",
+   "ano_prueba": "1983",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Tres matas de 0,5 m de alto y 0,5 m de ancho, verde #3f5a30, pegadas al muro en s 515-522, t 12,5.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-025",
+   "que": "Hay parquímetros duplicados en el mismo punto (dos instancias superpuestas).",
+   "s": 519,
+   "t": 9.8,
+   "prueba": "datos/objetos.json: CA-PQM-060/069, 027/068, 045/067, 061/075, 046/070, 048/071",
+   "ano_prueba": "-",
+   "pieza": "mobiliario",
+   "tipo": "sobra",
+   "gravedad": 2,
+   "arreglo": "Dejar uno por punto y repartir cada 6 m en los huecos (s 455-570, los dos lados).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-026",
+   "que": "Anuncio pintado de la medianera oeste del Sing Fat: es un panel enmarcado con texto desvaído, se lee «...BRANCH 550». Comprobar que está.",
+   "s": 545,
+   "t": -18,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 3300-3500, y 1850-2000",
+   "ano_prueba": "1983",
+   "pieza": "carteles",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Panel de 4 x 4 m con marco y remate recortado, letras claras desvaídas, «BRANCH» y «550» en las dos líneas de abajo.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-027",
+   "que": "El arbusto grande y redondo de la acera sur junto a Yamato no se corresponde con lo puesto (arbolillos de 2,4-2,8 m).",
+   "s": 558,
+   "t": -10.4,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 2750-3050, y 1900-2150; referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+   "ano_prueba": "1982-1983",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "El de s 560 con copa densa hasta casi el suelo, 3,2 m de ancho y 3,2 m de alto; el de s 554, recortado, dentro de macetón marrón de 0,7 m de alto.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-028",
+   "que": "Sobra la farola de cobra de la acera sur en s 565 (posición repartida sin prueba): en la vista de 1982 desde Grant no está; la siguiente hacia Stockton es la de s 512-540 y en la esquina solo la de dragón.",
+   "s": 565,
+   "t": -9.8,
+   "prueba": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg; referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg",
+   "ano_prueba": "1982-1983",
+   "pieza": "mobiliario",
+   "tipo": "sobra",
+   "gravedad": 2,
+   "arreglo": "Quitar CA-FAR-026; situar la cobra del sur en s 540, t -9,8 (lleva una placa blanca de 0,4 x 0,5 m a 2,8 m).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-029",
+   "que": "La farola de cobra del norte junto a la esquina de Grant lleva la placa CALIFORNIA y está más abajo que la puesta en s 555.",
+   "s": 567,
+   "t": 9,
+   "prueba": "referencia/usuario/54949525153_d559d174b3_o.png (poste central)",
+   "ano_prueba": "1979-1981",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Mover CA-FAR-025 a s 567, t 9 y añadirle placa blanca CALIFORNIA de 0,6 x 0,15 m a 3 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-030",
+   "que": "Rótulos del museo de cera: banderola vertical roja con letras blancas y «Chinatown» pequeño encima (el inventario la describe en blanco y negro); comprobar color y bombillas.",
+   "s": 576,
+   "t": 13.5,
+   "prueba": "referencia/usuario/54949525153_d559d174b3_o.png; referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+   "ano_prueba": "1979-1983",
+   "pieza": "carteles",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Banderola 0,8 x 6,5 m rojo #c4201f con bombillas en el canto, «Chinatown» y «wax museum» en blanco.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-031",
+   "que": "Comprobar las tres equis amarillas pintadas entre los raíles junto a Grant.",
+   "s": 578,
+   "t": 1.5,
+   "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg x 600-1050, y 2550-2650",
+   "ano_prueba": "1979",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Tres equis amarillas en fila, 1,8 m de largo por 0,6 m, entre los raíles de la vía, a la altura del paso de peatones oeste de Grant.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-032",
+   "que": "La acera sur ante 600 Stockton tiene junto al bordillo pintadas blancas y una tapa redonda de registro; lo colocado son paños uniformes.",
+   "s": 470,
+   "t": -10.5,
+   "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg y 2200-2400, x 2100-2400",
+   "ano_prueba": "1983",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 1,
+   "arreglo": "Tapa redonda de 0,6 m en s 468, t -10,8; dos rayas blancas cortas junto al bordillo en s 480. Añadir hojas y papeles en la alcantarilla (se ven en la acera norte, foto A).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z3-033",
+   "que": "Falta el taxi granate de techo azulado con el número 79 y luminoso blanco.",
+   "s": 500,
+   "t": -3,
+   "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 3500-4100, y 2400-2650",
+   "ano_prueba": "1983",
+   "pieza": "vehiculos",
+   "tipo": "falta",
+   "gravedad": 1,
+   "arreglo": "Berlina grande de mediados de los 70, granate #8c2432, techo #6f95a0, piloto blanco.",
+   "estado": "abierta"
+  }
+ ],
+ "tramos": [
+  {
+   "s0": 290,
+   "s1": 310,
+   "lado": "norte",
+   "repasado": "Esquina con Powell, University Club: árboles (SFMemory 1974), placa, semáforo, hidrante, alarma.",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: aceras, seto y bordillo de granito, banderas del club, parte baja de la esquina."
+  },
+  {
+   "s0": 290,
+   "s1": 310,
+   "lado": "sur",
+   "repasado": "Garita, barandilla, galones, señales, PARK HERE, árbol (postal, HAER).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: máquinas de periódicos de la esquina."
+  },
+  {
+   "s0": 310,
+   "s1": 330,
+   "lado": "norte",
+   "repasado": "Jardín del club, verja de Miles, árboles y casa blanca (SFMemory 1974).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: interior de Miles Street, tapas y parquímetros."
+  },
+  {
+   "s0": 310,
+   "s1": 330,
+   "lado": "sur",
+   "repasado": "Solar de 770 Powell y garaje de 875: muro blanco y pretil (HAER).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: puertas, rampa y bordillo a California."
+  },
+  {
+   "s0": 330,
+   "s1": 350,
+   "lado": "norte",
+   "repasado": "Casa blanca, árboles, farola de cobra gris (SFMemory 1974).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: alcorques y pavimento."
+  },
+  {
+   "s0": 330,
+   "s1": 350,
+   "lado": "sur",
+   "repasado": "Garaje y 851 (HAER, postal).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: planta baja y acera."
+  },
+  {
+   "s0": 350,
+   "s1": 370,
+   "lado": "norte",
+   "repasado": "Casa de miradores, escalera roja, Joice (SFMemory 1974; Pirmann).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: boca norte de Joice."
+  },
+  {
+   "s0": 350,
+   "s1": 370,
+   "lado": "sur",
+   "repasado": "851 y árbol (HAER).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: portal, boca sur de Joice."
+  },
+  {
+   "s0": 370,
+   "s1": 390,
+   "lado": "norte",
+   "repasado": "840 California: árboles y gente a lo lejos (Pirmann; HAER).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: portal, bajos, Pratt Place."
+  },
+  {
+   "s0": 370,
+   "s1": 390,
+   "lado": "sur",
+   "repasado": "845 y señal PREVENT RUNAWAYS (Pirmann).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: portales y parquímetros."
+  },
+  {
+   "s0": 390,
+   "s1": 410,
+   "lado": "norte",
+   "repasado": "814: árboles grandes (Pirmann).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: portal, señales, suelo."
+  },
+  {
+   "s0": 390,
+   "s1": 410,
+   "lado": "sur",
+   "repasado": "655 Stockton (Pirmann).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: zócalo, garajes, pavimento."
+  },
+  {
+   "s0": 410,
+   "s1": 430,
+   "lado": "norte",
+   "repasado": "707 Stockton y esquina (Pirmann, HAER a lo lejos).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: bajos, semáforo y placa."
+  },
+  {
+   "s0": 410,
+   "s1": 430,
+   "lado": "sur",
+   "repasado": "655 Stockton, portal en arco (Pirmann).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: detalle del portal."
+  },
+  {
+   "s0": 430,
+   "s1": 450,
+   "lado": "norte",
+   "repasado": "Cruce de Stockton: pasos de peatones (Pirmann).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: mobiliario de las esquinas norte."
+  },
+  {
+   "s0": 430,
+   "s1": 450,
+   "lado": "sur",
+   "repasado": "Cruce de Stockton, farola, chaflán de Cogswell (HAER, Pirmann).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: mobiliario de las esquinas sur."
+  },
+  {
+   "s0": 450,
+   "s1": 470,
+   "lado": "norte",
+   "repasado": "790: fachada, señal TOW-AWAY, parquímetros, bordillo (foto A).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: plantas altas por encima de la 3.ª."
+  },
+  {
+   "s0": 450,
+   "s1": 470,
+   "lado": "sur",
+   "repasado": "600 Stockton: llagas, puertas, parquímetros, tomas de agua, árbol de la esquina (B, C, Pirmann).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: jardín y antepecho de Stockton."
+  },
+  {
+   "s0": 470,
+   "s1": 490,
+   "lado": "norte",
+   "repasado": "770: portada, escalera, plátano desmochado, parquímetros (foto A).",
+   "sin_prueba": "Sin hueco relevante; el pavimento, solo en perspectiva."
+  },
+  {
+   "s0": 470,
+   "s1": 490,
+   "lado": "sur",
+   "repasado": "600 Stockton, acera y registro (B, C).",
+   "sin_prueba": "Sin hueco relevante."
+  },
+  {
+   "s0": 490,
+   "s1": 510,
+   "lado": "norte",
+   "repasado": "Solar 750: baranda, coche, farola con rombo, vado (A y B).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: fondo del solar y medianera del 770."
+  },
+  {
+   "s0": 490,
+   "s1": 510,
+   "lado": "sur",
+   "repasado": "600 Stockton, puerta de servicio y parquímetros (B, A).",
+   "sin_prueba": "Sin hueco relevante."
+  },
+  {
+   "s0": 510,
+   "s1": 530,
+   "lado": "norte",
+   "repasado": "720 flanco oeste y matas (B, C).",
+   "sin_prueba": "Placa SABIN no legible."
+  },
+  {
+   "s0": 510,
+   "s1": 530,
+   "lado": "sur",
+   "repasado": "600 Stockton y farola (A, Rie).",
+   "sin_prueba": "Sin hueco relevante."
+  },
+  {
+   "s0": 530,
+   "s1": 550,
+   "lado": "norte",
+   "repasado": "720 fachada, balconcillos, portal en arco (B, C).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: comercios del bajo y rótulo Blue Shield en color."
+  },
+  {
+   "s0": 530,
+   "s1": 550,
+   "lado": "sur",
+   "repasado": "Portal de garaje, antepecho, cartel blanco, vado (A, Rie).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: texto del cartel."
+  },
+  {
+   "s0": 550,
+   "s1": 570,
+   "lado": "norte",
+   "repasado": "Sing Chong oeste, Cathay House, farola (SC, C, Rie 1982).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: bajos tapados por coches."
+  },
+  {
+   "s0": 550,
+   "s1": 570,
+   "lado": "sur",
+   "repasado": "Yamato, arbolitos y maceta, escalera de incendios, medianera (A, C, Rie).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: comercios de la planta baja."
+  },
+  {
+   "s0": 570,
+   "s1": 590,
+   "lado": "norte",
+   "repasado": "Esquina de Grant: dragón, semáforo, placas, caballete, periódicos, bordillo rojo, gente (Rie, SC).",
+   "sin_prueba": "Sin hueco relevante."
+  },
+  {
+   "s0": 570,
+   "s1": 590,
+   "lado": "sur",
+   "repasado": "Esquina suroeste de Grant, Sing Fat (A, B, Rie desde lejos).",
+   "sin_prueba": "Ninguna foto de 1975-1983 lo enseña de cerca: escaparates y portales del Sing Fat a pie de calle."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "fairmont_cesped": {
+  "tipo": "suelo",
+  "a": "cesped_a",
+  "b": "cesped_b",
+  "ea": 0.57,
+  "eb": 0.45,
+  "me": 0.34,
+  "hojas": 0.2,
+  "macro": 0.6,
+  "Brillo": 0.15,
+  "color_vertice": true,
+  "lado_m": 1.7,
+  "media": [
+   0.1355,
+   0.1161,
+   0.0322
+  ]
+ }
+}

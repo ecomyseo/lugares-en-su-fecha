@@ -1,0 +1,142 @@
+{
+ "fuente": "fotografías aéreas de 1956, 1968, 1981 (invierno, plátanos sin hoja), 1982 y 1984 (historicaerials.com, solo consulta)",
+ "precision_m": 1.0,
+ "notas": [
+  "En 1981 y 1982 la mitad norte NO son dos céspedes con un camino en medio: es una explanada continua de pavimento o tierra parda (#a08a72 aprox.), sin camino central marcado, desde el borde norte del círculo hasta el paseo norte.",
+  "Dentro de la explanada queda, al noroeste, una isla ovalada verde y gastada, con un juego azulado encima.",
+  "Al sur del círculo sí hay dos céspedes verdes separados por el camino central, y la hilera de árboles de copa unida del sur.",
+  "El paseo perimetral es claro; por fuera, talud de césped de unos 5 m hasta el muro.",
+  "Pabellón octogonal de teja rojiza al suroeste del círculo: bien situado.",
+  "La reforma que se ve en 1984 (camino central norte entre dos céspedes rectos y explanada al sur) es posterior: no vale para 1980."
+ ],
+ "explanada_norte": [
+  [
+   17,
+   88
+  ],
+  [
+   53.5,
+   88
+  ],
+  [
+   54.5,
+   80
+  ],
+  [
+   54,
+   67.8
+  ],
+  [
+   46,
+   67.8
+  ],
+  [
+   41,
+   65.8
+  ],
+  [
+   34.5,
+   66.6
+  ],
+  [
+   31,
+   69.5
+  ],
+  [
+   22.5,
+   71
+  ],
+  [
+   19,
+   80
+  ]
+ ],
+ "isla_oval": {
+  "centro": [
+   27.5,
+   76.5
+  ],
+  "semiejes": [
+   5.2,
+   3.6
+  ]
+ },
+ "cesped_noroeste": [
+  [
+   16.7,
+   57.9
+  ],
+  [
+   22.8,
+   57.9
+  ],
+  [
+   24.2,
+   61.9
+  ],
+  [
+   27.7,
+   65.8
+  ],
+  [
+   31,
+   69.5
+  ],
+  [
+   22.5,
+   71
+  ],
+  [
+   16.7,
+   71
+  ]
+ ],
+ "cesped_noreste": [
+  [
+   45.7,
+   57.8
+  ],
+  [
+   51.9,
+   57.9
+  ],
+  [
+   52,
+   67.8
+  ],
+  [
+   46,
+   67.8
+  ],
+  [
+   41,
+   65.8
+  ],
+  [
+   43.5,
+   62.5
+  ]
+ ],
+ "arboles_acera_california": [
+  [
+   11.2,
+   10.8
+  ],
+  [
+   21.1,
+   10.8
+  ],
+  [
+   31.2,
+   10.8
+  ],
+  [
+   40.9,
+   10.8
+  ],
+  [
+   51.5,
+   10.8
+  ]
+ ]
+}

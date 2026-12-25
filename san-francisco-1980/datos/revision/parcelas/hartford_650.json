@@ -1,0 +1,26 @@
+{
+  "id": "hartford_650",
+  "buscado": [
+    "plaza de 650 California (Hartford Building), historia del paisajismo, fotos",
+    "2026-12-25: informe histórico HRR/HRE de 650 California (buscador, SF Planning y CEQAnet): no aparece"
+  ],
+  "hallado": [
+    {
+      "dato": "Edificio de 34 plantas diseñado por Edward C. Bassett (SOM) para Hartford Insurance y terminado en 1964",
+      "fecha": "1964",
+      "fuente_url": "https://mdwiki.org/wiki/Hartford_Building",
+      "seguridad": "probable"
+    },
+    {
+      "dato": "SPUR describe dos plazas en gran parte sin vegetación, una en California Street (resumen de búsqueda, sin leer la guía completa)",
+      "fecha": "sin fecha",
+      "fuente_url": "https://www.spur.org/sites/default/files/2013-10/popos-guide.pdf",
+      "seguridad": "sin prueba"
+    }
+  ],
+  "falta": [
+    "Diseñador del paisajismo de la plaza y fecha",
+    "Foto de 1976-1991 de la plaza",
+    "Plano de plantación o de la fuente Vaillancourt: el informe de 2025 existe pero no se pudo leer (tamaño superior al límite)"
+  ]
+}

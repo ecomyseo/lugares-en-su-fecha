@@ -1,0 +1,112 @@
+[
+ {
+  "id": "NU-001",
+  "nombre": "Caja luminosa del aparcamiento de St. Mary's Square",
+  "pieza": "carteles",
+  "texto": "PARKING / ST. MARYS SQUARE GARAGE",
+  "s": 589,
+  "t": -11,
+  "altura_m": 7.2,
+  "ancho_m": 2.6,
+  "alto_m": 1.75,
+  "colocacion": "perpendicular",
+  "en_1980": "si",
+  "seguro": true,
+  "fuentes": [
+   {
+    "que": "Foto de Jon Porter, 3-8-1979",
+    "ano": 1979,
+    "licencia": "con derechos, solo mirada",
+    "url": "referencia/usuario/54705032815_cd8632e91f_o.jpg"
+   }
+  ]
+ },
+ {
+  "id": "NU-002",
+  "nombre": "Toldo de City of Shanghai en la esquina sureste de Grant",
+  "pieza": "carteles",
+  "texto": "CITY OF SHANGHAI",
+  "s": 591,
+  "t": -10,
+  "altura_m": 3.3,
+  "ancho_m": 3.4,
+  "alto_m": 0.95,
+  "colocacion": "toldo",
+  "en_1980": "si",
+  "seguro": true,
+  "fuentes": [
+   {
+    "que": "Foto de Jon Porter, 3-8-1979",
+    "ano": 1979,
+    "licencia": "con derechos, solo mirada",
+    "url": "referencia/usuario/54705032815_cd8632e91f_o.jpg"
+   }
+  ]
+ },
+ {
+  "id": "NU-003",
+  "nombre": "Cartel de alquiler colgado del primer balcón",
+  "pieza": "carteles",
+  "texto": "FOR LEASE / JACK JAIR Realty",
+  "s": 591,
+  "t": -10,
+  "altura_m": 5.5,
+  "ancho_m": 0.9,
+  "alto_m": 1.0,
+  "colocacion": "plano a la fachada",
+  "en_1980": "si",
+  "seguro": true,
+  "fuentes": [
+   {
+    "que": "Foto de Jon Porter, 3-8-1979",
+    "ano": 1979,
+    "licencia": "con derechos, solo mirada",
+    "url": "referencia/usuario/54705032815_cd8632e91f_o.jpg"
+   }
+  ]
+ },
+ {
+  "id": "NU-004",
+  "nombre": "Rótulo de bombillas wax museum en la fachada de California del Sing Chong",
+  "pieza": "carteles",
+  "texto": "wax museum",
+  "s": 571.6,
+  "t": 12,
+  "altura_m": 4.05,
+  "ancho_m": 5.6,
+  "alto_m": 0.95,
+  "colocacion": "plano a la fachada",
+  "en_1980": "si",
+  "seguro": true,
+  "fuentes": [
+   {
+    "que": "Foto del Sing Chong hacia 1979-1981",
+    "ano": 1979,
+    "licencia": "con derechos, solo mirada",
+    "url": "referencia/usuario/54949525153_d559d174b3_o.png"
+   }
+  ]
+ },
+ {
+  "id": "NU-005",
+  "nombre": "Banderas en astas inclinadas del Hartford",
+  "pieza": "carteles",
+  "texto": "(banderas de EE. UU. y de California)",
+  "s": 652,
+  "t": 13,
+  "altura_m": 7.0,
+  "ancho_m": 2.0,
+  "alto_m": 1.25,
+  "colocacion": "poste",
+  "en_1980": "si",
+  "seguro": true,
+  "fuentes": [
+   {
+    "que": "Flickr 49873848131 (Craig Sanders), citada en datos/fotos_usuario.md",
+    "ano": 1979,
+    "licencia": "con derechos, solo mirada",
+    "url": "referencia/usuario/54705032815_cd8632e91f_o.jpg"
+   }
+  ]
+ }
+]

@@ -1,0 +1,24 @@
+{
+ "id": "sing_chong",
+ "buscado": [
+  "referencia del usuario"
+ ],
+ "encontrado": [
+  {
+   "que": "Ladrillo crema",
+   "enlace": "referencia/usuario/54949525153_d559d174b3_o.png",
+   "fecha": "1979-1981",
+   "autor": "foto del usuario"
+  },
+  {
+   "que": "Cuerpo del extremo oeste con dos aleros y recuadro del escudo",
+   "enlace": "D:/dev/fotos-epoca/san-francisco-1980/2012/Sing_Chong_Building.jpg",
+   "fecha": "posterior (solo forma; edificio de 1908)",
+   "autor": "Wikimedia Commons"
+  }
+ ],
+ "cambiado": "stockton_grant/singchong.py: ladrillo y recercados más claros. 25/12/2026: el cuerpo del extremo oeste (3,06 m) se quedaba sin aleros, recuadro ni peto por una condición que pedía 4 m de cara; puestos.",
+ "sin_prueba": [
+  "Aleros del extremo oeste: ninguna foto de 1976-1991 lo enseña entero."
+ ]
+}

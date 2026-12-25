@@ -1,0 +1,89 @@
+{
+ "fondo_muro": {
+  "tipo": "opaco",
+  "color": "tex/muro.png",
+  "rugosidad": 0.88,
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "fondo_ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/ladrillo.png",
+  "rugosidad": 0.86,
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "fondo_res": {
+  "tipo": "opaco",
+  "color": "tex/f_res.png",
+  "rugosidad": "tex/f_res_r.png",
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "fondo_ofi": {
+  "tipo": "opaco",
+  "color": "tex/f_ofi.png",
+  "rugosidad": "tex/f_ofi_r.png",
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "fondo_banda": {
+  "tipo": "ventana",
+  "color": "tex/f_banda.png",
+  "rugosidad": "tex/f_banda_r.png",
+  "metal": 0.0
+ },
+ "fondo_blanco": {
+  "tipo": "ventana",
+  "color": "tex/f_blanco.png",
+  "rugosidad": "tex/f_blanco_r.png",
+  "metal": 0.0
+ },
+ "fondo_oscuro": {
+  "tipo": "ventana",
+  "color": "tex/f_oscuro.png",
+  "rugosidad": "tex/f_oscuro_r.png",
+  "metal": 0.0
+ },
+ "fondo_huecos": {
+  "tipo": "opaco",
+  "color": "tex/huecos.png",
+  "rugosidad": "tex/huecos_r.png",
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "fondo_reja": {
+  "tipo": "recortado",
+  "color": "tex/reja.png",
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "corte": 0.5
+ },
+ "fondo_rotulo": {
+  "tipo": "opaco",
+  "color": "tex/rotulos.png",
+  "rugosidad": 0.5
+ },
+ "fondo_suelo": {
+  "tipo": "opaco",
+  "color": "tex/suelo_cerca.png",
+  "rugosidad": 0.9,
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "fondo_suelo_lejos": {
+  "tipo": "opaco",
+  "color": "tex/suelo_lejos.png",
+  "rugosidad": 0.92,
+  "metal": 0.0,
+  "color_vertice": true
+ },
+ "fondo_agua": {
+  "tipo": "opaco",
+  "color": "tex/agua.png",
+  "rugosidad": 0.22,
+  "metal": 0.0,
+  "color_vertice": true,
+  "normal": "tex/agua_n.png"
+ }
+}

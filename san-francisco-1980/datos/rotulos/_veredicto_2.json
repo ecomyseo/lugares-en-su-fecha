@@ -1,0 +1,747 @@
+[
+ {
+  "id": "RT-013",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "cambios": {
+   "ultimo_ano": 1971,
+   "colores": "letras negras sobre cinco cajas blancas apiladas; debajo placa azul #1f2f8f con «dial 560» en blanco",
+   "nota": "La foto en color de la década de 1970 es la mejor para dibujarlo. Repetido en RC-025, RF-005 y RF-006."
+  },
+  "motivo": "Existe y el texto es literal (K/S/F/O y placa azul «dial 560»; fotos de c. 1960, fotograma de 1964 y foto en color de theradiohistorian.com/ksfo_fairmont3.jpg, sin fecha pero con un Ford Pinto, o sea de 1971 o posterior). En la HAER de 1981 no se distingue (árboles y toldo delante), así que 1980 sigue sin probar."
+ },
+ {
+  "id": "RT-001",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {
+   "primer_ano": 1964,
+   "nota": "Misma señal que RP-005."
+  },
+  "motivo": "Fotograma de Good Neighbor Sam (1964): disco rojo con estrella y alas blancas en el 875 de California. El año es 1964, no 1963. La palabra de abajo del disco no se lee con seguridad."
+ },
+ {
+  "id": "RP-005",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Disco de Flying A visto en el fotograma de 1964, en la fachada del garaje. Es la «A con alas». Repetido con RT-001."
+ },
+ {
+  "id": "RP-006",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {
+   "primer_ano": 1965,
+   "ultimo_ano": 1967,
+   "altura_m": 4.5,
+   "colores": "aro exterior blanco, corona roja #b3242b con letras blancas, centro blanco con cabeza de indio roja y negra mirando a la izquierda",
+   "letra": "palo seco en arco: MOHAWK arriba, GASOLINE abajo",
+   "colocacion": "perpendicular",
+   "nota": "Año de la foto aproximado (c. 1965). talleres.json decía que el indio no se había encontrado: está aquí."
+  },
+  "motivo": "Disco «MOHAWK / GASOLINE» con cabeza de indio de perfil, leído al máximo tamaño: es «el indio» que pidió el usuario, en el mismo garaje del 875. El año 1977 no es el de la foto: es el de la edición (Minerva S.A.); el tranvía de Jim Beam, la falta del 555 California y una foto de OpenSFHistory de 1965 (vista solo en el resumen de una búsqueda) apuntan a mediados de los sesenta."
+ },
+ {
+  "id": "RP-003",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {
+   "ultimo_ano": 1968
+  },
+  "motivo": "ROLLS GARAGE literal, amarillo con letras negras, y debajo otra placa roja pequeña «ROLLS GARAGE». La foto fechada «1977» es en realidad de los sesenta: no vale como prueba de 1977. Repetido con RT-002 y RT-004."
+ },
+ {
+  "id": "RP-004",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {
+   "ultimo_ano": 1968
+  },
+  "motivo": "Flecha crema con PARKING en rojo. Misma corrección de fecha que RP-003. Repetido con RT-003."
+ },
+ {
+  "id": "RT-002",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Literal; fotos de 1961 y 1964. Repetido con RP-003."
+ },
+ {
+  "id": "RT-003",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Literal. Repetido con RP-004."
+ },
+ {
+  "id": "RT-004",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Es la placa roja pequeña bajo el cartel amarillo; literal. Forma parte del conjunto de RP-003."
+ },
+ {
+  "id": "RT-005",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«CHEVRON / GAS STATION» leído en la diapositiva de comienzos de los cincuenta."
+ },
+ {
+  "id": "RT-007",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«CREST / GARAGE» leído en la misma diapositiva."
+ },
+ {
+  "id": "RP-007",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Texto literal en la diapositiva. El año 1952 es aproximado (el pie dice «comienzos de los cincuenta»). Repetido con RT-005 y RT-007."
+ },
+ {
+  "id": "RT-006",
+  "vale": false,
+  "en_1980": "no",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "En la diapositiva abierta no se distingue «U DRIVE»."
+ },
+ {
+  "id": "RT-016",
+  "vale": false,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "Se ve una placa pequeña con emblema en el muro, pero no se puede leer «AAA»."
+ },
+ {
+  "id": "RT-017",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«SLIPP[ERY] / WHEN / KEEP / CAR TR[ACKS]» leído en la foto de 1961. Repetido con RP-027."
+ },
+ {
+  "id": "RP-027",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Literal en 1961; no se ve en 1974 ni 1981. Repetido con RT-017."
+ },
+ {
+  "id": "RT-012",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "En la HAER de 1981 se ve el cartelón «...RK HERE!» tras la garita. Repetido con RP-008 y RM-015."
+ },
+ {
+  "id": "RP-008",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Visto en la HAER de 1981. Es el mismo cartel que RT-012 y RM-015: dibujarlo una sola vez."
+ },
+ {
+  "id": "RM-015",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": false,
+  "cambios": {
+   "texto": "PARK HERE! / (renglones ilegibles)"
+  },
+  "motivo": "El mismo cartel que RT-012 y RP-008."
+ },
+ {
+  "id": "RP-001",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«Canlis'» en cursiva sobre toldo blanco, leído en la HAER de 1981. En la punta del toldo hay además un medallón vertical que no se lee."
+ },
+ {
+  "id": "RP-002",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {
+   "texto": "Fairmont / Tonga (Room)",
+   "letra": "«Fairmont» cursiva fina blanca; «Tonga» grande de estilo polinesio con contorno, como el rótulo actual; «Room» no se ve en 1981"
+  },
+  "motivo": "En 1981 no dice lo mismo que en 1968: «Fairmont» en cursiva y debajo «Tonga» con letra polinesia inclinada, distinta de las mayúsculas «TONGA ROOM» del fotograma de Ironside. Para 1980 hay que dibujar la versión de la HAER. Repetido con RC-027 y RF-004."
+ },
+ {
+  "id": "RP-010",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Literal en foto en color de los setenta y en la HAER de 1981. La fecha 1977 de la foto en color es la de la edición del libro, no está confirmada. Repetido con RM-017."
+ },
+ {
+  "id": "RM-017",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Literal en 1981. Repetido con RP-010."
+ },
+ {
+  "id": "RP-011",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«SIGNALS / GOVERN / CABLE CARS / ONLY» literal en la foto en color; en 1981 no se distingue."
+ },
+ {
+  "id": "RP-012",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Placa «-800 / POWELL» en la foto en color y en la HAER. Repetido con RM-022."
+ },
+ {
+  "id": "RM-022",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Repetido con RP-012."
+ },
+ {
+  "id": "RP-013",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Símbolo y «NO LEFT TURN» en 1981. Repetido con RM-020."
+ },
+ {
+  "id": "RM-020",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Repetido con RP-013."
+ },
+ {
+  "id": "RP-014",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Semáforo peatonal «DON'T / WALK» visible en la foto en color de los setenta."
+ },
+ {
+  "id": "RM-018",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Los emblemas de cinta dorada están en los dos paños de la garita (foto en color) y uno se ve en 1981."
+ },
+ {
+  "id": "RM-019",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "Se ven láminas en la banda de ventanas en 1981."
+ },
+ {
+  "id": "RM-021",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "El STOP se ve en 1974; la placa «CABLE CARS EXCEPTED» no se lee a ese tamaño."
+ },
+ {
+  "id": "RP-009",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "cambios": {
+   "edificio": "851 California (San Francisco Residence Club)",
+   "s": 350.0,
+   "nota": "No reproducir el número de teléfono real en el juego: poner uno del rango 999."
+  },
+  "motivo": "Se lee «OPEN / SAN FRANCISCO / RESIDENCE CLUB / ... / Ph. 421-2220» en la escalera de incendios al este de la garita, que corresponde al 851 de California. El año de la foto no está confirmado."
+ },
+ {
+  "id": "RP-015",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Literal: tranvía 11 de Powell con «POWELL & MASON Sts.». La foto no tiene año en la entrada citada (solo «años setenta»; se ve la Transamerica, de 1972)."
+ },
+ {
+  "id": "RP-016",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "Se ve el anuncio en el tranvía 11 («Authentic... D... W...»); la marca es deducción."
+ },
+ {
+  "id": "RP-017",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {
+   "primer_ano": 1965,
+   "ultimo_ano": 1967
+  },
+  "motivo": "JIM BEAM literal, tranvía 524; foto de los sesenta."
+ },
+ {
+  "id": "RP-018",
+  "vale": false,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "cambios": {
+   "que_es": "Paneles en el testero de un tranvía de Powell"
+  },
+  "motivo": "El tranvía del fotograma circula por Powell (mirando al norte, con la bahía al fondo), no es de la línea de California."
+ },
+ {
+  "id": "RP-019",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Expendedores rojos y buzón azul en la esquina del University Club en el fotograma de Streets of San Francisco."
+ },
+ {
+  "id": "RM-013",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {
+   "fachada": "testero oeste de 600 Stockton (mira a Stockton)"
+  },
+  "motivo": "«COGSWELL / COLLEGE / Est.1887» literal en la HAER de 1981, en el testero oeste de 600 Stockton (la huella va de s=449 a 540). Repetido con RP-026."
+ },
+ {
+  "id": "RP-026",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Repetido con RM-013."
+ },
+ {
+  "id": "RM-016",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Muro blanco visible en 1974 y 1981."
+ },
+ {
+  "id": "RM-027",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Literal en 1974 y en la foto en color del tranvía 57."
+ },
+ {
+  "id": "RM-026",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«EXAMINER / TODAY'S NEWS TODAY!» leído en SFMTA M1876_17 (1974). Es un furgón de paso."
+ },
+ {
+  "id": "RM-025",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "Expendedores en la esquina suroeste/noroeste en 1974."
+ },
+ {
+  "id": "RP-028",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«GW» en la HAER de 1981."
+ },
+ {
+  "id": "RP-029",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«MUTUAL BENE...» en la HAER de 1981."
+ },
+ {
+  "id": "RM-031",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Repetido con RP-028."
+ },
+ {
+  "id": "RM-004",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {
+   "texto": "wax museum",
+   "letra": "minúsculas blancas en vertical sobre fondo rojo",
+   "ultimo_ano": 1983
+  },
+  "motivo": "Banderola vertical leída en SFMTA 1974 y en una foto de 1983; en la de junio de 1982 asoma su extremo inferior (la «m» blanca sobre rojo de RM-008). Está de antes y de después de 1980."
+ },
+ {
+  "id": "RP-024",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {
+   "texto": "wax museum",
+   "s": 575.5
+  },
+  "motivo": "Es la misma banderola que RM-004; en minúsculas."
+ },
+ {
+  "id": "RM-008",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": false,
+  "cambios": {
+   "texto": "(wax) m(useum): extremo inferior de la banderola"
+  },
+  "motivo": "La «letra ilegible» es casi seguro la «m» final de la banderola vertical «wax museum» (RM-004): no dibujar una caja aparte."
+ },
+ {
+  "id": "RM-005",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«Trade Mark» y emblema en la torre, visto en 1974 (SFMTA) y 1952 (Cushman)."
+ },
+ {
+  "id": "RM-006",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Banderola vertical de neón «CATHAY HOUSE» literal en Cushman. La banderola no está en 1974, pero el restaurante seguía: ver RP-025."
+ },
+ {
+  "id": "RM-007",
+  "vale": true,
+  "en_1980": "no",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Banderola «SING CHONG» vertical en Cushman."
+ },
+ {
+  "id": "RP-025",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {
+   "nota": "Seguro el rótulo en 1983; su presencia en 1980 es deducción por continuidad."
+  },
+  "motivo": "En la foto de 1983 se lee «CATHAY HOUSE» en un faldón rojo con emblema sobre la entrada de California; el restaurante existía desde antes de 1952. Sin foto de 1979-1981 que enseñe el faldón."
+ },
+ {
+  "id": "RM-014",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "cambios": {
+   "texto": "(emblema) BLUE SHIELD"
+  },
+  "motivo": "«BLUE SHIELD» vertical con emblema leído en SFMTA 1974."
+ },
+ {
+  "id": "RM-009",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {
+   "texto": "yamato / JAPANESE RESTAURANT / & sushi bar",
+   "que_es": "Restaurante japonés Yamato, 717 California"
+  },
+  "motivo": "No es un cartel sin identificar: tiene la forma, color y armazón del rótulo «yamato» que se lee en la foto de 1983. Mismo que RP-022."
+ },
+ {
+  "id": "RP-022",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {
+   "texto": "yamato / JAPANESE RESTAURANT / & sushi bar"
+  },
+  "motivo": "Literal en 1983 (minúsculas) y misma banderola en 1982. Repetido con RM-009."
+ },
+ {
+  "id": "RM-011",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "Cartel cuadrado sin texto legible; repetido con RP-023."
+ },
+ {
+  "id": "RP-023",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "Repetido con RM-011."
+ },
+ {
+  "id": "RM-012",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Boca de garaje visible en 1982."
+ },
+ {
+  "id": "RM-002",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {
+   "texto": "(dibujo de una langosta roja, sin texto)"
+  },
+  "motivo": "Panel con langosta roja sobre azul, visto en 1982."
+ },
+ {
+  "id": "RM-003",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Cartela roja vertical con caracteres dorados, visible en 1982; la transcripción de los caracteres no es fiable."
+ },
+ {
+  "id": "RM-023",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "«GRANT» con nombre chino en 1982. Repetido con RP-021."
+ },
+ {
+  "id": "RP-021",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "cambios": {},
+  "motivo": "Repetido con RM-023."
+ },
+ {
+  "id": "RM-024",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "Caballete blanco en la acera en 1982; es mobiliario de paso. Repetido con RP-020."
+ },
+ {
+  "id": "RP-020",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": false,
+  "cambios": {},
+  "motivo": "Repetido con RM-024."
+ },
+ {
+  "id": "RV2-001",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nuevo": {
+   "id": "RV2-001",
+   "tipo": "vehiculo",
+   "texto": "Macy's",
+   "que_es": "Cartel de Macy's en el techo del tranvía 57 de California, adornado con flores amarillas",
+   "edificio": "Tranvía de cable de California 57",
+   "fachada": "California",
+   "s": 265.0,
+   "t": 0.0,
+   "x": -25.4,
+   "y": 0.1,
+   "altura_m": 3.2,
+   "ancho_m": 2.5,
+   "alto_m": 0.4,
+   "colocacion": "azotea",
+   "colores": "fondo crema #efe6c8, letras verdes oscuras",
+   "letra": "«Macy's» con la tipografía de la casa; texto pequeño ilegible a los lados",
+   "luz": "no se sabe",
+   "visto_en": [
+    {
+     "ano": 1975,
+     "que": "foto en color sin fecha impresa (con un Ford Pinto: 1971 o posterior; el año es estimado)",
+     "url": "https://theradiohistorian.com/ksfo_fairmont3.jpg",
+     "licencia": "con derechos, solo mirada"
+    }
+   ],
+   "primer_ano": 1971,
+   "ultimo_ano": 1975,
+   "en_1980": "dudoso",
+   "seguro": true,
+   "nota": "Adorno de temporada (flores); puede no ser el de todo el año."
+  },
+  "motivo": "Cartel que nadie había apuntado. Posición y medidas estimadas sobre la foto."
+ },
+ {
+  "id": "RV2-002",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nuevo": {
+   "id": "RV2-002",
+   "tipo": "fachada",
+   "texto": "(escudo ornamental en relieve, sin texto legible)",
+   "que_es": "Gran cartela escultórica gris en el muro ciego de ladrillo gris junto al anexo de KSFO",
+   "edificio": "Muro al este del anexo del Fairmont, 950 California",
+   "fachada": "California",
+   "s": 280.0,
+   "t": 13.0,
+   "x": -12.7,
+   "y": 15.3,
+   "altura_m": 7.0,
+   "ancho_m": 2.0,
+   "alto_m": 3.5,
+   "colocacion": "plano a la fachada",
+   "colores": "gris piedra #8d8d8a sobre ladrillo gris",
+   "letra": "sin letras",
+   "luz": "no se sabe",
+   "visto_en": [
+    {
+     "ano": 1975,
+     "que": "foto en color sin fecha impresa (con un Ford Pinto: 1971 o posterior; el año es estimado)",
+     "url": "https://theradiohistorian.com/ksfo_fairmont3.jpg",
+     "licencia": "con derechos, solo mirada"
+    },
+    {
+     "ano": 1964,
+     "que": "fotograma de Good Neighbor Sam",
+     "url": "https://sfinfilm.com/wp-content/uploads/2015/11/nobgoodsamuseblog1.jpg",
+     "licencia": "con derechos, solo mirada"
+    }
+   ],
+   "primer_ano": 1964,
+   "ultimo_ano": 1975,
+   "en_1980": "dudoso",
+   "seguro": true,
+   "nota": "La valla «Mr. and Mrs. Sam Bissell say...» del fotograma de 1964 es atrezo de la película: no ponerla."
+  },
+  "motivo": "Cartel que nadie había apuntado. Posición y medidas estimadas sobre la foto."
+ },
+ {
+  "id": "RV2-003",
+  "vale": true,
+  "en_1980": "si",
+  "seguro": true,
+  "nuevo": {
+   "id": "RV2-003",
+   "tipo": "senal",
+   "texto": "(señal de aparcamiento; solo se lee «P.M.»)",
+   "que_es": "Placa de horario de aparcamiento en la acera del Fairmont",
+   "edificio": "Acera norte de California junto al Fairmont",
+   "fachada": "California",
+   "s": 215.0,
+   "t": 10.0,
+   "x": -76.4,
+   "y": 1.8,
+   "altura_m": 2.2,
+   "ancho_m": 0.45,
+   "alto_m": 0.6,
+   "colocacion": "poste",
+   "colores": "fondo claro con letras oscuras y cabecera oscura",
+   "letra": "palo seco",
+   "luz": "no se sabe",
+   "visto_en": [
+    {
+     "ano": 1981,
+     "que": "HAER CA-12-4, acera izquierda bajo los árboles",
+     "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+     "licencia": "dominio público"
+    }
+   ],
+   "primer_ano": 1981,
+   "ultimo_ano": 1981,
+   "en_1980": "si",
+   "seguro": true,
+   "nota": "Hay otra igual más abajo en la misma acera."
+  },
+  "motivo": "Cartel que nadie había apuntado. Posición y medidas estimadas sobre la foto."
+ },
+ {
+  "id": "RV2-004",
+  "vale": true,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nuevo": {
+   "id": "RV2-004",
+   "tipo": "placa",
+   "texto": "CALIFORNIA",
+   "que_es": "Placa de calle en poste junto al University Club",
+   "edificio": "Esquina noroeste de California con Powell",
+   "fachada": "Powell",
+   "s": 285.0,
+   "t": 10.0,
+   "x": -7.3,
+   "y": 13.2,
+   "altura_m": 3.2,
+   "ancho_m": 0.9,
+   "alto_m": 0.2,
+   "colocacion": "poste",
+   "colores": "fondo blanco, letras negras",
+   "letra": "mayúsculas de palo seco",
+   "luz": "no se sabe",
+   "visto_en": [
+    {
+     "ano": 1975,
+     "que": "fotograma de The Streets of San Francisco (año de la serie, aproximado)",
+     "url": "https://sfinfilm.com/wp-content/uploads/2018/08/streetspowellcalifuse.jpg",
+     "licencia": "con derechos, solo mirada"
+    }
+   ],
+   "primer_ano": 1975,
+   "ultimo_ano": 1975,
+   "en_1980": "dudoso",
+   "seguro": true,
+   "nota": ""
+  },
+  "motivo": "Cartel que nadie había apuntado. Posición y medidas estimadas sobre la foto."
+ }
+]

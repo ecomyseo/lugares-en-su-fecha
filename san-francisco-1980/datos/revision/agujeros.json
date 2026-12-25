@@ -1,0 +1,3044 @@
+[
+{
+"acera": "sur",
+"clase": "reves",
+"s": 250.8,
+"alto": 1.08,
+"area": 24.7,
+"t": -21.0,
+"quien": "mark_stanford/stanford_court|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -122.65,
+"alto": -0.2,
+"area": 20.9725,
+"t": 20.98,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -72.02,
+"alto": -0.35,
+"area": 15.975,
+"t": 15.55,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 221.5,
+"alto": -0.32,
+"area": 2.2125,
+"t": -17.29,
+"quien": "mark_stanford/mark_patios|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 635.8,
+"alto": 6.75,
+"area": 1.6675,
+"t": -11.28,
+"quien": "plaza/muro_california|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -34.67,
+"alto": 2.43,
+"area": 1.5125,
+"t": 18.2,
+"quien": "catedral/catedral_muro_california|c_prefabricado"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 97.62,
+"alto": -0.02,
+"area": 1.44,
+"t": -15.26,
+"quien": "masonic/garaje1045|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 611.08,
+"alto": -0.07,
+"area": 1.415,
+"t": -11.87,
+"quien": "plaza/escalera_california|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 370.05,
+"alto": 14.25,
+"area": 1.3925,
+"t": -32.5,
+"quien": "powell_stockton/california_845|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 82.25,
+"alto": -0.05,
+"area": 1.39,
+"t": -14.8,
+"quien": "masonic/garaje1045|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 73.83,
+"alto": 12.3,
+"area": 1.315,
+"t": -20.9,
+"quien": "masonic/california1055|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 544.1,
+"alto": 2.62,
+"area": 1.295,
+"t": 50.55,
+"quien": "stockton_grant/sg_720_california|c_ladrillo_pardo"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -26.17,
+"alto": 2.9,
+"area": 1.27,
+"t": 19.0,
+"quien": "catedral/catedral_muro_california|c_prefabricado"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 471.73,
+"alto": 9.8,
+"area": 1.0525,
+"t": 25.69,
+"quien": "stockton_grant/sg_770_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -30.42,
+"alto": 2.65,
+"area": 0.9475,
+"t": 19.68,
+"quien": "catedral/catedral_muro_california|c_prefabricado"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 401.0,
+"alto": 2.4,
+"area": 0.9075,
+"t": 36.0,
+"quien": "powell_stockton/california_814|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 729.25,
+"alto": 4.4,
+"area": 0.785,
+"t": -51.94,
+"quien": "kearny/bank_of_america_555|c_bronce"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 666.62,
+"alto": 17.28,
+"area": 0.7525,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 666.62,
+"alto": 21.12,
+"area": 0.7475,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 666.62,
+"alto": 24.98,
+"area": 0.7475,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 666.62,
+"alto": 28.83,
+"area": 0.7475,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 666.62,
+"alto": 32.68,
+"area": 0.7475,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 666.62,
+"alto": 36.52,
+"area": 0.7475,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 703.98,
+"alto": 14.62,
+"area": 0.74,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 703.98,
+"alto": 18.48,
+"area": 0.74,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 703.98,
+"alto": 22.33,
+"area": 0.74,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 703.98,
+"alto": 26.18,
+"area": 0.74,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 703.98,
+"alto": 30.03,
+"area": 0.74,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 703.98,
+"alto": 33.88,
+"area": 0.74,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 703.98,
+"alto": 37.73,
+"area": 0.74,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 703.98,
+"alto": 10.78,
+"area": 0.7375,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 158.2,
+"alto": -0.22,
+"area": 0.615,
+"t": -18.14,
+"quien": "mark_stanford/mark_patios|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 426.68,
+"alto": 21.05,
+"area": 0.595,
+"t": 37.86,
+"quien": "powell_stockton/stockton_707|c_pintura_vieja"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 666.62,
+"alto": 40.08,
+"area": 0.59,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 216.15,
+"alto": -0.02,
+"area": 0.575,
+"t": -14.66,
+"quien": "mark_stanford/mark_patios|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 282.15,
+"alto": 6.83,
+"area": 0.52,
+"t": -22.37,
+"quien": "mark_stanford/stanford_court|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 591.1,
+"alto": 0.1,
+"area": 0.5,
+"t": 19.74,
+"quien": "old_st_marys/old_torre|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 730.78,
+"alto": 26.7,
+"area": 0.4225,
+"t": 15.91,
+"quien": "kearny/fireman_fund_ke1|c_piedra"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 518.45,
+"alto": 26.23,
+"area": 0.405,
+"t": 50.57,
+"quien": "stockton_grant/sg_720_california|c_ladrillo_pardo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 457.78,
+"alto": 11.68,
+"area": 0.3275,
+"t": -33.57,
+"quien": "stockton_grant/sg_600_california|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 241.53,
+"alto": 9.5,
+"area": 0.29,
+"t": 1000007.0,
+"quien": "fairmont/cuerpo_powell|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 575.85,
+"alto": 2.75,
+"area": 0.2625,
+"t": 14.6,
+"quien": "stockton_grant/sg_sing_chong|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 601.3,
+"alto": 5.28,
+"area": 0.26,
+"t": 25.0,
+"quien": "old_st_marys/old_torre|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 769.88,
+"alto": 4.25,
+"area": 0.2575,
+"t": 34.6,
+"quien": "kearny/casa_ke4|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 575.78,
+"alto": 14.95,
+"area": 0.2575,
+"t": 17.73,
+"quien": "stockton_grant/sg_sing_chong|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -124.12,
+"alto": 0.48,
+"area": 0.2475,
+"t": 16.86,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -74.42,
+"alto": 22.12,
+"area": 0.2375,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 301.53,
+"alto": 0.25,
+"area": 0.2125,
+"t": 20.89,
+"quien": "powell_stockton/university_club|c_pintura_vieja"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 168.8,
+"alto": 11.6,
+"area": 0.2125,
+"t": 1000007.0,
+"quien": "fairmont/portico|c_granito_claro"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -52.38,
+"alto": 23.33,
+"area": 0.2125,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 166.7,
+"alto": 11.35,
+"area": 0.21,
+"t": 1000007.0,
+"quien": "fairmont/portico|c_granito_claro"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 211.2,
+"alto": -0.05,
+"area": 0.21,
+"t": -14.46,
+"quien": "mark_stanford/mark_patios|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 414.62,
+"alto": 19.25,
+"area": 0.1975,
+"t": 36.45,
+"quien": "powell_stockton/stockton_707|c_pintura_vieja"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 267.08,
+"alto": 13.85,
+"area": 0.1975,
+"t": 60.0,
+"quien": "fairmont/cuerpo_powell|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -21.67,
+"alto": 3.1,
+"area": 0.1875,
+"t": 19.0,
+"quien": "catedral/catedral_muro_california|c_prefabricado"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 261.93,
+"alto": 11.83,
+"area": 0.1825,
+"t": 1000007.0,
+"quien": "fairmont/cuerpo_powell|c_terracota"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 597.3,
+"alto": 13.3,
+"area": 0.17,
+"t": -34.65,
+"quien": "plaza/grant_sur|c_ladrillo_pintado"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 551.6,
+"alto": 1.4,
+"area": 0.1675,
+"t": 32.07,
+"quien": "stockton_grant/sg_sing_chong|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 384.73,
+"alto": 14.28,
+"area": 0.1675,
+"t": 37.79,
+"quien": "powell_stockton/california_840|c_pintura_vieja"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 703.98,
+"alto": 40.68,
+"area": 0.1675,
+"t": -10.9,
+"quien": "kearny/international|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -91.67,
+"alto": 21.2,
+"area": 0.16,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -69.62,
+"alto": 22.4,
+"area": 0.1575,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 253.95,
+"alto": 10.93,
+"area": 0.15,
+"t": 1000007.0,
+"quien": "fairmont/cuerpo_powell|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 733.78,
+"alto": 26.9,
+"area": 0.145,
+"t": 1000007.0,
+"quien": "kearny/fireman_fund_ke1|c_piedra"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 457.78,
+"alto": 16.5,
+"area": 0.145,
+"t": -12.12,
+"quien": "stockton_grant/sg_600_california|c_azulejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 82.68,
+"alto": 0.3,
+"area": 0.1425,
+"t": 35.04,
+"quien": "mansion/jardin|mansion_cesped"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 754.65,
+"alto": 1.53,
+"area": 0.135,
+"t": 34.6,
+"quien": "kearny/casa_ke3|c_ladrillo_pardo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 528.45,
+"alto": 28.08,
+"area": 0.135,
+"t": 50.57,
+"quien": "stockton_grant/sg_720_california|c_ladrillo_pardo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 734.38,
+"alto": 2.4,
+"area": 0.1225,
+"t": 44.62,
+"quien": "kearny/fireman_fund_ke1|c_ventana"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 360.65,
+"alto": 2.75,
+"area": 0.11,
+"t": 37.39,
+"quien": "powell_stockton/california_842|c_madera_tabla"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -134.57,
+"alto": 2.15,
+"area": 0.1075,
+"t": 30.8,
+"quien": "catedral/catedral_suelo|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 38.58,
+"alto": 2.1,
+"area": 0.1075,
+"t": -49.82,
+"quien": "masonic/huntington|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 544.08,
+"alto": 2.28,
+"area": 0.1025,
+"t": 50.55,
+"quien": "stockton_grant/sg_720_california|c_ladrillo_pardo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 410.9,
+"alto": -0.22,
+"area": 0.1,
+"t": 14.73,
+"quien": "powell_stockton/stockton_707|c_granito"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 73.62,
+"alto": 3.0,
+"area": 0.1,
+"t": 40.85,
+"quien": "mansion/alas|c_arenisca"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -85.2,
+"alto": 21.6,
+"area": 0.1,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 38.58,
+"alto": 6.0,
+"area": 0.1,
+"t": -49.82,
+"quien": "masonic/huntington|c_ladrillo_rojo"
+},
+{
+"acera": "sur",
+"clase": "hueco",
+"s": 252.62,
+"alto": 5.53,
+"area": 0.095,
+"t": -12.91,
+"quien": "mark_stanford/stanford_court|c_piedra"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 416.62,
+"alto": 2.03,
+"area": 0.0925,
+"t": 36.13,
+"quien": "powell_stockton/stockton_707|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 738.88,
+"alto": 8.2,
+"area": 0.0925,
+"t": 44.84,
+"quien": "kearny/fireman_fund_ke1|c_ventana"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 738.88,
+"alto": 11.75,
+"area": 0.0925,
+"t": 44.84,
+"quien": "kearny/fireman_fund_ke1|c_ventana"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 419.58,
+"alto": 1.45,
+"area": 0.09,
+"t": 36.12,
+"quien": "powell_stockton/stockton_707|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 491.62,
+"alto": 27.6,
+"area": 0.09,
+"t": -29.0,
+"quien": "stockton_grant/sg_600_california|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "hueco",
+"s": 248.43,
+"alto": 5.08,
+"area": 0.09,
+"t": -12.91,
+"quien": "mark_stanford/stanford_court|c_piedra"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 515.12,
+"alto": -0.72,
+"area": 0.0875,
+"t": 19.15,
+"quien": "stockton_grant/sg_720_california|c_prefabricado"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 127.82,
+"alto": 3.55,
+"area": 0.0825,
+"t": 40.8,
+"quien": "mansion/alas|c_arenisca"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 258.1,
+"alto": 11.38,
+"area": 0.0825,
+"t": 1000007.0,
+"quien": "fairmont/cuerpo_powell|c_terracota"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 662.4,
+"alto": 13.38,
+"area": 0.0825,
+"t": -45.6,
+"quien": "kearny/international_bajo|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 738.88,
+"alto": 15.18,
+"area": 0.08,
+"t": 44.84,
+"quien": "kearny/fireman_fund_ke1|c_ventana"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 576.78,
+"alto": 16.03,
+"area": 0.08,
+"t": 19.79,
+"quien": "stockton_grant/sg_sing_chong|c_teja_vidriada"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 575.95,
+"alto": -0.4,
+"area": 0.0775,
+"t": 17.73,
+"quien": "stockton_grant/sg_sing_chong|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 29.03,
+"alto": 13.45,
+"area": 0.0775,
+"t": -49.85,
+"quien": "masonic/huntington|c_ladrillo_rojo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 176.88,
+"alto": 18.25,
+"area": 0.075,
+"t": -49.42,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.88,
+"alto": 18.4,
+"area": 0.075,
+"t": -49.4,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 176.88,
+"alto": 21.5,
+"area": 0.075,
+"t": -49.42,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.88,
+"alto": 21.65,
+"area": 0.075,
+"t": -49.4,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 66.62,
+"alto": 21.62,
+"area": 0.075,
+"t": -48.4,
+"quien": "masonic/california1055|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 176.88,
+"alto": 24.75,
+"area": 0.075,
+"t": -49.42,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.88,
+"alto": 24.9,
+"area": 0.075,
+"t": -49.4,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 176.88,
+"alto": 28.0,
+"area": 0.075,
+"t": -49.42,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.88,
+"alto": 28.15,
+"area": 0.075,
+"t": -49.4,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 176.88,
+"alto": 31.25,
+"area": 0.075,
+"t": -49.42,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.88,
+"alto": 31.4,
+"area": 0.075,
+"t": -49.4,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 176.88,
+"alto": 34.5,
+"area": 0.075,
+"t": -49.42,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.88,
+"alto": 34.65,
+"area": 0.075,
+"t": -49.4,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 176.88,
+"alto": 37.75,
+"area": 0.075,
+"t": -49.42,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.88,
+"alto": 37.9,
+"area": 0.075,
+"t": -49.4,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 448.95,
+"alto": -0.2,
+"area": 0.0725,
+"t": 20.89,
+"quien": "stockton_grant/sg_790_california|c_granito"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 626.28,
+"alto": 6.38,
+"area": 0.0725,
+"t": 32.3,
+"quien": "old_st_marys/old_casa_parroquial|c_ladrillo_rojo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 426.02,
+"alto": 1.33,
+"area": 0.0725,
+"t": -31.92,
+"quien": "powell_stockton/stockton_655|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 29.03,
+"alto": 10.3,
+"area": 0.0725,
+"t": -49.85,
+"quien": "masonic/huntington|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 356.98,
+"alto": -0.15,
+"area": 0.07,
+"t": 22.87,
+"quien": "powell_stockton/california_842|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 625.12,
+"alto": 6.25,
+"area": 0.07,
+"t": 32.3,
+"quien": "old_st_marys/old_casa_parroquial|c_ladrillo_rojo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 176.88,
+"alto": 15.05,
+"area": 0.07,
+"t": -49.42,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -135.62,
+"alto": 0.62,
+"area": 0.0675,
+"t": 16.9,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 736.23,
+"alto": 1.7,
+"area": 0.065,
+"t": 45.0,
+"quien": "kearny/fireman_fund_ke1|c_sillar"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 737.78,
+"alto": 3.15,
+"area": 0.065,
+"t": 44.62,
+"quien": "kearny/fireman_fund_ke1|c_ventana"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 301.48,
+"alto": 1.75,
+"area": 0.065,
+"t": -11.17,
+"quien": "mobiliario/garita|mob_vidrio"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 363.62,
+"alto": -0.3,
+"area": 0.0625,
+"t": 17.61,
+"quien": "powell_stockton/california_842|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 410.48,
+"alto": -0.3,
+"area": 0.0625,
+"t": 14.93,
+"quien": "powell_stockton/california_814|c_granito"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 429.95,
+"alto": -0.45,
+"area": 0.0625,
+"t": 21.24,
+"quien": "powell_stockton/stockton_707|c_granito"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 588.58,
+"alto": 6.08,
+"area": 0.0625,
+"t": 25.3,
+"quien": "old_st_marys/old_iglesia|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 569.45,
+"alto": 21.53,
+"area": 0.0625,
+"t": 13.1,
+"quien": "stockton_grant/sg_sing_chong|c_teja_vidriada"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 576.88,
+"alto": 22.43,
+"area": 0.06,
+"t": 13.18,
+"quien": "stockton_grant/sg_sing_chong|c_teja_vidriada"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 300.08,
+"alto": 1.9,
+"area": 0.06,
+"t": -10.92,
+"quien": "mobiliario/garita|mob_vidrio"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.88,
+"alto": 15.3,
+"area": 0.06,
+"t": -49.4,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 181.33,
+"alto": 18.83,
+"area": 0.06,
+"t": -48.96,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 181.33,
+"alto": 22.08,
+"area": 0.06,
+"t": -48.96,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 181.33,
+"alto": 25.33,
+"area": 0.06,
+"t": -48.96,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 181.33,
+"alto": 28.58,
+"area": 0.06,
+"t": -48.96,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 181.33,
+"alto": 31.83,
+"area": 0.06,
+"t": -48.96,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 181.33,
+"alto": 35.08,
+"area": 0.06,
+"t": -48.96,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 181.33,
+"alto": 38.33,
+"area": 0.06,
+"t": -48.96,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 93.18,
+"alto": 0.33,
+"area": 0.055,
+"t": 13.48,
+"quien": "mansion/verja_muro|c_arenisca"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 168.03,
+"alto": 17.3,
+"area": 0.055,
+"t": -38.33,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 168.03,
+"alto": 20.55,
+"area": 0.055,
+"t": -38.33,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 168.03,
+"alto": 23.8,
+"area": 0.055,
+"t": -38.33,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 168.03,
+"alto": 27.05,
+"area": 0.055,
+"t": -38.33,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 168.03,
+"alto": 30.3,
+"area": 0.055,
+"t": -38.33,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 168.03,
+"alto": 33.55,
+"area": 0.055,
+"t": -38.33,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 168.03,
+"alto": 36.8,
+"area": 0.055,
+"t": -38.33,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 168.03,
+"alto": 40.05,
+"area": 0.055,
+"t": -38.33,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 355.52,
+"alto": 0.38,
+"area": 0.0525,
+"t": 17.37,
+"quien": "powell_stockton/california_842|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 730.98,
+"alto": 1.73,
+"area": 0.0525,
+"t": 45.0,
+"quien": "kearny/fireman_fund_ke1|c_sillar"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 612.03,
+"alto": 13.12,
+"area": 0.0525,
+"t": 27.72,
+"quien": "old_st_marys/old_iglesia|c_piedra"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 626.3,
+"alto": 5.55,
+"area": 0.0525,
+"t": -11.28,
+"quien": "plaza/muro_california|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 351.12,
+"alto": 0.25,
+"area": 0.05,
+"t": 15.22,
+"quien": "powell_stockton/california_842|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 590.68,
+"alto": 11.03,
+"area": 0.05,
+"t": 21.8,
+"quien": "old_st_marys/old_iglesia|c_piedra"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 301.3,
+"alto": 15.57,
+"area": 0.05,
+"t": 49.93,
+"quien": "powell_stockton/university_club|c_pintura_vieja"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -67.97,
+"alto": 22.5,
+"area": 0.05,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 511.7,
+"alto": 8.88,
+"area": 0.05,
+"t": -7.11,
+"quien": "mobiliario/farola_cobra_gris|mob_metal"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 603.35,
+"alto": 9.1,
+"area": 0.05,
+"t": -29.68,
+"quien": "plaza/grant_sur|c_ladrillo_pintado"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 572.98,
+"alto": 21.25,
+"area": 0.0475,
+"t": 1000007.0,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 575.03,
+"alto": 21.5,
+"area": 0.0475,
+"t": 1000007.0,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 618.88,
+"alto": 4.6,
+"area": 0.0475,
+"t": -11.28,
+"quien": "plaza/muro_california|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 739.83,
+"alto": 7.8,
+"area": 0.045,
+"t": 44.84,
+"quien": "kearny/fireman_fund_ke1|c_ventana"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 237.0,
+"alto": 9.05,
+"area": 0.045,
+"t": 7.54,
+"quien": "mobiliario/farola_plana_fairmont|mob_metal"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 739.83,
+"alto": 11.35,
+"area": 0.045,
+"t": 44.84,
+"quien": "kearny/fireman_fund_ke1|c_ventana"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 172.15,
+"alto": 33.58,
+"area": 0.045,
+"t": 45.07,
+"quien": "fairmont/cornisa|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -80.4,
+"alto": 21.8,
+"area": 0.045,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -64.1,
+"alto": 22.7,
+"area": 0.045,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -63.15,
+"alto": 22.75,
+"area": 0.045,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -58.35,
+"alto": 23.0,
+"area": 0.045,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 431.0,
+"alto": 9.0,
+"area": 0.045,
+"t": -7.44,
+"quien": "mobiliario/farola_plana_gris|mob_metal"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 546.43,
+"alto": 13.0,
+"area": 0.045,
+"t": -31.61,
+"quien": "stockton_grant/sg_sing_fat|c_ladrillo_pardo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 35.98,
+"alto": -0.52,
+"area": 0.0425,
+"t": -49.83,
+"quien": "masonic/huntington|c_ladrillo_rojo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 381.48,
+"alto": 2.78,
+"area": 0.0425,
+"t": -32.58,
+"quien": "powell_stockton/california_845|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 507.18,
+"alto": 29.88,
+"area": 0.0425,
+"t": -29.0,
+"quien": "stockton_grant/sg_600_california|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "hueco",
+"s": 299.48,
+"alto": 3.93,
+"area": 0.0425,
+"t": -1000007.0,
+"quien": "mobiliario/farola_plana_larga|mob_metal"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 467.45,
+"alto": 0.25,
+"area": 0.04,
+"t": 26.86,
+"quien": "stockton_grant/sg_790_california|c_granito"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 590.45,
+"alto": 7.38,
+"area": 0.04,
+"t": 21.8,
+"quien": "old_st_marys/old_iglesia|c_piedra"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 739.83,
+"alto": 14.85,
+"area": 0.04,
+"t": 44.84,
+"quien": "kearny/fireman_fund_ke1|c_ventana"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 90.05,
+"alto": 18.38,
+"area": 0.04,
+"t": 1000007.0,
+"quien": "mansion/casa|c_arenisca"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 106.25,
+"alto": 18.48,
+"area": 0.04,
+"t": 1000007.0,
+"quien": "mansion/casa|c_arenisca"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -90.0,
+"alto": 21.33,
+"area": 0.04,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 179.98,
+"alto": 12.05,
+"area": 0.04,
+"t": -49.34,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -128.22,
+"alto": 0.53,
+"area": 0.0375,
+"t": 16.89,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -55.97,
+"alto": 23.15,
+"area": 0.0375,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.5,
+"alto": 6.15,
+"area": 0.0375,
+"t": -23.77,
+"quien": "carteles/carteles_mark|carteles_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 28.28,
+"alto": 13.03,
+"area": 0.0375,
+"t": -49.65,
+"quien": "masonic/huntington|c_ventana"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 176.88,
+"alto": 40.53,
+"area": 0.0375,
+"t": -49.42,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 625.12,
+"alto": 9.65,
+"area": 0.035,
+"t": 32.3,
+"quien": "old_st_marys/old_casa_parroquial|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 626.28,
+"alto": 9.8,
+"area": 0.035,
+"t": 32.3,
+"quien": "old_st_marys/old_casa_parroquial|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 625.12,
+"alto": 12.7,
+"area": 0.035,
+"t": 32.3,
+"quien": "old_st_marys/old_casa_parroquial|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 626.28,
+"alto": 12.85,
+"area": 0.035,
+"t": 32.3,
+"quien": "old_st_marys/old_casa_parroquial|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -56.92,
+"alto": 23.12,
+"area": 0.035,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 187.78,
+"alto": 13.85,
+"area": 0.035,
+"t": -41.95,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 192.23,
+"alto": 14.35,
+"area": 0.035,
+"t": -37.11,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 199.03,
+"alto": 15.15,
+"area": 0.035,
+"t": -35.3,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 771.78,
+"alto": 0.18,
+"area": 0.0325,
+"t": 34.6,
+"quien": "kearny/casa_ke4|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 515.18,
+"alto": 15.93,
+"area": 0.0325,
+"t": 17.66,
+"quien": "stockton_grant/sg_720_california|c_piedra"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 195.88,
+"alto": 0.03,
+"area": 0.0325,
+"t": -13.71,
+"quien": "mark_stanford/mark_patios|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 28.28,
+"alto": 9.88,
+"area": 0.0325,
+"t": -49.65,
+"quien": "masonic/huntington|c_ventana"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 194.58,
+"alto": 14.68,
+"area": 0.0325,
+"t": -35.3,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 177.88,
+"alto": 40.6,
+"area": 0.0325,
+"t": -49.4,
+"quien": "mark_stanford/mark_hopkins|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -114.1,
+"alto": 0.48,
+"area": 0.03,
+"t": 16.95,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -115.6,
+"alto": 0.53,
+"area": 0.03,
+"t": 16.92,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -117.1,
+"alto": 0.58,
+"area": 0.03,
+"t": 16.92,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 556.85,
+"alto": 12.53,
+"area": 0.03,
+"t": 12.36,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 767.25,
+"alto": 13.73,
+"area": 0.03,
+"t": 34.6,
+"quien": "kearny/casa_ke4|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 569.3,
+"alto": 14.83,
+"area": 0.0275,
+"t": 12.25,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -118.85,
+"alto": 0.58,
+"area": 0.025,
+"t": 16.91,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -130.8,
+"alto": 0.62,
+"area": 0.025,
+"t": 16.89,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 317.88,
+"alto": -0.25,
+"area": 0.025,
+"t": -15.27,
+"quien": "powell_stockton/garaje_875|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 347.48,
+"alto": 0.3,
+"area": 0.025,
+"t": -13.98,
+"quien": "powell_stockton/california_851|c_granito"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 515.1,
+"alto": 0.23,
+"area": 0.0225,
+"t": 19.15,
+"quien": "stockton_grant/sg_720_california|c_prefabricado"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -120.03,
+"alto": 0.53,
+"area": 0.0225,
+"t": 16.91,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -129.57,
+"alto": 0.58,
+"area": 0.0225,
+"t": 16.89,
+"quien": "catedral/catedral_suelo|c_lona"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 515.2,
+"alto": 3.93,
+"area": 0.0225,
+"t": 17.67,
+"quien": "stockton_grant/sg_720_california|c_piedra"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 570.2,
+"alto": 17.88,
+"area": 0.0225,
+"t": 12.38,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 611.33,
+"alto": 2.93,
+"area": 0.0225,
+"t": -18.17,
+"quien": "plaza/losa|plaza_arido"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 770.05,
+"alto": 0.18,
+"area": 0.02,
+"t": 34.6,
+"quien": "kearny/casa_ke4|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 135.1,
+"alto": 0.65,
+"area": 0.02,
+"t": 15.6,
+"quien": "mansion/jardin|mansion_cesped"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 403.15,
+"alto": 14.58,
+"area": 0.02,
+"t": 35.99,
+"quien": "powell_stockton/california_814|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 576.23,
+"alto": 18.62,
+"area": 0.02,
+"t": 12.35,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 604.88,
+"alto": 22.95,
+"area": 0.02,
+"t": 17.87,
+"quien": "old_st_marys/old_torre|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 121.03,
+"alto": 11.25,
+"area": 0.02,
+"t": 1000007.0,
+"quien": "mansion/alas|c_arenisca"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": 125.03,
+"alto": 11.25,
+"area": 0.02,
+"t": 1000007.0,
+"quien": "mansion/alas|c_arenisca"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 561.48,
+"alto": 15.85,
+"area": 0.02,
+"t": -31.94,
+"quien": "stockton_grant/sg_sing_fat|c_ladrillo_pardo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 588.08,
+"alto": 7.45,
+"area": 0.0175,
+"t": 49.97,
+"quien": "old_st_marys/old_iglesia|c_piedra"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 575.78,
+"alto": 11.18,
+"area": 0.0175,
+"t": 14.9,
+"quien": "stockton_grant/sg_sing_chong|c_ladrillo_crema"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 604.98,
+"alto": 14.95,
+"area": 0.0175,
+"t": 17.87,
+"quien": "old_st_marys/old_torre|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 597.73,
+"alto": 22.08,
+"area": 0.0175,
+"t": 17.87,
+"quien": "old_st_marys/old_torre|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -121.8,
+"alto": 19.73,
+"area": 0.0175,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 209.68,
+"alto": 0.07,
+"area": 0.0175,
+"t": -14.55,
+"quien": "mark_stanford/mark_patios|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 71.05,
+"alto": 1.8,
+"area": 0.015,
+"t": 15.05,
+"quien": "mansion/muro_cushman|c_pintura_vieja"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 597.65,
+"alto": 14.05,
+"area": 0.015,
+"t": 17.87,
+"quien": "old_st_marys/old_torre|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 168.43,
+"alto": 28.75,
+"area": 0.015,
+"t": 46.07,
+"quien": "fairmont/mason|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 169.9,
+"alto": 29.03,
+"area": 0.015,
+"t": 46.05,
+"quien": "fairmont/mason|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -43.28,
+"alto": 36.6,
+"area": 0.015,
+"t": 31.54,
+"quien": "catedral/catedral_fachada_este|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -119.72,
+"alto": 19.83,
+"area": 0.015,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -116.97,
+"alto": 19.98,
+"area": 0.015,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -114.92,
+"alto": 20.08,
+"area": 0.015,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -112.17,
+"alto": 20.23,
+"area": 0.015,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 450.5,
+"alto": 9.0,
+"area": 0.0125,
+"t": 7.04,
+"quien": "mobiliario/farola_cobra_gris|mob_metal"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 576.88,
+"alto": 11.75,
+"area": 0.0125,
+"t": 12.96,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 318.73,
+"alto": 20.68,
+"area": 0.0125,
+"t": 17.67,
+"quien": "powell_stockton/university_club|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 515.23,
+"alto": 24.88,
+"area": 0.0125,
+"t": 32.85,
+"quien": "stockton_grant/sg_720_california|c_ladrillo_klinker"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -118.72,
+"alto": 19.88,
+"area": 0.0125,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -113.92,
+"alto": 20.12,
+"area": 0.0125,
+"t": 28.95,
+"quien": "catedral/catedral_cuerpo|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 624.53,
+"alto": 5.33,
+"area": 0.0125,
+"t": -11.28,
+"quien": "plaza/muro_california|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 612.12,
+"alto": 11.7,
+"area": 0.0125,
+"t": -9.61,
+"quien": "mobiliario/poste_bocinas|mob_metal"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 567.0,
+"alto": 16.23,
+"area": 0.0125,
+"t": -8.1,
+"quien": "stockton_grant/sg_sing_fat|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 769.05,
+"alto": 0.12,
+"area": 0.01,
+"t": 34.6,
+"quien": "kearny/casa_ke4|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 772.75,
+"alto": 0.18,
+"area": 0.01,
+"t": 34.6,
+"quien": "kearny/casa_ke4|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 517.08,
+"alto": 0.85,
+"area": 0.01,
+"t": 50.58,
+"quien": "stockton_grant/sg_720_california|c_ladrillo_pardo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 597.55,
+"alto": 7.33,
+"area": 0.01,
+"t": 17.87,
+"quien": "old_st_marys/old_torre|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 453.78,
+"alto": 19.05,
+"area": 0.01,
+"t": 28.37,
+"quien": "stockton_grant/sg_790_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 458.6,
+"alto": 19.9,
+"area": 0.01,
+"t": 28.36,
+"quien": "stockton_grant/sg_790_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 574.08,
+"alto": 24.1,
+"area": 0.01,
+"t": 17.61,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 597.8,
+"alto": 27.48,
+"area": 0.01,
+"t": 17.87,
+"quien": "old_st_marys/old_torre|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 604.8,
+"alto": 28.33,
+"area": 0.01,
+"t": 17.87,
+"quien": "old_st_marys/old_torre|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 238.08,
+"alto": 36.68,
+"area": 0.01,
+"t": 16.25,
+"quien": "fairmont/norte_este|c_terracota"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 338.48,
+"alto": 0.3,
+"area": 0.01,
+"t": -38.17,
+"quien": "powell_stockton/garaje_875|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 282.15,
+"alto": 1.68,
+"area": 0.01,
+"t": -12.96,
+"quien": "mark_stanford/mark_muros|c_piedra"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 613.23,
+"alto": 3.48,
+"area": 0.01,
+"t": -38.42,
+"quien": "plaza/cespedes|plaza_cesped"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 591.7,
+"alto": 13.78,
+"area": 0.01,
+"t": -28.6,
+"quien": "plaza/grant562|c_estuco_viejo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 457.15,
+"alto": 18.35,
+"area": 0.01,
+"t": -28.92,
+"quien": "stockton_grant/sg_600_california|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": -50.45,
+"alto": 21.93,
+"area": 0.01,
+"t": -33.16,
+"quien": "masonic/masonic_temple|c_cubierta"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 390.88,
+"alto": 0.43,
+"area": 0.0075,
+"t": 16.08,
+"quien": "powell_stockton/california_814|c_granito"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 357.35,
+"alto": 2.12,
+"area": 0.0075,
+"t": 23.31,
+"quien": "powell_stockton/california_842|c_madera_tabla"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 766.12,
+"alto": 3.98,
+"area": 0.0075,
+"t": 34.6,
+"quien": "kearny/casa_ke4|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 515.23,
+"alto": 5.03,
+"area": 0.0075,
+"t": 32.85,
+"quien": "stockton_grant/sg_720_california|c_ladrillo_klinker"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 589.28,
+"alto": 5.43,
+"area": 0.0075,
+"t": 25.3,
+"quien": "old_st_marys/old_iglesia|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 589.88,
+"alto": 5.48,
+"area": 0.0075,
+"t": 25.3,
+"quien": "old_st_marys/old_iglesia|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 347.62,
+"alto": 6.43,
+"area": 0.0075,
+"t": 30.12,
+"quien": "powell_stockton/california_842|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 350.68,
+"alto": 6.93,
+"area": 0.0075,
+"t": 31.18,
+"quien": "powell_stockton/california_842|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 605.03,
+"alto": 8.22,
+"area": 0.0075,
+"t": 17.87,
+"quien": "old_st_marys/old_torre|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 340.0,
+"alto": 8.9,
+"area": 0.0075,
+"t": 7.04,
+"quien": "mobiliario/farola_cobra_gris|mob_metal"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 400.0,
+"alto": 8.9,
+"area": 0.0075,
+"t": 7.04,
+"quien": "mobiliario/farola_cobra_gris|mob_metal"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 705.0,
+"alto": 9.1,
+"area": 0.0075,
+"t": 7.03,
+"quien": "mobiliario/farola_cobra_gris|mob_metal"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 394.35,
+"alto": 13.1,
+"area": 0.0075,
+"t": 36.01,
+"quien": "powell_stockton/california_814|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 409.23,
+"alto": 15.62,
+"area": 0.0075,
+"t": 22.16,
+"quien": "powell_stockton/california_814|c_pintura_vieja"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 569.23,
+"alto": 17.9,
+"area": 0.0075,
+"t": 12.91,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 577.12,
+"alto": 18.8,
+"area": 0.0075,
+"t": 12.91,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -29.55,
+"alto": 4.65,
+"area": 0.0075,
+"t": 1000007.0,
+"quien": "catedral/catedral_muro_california|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -26.15,
+"alto": 4.8,
+"area": 0.0075,
+"t": 1000007.0,
+"quien": "catedral/catedral_muro_california|c_hormigon_tablas"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -25.6,
+"alto": 4.85,
+"area": 0.0075,
+"t": 1000007.0,
+"quien": "catedral/catedral_muro_california|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 281.58,
+"alto": 1.62,
+"area": 0.0075,
+"t": -12.97,
+"quien": "mark_stanford/mark_muros|c_piedra"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 665.28,
+"alto": 13.7,
+"area": 0.0075,
+"t": -45.61,
+"quien": "kearny/international_bajo|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 592.18,
+"alto": 13.83,
+"area": 0.0075,
+"t": -28.6,
+"quien": "plaza/grant562|c_estuco_viejo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 592.62,
+"alto": 13.88,
+"area": 0.0075,
+"t": -28.6,
+"quien": "plaza/grant562|c_estuco_viejo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 566.28,
+"alto": 16.2,
+"area": 0.0075,
+"t": -8.58,
+"quien": "stockton_grant/sg_sing_fat|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 577.83,
+"alto": 17.8,
+"area": 0.0075,
+"t": -8.58,
+"quien": "stockton_grant/sg_sing_fat|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 575.43,
+"alto": 21.05,
+"area": 0.0075,
+"t": -10.97,
+"quien": "stockton_grant/sg_sing_fat|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": -51.38,
+"alto": 21.88,
+"area": 0.0075,
+"t": -33.96,
+"quien": "masonic/masonic_temple|c_cubierta"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 569.28,
+"alto": 22.9,
+"area": 0.0075,
+"t": -11.5,
+"quien": "stockton_grant/sg_sing_fat|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 574.83,
+"alto": 23.7,
+"area": 0.0075,
+"t": -11.5,
+"quien": "stockton_grant/sg_sing_fat|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 569.78,
+"alto": 25.15,
+"area": 0.0075,
+"t": -11.96,
+"quien": "stockton_grant/sg_sing_fat|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 574.33,
+"alto": 25.8,
+"area": 0.0075,
+"t": -11.96,
+"quien": "stockton_grant/sg_sing_fat|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 389.68,
+"alto": 31.33,
+"area": 0.0075,
+"t": -29.72,
+"quien": "powell_stockton/california_845|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 280.62,
+"alto": 33.77,
+"area": 0.0075,
+"t": -30.34,
+"quien": "mark_stanford/stanford_court|c_piedra"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 26.53,
+"alto": 40.88,
+"area": 0.0075,
+"t": -49.86,
+"quien": "masonic/huntington|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 156.78,
+"alto": 0.3,
+"area": 0.005,
+"t": 36.04,
+"quien": "fairmont/explanada|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 420.73,
+"alto": 2.55,
+"area": 0.005,
+"t": 36.11,
+"quien": "powell_stockton/stockton_707|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 427.95,
+"alto": 2.83,
+"area": 0.005,
+"t": 37.39,
+"quien": "powell_stockton/stockton_707|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 764.15,
+"alto": 3.28,
+"area": 0.005,
+"t": 34.6,
+"quien": "kearny/casa_ke4|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 601.75,
+"alto": 3.78,
+"area": 0.005,
+"t": 25.0,
+"quien": "old_st_marys/old_torre|c_ladrillo_rojo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 765.45,
+"alto": 3.93,
+"area": 0.005,
+"t": 34.6,
+"quien": "kearny/casa_ke4|c_estuco"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 517.05,
+"alto": 5.8,
+"area": 0.005,
+"t": 50.58,
+"quien": "stockton_grant/sg_720_california|c_ladrillo_pardo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 450.85,
+"alto": 5.98,
+"area": 0.005,
+"t": 28.37,
+"quien": "stockton_grant/sg_790_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 505.03,
+"alto": 8.95,
+"area": 0.005,
+"t": 7.04,
+"quien": "mobiliario/farola_cobra_gris|mob_metal"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 567.0,
+"alto": 8.98,
+"area": 0.005,
+"t": 7.91,
+"quien": "mobiliario/farola_cobra_gris|mob_metal"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 450.85,
+"alto": 9.18,
+"area": 0.005,
+"t": 28.37,
+"quien": "stockton_grant/sg_790_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 450.85,
+"alto": 12.38,
+"area": 0.005,
+"t": 28.37,
+"quien": "stockton_grant/sg_790_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 282.15,
+"alto": 15.07,
+"area": 0.005,
+"t": 25.37,
+"quien": "fairmont/cuerpo_powell|c_hormigon"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 450.85,
+"alto": 15.38,
+"area": 0.005,
+"t": 28.37,
+"quien": "stockton_grant/sg_790_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 450.1,
+"alto": 18.53,
+"area": 0.005,
+"t": 28.37,
+"quien": "stockton_grant/sg_790_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 450.5,
+"alto": 18.58,
+"area": 0.005,
+"t": 28.37,
+"quien": "stockton_grant/sg_790_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 450.9,
+"alto": 18.62,
+"area": 0.005,
+"t": 28.37,
+"quien": "stockton_grant/sg_790_california|c_estuco_viejo"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": -19.6,
+"alto": 18.68,
+"area": 0.005,
+"t": 34.39,
+"quien": "catedral/catedral_cathedral_house|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 411.77,
+"alto": 18.8,
+"area": 0.005,
+"t": 17.34,
+"quien": "powell_stockton/stockton_707|c_pintura_vieja"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 570.5,
+"alto": 21.5,
+"area": 0.005,
+"t": 12.36,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 575.78,
+"alto": 22.1,
+"area": 0.005,
+"t": 12.34,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 571.15,
+"alto": 24.05,
+"area": 0.005,
+"t": 14.81,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 515.23,
+"alto": 24.15,
+"area": 0.005,
+"t": 32.85,
+"quien": "stockton_grant/sg_720_california|c_ladrillo_klinker"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 575.2,
+"alto": 24.58,
+"area": 0.005,
+"t": 14.81,
+"quien": "stockton_grant/sg_sing_chong|c_pintura"
+},
+{
+"acera": "norte",
+"clase": "reves",
+"s": 168.6,
+"alto": 29.18,
+"area": 0.005,
+"t": 45.83,
+"quien": "fairmont/mason|c_terracota"
+},
+{
+"acera": "norte",
+"clase": "hueco",
+"s": -27.3,
+"alto": 4.78,
+"area": 0.005,
+"t": 1000007.0,
+"quien": "catedral/catedral_muro_california|c_hormigon_tablas"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 10.6,
+"alto": -0.68,
+"area": 0.005,
+"t": -49.9,
+"quien": "masonic/huntington|c_ladrillo_rojo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 705.35,
+"alto": 0.83,
+"area": 0.005,
+"t": -19.54,
+"quien": "kearny/calle_1979|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 612.95,
+"alto": 3.17,
+"area": 0.005,
+"t": -20.6,
+"quien": "plaza/losa|plaza_arido"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 612.15,
+"alto": 3.28,
+"area": 0.005,
+"t": -32.63,
+"quien": "plaza/cespedes|plaza_cesped"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 620.25,
+"alto": 4.78,
+"area": 0.005,
+"t": -11.28,
+"quien": "plaza/muro_california|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 299.6,
+"alto": 8.47,
+"area": 0.005,
+"t": -7.34,
+"quien": "mobiliario/farola_plana_larga|mob_metal"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 587.5,
+"alto": 9.73,
+"area": 0.005,
+"t": -7.78,
+"quien": "mobiliario/esq_grant_se|mob_metal"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 545.12,
+"alto": 12.8,
+"area": 0.005,
+"t": -31.58,
+"quien": "stockton_grant/sg_sing_fat|c_ladrillo_pardo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 664.6,
+"alto": 13.62,
+"area": 0.005,
+"t": -45.61,
+"quien": "kearny/international_bajo|c_hormigon"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 558.2,
+"alto": 15.25,
+"area": 0.005,
+"t": -31.87,
+"quien": "stockton_grant/sg_sing_fat|c_ladrillo_pardo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 560.25,
+"alto": 15.62,
+"area": 0.005,
+"t": -31.92,
+"quien": "stockton_grant/sg_sing_fat|c_ladrillo_pardo"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 568.7,
+"alto": 20.05,
+"area": 0.005,
+"t": -11.19,
+"quien": "stockton_grant/sg_sing_fat|c_pintura"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 55.6,
+"alto": 20.78,
+"area": 0.005,
+"t": -20.9,
+"quien": "masonic/california1055|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": -52.3,
+"alto": 21.83,
+"area": 0.005,
+"t": -34.76,
+"quien": "masonic/masonic_temple|c_cubierta"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": -49.6,
+"alto": 21.98,
+"area": 0.005,
+"t": -31.58,
+"quien": "masonic/masonic_temple|c_cubierta"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 534.7,
+"alto": 33.9,
+"area": 0.005,
+"t": -29.85,
+"quien": "stockton_grant/sg_600_california|c_estuco"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 428.35,
+"alto": 40.53,
+"area": 0.005,
+"t": -50.91,
+"quien": "powell_stockton/stockton_645|c_pintura_vieja"
+},
+{
+"acera": "sur",
+"clase": "reves",
+"s": 428.75,
+"alto": 40.58,
+"area": 0.005,
+"t": -50.99,
+"quien": "powell_stockton/stockton_645|c_pintura_vieja"
+},
+{
+"acera": "sur",
+"clase": "hueco",
+"s": 531.45,
+"alto": 5.73,
+"area": 0.005,
+"t": -16.15,
+"quien": "stockton_grant/sg_600_california|c_estuco"
+}
+]

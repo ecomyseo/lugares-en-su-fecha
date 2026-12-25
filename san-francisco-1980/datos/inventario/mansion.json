@@ -1,0 +1,6080 @@
+[
+ {
+  "id": "MF-001",
+  "tipo": "edificio",
+  "nombre": "Mansión James C. Flood (Pacific-Union Club), 1000 California St",
+  "poligono": [
+   [
+    -188.9,
+    56.36
+   ],
+   [
+    -187.22,
+    46.55
+   ],
+   [
+    -182.39,
+    47.36
+   ],
+   [
+    -179.66,
+    31.07
+   ],
+   [
+    -169.86,
+    32.71
+   ],
+   [
+    -169.7,
+    31.74
+   ],
+   [
+    -168.15,
+    30.78
+   ],
+   [
+    -166.32,
+    28.56
+   ],
+   [
+    -165.33,
+    25.72
+   ],
+   [
+    -165.21,
+    24.35
+   ],
+   [
+    -165.75,
+    22.11
+   ],
+   [
+    -165.88,
+    21.55
+   ],
+   [
+    -167.6,
+    18.83
+   ],
+   [
+    -167.46,
+    17.97
+   ],
+   [
+    -177.19,
+    16.34
+   ],
+   [
+    -175.64,
+    7.13
+   ],
+   [
+    -184.36,
+    5.67
+   ],
+   [
+    -183.35,
+    -0.49
+   ],
+   [
+    -188.22,
+    -1.29
+   ],
+   [
+    -188.09,
+    -2.12
+   ],
+   [
+    -188.69,
+    -2.22
+   ],
+   [
+    -187.15,
+    -11.64
+   ],
+   [
+    -187.54,
+    -11.7
+   ],
+   [
+    -192.06,
+    -12.46
+   ],
+   [
+    -192.46,
+    -12.53
+   ],
+   [
+    -193.99,
+    -3.09
+   ],
+   [
+    -195.06,
+    -3.26
+   ],
+   [
+    -195.19,
+    -2.48
+   ],
+   [
+    -199.69,
+    -3.22
+   ],
+   [
+    -200.7,
+    2.93
+   ],
+   [
+    -209.55,
+    1.45
+   ],
+   [
+    -211.08,
+    10.6
+   ],
+   [
+    -220.84,
+    8.98
+   ],
+   [
+    -221.0,
+    9.96
+   ],
+   [
+    -222.23,
+    10.66
+   ],
+   [
+    -223.79,
+    12.34
+   ],
+   [
+    -225.15,
+    15.4
+   ],
+   [
+    -225.34,
+    17.61
+   ],
+   [
+    -224.56,
+    20.7
+   ],
+   [
+    -223.1,
+    22.85
+   ],
+   [
+    -223.23,
+    23.66
+   ],
+   [
+    -213.55,
+    25.28
+   ],
+   [
+    -216.3,
+    41.68
+   ],
+   [
+    -203.45,
+    43.83
+   ],
+   [
+    -205.12,
+    53.58
+   ],
+   [
+    -191.2,
+    55.96
+   ]
+  ],
+  "alto_m": 18.0,
+  "ancho_m": 60.7,
+  "giro": 0,
+  "descripcion": "Arenisca marrón rojiza de Connecticut (#8A5E50 en sombra, #A57563 al sol). 1886 (Augustus Laver), rehecha 1909-1912 (Willis Polk). Tres plantas sobre basamento. Ver ficha.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   }
+  ]
+ },
+ {
+  "id": "MF-002",
+  "tipo": "escalera",
+  "nombre": "Escalinata principal de California",
+  "poligono": [
+   [
+    -192.97,
+    -12.65
+   ],
+   [
+    -186.26,
+    -11.54
+   ],
+   [
+    -187.93,
+    -1.48
+   ],
+   [
+    -194.64,
+    -2.58
+   ]
+  ],
+  "alto_m": 4.5,
+  "ancho_m": 6.0,
+  "giro": 0,
+  "descripcion": "Arenisca. Tramo bajo de unos 9 peldaños, descansillo y tramo alto de unos 19, más estrecho (unos 5 m), entre muretes inclinados. Barandillas laterales de bronce verde.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Escalinata y entrada",
+    "url": "https://commons.wikimedia.org/wiki/File:Pacific-Union_Club.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-003",
+  "tipo": "barandilla",
+  "nombre": "Pasamanos central de la escalinata",
+  "linea": [
+   [
+    -189.68,
+    -11.7
+   ],
+   [
+    -191.2,
+    -2.52
+   ]
+  ],
+  "alto_m": 0.9,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Tubo metálico en el eje. No se ha podido ver en 1980: parece añadido moderno; no ponerlo salvo confirmación.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Escalinata y entrada",
+    "url": "https://commons.wikimedia.org/wiki/File:Pacific-Union_Club.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-004",
+  "tipo": "edificio",
+  "nombre": "Pórtico de entrada (porche de columnas pareadas)",
+  "poligono": [
+   [
+    -199.7,
+    -3.22
+   ],
+   [
+    -183.32,
+    -0.51
+   ],
+   [
+    -184.35,
+    5.7
+   ],
+   [
+    -200.73,
+    3.0
+   ]
+  ],
+  "alto_m": 12.0,
+  "ancho_m": 16.6,
+  "giro": 0,
+  "descripcion": "Tres vanos; cuatro grupos de pilares cuadrados pareados sobre pedestales; entablamento dórico con triglifos; encima terraza con balaustrada. Techo interior crema (#D9D4BE).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS, entrada principal",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Main_Entrance_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-2.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   },
+   {
+    "que": "Escalinata y entrada",
+    "url": "https://commons.wikimedia.org/wiki/File:Pacific-Union_Club.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-005",
+  "tipo": "edificio",
+  "nombre": "Ala semicircular oeste (Polk)",
+  "poligono": [
+   [
+    -224.03,
+    8.47
+   ],
+   [
+    -211.11,
+    10.61
+   ],
+   [
+    -213.54,
+    25.31
+   ],
+   [
+    -226.46,
+    23.17
+   ]
+  ],
+  "alto_m": 10.0,
+  "ancho_m": 13.1,
+  "giro": 0,
+  "descripcion": "Una planta alta sobre basamento, remate en semicírculo, parapeto con paños de balaustres sobre cada ventana. Ventanas de medio punto con frontón plano y clave.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-006",
+  "tipo": "edificio",
+  "nombre": "Ala semicircular este (Polk, lado Mason)",
+  "poligono": [
+   [
+    -177.18,
+    16.32
+   ],
+   [
+    -164.16,
+    18.47
+   ],
+   [
+    -166.61,
+    33.27
+   ],
+   [
+    -179.63,
+    31.11
+   ]
+  ],
+  "alto_m": 10.0,
+  "ancho_m": 13.2,
+  "giro": 0,
+  "descripcion": "Igual que la oeste: cuatro ventanas visibles, pilastras, cornisa propia y azotea plana con parapeto.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-007",
+  "tipo": "otro",
+  "nombre": "Chimenea de cubierta 1",
+  "x": -200.97,
+  "y": 7.52,
+  "alto_m": 3.0,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Fuste cuadrado de arenisca con pilastrillas y sombrerete con cornisa. Sobresale por encima de la balaustrada.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-008",
+  "tipo": "otro",
+  "nombre": "Chimenea de cubierta 2",
+  "x": -181.9,
+  "y": 8.64,
+  "alto_m": 3.6,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Fuste cuadrado de arenisca con pilastrillas y sombrerete con cornisa. Sobresale por encima de la balaustrada.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-009",
+  "tipo": "otro",
+  "nombre": "Chimenea de cubierta 3",
+  "x": -206.2,
+  "y": 33.01,
+  "alto_m": 3.0,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Fuste cuadrado de arenisca con pilastrillas y sombrerete con cornisa. Sobresale por encima de la balaustrada.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-010",
+  "tipo": "otro",
+  "nombre": "Chimenea de cubierta 4",
+  "x": -184.82,
+  "y": 38.57,
+  "alto_m": 3.0,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Fuste cuadrado de arenisca con pilastrillas y sombrerete con cornisa. Sobresale por encima de la balaustrada.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-011",
+  "tipo": "otro",
+  "nombre": "Chimenea de cubierta 5",
+  "x": -195.36,
+  "y": 22.64,
+  "alto_m": 3.0,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Fuste cuadrado de arenisca con pilastrillas y sombrerete con cornisa. Sobresale por encima de la balaustrada.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-012",
+  "tipo": "mastil",
+  "nombre": "Mástil de la cubierta de la mansión",
+  "x": -197.68,
+  "y": 6.03,
+  "alto_m": 12.0,
+  "ancho_m": 0.2,
+  "giro": 0,
+  "descripcion": "Palo blanco delgado con remate esférico, sobre la azotea, junto al frente sur, algo al oeste del eje.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-013",
+  "tipo": "bandera",
+  "nombre": "Bandera de EE. UU. en la mansión",
+  "x": -197.68,
+  "y": 6.03,
+  "alto_m": 1.8,
+  "ancho_m": 2.9,
+  "giro": 0,
+  "descripcion": "Barras y estrellas en el mástil de la cubierta. Izada o no según el día.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-014",
+  "tipo": "farola",
+  "nombre": "Farola de globo de la escalinata",
+  "x": -194.04,
+  "y": -3.7,
+  "alto_m": 2.6,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Fuste estriado de bronce verde (#4F7A66) con base de hojas y un globo blanco opal.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS, entrada principal",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Main_Entrance_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-2.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Escalinata y entrada",
+    "url": "https://commons.wikimedia.org/wiki/File:Pacific-Union_Club.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-015",
+  "tipo": "farola",
+  "nombre": "Farola de globo de la escalinata",
+  "x": -188.13,
+  "y": -2.72,
+  "alto_m": 2.6,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Fuste estriado de bronce verde (#4F7A66) con base de hojas y un globo blanco opal.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS, entrada principal",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Main_Entrance_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-2.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Escalinata y entrada",
+    "url": "https://commons.wikimedia.org/wiki/File:Pacific-Union_Club.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-016",
+  "tipo": "farola",
+  "nombre": "Farol colgante del porche",
+  "x": -191.61,
+  "y": -0.06,
+  "alto_m": 1.4,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Farol hexagonal de bronce oscuro colgado con cadena del techo del porche, ante la puerta.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Escalinata y entrada",
+    "url": "https://commons.wikimedia.org/wiki/File:Pacific-Union_Club.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-017",
+  "tipo": "otro",
+  "nombre": "Puerta principal y cancela de madera (n.º 1000)",
+  "x": -192.32,
+  "y": 4.28,
+  "alto_m": 4.2,
+  "ancho_m": 3.6,
+  "giro": 0,
+  "descripcion": "Arco de medio punto profundo; cancela acristalada de caoba (#3A1F1A) con plaquita dorada 1000. La cancela no está comprobada para 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Escalinata y entrada",
+    "url": "https://commons.wikimedia.org/wiki/File:Pacific-Union_Club.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   }
+  ]
+ },
+ {
+  "id": "MF-018",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (California)",
+  "x": -218.48,
+  "y": -18.39,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Arenisca: zócalo, fuste con panel rehundido, capitel moldurado y bloque prismático encima.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-019",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (California)",
+  "x": -210.29,
+  "y": -17.03,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Arenisca: zócalo, fuste con panel rehundido, capitel moldurado y bloque prismático encima.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-020",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (California)",
+  "x": -202.0,
+  "y": -15.66,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Arenisca: zócalo, fuste con panel rehundido, capitel moldurado y bloque prismático encima.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-021",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (California)",
+  "x": -193.71,
+  "y": -14.29,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Arenisca: zócalo, fuste con panel rehundido, capitel moldurado y bloque prismático encima.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-022",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (California)",
+  "x": -185.03,
+  "y": -12.86,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Arenisca: zócalo, fuste con panel rehundido, capitel moldurado y bloque prismático encima.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-023",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (California)",
+  "x": -177.53,
+  "y": -11.62,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Arenisca: zócalo, fuste con panel rehundido, capitel moldurado y bloque prismático encima.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-024",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (California)",
+  "x": -170.03,
+  "y": -10.38,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Arenisca: zócalo, fuste con panel rehundido, capitel moldurado y bloque prismático encima.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-025",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (California)",
+  "x": -162.54,
+  "y": -9.14,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Arenisca: zócalo, fuste con panel rehundido, capitel moldurado y bloque prismático encima.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-026",
+  "tipo": "verja",
+  "nombre": "Pilar grande de esquina California con Mason",
+  "x": -155.33,
+  "y": -7.95,
+  "alto_m": 2.5,
+  "ancho_m": 0.95,
+  "giro": 0,
+  "descripcion": "Pilar de esquina más alto y ancho que los demás, mismo perfil.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-027",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (Mason)",
+  "x": -156.74,
+  "y": 1.15,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Igual que los de California.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-028",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (Mason)",
+  "x": -158.25,
+  "y": 10.32,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Igual que los de California.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-029",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (Mason)",
+  "x": -159.75,
+  "y": 19.4,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Igual que los de California.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-030",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (Mason)",
+  "x": -161.3,
+  "y": 28.77,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Igual que los de California.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-031",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (Mason)",
+  "x": -162.85,
+  "y": 38.15,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Igual que los de California.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-032",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (Mason)",
+  "x": -164.4,
+  "y": 47.52,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Igual que los de California.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-033",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (Mason)",
+  "x": -165.95,
+  "y": 56.89,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Igual que los de California.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-034",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (Mason)",
+  "x": -167.42,
+  "y": 65.77,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Igual que los de California.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-035",
+  "tipo": "verja",
+  "nombre": "Pilar de la verja (Mason)",
+  "x": -168.76,
+  "y": 73.86,
+  "alto_m": 1.75,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Igual que los de California.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-036",
+  "tipo": "verja",
+  "nombre": "Tramo de verja California oeste",
+  "linea": [
+   [
+    -218.48,
+    -18.39
+   ],
+   [
+    -210.29,
+    -17.03
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-037",
+  "tipo": "verja",
+  "nombre": "Tramo de verja California oeste",
+  "linea": [
+   [
+    -210.29,
+    -17.03
+   ],
+   [
+    -202.0,
+    -15.66
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-038",
+  "tipo": "verja",
+  "nombre": "Tramo de verja California oeste",
+  "linea": [
+   [
+    -202.0,
+    -15.66
+   ],
+   [
+    -193.71,
+    -14.29
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-039",
+  "tipo": "verja",
+  "nombre": "Tramo de verja California este",
+  "linea": [
+   [
+    -185.03,
+    -12.86
+   ],
+   [
+    -177.53,
+    -11.62
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-040",
+  "tipo": "verja",
+  "nombre": "Tramo de verja California este",
+  "linea": [
+   [
+    -177.53,
+    -11.62
+   ],
+   [
+    -170.03,
+    -10.38
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-041",
+  "tipo": "verja",
+  "nombre": "Tramo de verja California este",
+  "linea": [
+   [
+    -170.03,
+    -10.38
+   ],
+   [
+    -162.54,
+    -9.14
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-042",
+  "tipo": "verja",
+  "nombre": "Tramo de verja California este",
+  "linea": [
+   [
+    -162.54,
+    -9.14
+   ],
+   [
+    -155.33,
+    -7.95
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-043",
+  "tipo": "verja",
+  "nombre": "Tramo de verja Mason",
+  "linea": [
+   [
+    -155.24,
+    -7.93
+   ],
+   [
+    -156.74,
+    1.15
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-044",
+  "tipo": "verja",
+  "nombre": "Tramo de verja Mason",
+  "linea": [
+   [
+    -156.74,
+    1.15
+   ],
+   [
+    -158.25,
+    10.32
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-045",
+  "tipo": "verja",
+  "nombre": "Tramo de verja Mason",
+  "linea": [
+   [
+    -158.25,
+    10.32
+   ],
+   [
+    -159.75,
+    19.4
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-046",
+  "tipo": "verja",
+  "nombre": "Tramo de verja Mason",
+  "linea": [
+   [
+    -159.75,
+    19.4
+   ],
+   [
+    -161.3,
+    28.77
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-047",
+  "tipo": "verja",
+  "nombre": "Tramo de verja Mason",
+  "linea": [
+   [
+    -161.3,
+    28.77
+   ],
+   [
+    -162.85,
+    38.15
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-048",
+  "tipo": "verja",
+  "nombre": "Tramo de verja Mason",
+  "linea": [
+   [
+    -162.85,
+    38.15
+   ],
+   [
+    -164.4,
+    47.52
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-049",
+  "tipo": "verja",
+  "nombre": "Tramo de verja Mason",
+  "linea": [
+   [
+    -164.4,
+    47.52
+   ],
+   [
+    -165.95,
+    56.89
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-050",
+  "tipo": "verja",
+  "nombre": "Tramo de verja Mason",
+  "linea": [
+   [
+    -165.95,
+    56.89
+   ],
+   [
+    -167.42,
+    65.77
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-051",
+  "tipo": "verja",
+  "nombre": "Tramo de verja Mason",
+  "linea": [
+   [
+    -167.42,
+    65.77
+   ],
+   [
+    -168.76,
+    73.86
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   },
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-052",
+  "tipo": "verja",
+  "nombre": "Portezuela de bronce junto a la escalinata",
+  "linea": [
+   [
+    -193.83,
+    -13.6
+   ],
+   [
+    -192.84,
+    -13.44
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   }
+  ]
+ },
+ {
+  "id": "MF-053",
+  "tipo": "verja",
+  "nombre": "Portezuela de bronce junto a la escalinata",
+  "linea": [
+   [
+    -186.13,
+    -12.33
+   ],
+   [
+    -185.15,
+    -12.16
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   }
+  ]
+ },
+ {
+  "id": "MF-054",
+  "tipo": "verja",
+  "nombre": "Verja de Sacramento (lado norte)",
+  "linea": [
+   [
+    -232.02,
+    63.5
+   ],
+   [
+    -168.78,
+    73.96
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.35,
+  "giro": 0,
+  "descripcion": "Murete de arenisca de 0,85 m (zócalo, sillar y albardilla con bocel) y paños de bronce de 0,42 m: círculos entrelazados con roleos, hojas de acanto, capullos y cintas estriadas; pasamanos liso de tubo arriba. Pátina verde apagada (#6E8F7E).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-055",
+  "tipo": "muro",
+  "nombre": "Muro pintado de Cushman Street",
+  "linea": [
+   [
+    -218.77,
+    -18.43
+   ],
+   [
+    -232.31,
+    63.45
+   ]
+  ],
+  "alto_m": 2.2,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Muro de piedra pintado (no hay verja de bronce en este lado). Color no comprobado; proponer arenisca pintada #8D6A5C.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   },
+   {
+    "que": "Ficha del National Historic Landmark 66000230",
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000230_text",
+    "ano": 1976,
+    "licencia": "obra del gobierno de EE. UU."
+   }
+  ]
+ },
+ {
+  "id": "MF-056",
+  "tipo": "cesped",
+  "nombre": "Césped sureste",
+  "poligono": [
+   [
+    -185.54,
+    -12.23
+   ],
+   [
+    -155.94,
+    -7.34
+   ],
+   [
+    -160.18,
+    18.32
+   ],
+   [
+    -175.97,
+    15.71
+   ],
+   [
+    -174.34,
+    5.84
+   ],
+   [
+    -182.73,
+    1.41
+   ],
+   [
+    -187.17,
+    -2.36
+   ]
+  ],
+  "alto_m": null,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Césped llano cuidado (#5E7A33), algo elevado sobre la acera.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto aérea 2021",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "MF-057",
+  "tipo": "cesped",
+  "nombre": "Césped suroeste",
+  "poligono": [
+   [
+    -218.1,
+    -17.61
+   ],
+   [
+    -194.42,
+    -13.7
+   ],
+   [
+    -196.05,
+    -3.83
+   ],
+   [
+    -201.96,
+    1.27
+   ],
+   [
+    -209.86,
+    -0.03
+   ],
+   [
+    -211.49,
+    9.83
+   ],
+   [
+    -222.34,
+    8.04
+   ]
+  ],
+  "alto_m": null,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Césped llano.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto aérea 2021",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   }
+  ]
+ },
+ {
+  "id": "MF-058",
+  "tipo": "seto",
+  "nombre": "Seto recortado sur, oeste de la escalinata",
+  "linea": [
+   [
+    -209.86,
+    -0.03
+   ],
+   [
+    -200.81,
+    0.45
+   ]
+  ],
+  "alto_m": 1.0,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Seto denso verde oscuro (#2F4A22). Forma tomada de 2021; en 1940 había hiedra sobre el basamento.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "MF-059",
+  "tipo": "seto",
+  "nombre": "Seto recortado sur, este de la escalinata",
+  "linea": [
+   [
+    -183.14,
+    3.88
+   ],
+   [
+    -175.32,
+    5.68
+   ]
+  ],
+  "alto_m": 1.0,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Seto denso verde oscuro (#2F4A22). Forma tomada de 2021; en 1940 había hiedra sobre el basamento.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "MF-060",
+  "tipo": "seto",
+  "nombre": "Seto recortado al pie del ala este",
+  "linea": [
+   [
+    -175.81,
+    14.72
+   ],
+   [
+    -167.09,
+    17.17
+   ],
+   [
+    -163.14,
+    23.91
+   ],
+   [
+    -165.43,
+    31.64
+   ],
+   [
+    -171.01,
+    34.77
+   ]
+  ],
+  "alto_m": 1.0,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Seto denso verde oscuro (#2F4A22). Forma tomada de 2021; en 1940 había hiedra sobre el basamento.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "MF-061",
+  "tipo": "arbol",
+  "nombre": "Árbol redondo grande del césped sureste (parece magnolio)",
+  "x": -169.58,
+  "y": 1.56,
+  "alto_m": 7.0,
+  "ancho_m": 9.0,
+  "giro": 0,
+  "descripcion": "Copa esférica densa. Su tamaño en 1980 habría sido menor: comprobar en la foto aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-062",
+  "tipo": "arbol",
+  "nombre": "Árbol redondo del césped suroeste",
+  "x": -214.14,
+  "y": -4.8,
+  "alto_m": 7.0,
+  "ancho_m": 8.0,
+  "giro": 0,
+  "descripcion": "Copa redonda densa; comprobar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-063",
+  "tipo": "arbol",
+  "nombre": "Conífera recortada junto al ala este",
+  "x": -166.93,
+  "y": 16.19,
+  "alto_m": 5.0,
+  "ancho_m": 2.8,
+  "giro": 0,
+  "descripcion": "Forma cónica verde oscura.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-064",
+  "tipo": "arbusto",
+  "nombre": "Arbusto junto al porche este",
+  "x": -181.9,
+  "y": 2.56,
+  "alto_m": 2.5,
+  "ancho_m": 2.2,
+  "giro": 0,
+  "descripcion": "Arbusto redondeado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-065",
+  "tipo": "arbusto",
+  "nombre": "Arbusto junto al porche oeste",
+  "x": -202.62,
+  "y": -0.86,
+  "alto_m": 2.5,
+  "ancho_m": 2.2,
+  "giro": 0,
+  "descripcion": "Arbusto redondeado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "MF-066",
+  "tipo": "pavimento",
+  "nombre": "Aparcamiento trasero del club",
+  "poligono": [
+   [
+    -229.52,
+    51.45
+   ],
+   [
+    -167.36,
+    61.73
+   ],
+   [
+    -169.32,
+    73.57
+   ],
+   [
+    -231.47,
+    63.29
+   ]
+  ],
+  "alto_m": null,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Patio pavimentado claro al norte y al este de la casa, con entrada desde Mason/Sacramento. Sus límites no están comprobados para 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto aérea moderna de la mansión",
+    "url": "https://commons.wikimedia.org/wiki/File:James_C._Flood_Mansion_in_July_2021-01455.jpg",
+    "ano": 2021,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Expediente del San Francisco Landmark 64",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf",
+    "ano": 1974,
+    "licencia": "documento municipal"
+   }
+  ]
+ },
+ {
+  "id": "MF-067",
+  "tipo": "pavimento",
+  "nombre": "Acera de California ante la mansión",
+  "poligono": [
+   [
+    -218.32,
+    -22.41
+   ],
+   [
+    -154.19,
+    -11.81
+   ],
+   [
+    -154.79,
+    -8.16
+   ],
+   [
+    -218.92,
+    -18.76
+   ]
+  ],
+  "alto_m": null,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Hormigón gris claro (#A8A59E) en losas grandes, bordillo de granito.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   },
+   {
+    "que": "HABS, detalle de la verja y un pilar",
+    "url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Detail_of_Fence_-_James_Clair_Flood_Mansion,_1000_California_Street,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,23-3.tif",
+    "ano": 1940,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "MF-068",
+  "tipo": "pavimento",
+  "nombre": "Acera de Mason ante la mansión",
+  "poligono": [
+   [
+    -154.29,
+    -11.83
+   ],
+   [
+    -151.13,
+    -11.3
+   ],
+   [
+    -165.84,
+    77.69
+   ],
+   [
+    -169.0,
+    77.17
+   ]
+  ],
+  "alto_m": null,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Hormigón gris claro.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   },
+   {
+    "que": "HABS CA-1230, exterior desde California con Mason",
+    "url": "https://commons.wikimedia.org/wiki/File:James_Flood_Mansion_(San_Francisco).jpg",
+    "ano": 1940,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-069",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -28.94,
+  "y": 9.91,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-070",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "x": -164.25,
+  "y": 62.1,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (hoy). Confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-071",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -56.39,
+  "y": 5.3,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-072",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -14.43,
+  "y": 12.56,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-073",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "x": -173.72,
+  "y": -13.52,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra pequeño (hoy). No consta que estuviera en 1980: confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-074",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -108.63,
+  "y": -3.35,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-075",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -10.56,
+  "y": 13.36,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-076",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -118.66,
+  "y": -4.97,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-077",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "x": -162.05,
+  "y": 47.69,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (hoy). Confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-078",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "x": -194.39,
+  "y": -17.2,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra pequeño (hoy). No consta que estuviera en 1980: confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-079",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "x": -204.33,
+  "y": -19.04,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra pequeño (hoy). No consta que estuviera en 1980: confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-080",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -38.09,
+  "y": 8.64,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-081",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "x": -155.82,
+  "y": 10.22,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (hoy). Confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-082",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "x": -157.55,
+  "y": 19.31,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (hoy). Confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-083",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "x": -162.47,
+  "y": -11.68,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra pequeño (hoy). No consta que estuviera en 1980: confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-084",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -129.48,
+  "y": -6.92,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-085",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -46.98,
+  "y": 7.14,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-086",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "x": -160.76,
+  "y": 38.82,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (hoy). Confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-087",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -77.32,
+  "y": 2.06,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-088",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "x": -214.88,
+  "y": -21.1,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra pequeño (hoy). No consta que estuviera en 1980: confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-089",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -22.7,
+  "y": 10.95,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-090",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "x": -159.2,
+  "y": 28.62,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (hoy). Confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-091",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, California ante la mansión",
+  "x": -183.22,
+  "y": -15.47,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra pequeño (hoy). No consta que estuviera en 1980: confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "MF-092",
+  "tipo": "arbol",
+  "nombre": "Árbol de acera, Mason ante la mansión",
+  "x": -165.53,
+  "y": 69.86,
+  "alto_m": 4.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (hoy). Confirmar en la aérea de 1981.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-093",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -66.77,
+  "y": 3.79,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-094",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -86.99,
+  "y": 0.12,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-095",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra joven, acera del Fairmont en California",
+  "x": -99.31,
+  "y": -1.74,
+  "alto_m": 5.5,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Árbol joven de tronco fino con tutor, copa estrecha de hoja ancha. En la foto de 1981 hay una fila así en este tramo; el sitio exacto es el del inventario actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base/arboles_calle.geojson (arbolado actual)",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-096",
+  "tipo": "edificio",
+  "nombre": "Hotel Fairmont, edificio histórico de 1907, 950 Mason St",
+  "poligono": [
+   [
+    -68.47,
+    90.71
+   ],
+   [
+    -66.23,
+    76.86
+   ],
+   [
+    -65.94,
+    75.05
+   ],
+   [
+    -67.92,
+    74.73
+   ],
+   [
+    -66.41,
+    68.03
+   ],
+   [
+    -63.79,
+    68.89
+   ],
+   [
+    -62.33,
+    58.88
+   ],
+   [
+    -54.67,
+    10.87
+   ],
+   [
+    -54.64,
+    8.67
+   ],
+   [
+    -72.68,
+    5.68
+   ],
+   [
+    -73.26,
+    7.38
+   ],
+   [
+    -103.95,
+    2.2
+   ],
+   [
+    -103.65,
+    0.88
+   ],
+   [
+    -121.3,
+    -2.1
+   ],
+   [
+    -124.28,
+    15.68
+   ],
+   [
+    -121.79,
+    16.27
+   ],
+   [
+    -124.01,
+    30.11
+   ],
+   [
+    -126.91,
+    29.63
+   ],
+   [
+    -127.15,
+    31.32
+   ],
+   [
+    -132.88,
+    30.4
+   ],
+   [
+    -135.04,
+    47.01
+   ],
+   [
+    -129.61,
+    48.05
+   ],
+   [
+    -130.14,
+    51.64
+   ],
+   [
+    -127.89,
+    51.57
+   ],
+   [
+    -130.09,
+    64.47
+   ],
+   [
+    -132.07,
+    64.29
+   ],
+   [
+    -135.2,
+    82.59
+   ],
+   [
+    -117.16,
+    85.85
+   ],
+   [
+    -116.85,
+    84.01
+   ],
+   [
+    -86.97,
+    89.57
+   ],
+   [
+    -87.02,
+    91.42
+   ],
+   [
+    -69.11,
+    94.49
+   ]
+  ],
+  "alto_m": 30.0,
+  "ancho_m": 85.8,
+  "giro": 0,
+  "descripcion": "Base de granito gris almohadillado (#A9A7A2) con ventanas de medio punto; 2.ª planta de terracota blanca almohadillada; 3.ª a 6.ª de terracota lisa (#E4DECF) con pilastras corintias gigantes; entablamento, cornisa con antefijas y parapeto (original de terracota en 1980: se sustituyó en 1984). 7.ª planta retranqueada y ático en la esquina sureste.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-097",
+  "tipo": "edificio",
+  "nombre": "Pórtico de entrada de Mason",
+  "poligono": [
+   [
+    -132.89,
+    30.43
+   ],
+   [
+    -126.68,
+    31.46
+   ],
+   [
+    -129.42,
+    48.03
+   ],
+   [
+    -135.63,
+    47.0
+   ]
+  ],
+  "alto_m": 10.5,
+  "ancho_m": 16.8,
+  "giro": 0,
+  "descripcion": "Pórtico de granito de dos plantas: machones almohadillados en las esquinas, columnas jónicas pareadas, gran arco central con clave, cartelas esculpidas a los lados, cornisa con dentículos y balaustrada arriba.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-098",
+  "tipo": "marquesina",
+  "nombre": "Marquesina de la entrada de Mason",
+  "poligono": [
+   [
+    -140.44,
+    33.74
+   ],
+   [
+    -133.53,
+    34.89
+   ],
+   [
+    -134.75,
+    42.29
+   ],
+   [
+    -141.66,
+    41.14
+   ]
+  ],
+  "alto_m": 3.6,
+  "ancho_m": 7.5,
+  "giro": 0,
+  "descripcion": "Toldo sobre postes hasta el bordillo. El expediente dice que hubo varias marquesinas y que se quitaron; la negra con rótulo Fairmont es la moderna. Forma y color de 1980 desconocidos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-099",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: EE. UU.",
+  "x": -132.58,
+  "y": 30.99,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-100",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Reino Unido",
+  "x": -132.66,
+  "y": 31.45,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-101",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: URSS",
+  "x": -132.73,
+  "y": 31.91,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-102",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: China",
+  "x": -132.81,
+  "y": 32.36,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-103",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Francia",
+  "x": -132.88,
+  "y": 32.82,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-104",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Argentina",
+  "x": -132.96,
+  "y": 33.28,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-105",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Australia",
+  "x": -133.04,
+  "y": 33.74,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-106",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Bélgica",
+  "x": -133.11,
+  "y": 34.2,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-107",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Bolivia",
+  "x": -133.19,
+  "y": 34.66,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-108",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Brasil",
+  "x": -133.26,
+  "y": 35.11,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-109",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: RSS de Bielorrusia",
+  "x": -133.34,
+  "y": 35.57,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-110",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Canadá",
+  "x": -133.41,
+  "y": 36.03,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-111",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Chile",
+  "x": -133.49,
+  "y": 36.49,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-112",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Colombia",
+  "x": -133.57,
+  "y": 36.95,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-113",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Costa Rica",
+  "x": -133.64,
+  "y": 37.41,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-114",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Cuba",
+  "x": -133.72,
+  "y": 37.87,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-115",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Checoslovaquia",
+  "x": -133.79,
+  "y": 38.32,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-116",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Dinamarca",
+  "x": -133.87,
+  "y": 38.78,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-117",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: República Dominicana",
+  "x": -133.95,
+  "y": 39.24,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-118",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Ecuador",
+  "x": -134.02,
+  "y": 39.7,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-119",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Egipto",
+  "x": -134.1,
+  "y": 40.16,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-120",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: El Salvador",
+  "x": -134.17,
+  "y": 40.62,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-121",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Etiopía",
+  "x": -134.25,
+  "y": 41.07,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-122",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Grecia",
+  "x": -134.32,
+  "y": 41.53,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-123",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Guatemala",
+  "x": -134.4,
+  "y": 41.99,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-124",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Haití",
+  "x": -134.48,
+  "y": 42.45,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-125",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Honduras",
+  "x": -134.55,
+  "y": 42.91,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-126",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: India",
+  "x": -134.63,
+  "y": 43.37,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-127",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Irán",
+  "x": -134.7,
+  "y": 43.83,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-128",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Irak",
+  "x": -134.78,
+  "y": 44.28,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-129",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Líbano",
+  "x": -134.85,
+  "y": 44.74,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-130",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Liberia",
+  "x": -134.93,
+  "y": 45.2,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-131",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Luxemburgo",
+  "x": -135.01,
+  "y": 45.66,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-132",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: México",
+  "x": -135.08,
+  "y": 46.12,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-133",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Países Bajos",
+  "x": -135.16,
+  "y": 46.58,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 270,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-134",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Nueva Zelanda",
+  "x": -132.02,
+  "y": 30.68,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 180,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-135",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Nicaragua",
+  "x": -131.38,
+  "y": 30.78,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 180,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-136",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Noruega",
+  "x": -130.74,
+  "y": 30.89,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 180,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-137",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Panamá",
+  "x": -130.1,
+  "y": 30.99,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 180,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-138",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Paraguay",
+  "x": -129.46,
+  "y": 31.1,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 180,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-139",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Perú",
+  "x": -128.82,
+  "y": 31.21,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 180,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-140",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Filipinas",
+  "x": -128.17,
+  "y": 31.31,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 180,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-141",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Polonia",
+  "x": -127.53,
+  "y": 31.42,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 180,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-142",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Arabia Saudí",
+  "x": -134.73,
+  "y": 47.05,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-143",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Sudáfrica",
+  "x": -134.09,
+  "y": 47.16,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-144",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Siria",
+  "x": -133.45,
+  "y": 47.26,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-145",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Turquía",
+  "x": -132.81,
+  "y": 47.37,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-146",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: RSS de Ucrania",
+  "x": -132.16,
+  "y": 47.48,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-147",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Uruguay",
+  "x": -131.52,
+  "y": 47.58,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-148",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Venezuela",
+  "x": -130.88,
+  "y": 47.69,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-149",
+  "tipo": "bandera",
+  "nombre": "Bandera sobre el pórtico: Yugoslavia",
+  "x": -130.24,
+  "y": 47.79,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Asta fina metálica de unos 2,8 m inclinada unos 35 grados hacia fuera desde la balaustrada (unos 10,5 m de altura); paño de 1 x 1,5 m. País y orden supuestos (diseño de 1980).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-150",
+  "tipo": "mastil",
+  "nombre": "Mástil de cubierta, lado Mason sur (bandera de EE. UU.)",
+  "x": -111.67,
+  "y": 31.41,
+  "alto_m": 7.0,
+  "ancho_m": 0.15,
+  "giro": 0,
+  "descripcion": "Mástil blanco sobre la azotea. Visto en fotos modernas; no comprobado en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-151",
+  "tipo": "mastil",
+  "nombre": "Mástil de cubierta, lado Mason norte (bandera de California)",
+  "x": -115.42,
+  "y": 54.1,
+  "alto_m": 7.0,
+  "ancho_m": 0.15,
+  "giro": 0,
+  "descripcion": "Mástil blanco sobre la azotea. Visto en fotos modernas; no comprobado en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-152",
+  "tipo": "mastil",
+  "nombre": "Mástil de cubierta sureste",
+  "x": -60.89,
+  "y": 12.43,
+  "alto_m": 7.0,
+  "ancho_m": 0.15,
+  "giro": 0,
+  "descripcion": "Mástil blanco sobre la azotea. Visto en fotos modernas; no comprobado en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-153",
+  "tipo": "arbol",
+  "nombre": "Ciprés alto junto al pórtico",
+  "x": -128.77,
+  "y": 27.56,
+  "alto_m": 9.0,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "Conífera columnar verde muy oscuro. Vista desde 2007; en 1980 habría sido menor o no estar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-154",
+  "tipo": "arbol",
+  "nombre": "Ciprés alto junto al pórtico",
+  "x": -132.69,
+  "y": 51.24,
+  "alto_m": 9.0,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "Conífera columnar verde muy oscuro. Vista desde 2007; en 1980 habría sido menor o no estar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-155",
+  "tipo": "farola",
+  "nombre": "Farola de varios faroles de la entrada",
+  "x": -139.12,
+  "y": 31.93,
+  "alto_m": 3.4,
+  "ancho_m": 1.0,
+  "giro": 0,
+  "descripcion": "Poste de bronce oscuro con racimo de faroles hexagonales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-156",
+  "tipo": "farola",
+  "nombre": "Farola de varios faroles de la entrada",
+  "x": -141.08,
+  "y": 43.77,
+  "alto_m": 3.4,
+  "ancho_m": 1.0,
+  "giro": 0,
+  "descripcion": "Poste de bronce oscuro con racimo de faroles hexagonales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-157",
+  "tipo": "pavimento",
+  "nombre": "Explanada de coches de Mason",
+  "poligono": [
+   [
+    -137.83,
+    14.92
+   ],
+   [
+    -124.51,
+    17.12
+   ],
+   [
+    -132.18,
+    63.49
+   ],
+   [
+    -145.5,
+    61.29
+   ]
+  ],
+  "alto_m": null,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Calzada de acceso y acera ante el pórtico.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   }
+  ]
+ },
+ {
+  "id": "FM-158",
+  "tipo": "parterre",
+  "nombre": "Parterre de la fachada de Mason",
+  "poligono": [
+   [
+    -131.44,
+    -2.27
+   ],
+   [
+    -122.07,
+    -0.72
+   ],
+   [
+    -125.0,
+    17.04
+   ],
+   [
+    -134.38,
+    15.49
+   ]
+  ],
+  "alto_m": 0.5,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Jardín bajo con setos y arbustos recortados.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-159",
+  "tipo": "parterre",
+  "nombre": "Parterre de la fachada de Mason",
+  "poligono": [
+   [
+    -142.04,
+    61.86
+   ],
+   [
+    -132.67,
+    63.41
+   ],
+   [
+    -135.44,
+    80.18
+   ],
+   [
+    -144.82,
+    78.63
+   ]
+  ],
+  "alto_m": 0.5,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Jardín bajo con setos y arbustos recortados.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Mason, pórtico y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_(San_Francisco).JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "FM-160",
+  "tipo": "muro",
+  "nombre": "Basamento de hormigón visto en California",
+  "linea": [
+   [
+    -121.31,
+    -2.22
+   ],
+   [
+    -54.22,
+    8.87
+   ]
+  ],
+  "alto_m": 8.0,
+  "ancho_m": 0.3,
+  "giro": 0,
+  "descripcion": "Zócalo liso de hormigón pintado claro (#CFCABC) bajo el granito; crece de 0 a unos 8 m al bajar la calle. Huecos rectangulares pequeños, puertas y escaparates.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-161",
+  "tipo": "toldo",
+  "nombre": "Toldo de Canlis' (California)",
+  "x": -70.77,
+  "y": 4.72,
+  "alto_m": 4.0,
+  "ancho_m": 7.0,
+  "giro": 0,
+  "descripcion": "Toldo de lona claro (blanco o crema) con faldón recortado y el nombre Canlis' en letra cursiva grande; llega hasta el bordillo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-162",
+  "tipo": "mastil",
+  "nombre": "Asta inclinada sobre el toldo de Canlis'",
+  "x": -73.89,
+  "y": 5.22,
+  "alto_m": 4.0,
+  "ancho_m": 0.1,
+  "giro": 0,
+  "descripcion": "Asta metálica inclinada unos 40 grados con remate de bola, sin paño en la foto.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-163",
+  "tipo": "rotulo",
+  "nombre": "Rótulo colgante Fairmont / Tonga",
+  "x": -54.95,
+  "y": 7.13,
+  "alto_m": 4.5,
+  "ancho_m": 2.4,
+  "giro": 90,
+  "descripcion": "Tablero rectangular oscuro (casi negro) con filete claro, Fairmont en cursiva blanca y debajo Tonga en letras tipo bambú; con bombillas o remate arriba. Perpendicular a la fachada.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-164",
+  "tipo": "rotulo",
+  "nombre": "Disco o rótulo vertical junto al toldo de Canlis'",
+  "x": -67.28,
+  "y": 5.09,
+  "alto_m": 3.8,
+  "ancho_m": 1.0,
+  "giro": 0,
+  "descripcion": "Cartel redondeado oscuro visto de canto en el extremo del toldo; texto no legible.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-165",
+  "tipo": "farola",
+  "nombre": "Farola de brazo largo ante el Fairmont",
+  "x": -63.54,
+  "y": 3.89,
+  "alto_m": 10.0,
+  "ancho_m": 3.5,
+  "giro": 0,
+  "descripcion": "Poste metálico oscuro, brazo inclinado hacia la calzada y luminaria rectangular plana. Cambiada después (hoy es tipo cobra redondeada).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-166",
+  "tipo": "senal",
+  "nombre": "Señal de aparcamiento en la acera",
+  "x": -60.61,
+  "y": 4.58,
+  "alto_m": 2.5,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Poste con placa blanca de regulación horaria (se lee P.M.).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-167",
+  "tipo": "edificio",
+  "nombre": "Cuerpo bajo de Powell (piscina de 1929, sala Tonga y ala de 1961)",
+  "poligono": [
+   [
+    -66.23,
+    76.86
+   ],
+   [
+    -60.45,
+    77.58
+   ],
+   [
+    -60.13,
+    75.34
+   ],
+   [
+    -52.09,
+    76.61
+   ],
+   [
+    -51.47,
+    73.19
+   ],
+   [
+    -21.24,
+    79.0
+   ],
+   [
+    -13.99,
+    35.2
+   ],
+   [
+    -13.82,
+    35.23
+   ],
+   [
+    -10.75,
+    16.92
+   ],
+   [
+    -26.24,
+    14.32
+   ],
+   [
+    -26.46,
+    15.62
+   ],
+   [
+    -54.67,
+    10.87
+   ],
+   [
+    -62.33,
+    58.88
+   ],
+   [
+    -63.79,
+    68.89
+   ],
+   [
+    -66.41,
+    68.03
+   ],
+   [
+    -67.92,
+    74.73
+   ],
+   [
+    -65.94,
+    75.05
+   ]
+  ],
+  "alto_m": 16.0,
+  "ancho_m": 44.0,
+  "giro": 0,
+  "descripcion": "Volumen bajo al este, sobre California hasta Powell. Zócalo claro, pilastras, azotea con jardín y maquinaria. Fachadas sin foto propia de 1980.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-168",
+  "tipo": "edificio",
+  "nombre": "Pabellón de cubierta curva sobre el cuerpo bajo",
+  "poligono": [
+   [
+    -54.65,
+    11.44
+   ],
+   [
+    -38.86,
+    14.05
+   ],
+   [
+    -41.15,
+    27.86
+   ],
+   [
+    -56.93,
+    25.25
+   ]
+  ],
+  "alto_m": 5.0,
+  "ancho_m": 16.0,
+  "giro": 0,
+  "descripcion": "Caja clara con gran cubierta curvada de borde volado, sobre la azotea del cuerpo bajo. Ya se ve en 1981.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-169",
+  "tipo": "edificio",
+  "nombre": "Torre Fairmont (1961, Mario Gaidano)",
+  "poligono": [
+   [
+    -21.24,
+    79.0
+   ],
+   [
+    -51.47,
+    73.19
+   ],
+   [
+    -52.09,
+    76.61
+   ],
+   [
+    -60.13,
+    75.34
+   ],
+   [
+    -60.45,
+    77.58
+   ],
+   [
+    -66.23,
+    76.86
+   ],
+   [
+    -68.47,
+    90.71
+   ],
+   [
+    -69.08,
+    94.49
+   ],
+   [
+    -68.71,
+    94.56
+   ],
+   [
+    -25.5,
+    100.04
+   ],
+   [
+    -23.99,
+    95.58
+   ]
+  ],
+  "alto_m": 93.0,
+  "ancho_m": 45.0,
+  "giro": 0,
+  "descripcion": "Torre de 29 pisos según el expediente. Cara oeste casi ciega, gris crema (#C9C6BC), con una columna de ventanas y remate de barandilla; caras largas con retícula de ventanas y bandas verticales claras. Sala Crown Room arriba.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "NRHP 02000373, Fairmont Hotel",
+    "url": "https://npgallery.nps.gov/GetAsset/3f3c7e35-ac8c-4072-bb66-3b4e8bb63681",
+    "ano": 2001,
+    "licencia": "expediente público"
+   },
+   {
+    "que": "Torre de 1961 vista desde el oeste",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_tower,_San_Francisco.jpg",
+    "ano": 2015,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   }
+  ]
+ },
+ {
+  "id": "FM-170",
+  "tipo": "otro",
+  "nombre": "Ascensor exterior de cristal de la torre (Skylift)",
+  "x": -66.24,
+  "y": 75.41,
+  "alto_m": 85.0,
+  "ancho_m": 2.5,
+  "giro": 0,
+  "descripcion": "Cabina acristalada iluminada que sube por fuera de la torre hasta la Crown Room; en servicio de 1961 a 2002. Cara y recorrido exactos sin probar: se propone la cara oeste.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Torre de 1961 vista desde el oeste",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Hotel_tower,_San_Francisco.jpg",
+    "ano": 2015,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Historia del ascensor",
+    "url": "https://www.hotel-online.com/?p=247213",
+    "ano": 2010,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "FM-171",
+  "tipo": "pavimento",
+  "nombre": "Acera de California del Fairmont",
+  "poligono": [
+   [
+    -133.96,
+    -8.47
+   ],
+   [
+    -9.16,
+    12.17
+   ],
+   [
+    -9.76,
+    15.82
+   ],
+   [
+    -134.57,
+    -4.82
+   ]
+  ],
+  "alto_m": null,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Hormigón gris, en fuerte pendiente hacia el este.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "datos/base (planta LiDAR, parcelas, bordillos)",
+    "url": "datos/base",
+    "ano": 2010,
+    "licencia": "datos abiertos municipales"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este junto al Fairmont",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "FM-172",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -48.43,
+  "y": 5.66,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-173",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -91.19,
+  "y": -1.41,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-174",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -53.27,
+  "y": 4.87,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-175",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -59.88,
+  "y": 3.77,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-176",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -65.71,
+  "y": 2.81,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-177",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -98.32,
+  "y": -2.58,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-178",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -121.86,
+  "y": -6.47,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-179",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -128.28,
+  "y": -7.53,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-180",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -84.92,
+  "y": -0.37,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-181",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -59.88,
+  "y": 3.77,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "FM-182",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro, California ante el Fairmont",
+  "x": -91.19,
+  "y": -1.41,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Parquímetro mecánico de poste (modelo de época). Posición de los actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "datos/base/parquimetros.geojson",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   }
+  ]
+ }
+]

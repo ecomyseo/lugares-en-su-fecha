@@ -1,0 +1,60 @@
+{
+ "id": "mark_hopkins",
+ "buscado": [
+  "paisajista o plano del patio de llegada",
+  "SF Memory: entrada en 1960 y 1974",
+  "OpenSFHistory «Big 4 on Nob Hill»",
+  "censo DPW de árboles"
+ ],
+ "encontrado": [
+  {
+   "que": "Entrada: patio de ladrillo rojo, marquesina blanca de borde negro, rótulo HOTEL MARK HOPKINS y escudos, dos árboles de bola en macetones blancos con flores, seto alto a la derecha, matas a la izquierda, bolardos blancos",
+   "enlace": "https://sfmemory.org/Display/sfm005-01292",
+   "fecha": "1974-10 (anterior al intervalo de prueba)",
+   "autor": "Cheryl Morris, colección David Gallagher"
+  },
+  {
+   "que": "Censo actual: seis Ligustrum lucidum pequeños (3 pulgadas) en 999 California, sin fecha de plantación",
+   "enlace": "https://data.sfgov.org/d/tkzw-k3nq (copia local datos/base/arboles_calle.geojson)",
+   "fecha": "actual",
+   "autor": "DPW"
+  }
+ ],
+ "diferencias": [],
+ "cambiado": [],
+ "sin_prueba": [
+  "Paisajista y plano del patio: no hallados.",
+  "Foto de 1976-1991 del patio: no hallada.",
+  "La foto de 1974 ya la había usado el proyecto (z2-005, z2-006, z2-019 y hecho_mark_stanford); comparada de nuevo, sin diferencia nueva. Convendría mirar en el juego si los «cuadros» del patio rojo se corresponden con el aparejo de la foto.",
+  "Los ligustros de hoy no prueban nada de 1980; no añadirlos."
+ ],
+ "fachadas_2026_12_25": {
+  "buscado": [
+   "fotos ya reunidas, ampliadas por recortes"
+  ],
+  "encontrado": [
+   {
+    "que": "pórtico, ventanas 6 sobre 1, dinteles, hornacinas, color del ladrillo",
+    "enlace": "https://sfmemory.org/Display/sfm005-01292",
+    "fecha": "1974-10",
+    "autor": "Cheryl Morris, colección David Gallagher"
+   },
+   {
+    "que": "jardineras de hierro y portadas con escudo",
+    "enlace": "https://sfmemory.org/Display/sfm005-01294",
+    "fecha": "1974-10",
+    "autor": "Cheryl Morris, colección David Gallagher"
+   }
+  ],
+  "cambiado": [
+   "carpintería, dinteles, color",
+   "pórtico blanco con su labra",
+   "hornacinas y jardineras"
+  ],
+  "sin_prueba": [
+   "puertas giratorias y celosías simplificadas",
+   "labra menuda del pórtico aproximada",
+   "espaldas y alas sin foto de frente"
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "university_club",
+ "buscado": [
+  "ordenanza de monumento 276-26 (PDF leído)",
+  "ficha de designación 2026-005195DES (no localizada en la red)",
+  "SF Memory: California con Joice, 1974",
+  "censo DPW"
+ ],
+ "encontrado": [
+  {
+   "que": "Ordenanza: elementos protegidos, todos de fábrica (ladrillo rojo y terracota, planta baja almohadillada, portada retranqueada, cornisa, ventanas de medio punto); no menciona banderas, jardín ni arbolado",
+   "enlace": "https://media.api.sf.gov/documents/o0276-26.pdf",
+   "fecha": "2026-11-17",
+   "autor": "Board of Supervisors"
+  },
+  {
+   "que": "Desde California: delante de la fachada sur dos árboles anchos de copa densa y otro oscuro más alto; verja de hierro al este antes de la casa blanca; ninguna bandera en la fachada de California",
+   "enlace": "https://sfmemory.org/Display/sfm005-01299",
+   "fecha": "1974-10 (anterior al intervalo de prueba)",
+   "autor": "Cheryl Morris, colección David Gallagher"
+  },
+  {
+   "que": "Censo actual: peral de flor (Pyrus calleryana 'Aristocrat') joven en 800 y 840 Powell, sin fecha de plantación",
+   "enlace": "https://data.sfgov.org/d/tkzw-k3nq (copia local datos/base/arboles_calle.geojson)",
+   "fecha": "actual",
+   "autor": "DPW"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "Comprobar el árbol oscuro: en la foto su copa tapa el ladrillo del club, al oeste de la casa blanca; en el juego el ciprés AC-01 está en s 327,5, que puede caer ya fuera de la fachada del club (z3-001 figura como cerrada).",
+   "donde": "s 307-328, t 10-18",
+   "prueba": "https://sfmemory.org/Display/sfm005-01299 (1974-10)",
+   "que_hacer": "Mirar desde la cámara de la foto; si el ciprés no queda delante del ladrillo, correrlo al oeste."
+  }
+ ],
+ "cambiado": [],
+ "sin_prueba": [
+  "Banderas de la fachada de Powell (PS-032) en 1976-1991: sin foto.",
+  "Plano de Bliss & Faville y fotos de la entrada de Powell en la época: no hallados.",
+  "Especie del árbol oscuro (pino o ciprés).",
+  "Los perales de Powell no constan en 1980; no añadirlos."
+ ],
+ "fachadas_2026_12_25": {
+  "buscado": [
+   "sfmemory 1974, ampliado y aclarado"
+  ],
+  "encontrado": [
+   {
+    "que": "fachada de California: 2 arcos, 3 huecos rectos con balcón, 2 arcos; esquinas lisas",
+    "enlace": "https://sfmemory.org/Display/sfm005-01299",
+    "fecha": "1974-10",
+    "autor": "Cheryl Morris, colección David Gallagher"
+   },
+   {
+    "que": "esquina sin cadenas doradas",
+    "enlace": "https://sfmemory.org/Display/sfm005-01298",
+    "fecha": "1974-10",
+    "autor": "Cheryl Morris, colección David Gallagher"
+   }
+  ],
+  "cambiado": [
+   "ritmo de la fachada de California, balcón, esquinas, estores"
+  ],
+  "sin_prueba": [
+   "planta baja del centro tapada por árboles",
+   "fachada de Powell sin foto de frente de la época"
+  ]
+ },
+ "powell_1975": {
+  "encontrado": "balcón de piedra sobre la entrada, escultura entre las plantas de arcos, faja labrada, esquina de ladrillo",
+  "enlace": "https://sfinfilm.com/wp-content/uploads/2018/08/streetspowellcalifuse.jpg",
+  "fecha": "1972-1977 (episodio sin fechar)",
+  "autor": "serie The Streets of San Francisco",
+  "cambiado": "balcón y águila",
+  "sin_prueba": "medidas del balcón, estimadas; labra de la faja"
+ }
+}

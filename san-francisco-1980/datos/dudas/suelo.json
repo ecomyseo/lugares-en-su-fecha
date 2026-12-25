@@ -1,0 +1,82 @@
+[
+ {
+  "que": "Color amarillo de la doble línea central y blanco del resto de la pintura",
+  "por_que": "La foto de 1981 es en blanco y negro; el amarillo sale de una foto de 1974",
+  "que_haria_falta": "Foto en color de California Street de 1979 a 1982"
+ },
+ {
+  "que": "Forma de la marca de «soltar cable»: una barra amarilla a través de la vía",
+  "por_que": "El plano de 1981 la sitúa, pero no se ha visto su forma",
+  "que_haria_falta": "Foto de cerca del cruce de Powell o de Mason de la época"
+ },
+ {
+  "que": "Parches, zanjas y juntas del asfalto: posición, tamaño y tono",
+  "por_que": "Se han repartido por la calzada de forma sobria; ninguna foto permite copiarlos uno a uno",
+  "que_haria_falta": "Aérea o fotos a pie de 1980 con la calzada despejada"
+ },
+ {
+  "que": "Registros de calzada repartidos cada unos 23 m y tapas de contador en las aceras",
+  "por_que": "Sin prueba de su posición ni de su dibujo",
+  "que_haria_falta": "Plano de instalaciones o fotos de las aceras"
+ },
+ {
+  "que": "Dibujo de la tapa de registro (textura CC0 genérica), de la rejilla de los imbornales y de las chapas de poleas y barras de depresión",
+  "por_que": "No hay foto de cerca de la época",
+  "que_haria_falta": "Foto de la fundición municipal de San Francisco de antes de 1982"
+ },
+ {
+  "que": "Posición exacta de las tapas de poleas (cada 4,57 m junto a la ranura) y de las barras de depresión",
+  "por_que": "Salen a escala del plano de 1981 y del inventario; las chapas se han puesto entre la ranura y el carril exterior",
+  "que_haria_falta": "Planos acotados de la compañía del cable car"
+ },
+ {
+  "que": "Anchura de las ranuras y perfil de los carriles (ranura de 2,3 cm, garganta de 3,2 cm)",
+  "por_que": "El ancho de la ranura no está medido en el inventario",
+  "que_haria_falta": "Lectura acotada de las láminas HAER a mayor resolución"
+ },
+ {
+  "que": "Cisternas de Mason y de Grant: solo se pone la tapa de hierro, sin el anillo de ladrillo",
+  "por_que": "El anillo en 1980 no está probado",
+  "que_haria_falta": "Foto de 1980 del cruce"
+ },
+ {
+  "que": "Bordillos sin pintar fuera de Mason y Grant",
+  "por_que": "Solo hay prueba del rojo en esas esquinas",
+  "que_haria_falta": "Fotos en color de las aceras de 1979 a 1982"
+ },
+ {
+  "que": "Paños de acera de 1,2 m, chicles y manchas; juntas paralelas a California también en las calles que cruzan",
+  "por_que": "Del inventario («unos 1,2 m»); el despiece real de cada acera no se ha visto",
+  "que_haria_falta": "Fotos de las aceras de la época"
+ },
+ {
+  "que": "Rebajes de bordillo de los garajes (633 California y 1045)",
+  "por_que": "El de 1045 es dudoso; el ancho es supuesto",
+  "que_haria_falta": "Foto de la boca del garaje"
+ },
+ {
+  "que": "Solares interiores: hormigón, salvo asfalto en el aparcamiento de Powell con California y en el hueco interior de Stockton a Grant",
+  "por_que": "El material de los patios traseros no se ve en ninguna foto",
+  "que_haria_falta": "Aérea de 1981 a mayor resolución (mirada en historicaerials)"
+ },
+ {
+  "que": "Alcorques donde la pieza «vegetacion» tiene árbol en la acera: cuadrado de 1,2 m de tierra",
+  "por_que": "Forma y tamaño supuestos",
+  "que_haria_falta": "Fotos a pie de la época"
+ },
+ {
+  "que": "Manchas de aceite, roderas, polvo, grietas selladas, hojas, colillas, papeles, chicles y paños rehechos de la acera: su posición exacta",
+  "por_que": "Se reparten como se ve en Porter, Pirmann y Welsh, no calcados uno a uno",
+  "que_haria_falta": "Fotos a pie de 1980 de cada tramo"
+ },
+ {
+  "que": "Sello de contratista sin nombre legible y letreros de las tapas «PG&E», «PACIFIC TELEPHONE» y «S.F.W.D.»",
+  "por_que": "No hay foto de cerca de 1980 de ninguna tapa ni sello de la calle",
+  "que_haria_falta": "Fotos de cerca de las aceras"
+ },
+ {
+  "que": "Vados de s 310 (aparcamiento de Powell) y ancho de los de s 500, 536 y 614",
+  "por_que": "Posición aproximada sobre fotos lejanas",
+  "que_haria_falta": "Foto de cada boca de garaje"
+ }
+]

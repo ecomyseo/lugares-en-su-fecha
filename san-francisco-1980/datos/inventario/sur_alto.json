@@ -1,0 +1,3795 @@
+[
+ {
+  "id": "SA-001",
+  "tipo": "edificio",
+  "nombre": "Huntington Hotel, 1075 California",
+  "poligono": [
+   [
+    -237.54,
+    -46.42
+   ],
+   [
+    -236.63,
+    -51.58
+   ],
+   [
+    -233.15,
+    -51.03
+   ],
+   [
+    -231.4,
+    -61.79
+   ],
+   [
+    -234.75,
+    -62.34
+   ],
+   [
+    -234.61,
+    -63.12
+   ],
+   [
+    -237.37,
+    -63.55
+   ],
+   [
+    -234.51,
+    -80.93
+   ],
+   [
+    -234.51,
+    -80.93
+   ],
+   [
+    -234.58,
+    -80.94
+   ],
+   [
+    -233.92,
+    -84.88
+   ],
+   [
+    -248.67,
+    -87.16
+   ],
+   [
+    -248.73,
+    -86.8
+   ],
+   [
+    -252.79,
+    -87.46
+   ],
+   [
+    -252.73,
+    -87.8
+   ],
+   [
+    -269.41,
+    -90.82
+   ],
+   [
+    -270.61,
+    -83.35
+   ],
+   [
+    -270.37,
+    -83.3
+   ],
+   [
+    -274.03,
+    -60.02
+   ],
+   [
+    -274.52,
+    -60.1
+   ],
+   [
+    -275.79,
+    -52.67
+   ],
+   [
+    -268.35,
+    -51.45
+   ],
+   [
+    -268.25,
+    -52.08
+   ],
+   [
+    -244.93,
+    -48.15
+   ],
+   [
+    -245.02,
+    -47.59
+   ],
+   [
+    -238.52,
+    -46.57
+   ],
+   [
+    -237.54,
+    -46.42
+   ]
+  ],
+  "alto_m": 45.1,
+  "ancho_m": 42,
+  "giro": 0,
+  "descripcion": "Ladrillo rojo (#9a4a35) con llagas y esquinas de piedra clara (#cfc6b4), 12 plantas, dos de basamento tapadas de hiedra, dos plantas altas de terracota clara entre dos torres con alero de teja. Ver ficha.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   },
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-002",
+  "tipo": "edificio",
+  "nombre": "1055 California (viviendas)",
+  "poligono": [
+   [
+    -210.62,
+    -51.68
+   ],
+   [
+    -215.41,
+    -52.55
+   ],
+   [
+    -215.35,
+    -52.94
+   ],
+   [
+    -215.25,
+    -52.92
+   ],
+   [
+    -214.07,
+    -60.12
+   ],
+   [
+    -214.07,
+    -60.12
+   ],
+   [
+    -214.17,
+    -60.13
+   ],
+   [
+    -213.55,
+    -63.92
+   ],
+   [
+    -208.69,
+    -63.21
+   ],
+   [
+    -206.01,
+    -78.87
+   ],
+   [
+    -227.75,
+    -82.49
+   ],
+   [
+    -228.43,
+    -78.43
+   ],
+   [
+    -228.43,
+    -78.43
+   ],
+   [
+    -228.58,
+    -77.56
+   ],
+   [
+    -228.6,
+    -77.56
+   ],
+   [
+    -230.4,
+    -66.82
+   ],
+   [
+    -230.4,
+    -66.82
+   ],
+   [
+    -225.38,
+    -65.98
+   ],
+   [
+    -227.3,
+    -54.48
+   ],
+   [
+    -232.29,
+    -55.31
+   ],
+   [
+    -233.77,
+    -46.45
+   ],
+   [
+    -233.78,
+    -46.44
+   ],
+   [
+    -212.07,
+    -42.77
+   ],
+   [
+    -212.07,
+    -42.78
+   ],
+   [
+    -211.97,
+    -42.76
+   ],
+   [
+    -210.62,
+    -51.68
+   ]
+  ],
+  "alto_m": 30.2,
+  "ancho_m": 22,
+  "giro": 0,
+  "descripcion": "Bloque blanco (#e4e2dc), 6 plantas, basamento almohadillado, balconcillos de hierro negro, balcón corrido alto y cornisa volada. Ver ficha.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 2912005",
+    "url": "https://api.kartaview.org/2.0/photo/2912005",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-003",
+  "tipo": "edificio",
+  "nombre": "Aparcamiento Nob Hill Center, 1045 California (1956, Anshen + Allen)",
+  "poligono": [
+   [
+    -206.01,
+    -78.87
+   ],
+   [
+    -208.69,
+    -63.21
+   ],
+   [
+    -210.62,
+    -51.68
+   ],
+   [
+    -211.97,
+    -42.76
+   ],
+   [
+    -192.09,
+    -39.45
+   ],
+   [
+    -180.56,
+    -37.54
+   ],
+   [
+    -177.61,
+    -55.59
+   ],
+   [
+    -176.84,
+    -60.51
+   ],
+   [
+    -176.8,
+    -60.5
+   ],
+   [
+    -173.28,
+    -81.17
+   ],
+   [
+    -173.28,
+    -81.17
+   ],
+   [
+    -204.71,
+    -86.52
+   ],
+   [
+    -204.71,
+    -86.52
+   ],
+   [
+    -206.01,
+    -78.87
+   ]
+  ],
+  "alto_m": 13.9,
+  "ancho_m": 32,
+  "giro": 0,
+  "descripcion": "Garaje bajo de hormigón claro (#cbc5b8) con lamas verticales arriba y entrada de coches abajo. Ver ficha.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 2912003",
+    "url": "https://api.kartaview.org/2.0/photo/2912003",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Obra de Anshen + Allen, 1956",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/Preservation/biographies/Bios_ABC.pdf",
+    "ano": null,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-004",
+  "tipo": "edificio",
+  "nombre": "1021 California (casa Herbert Law, 1911)",
+  "poligono": [
+   [
+    -172.55,
+    -55.12
+   ],
+   [
+    -173.16,
+    -55.33
+   ],
+   [
+    -175.31,
+    -55.67
+   ],
+   [
+    -177.61,
+    -55.59
+   ],
+   [
+    -180.56,
+    -37.54
+   ],
+   [
+    -180.5,
+    -37.53
+   ],
+   [
+    -180.51,
+    -37.45
+   ],
+   [
+    -175.65,
+    -36.7
+   ],
+   [
+    -172.55,
+    -55.12
+   ]
+  ],
+  "alto_m": 17.6,
+  "ancho_m": 5,
+  "giro": 0,
+  "descripcion": "Casa estrechísima de 5 m y 5 plantas entre el garaje y The Morsehead. Fachada NO vista en ninguna foto: construir sobria y revisar.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Año y arquitecto (ficha de OpenSFHistory, vista solo en el buscador)",
+    "url": "https://test.opensfhistory.org/photo/wnp58.654",
+    "ano": 1951,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-005",
+  "tipo": "edificio",
+  "nombre": "The Morsehead, 1001 California (1914-15, Houghton Sawyer)",
+  "poligono": [
+   [
+    -193.46,
+    225.31
+   ],
+   [
+    -191.85,
+    215.25
+   ],
+   [
+    -192.32,
+    215.17
+   ],
+   [
+    -192.31,
+    215.1
+   ],
+   [
+    -202.75,
+    213.38
+   ],
+   [
+    -209.14,
+    212.33
+   ],
+   [
+    -213.09,
+    211.69
+   ],
+   [
+    -213.09,
+    211.73
+   ],
+   [
+    -217.23,
+    211.04
+   ],
+   [
+    -218.39,
+    218.49
+   ],
+   [
+    -214.36,
+    219.16
+   ],
+   [
+    -214.37,
+    219.2
+   ],
+   [
+    -213.9,
+    219.27
+   ],
+   [
+    -214.34,
+    221.94
+   ],
+   [
+    -209.03,
+    222.79
+   ],
+   [
+    -208.83,
+    221.53
+   ],
+   [
+    -202.58,
+    222.52
+   ],
+   [
+    -202.79,
+    223.82
+   ],
+   [
+    -193.46,
+    225.31
+   ]
+  ],
+  "alto_m": 33.9,
+  "ancho_m": 26,
+  "giro": 0,
+  "descripcion": "Apartamentos de 1914, crema rosado (#d8c3ab), dos miradores curvos a California y dos a Mason, balcones curvos con balaustrada, cornisa y antepecho ricos. Ver ficha.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 6152834",
+    "url": "https://api.kartaview.org/2.0/photo/6152834",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-006",
+  "tipo": "edificio",
+  "nombre": "Hotel Mark Hopkins (InterContinental), 999 California",
+  "poligono": [
+   [
+    -67.77,
+    -23.31
+   ],
+   [
+    -64.62,
+    -42.26
+   ],
+   [
+    -64.63,
+    -42.26
+   ],
+   [
+    -64.72,
+    -42.27
+   ],
+   [
+    -61.92,
+    -58.93
+   ],
+   [
+    -61.87,
+    -58.92
+   ],
+   [
+    -59.32,
+    -74.3
+   ],
+   [
+    -57.48,
+    -85.54
+   ],
+   [
+    -57.48,
+    -85.55
+   ],
+   [
+    -100.12,
+    -92.58
+   ],
+   [
+    -100.32,
+    -91.38
+   ],
+   [
+    -114.8,
+    -93.73
+   ],
+   [
+    -116.41,
+    -84.0
+   ],
+   [
+    -116.4,
+    -84.0
+   ],
+   [
+    -117.67,
+    -82.48
+   ],
+   [
+    -118.33,
+    -78.57
+   ],
+   [
+    -118.56,
+    -78.61
+   ],
+   [
+    -121.97,
+    -57.59
+   ],
+   [
+    -121.94,
+    -57.57
+   ],
+   [
+    -121.86,
+    -57.56
+   ],
+   [
+    -122.53,
+    -53.6
+   ],
+   [
+    -122.51,
+    -53.59
+   ],
+   [
+    -118.58,
+    -52.97
+   ],
+   [
+    -118.59,
+    -52.86
+   ],
+   [
+    -118.58,
+    -52.86
+   ],
+   [
+    -117.21,
+    -52.67
+   ],
+   [
+    -114.34,
+    -48.69
+   ],
+   [
+    -115.68,
+    -47.8
+   ],
+   [
+    -116.18,
+    -47.09
+   ],
+   [
+    -116.19,
+    -46.01
+   ],
+   [
+    -116.38,
+    -45.3
+   ],
+   [
+    -116.23,
+    -44.65
+   ],
+   [
+    -115.58,
+    -44.23
+   ],
+   [
+    -114.66,
+    -44.06
+   ],
+   [
+    -113.69,
+    -42.8
+   ],
+   [
+    -113.89,
+    -42.04
+   ],
+   [
+    -113.74,
+    -41.26
+   ],
+   [
+    -112.88,
+    -40.78
+   ],
+   [
+    -112.29,
+    -40.86
+   ],
+   [
+    -111.28,
+    -39.44
+   ],
+   [
+    -111.58,
+    -38.63
+   ],
+   [
+    -111.55,
+    -38.48
+   ],
+   [
+    -111.41,
+    -37.9
+   ],
+   [
+    -110.85,
+    -37.47
+   ],
+   [
+    -109.85,
+    -37.38
+   ],
+   [
+    -109.27,
+    -36.84
+   ],
+   [
+    -108.82,
+    -36.83
+   ],
+   [
+    -106.78,
+    -38.21
+   ],
+   [
+    -104.25,
+    -34.71
+   ],
+   [
+    -104.52,
+    -32.9
+   ],
+   [
+    -104.5,
+    -32.89
+   ],
+   [
+    -104.48,
+    -32.88
+   ],
+   [
+    -105.16,
+    -28.72
+   ],
+   [
+    -105.15,
+    -28.71
+   ],
+   [
+    -76.09,
+    -23.99
+   ],
+   [
+    -75.99,
+    -24.66
+   ],
+   [
+    -74.34,
+    -24.35
+   ],
+   [
+    -71.87,
+    -23.9
+   ],
+   [
+    -69.9,
+    -23.62
+   ],
+   [
+    -68.59,
+    -23.43
+   ],
+   [
+    -67.77,
+    -23.31
+   ]
+  ],
+  "alto_m": 93.2,
+  "ancho_m": 59,
+  "giro": 0,
+  "descripcion": "Ladrillo beige (#b9ab93) con terracota crema (#e6dfcd), dos alas en ángulo y torre central de 19 plantas; entrada en diagonal hacia la esquina de Mason. El alto_m es el máximo LiDAR (torre). Ver ficha.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Torre, patio y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:InterContinental_Mark_Hopkins_San_Francisco_01.JPG",
+    "ano": 2010,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "1926, Weeks and Day; Inter-Continental desde 1973",
+    "url": "https://en.wikipedia.org/wiki/Mark_Hopkins_Hotel",
+    "ano": null,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-007",
+  "tipo": "edificio",
+  "nombre": "Hotel Stanford Court, 905 California",
+  "poligono": [
+   [
+    -6.57,
+    -17.51
+   ],
+   [
+    -5.05,
+    -26.93
+   ],
+   [
+    -5.06,
+    -26.94
+   ],
+   [
+    -7.78,
+    -27.38
+   ],
+   [
+    -7.67,
+    -28.03
+   ],
+   [
+    -5.49,
+    -27.69
+   ],
+   [
+    -4.9,
+    -31.15
+   ],
+   [
+    -4.79,
+    -31.13
+   ],
+   [
+    -3.09,
+    -41.04
+   ],
+   [
+    -3.1,
+    -41.04
+   ],
+   [
+    -3.17,
+    -41.06
+   ],
+   [
+    -2.68,
+    -44.07
+   ],
+   [
+    -2.02,
+    -47.88
+   ],
+   [
+    -1.28,
+    -52.17
+   ],
+   [
+    -1.15,
+    -52.15
+   ],
+   [
+    0.34,
+    -61.25
+   ],
+   [
+    0.33,
+    -61.26
+   ],
+   [
+    -2.05,
+    -61.64
+   ],
+   [
+    0.65,
+    -77.82
+   ],
+   [
+    -1.7,
+    -78.2
+   ],
+   [
+    0.57,
+    -91.85
+   ],
+   [
+    0.56,
+    -91.85
+   ],
+   [
+    -52.87,
+    -100.74
+   ],
+   [
+    -55.36,
+    -85.76
+   ],
+   [
+    -55.35,
+    -85.76
+   ],
+   [
+    -53.12,
+    -85.38
+   ],
+   [
+    -64.13,
+    -19.55
+   ],
+   [
+    -56.69,
+    -18.31
+   ],
+   [
+    -13.6,
+    -11.1
+   ],
+   [
+    -13.71,
+    -10.39
+   ],
+   [
+    -13.7,
+    -10.39
+   ],
+   [
+    -7.15,
+    -9.34
+   ],
+   [
+    -5.85,
+    -17.39
+   ],
+   [
+    -5.86,
+    -17.39
+   ],
+   [
+    -6.57,
+    -17.51
+   ]
+  ],
+  "alto_m": 29.5,
+  "ancho_m": 60,
+  "giro": 0,
+  "descripcion": "Antiguos apartamentos de 1912 vaciados y abiertos como hotel en marzo de 1972. Estuco beige (#c9a77a), 8-9 plantas, sillares en esquinas, miradores curvos, gran cornisa. Ver ficha.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Apertura en 1972",
+    "url": "https://en.wikipedia.org/wiki/Stanford_Court_Hotel",
+    "ano": null,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-008",
+  "tipo": "rotulo",
+  "nombre": "Rótulo de cubierta HOTEL HUNTINGTON",
+  "linea": [
+   [
+    -248.72,
+    -53.08
+   ],
+   [
+    -244.81,
+    -76.76
+   ]
+  ],
+  "alto_m": 6,
+  "ancho_m": 20,
+  "giro": 90,
+  "descripcion": "Dos líneas (HOTEL arriba, HUNTINGTON debajo), letras rojas #b0262e con borde blanco sobre celosía de acero blanca. Se lee desde el ESTE. Cota de base unos 47 m sobre el suelo.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2912003",
+    "url": "https://api.kartaview.org/2.0/photo/2912003",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-009",
+  "tipo": "mastil",
+  "nombre": "Mástil de cubierta del Huntington",
+  "x": -253.82,
+  "y": -52.91,
+  "alto_m": 12,
+  "ancho_m": 0.3,
+  "giro": 0,
+  "descripcion": "Mástil blanco liso sobre la cubierta, delante del rótulo. Sin bandera en las fotos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   },
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-010",
+  "tipo": "marquesina",
+  "nombre": "Toldo de entrada del Huntington",
+  "poligono": [
+   [
+    -254.42,
+    -49.26
+   ],
+   [
+    -250.48,
+    -48.61
+   ],
+   [
+    -250.87,
+    -46.24
+   ],
+   [
+    -254.81,
+    -46.89
+   ]
+  ],
+  "alto_m": 3.2,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Toldo negro (#161616) con ribete rojo en 2015, sobre dos postes de latón (#a8894a), desde el arco hasta el bordillo. Color y letras de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-011",
+  "tipo": "otro",
+  "nombre": "Portada de arco de piedra del Huntington",
+  "x": -252.45,
+  "y": -48.94,
+  "alto_m": 7,
+  "ancho_m": 5,
+  "giro": 0,
+  "descripcion": "Arco de medio punto de sillares almohadillados (#c8bfae) con clave esculpida, hasta el balcón de balaustres de la 3.ª planta. Encima, ventana con frontón y escudo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-012",
+  "tipo": "bandera",
+  "nombre": "Bandera de California (Huntington)",
+  "x": -254.63,
+  "y": -47.98,
+  "alto_m": 8,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "Asta inclinada desde el balcón de la portada. Blanca con franja roja y oso.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-013",
+  "tipo": "bandera",
+  "nombre": "Bandera amarilla (Huntington)",
+  "x": -250.69,
+  "y": -47.33,
+  "alto_m": 8,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "Asta inclinada; paño amarillo #e8c426 con emblema (en 2015 bandera de San Francisco).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-014",
+  "tipo": "marquesina",
+  "nombre": "Toldo del restaurante The Big Four",
+  "x": -270.37,
+  "y": -50.89,
+  "alto_m": 3,
+  "ancho_m": 3.2,
+  "giro": 0,
+  "descripcion": "Toldo abovedado amarillo mostaza (#d9a520), letras negras «THE BIG 4 / RESTAURANT», sobre puerta en arco. El restaurante existe desde 1976; el toldo de 1980 no está probado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "The Big Four abre en 1976",
+    "url": "https://en.wikipedia.org/wiki/Huntington_Hotel_(San_Francisco)",
+    "ano": null,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-015",
+  "tipo": "marquesina",
+  "nombre": "Toldo de la puerta este del Huntington (L'Etoile, a confirmar)",
+  "x": -236.83,
+  "y": -45.34,
+  "alto_m": 3,
+  "ancho_m": 2.6,
+  "giro": 0,
+  "descripcion": "Puerta blanca en arco con toldillo mostaza. El restaurante L'Etoile estaba en el hotel hasta 1990; que fuera por esta puerta es suposición.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Foto de calle KartaView 2912005",
+    "url": "https://api.kartaview.org/2.0/photo/2912005",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-016",
+  "tipo": "parterre",
+  "nombre": "Jardinera de ladrillo y seto al pie del Huntington",
+  "linea": [
+   [
+    -275.7,
+    -52.38
+   ],
+   [
+    -270.77,
+    -51.56
+   ]
+  ],
+  "alto_m": 0.8,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Murete de ladrillo rojo con albardilla y seto bajo recortado verde oscuro, pegado a la fachada.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-017",
+  "tipo": "parterre",
+  "nombre": "Jardinera de ladrillo y seto al pie del Huntington",
+  "linea": [
+   [
+    -267.81,
+    -51.07
+   ],
+   [
+    -262.87,
+    -50.25
+   ]
+  ],
+  "alto_m": 0.8,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Murete de ladrillo rojo con albardilla y seto bajo recortado verde oscuro, pegado a la fachada.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-018",
+  "tipo": "parterre",
+  "nombre": "Jardinera de ladrillo y seto al pie del Huntington",
+  "linea": [
+   [
+    -260.9,
+    -49.93
+   ],
+   [
+    -255.97,
+    -49.11
+   ]
+  ],
+  "alto_m": 0.8,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Murete de ladrillo rojo con albardilla y seto bajo recortado verde oscuro, pegado a la fachada.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-019",
+  "tipo": "parterre",
+  "nombre": "Jardinera de ladrillo y seto al pie del Huntington",
+  "linea": [
+   [
+    -249.06,
+    -47.97
+   ],
+   [
+    -244.13,
+    -47.15
+   ]
+  ],
+  "alto_m": 0.8,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Murete de ladrillo rojo con albardilla y seto bajo recortado verde oscuro, pegado a la fachada.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-020",
+  "tipo": "parterre",
+  "nombre": "Jardinera de ladrillo y seto al pie del Huntington",
+  "linea": [
+   [
+    -243.14,
+    -46.99
+   ],
+   [
+    -238.21,
+    -46.18
+   ]
+  ],
+  "alto_m": 0.8,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Murete de ladrillo rojo con albardilla y seto bajo recortado verde oscuro, pegado a la fachada.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-021",
+  "tipo": "otro",
+  "nombre": "Hiedra del basamento del Huntington",
+  "linea": [
+   [
+    -275.16,
+    -52.59
+   ],
+   [
+    -235.69,
+    -46.06
+   ]
+  ],
+  "alto_m": 8,
+  "ancho_m": 40,
+  "giro": 0,
+  "descripcion": "Hiedra verde oscuro (#2f4a24) que cubre las dos plantas bajas hasta la banda de terracota, dejando libres ventanas y arco. Extensión en 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   },
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-022",
+  "tipo": "arbol",
+  "nombre": "Ficus recortado en bola ante el Huntington",
+  "x": -268.28,
+  "y": -50.64,
+  "alto_m": 4.5,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa nitida, tronco fino y copa redonda muy recortada. Tamaño en 1980 desconocido (hoy 50 cm de tronco).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-023",
+  "tipo": "arbol",
+  "nombre": "Ficus recortado en bola ante el Huntington",
+  "x": -260.9,
+  "y": -49.32,
+  "alto_m": 4.5,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa nitida, tronco fino y copa redonda muy recortada. Tamaño en 1980 desconocido (hoy 50 cm de tronco).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-024",
+  "tipo": "arbol",
+  "nombre": "Ficus recortado en bola ante el Huntington",
+  "x": -252.32,
+  "y": -47.9,
+  "alto_m": 4.5,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa nitida, tronco fino y copa redonda muy recortada. Tamaño en 1980 desconocido (hoy 50 cm de tronco).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-025",
+  "tipo": "arbol",
+  "nombre": "Ficus recortado en bola ante el Huntington",
+  "x": -244.6,
+  "y": -46.73,
+  "alto_m": 4.5,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa nitida, tronco fino y copa redonda muy recortada. Tamaño en 1980 desconocido (hoy 50 cm de tronco).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-026",
+  "tipo": "arbol",
+  "nombre": "Plátano desmochado ante 1055 California",
+  "x": -231.76,
+  "y": -43.49,
+  "alto_m": 5.5,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Platanus x hispanica, tronco claro, copa desmochada y densa. En 1980, si estaba, sería menor.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 2912005",
+    "url": "https://api.kartaview.org/2.0/photo/2912005",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-027",
+  "tipo": "arbol",
+  "nombre": "Plátano desmochado ante 1055 California",
+  "x": -216.27,
+  "y": -40.93,
+  "alto_m": 5.5,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Platanus x hispanica, tronco claro, copa desmochada y densa. En 1980, si estaba, sería menor.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 2912005",
+    "url": "https://api.kartaview.org/2.0/photo/2912005",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-028",
+  "tipo": "farola",
+  "nombre": "Farol negro ornamental ante 1055",
+  "x": -229.54,
+  "y": -43.43,
+  "alto_m": 3.8,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Poste negro de fundición con linterna de cuatro caras y remate. Fecha de colocación desconocida.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2912005",
+    "url": "https://api.kartaview.org/2.0/photo/2912005",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 4413236",
+    "url": "https://api.kartaview.org/2.0/photo/4413236",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-029",
+  "tipo": "farola",
+  "nombre": "Farol negro ornamental ante 1055",
+  "x": -218.19,
+  "y": -41.55,
+  "alto_m": 3.8,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Poste negro de fundición con linterna de cuatro caras y remate. Fecha de colocación desconocida.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2912005",
+    "url": "https://api.kartaview.org/2.0/photo/2912005",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 4413236",
+    "url": "https://api.kartaview.org/2.0/photo/4413236",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-030",
+  "tipo": "hidrante",
+  "nombre": "Boca de riego blanca ante 1055",
+  "x": -223.23,
+  "y": -41.77,
+  "alto_m": 0.75,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Hidrante bajo de San Francisco, blanco (#e8e6df).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2912005",
+    "url": "https://api.kartaview.org/2.0/photo/2912005",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-031",
+  "tipo": "rotulo",
+  "nombre": "Letrero del aparcamiento (1045)",
+  "x": -196.11,
+  "y": -40.23,
+  "alto_m": 0.5,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Letras en relieve oscuras sobre la banda de hormigón. En 2016 «CROCKER GARAGE»; el nombre de 1980 no está probado (obra: Nob Hill Center Garage).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2912003",
+    "url": "https://api.kartaview.org/2.0/photo/2912003",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 3295648",
+    "url": "https://api.kartaview.org/2.0/photo/3295648",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-032",
+  "tipo": "rampa",
+  "nombre": "Entrada de coches del aparcamiento 1045",
+  "x": -194.16,
+  "y": -39.8,
+  "alto_m": 3,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Boca de garaje en sombra bajo la banda del letrero; vado en el bordillo.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 3295648",
+    "url": "https://api.kartaview.org/2.0/photo/3295648",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-033",
+  "tipo": "pavimento",
+  "nombre": "Patio de llegada del Mark Hopkins",
+  "poligono": [
+   [
+    -129.67,
+    -28.33
+   ],
+   [
+    -105.99,
+    -24.42
+   ],
+   [
+    -104.52,
+    -33.3
+   ],
+   [
+    -118.52,
+    -52.84
+   ],
+   [
+    -125.42,
+    -53.98
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 24,
+  "giro": 0,
+  "descripcion": "Adoquín de ladrillo rojo (#8c4a3a) en espiga o hilera; sube desde la esquina de California y Mason hacia las tres puertas en diagonal.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SA-034",
+  "tipo": "farola",
+  "nombre": "Pilar de entrada con farol del Mark Hopkins (sur)",
+  "x": -122.77,
+  "y": -36.31,
+  "alto_m": 6.5,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Pilar gótico de terracota crema (#e3d8bd) con hornacina y pináculos; encima gran farol negro y dorado (#c9a227). Situación exacta deducida.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-035",
+  "tipo": "farola",
+  "nombre": "Pilar de entrada con farol del Mark Hopkins (norte)",
+  "x": -117.09,
+  "y": -27.77,
+  "alto_m": 6.5,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Pilar gótico de terracota crema (#e3d8bd) con hornacina y pináculos; encima gran farol negro y dorado (#c9a227). Situación exacta deducida.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-036",
+  "tipo": "muro",
+  "nombre": "Muro de granito y balaustrada del Mark Hopkins a California",
+  "linea": [
+   [
+    -116.3,
+    -26.42
+   ],
+   [
+    -105.44,
+    -24.63
+   ],
+   [
+    -104.79,
+    -28.58
+   ]
+  ],
+  "alto_m": 3.2,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Zócalo de sillería rústica de granito gris oscuro (#4e4e50), muro antiguo de la mansión Hopkins, con balaustrada crema (#d9ceb4) encima. Lleva placas de bronce.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-037",
+  "tipo": "muro",
+  "nombre": "Muro de granito del Mark Hopkins por Mason (hasta Pine)",
+  "linea": [
+   [
+    -128.36,
+    -39.27
+   ],
+   [
+    -119.07,
+    -95.5
+   ]
+  ],
+  "alto_m": 4.5,
+  "ancho_m": 0.8,
+  "giro": 0,
+  "descripcion": "Muro de contención de granito oscuro de la mansión de 1878, que baja por Mason hasta Pine, con antepecho.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Muro de granito de Mason entre Pine y California, resto de la mansión",
+    "url": "https://en.wikipedia.org/wiki/Mark_Hopkins_Hotel",
+    "ano": null,
+    "licencia": ""
+   },
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-038",
+  "tipo": "placa",
+  "nombre": "Placa de bronce del Instituto de Arte Mark Hopkins",
+  "x": -113.39,
+  "y": -25.64,
+  "alto_m": 0.7,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Placa de bronce oscuro en el muro de California. Fecha de colocación sin comprobar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Dos placas en el muro frente al hotel (boletín)",
+    "url": "https://ronhenggeler.com/Newsletters/2019/2.6/Newsletter.html",
+    "ano": 2019,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-039",
+  "tipo": "mastil",
+  "nombre": "Asta: Bandera de EE. UU. (patio, lado California)",
+  "x": -114.13,
+  "y": -27.28,
+  "alto_m": 7.5,
+  "ancho_m": 0.12,
+  "giro": 0,
+  "descripcion": "Asta blanca vertical sobre el murete del patio.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-040",
+  "tipo": "bandera",
+  "nombre": "Bandera de EE. UU. (patio, lado California)",
+  "x": -114.13,
+  "y": -27.28,
+  "alto_m": 7.5,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "Paño de 2,4 x 1,5 m en la punta del asta.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-041",
+  "tipo": "mastil",
+  "nombre": "Asta: Bandera de California (patio)",
+  "x": -110.18,
+  "y": -26.63,
+  "alto_m": 7.5,
+  "ancho_m": 0.12,
+  "giro": 0,
+  "descripcion": "Asta blanca vertical sobre el murete del patio.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-042",
+  "tipo": "bandera",
+  "nombre": "Bandera de California (patio)",
+  "x": -110.18,
+  "y": -26.63,
+  "alto_m": 7.5,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "Paño de 2,4 x 1,5 m en la punta del asta.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-043",
+  "tipo": "mastil",
+  "nombre": "Asta: Bandera amarilla del hotel (patio, lado Mason)",
+  "x": -125.41,
+  "y": -44.86,
+  "alto_m": 7.5,
+  "ancho_m": 0.12,
+  "giro": 0,
+  "descripcion": "Asta blanca vertical sobre el murete del patio.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-044",
+  "tipo": "bandera",
+  "nombre": "Bandera amarilla del hotel (patio, lado Mason)",
+  "x": -125.41,
+  "y": -44.86,
+  "alto_m": 7.5,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "Paño de 2,4 x 1,5 m en la punta del asta.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-045",
+  "tipo": "mastil",
+  "nombre": "Asta: Bandera blanca InterContinental (lado Mason)",
+  "x": -124.6,
+  "y": -49.79,
+  "alto_m": 7.5,
+  "ancho_m": 0.12,
+  "giro": 0,
+  "descripcion": "Asta blanca vertical sobre el murete del patio.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-046",
+  "tipo": "bandera",
+  "nombre": "Bandera blanca InterContinental (lado Mason)",
+  "x": -124.6,
+  "y": -49.79,
+  "alto_m": 7.5,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "Paño de 2,4 x 1,5 m en la punta del asta.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-047",
+  "tipo": "mastil",
+  "nombre": "Mástil de la torre del Mark Hopkins",
+  "x": -93.04,
+  "y": -56.74,
+  "alto_m": 18,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Mástil blanco en el remate de la torre (la punta queda hacia 100 m de altura).",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Torre, patio y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:InterContinental_Mark_Hopkins_San_Francisco_01.JPG",
+    "ano": 2010,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-048",
+  "tipo": "bandera",
+  "nombre": "Gran bandera de EE. UU. en la torre del Mark Hopkins",
+  "x": -93.04,
+  "y": -56.74,
+  "alto_m": 18,
+  "ancho_m": 9,
+  "giro": 0,
+  "descripcion": "Bandera grande en el mástil de la torre. Muy tradicional, pero sin foto de 1980 mirada.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Torre, patio y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:InterContinental_Mark_Hopkins_San_Francisco_01.JPG",
+    "ano": 2010,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-049",
+  "tipo": "marquesina",
+  "nombre": "Marquesina de puerta del Mark Hopkins: MARK HOPKINS",
+  "x": -116.54,
+  "y": -46.43,
+  "alto_m": 4.2,
+  "ancho_m": 4.5,
+  "giro": 45,
+  "descripcion": "Visera curva de vidrio verdoso y hierro dorado (#b8952f) bajo cada arco, con letras doradas en faja negra «MARK HOPKINS».",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Torre, patio y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:InterContinental_Mark_Hopkins_San_Francisco_01.JPG",
+    "ano": 2010,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-050",
+  "tipo": "marquesina",
+  "nombre": "Marquesina de puerta del Mark Hopkins: INTER-CONTINENTAL",
+  "x": -113.24,
+  "y": -41.83,
+  "alto_m": 4.2,
+  "ancho_m": 4.5,
+  "giro": 45,
+  "descripcion": "Visera curva de vidrio verdoso y hierro dorado (#b8952f) bajo cada arco, con letras doradas en faja negra «INTER-CONTINENTAL».",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Torre, patio y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:InterContinental_Mark_Hopkins_San_Francisco_01.JPG",
+    "ano": 2010,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-051",
+  "tipo": "marquesina",
+  "nombre": "Marquesina de puerta del Mark Hopkins: MARK HOPKINS",
+  "x": -109.95,
+  "y": -37.23,
+  "alto_m": 4.2,
+  "ancho_m": 4.5,
+  "giro": 45,
+  "descripcion": "Visera curva de vidrio verdoso y hierro dorado (#b8952f) bajo cada arco, con letras doradas en faja negra «MARK HOPKINS».",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Torre, patio y banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:InterContinental_Mark_Hopkins_San_Francisco_01.JPG",
+    "ano": 2010,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-052",
+  "tipo": "rotulo",
+  "nombre": "Rótulo TOP OF THE MARK (lado Mason)",
+  "x": -124.44,
+  "y": -56.86,
+  "alto_m": 1,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Toldo o cartela negra con letras doradas «TOP of the MARK».",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-053",
+  "tipo": "arbusto",
+  "nombre": "Arbolillo podado en pisos, en macetero",
+  "x": -122.35,
+  "y": -29.66,
+  "alto_m": 2.6,
+  "ancho_m": 1,
+  "giro": 0,
+  "descripcion": "Ciprés o enebro en tres bolas sobre macetero cuadrado negro con emblema dorado. Parece reciente.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-054",
+  "tipo": "arbusto",
+  "nombre": "Arbolillo podado en pisos, en macetero",
+  "x": -117.84,
+  "y": -35.5,
+  "alto_m": 2.6,
+  "ancho_m": 1,
+  "giro": 0,
+  "descripcion": "Ciprés o enebro en tres bolas sobre macetero cuadrado negro con emblema dorado. Parece reciente.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2911997",
+    "url": "https://api.kartaview.org/2.0/photo/2911997",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Frente diagonal, patio, pilares, marquesinas, banderas, mástil",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-055",
+  "tipo": "muro",
+  "nombre": "Pilares y muro de granito junto al aparcamiento, entre Mark Hopkins y Stanford Court",
+  "linea": [
+   [
+    -71.92,
+    -18.99
+   ],
+   [
+    -66.0,
+    -18.01
+   ]
+  ],
+  "alto_m": 4,
+  "ancho_m": 1,
+  "giro": 0,
+  "descripcion": "Dos pilares de sillería de granito gris (#77767a) con capitel de piedra.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2911995",
+    "url": "https://api.kartaview.org/2.0/photo/2911995",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-056",
+  "tipo": "rotulo",
+  "nombre": "Rótulo vertical PARKING",
+  "x": -69.02,
+  "y": -18.1,
+  "alto_m": 2.2,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Cartela vertical blanca con letras negras «PARKING» en el pilar de granito. Fecha sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2911995",
+    "url": "https://api.kartaview.org/2.0/photo/2911995",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 4570370",
+    "url": "https://api.kartaview.org/2.0/photo/4570370",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-057",
+  "tipo": "marquesina",
+  "nombre": "Toldo negro y dorado del lado este del Mark Hopkins",
+  "x": -79.52,
+  "y": -22.07,
+  "alto_m": 3.4,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Toldo de cajón negro con filetes dorados. Fecha sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2911995",
+    "url": "https://api.kartaview.org/2.0/photo/2911995",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Foto de calle KartaView 4570370",
+    "url": "https://api.kartaview.org/2.0/photo/4570370",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-058",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "x": -121.47,
+  "y": -25.76,
+  "alto_m": 3,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Ligustrum lucidum de 8 cm de tronco: plantación reciente, no estaba en 1980.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SA-059",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "x": -112.5,
+  "y": -24.28,
+  "alto_m": 3,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Ligustrum lucidum de 8 cm de tronco: plantación reciente, no estaba en 1980.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SA-060",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "x": -102.73,
+  "y": -22.66,
+  "alto_m": 3,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Ligustrum lucidum de 8 cm de tronco: plantación reciente, no estaba en 1980.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SA-061",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "x": -95.33,
+  "y": -21.44,
+  "alto_m": 3,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Ligustrum lucidum de 8 cm de tronco: plantación reciente, no estaba en 1980.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SA-062",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "x": -86.65,
+  "y": -20.0,
+  "alto_m": 3,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Ligustrum lucidum de 8 cm de tronco: plantación reciente, no estaba en 1980.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SA-063",
+  "tipo": "arbol",
+  "nombre": "Aligustre joven ante el Mark Hopkins (NO poner)",
+  "x": -80.23,
+  "y": -18.94,
+  "alto_m": 3,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Ligustrum lucidum de 8 cm de tronco: plantación reciente, no estaba en 1980.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SA-064",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro ante el Mark Hopkins",
+  "x": -98.07,
+  "y": -21.38,
+  "alto_m": 1.2,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "En 1980 sería de cabeza mecánica gris sobre poste; la posición es la del inventario actual.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Parquímetros municipales actuales",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-065",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro ante el Mark Hopkins",
+  "x": -92.25,
+  "y": -20.42,
+  "alto_m": 1.2,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "En 1980 sería de cabeza mecánica gris sobre poste; la posición es la del inventario actual.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Parquímetros municipales actuales",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-066",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro ante el Mark Hopkins",
+  "x": -86.63,
+  "y": -19.49,
+  "alto_m": 1.2,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "En 1980 sería de cabeza mecánica gris sobre poste; la posición es la del inventario actual.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Parquímetros municipales actuales",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-067",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro ante el Mark Hopkins",
+  "x": -80.12,
+  "y": -18.42,
+  "alto_m": 1.2,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "En 1980 sería de cabeza mecánica gris sobre poste; la posición es la del inventario actual.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Parquímetros municipales actuales",
+    "url": "datos/base/parquimetros.geojson",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-068",
+  "tipo": "marquesina",
+  "nombre": "Puerta cochera del Stanford Court con cúpula de vidrieras",
+  "poligono": [
+   [
+    -42.63,
+    -15.87
+   ],
+   [
+    -31.98,
+    -14.1
+   ],
+   [
+    -29.84,
+    -27.03
+   ],
+   [
+    -40.5,
+    -28.79
+   ]
+  ],
+  "alto_m": 5,
+  "ancho_m": 11,
+  "giro": 0,
+  "descripcion": "Paso de carruajes desde California bajo cúpula de vidrio emplomado de colores. Posición deducida del hueco entre árboles y del patio de la huella; forma y colores sin ninguna foto vista.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Guía Fodor's: cúpula de vidrieras sobre la entrada de carruajes (vista en el buscador)",
+    "url": "https://www.fodors.com/world/north-america/usa/california/san-francisco/things-to-do/sights/reviews/the-stanford-court-hotel-176851",
+    "ano": null,
+    "licencia": ""
+   },
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SA-069",
+  "tipo": "pavimento",
+  "nombre": "Patio interior de llegada del Stanford Court",
+  "poligono": [
+   [
+    -36.09,
+    -55.43
+   ],
+   [
+    -25.44,
+    -53.67
+   ],
+   [
+    -23.67,
+    -64.32
+   ],
+   [
+    -34.33,
+    -66.08
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 11,
+  "giro": 0,
+  "descripcion": "Hueco del edificio visto en la huella. Uso y pavimento desconocidos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Huella de edificio (LiDAR municipal)",
+    "url": "datos/base/edificios.geojson",
+    "ano": 2010,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SA-070",
+  "tipo": "bandera",
+  "nombre": "Bandera de EE. UU. sobre la entrada del Stanford Court",
+  "x": -41.4,
+  "y": -13.53,
+  "alto_m": 8,
+  "ancho_m": 2.2,
+  "giro": 0,
+  "descripcion": "Asta inclinada desde el balcón de piedra de encima de la entrada.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-071",
+  "tipo": "bandera",
+  "nombre": "Bandera de California sobre la entrada del Stanford Court",
+  "x": -37.45,
+  "y": -12.88,
+  "alto_m": 8,
+  "ancho_m": 2.2,
+  "giro": 0,
+  "descripcion": "Asta inclinada desde el balcón de piedra de encima de la entrada.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-072",
+  "tipo": "bandera",
+  "nombre": "Bandera del hotel (blanca con emblema) sobre la entrada del Stanford Court",
+  "x": -33.5,
+  "y": -12.23,
+  "alto_m": 8,
+  "ancho_m": 2.2,
+  "giro": 0,
+  "descripcion": "Asta inclinada desde el balcón de piedra de encima de la entrada.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-073",
+  "tipo": "rotulo",
+  "nombre": "Rótulo del Stanford Court en la entrada",
+  "x": -37.63,
+  "y": -14.84,
+  "alto_m": 0.6,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Nombre «Stanford Court» junto a la puerta cochera. Tipografía y sitio en 1980 sin ninguna foto: dejar discreto.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": []
+ },
+ {
+  "id": "SA-074",
+  "tipo": "marquesina",
+  "nombre": "Toldillo rojo de planta baja del Stanford Court",
+  "x": -47.12,
+  "y": -15.7,
+  "alto_m": 3,
+  "ancho_m": 2,
+  "giro": 0,
+  "descripcion": "Toldo pequeño rojo teja (#a23a2a). Visto en 2013.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-075",
+  "tipo": "marquesina",
+  "nombre": "Toldillo rojo de planta baja del Stanford Court",
+  "x": -28.37,
+  "y": -12.6,
+  "alto_m": 3,
+  "ancho_m": 2,
+  "giro": 0,
+  "descripcion": "Toldo pequeño rojo teja (#a23a2a). Visto en 2013.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-076",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "x": -54.48,
+  "y": -15.29,
+  "alto_m": 5,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa, copa densa redondeada verde oscuro.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-077",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "x": -48.81,
+  "y": -14.66,
+  "alto_m": 5,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa, copa densa redondeada verde oscuro.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-078",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "x": -24.85,
+  "y": -10.6,
+  "alto_m": 5,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa, copa densa redondeada verde oscuro.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-079",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "x": -19.79,
+  "y": -9.96,
+  "alto_m": 5,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa, copa densa redondeada verde oscuro.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-080",
+  "tipo": "arbol",
+  "nombre": "Ficus en bola ante el Stanford Court (California)",
+  "x": -13.1,
+  "y": -8.75,
+  "alto_m": 5,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa, copa densa redondeada verde oscuro.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Fachada California y Powell del Stanford Court",
+    "url": "https://commons.wikimedia.org/wiki/File:Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-081",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "x": -3.65,
+  "y": -16.21,
+  "alto_m": 7,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa grande, raíces aéreas, copa recortada que forma bóveda sobre la acera. Tamaño de 1980 desconocido.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-082",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "x": -2.35,
+  "y": -24.11,
+  "alto_m": 7,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa grande, raíces aéreas, copa recortada que forma bóveda sobre la acera. Tamaño de 1980 desconocido.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-083",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "x": -0.95,
+  "y": -32.59,
+  "alto_m": 7,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa grande, raíces aéreas, copa recortada que forma bóveda sobre la acera. Tamaño de 1980 desconocido.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-084",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "x": 0.64,
+  "y": -42.16,
+  "alto_m": 7,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa grande, raíces aéreas, copa recortada que forma bóveda sobre la acera. Tamaño de 1980 desconocido.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-085",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "x": 2.28,
+  "y": -52.13,
+  "alto_m": 7,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa grande, raíces aéreas, copa recortada que forma bóveda sobre la acera. Tamaño de 1980 desconocido.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-086",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "x": 3.65,
+  "y": -60.41,
+  "alto_m": 7,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa grande, raíces aéreas, copa recortada que forma bóveda sobre la acera. Tamaño de 1980 desconocido.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-087",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "x": 5.24,
+  "y": -69.98,
+  "alto_m": 7,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa grande, raíces aéreas, copa recortada que forma bóveda sobre la acera. Tamaño de 1980 desconocido.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-088",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "x": 6.72,
+  "y": -78.96,
+  "alto_m": 7,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa grande, raíces aéreas, copa recortada que forma bóveda sobre la acera. Tamaño de 1980 desconocido.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-089",
+  "tipo": "arbol",
+  "nombre": "Ficus junto al muro de Powell",
+  "x": 8.04,
+  "y": -86.95,
+  "alto_m": 7,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Ficus microcarpa grande, raíces aéreas, copa recortada que forma bóveda sobre la acera. Tamaño de 1980 desconocido.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado actual",
+    "url": "datos/base/arboles_calle.geojson",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-090",
+  "tipo": "muro",
+  "nombre": "Muro de granito de la mansión Stanford por Powell",
+  "linea": [
+   [
+    -6.7,
+    -10.03
+   ],
+   [
+    6.84,
+    -91.92
+   ]
+  ],
+  "alto_m": 5,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Sillería de basalto y granito gris (#6f6b66), hiladas irregulares, resto del cerramiento de 1876; arriba verja restaurada.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "El muro y parte de la verja quedan en el lado este",
+    "url": "https://en.wikipedia.org/wiki/Stanford_Court_Hotel",
+    "ano": null,
+    "licencia": ""
+   },
+   {
+    "que": "Muro antiguo de la mansión Stanford con torrecilla, con el edificio de 1912 detrás",
+    "url": "https://commons.wikimedia.org/wiki/File:AAB-9577.jpg",
+    "ano": null,
+    "licencia": "CC BY-SA 4.0 (según Commons; foto anterior a 1968)"
+   },
+   {
+    "que": "Foto de calle KartaView 4881416",
+    "url": "https://api.kartaview.org/2.0/photo/4881416",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-091",
+  "tipo": "verja",
+  "nombre": "Verja de hierro sobre el muro (Powell)",
+  "linea": [
+   [
+    -6.9,
+    -10.06
+   ],
+   [
+    0.77,
+    -56.43
+   ]
+  ],
+  "alto_m": 1.5,
+  "ancho_m": 0.1,
+  "giro": 0,
+  "descripcion": "Verja de hierro forjado negro restaurada sobre el muro.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Restored fence",
+    "url": "https://en.wikipedia.org/wiki/Stanford_Court_Hotel",
+    "ano": null,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SA-092",
+  "tipo": "muro",
+  "nombre": "Muro de granito por Pine con torrecilla",
+  "linea": [
+   [
+    6.84,
+    -91.92
+   ],
+   [
+    -52.66,
+    -101.75
+   ]
+  ],
+  "alto_m": 6.5,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Sillería rústica gris oscuro (#57575a) alta; encima, cuerpo de hormigón beige (#cbbd9f) posterior a la mansión.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Muro antiguo de la mansión Stanford con torrecilla, con el edificio de 1912 detrás",
+    "url": "https://commons.wikimedia.org/wiki/File:AAB-9577.jpg",
+    "ano": null,
+    "licencia": "CC BY-SA 4.0 (según Commons; foto anterior a 1968)"
+   },
+   {
+    "que": "Foto de calle KartaView 3637451",
+    "url": "https://api.kartaview.org/2.0/photo/3637451",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-093",
+  "tipo": "otro",
+  "nombre": "Torrecilla de granito del muro de Pine",
+  "x": -49.15,
+  "y": -101.48,
+  "alto_m": 10,
+  "ancho_m": 1.8,
+  "giro": 0,
+  "descripcion": "Torrecilla cilíndrica con chapitel cónico. Posición a lo largo de Pine deducida.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 3637451",
+    "url": "https://api.kartaview.org/2.0/photo/3637451",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Muro antiguo de la mansión Stanford con torrecilla, con el edificio de 1912 detrás",
+    "url": "https://commons.wikimedia.org/wiki/File:AAB-9577.jpg",
+    "ano": null,
+    "licencia": "CC BY-SA 4.0 (según Commons; foto anterior a 1968)"
+   }
+  ]
+ },
+ {
+  "id": "SA-094",
+  "tipo": "pavimento",
+  "nombre": "Acera sur de California, de Taylor a Mason",
+  "poligono": [
+   [
+    -276.14,
+    -50.32
+   ],
+   [
+    -150.25,
+    -29.5
+   ],
+   [
+    -149.76,
+    -32.46
+   ],
+   [
+    -275.65,
+    -53.28
+   ]
+  ],
+  "alto_m": 0.15,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Hormigón gris (#a9a6a0) con junta cuadrada y bordillo de granito; franja de ladrillo rojo ante el Huntington.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "SA-095",
+  "tipo": "pavimento",
+  "nombre": "Acera sur de California, de Mason a Powell",
+  "poligono": [
+   [
+    -130.52,
+    -26.24
+   ],
+   [
+    -7.19,
+    -5.85
+   ],
+   [
+    -6.75,
+    -8.51
+   ],
+   [
+    -130.08,
+    -28.91
+   ]
+  ],
+  "alto_m": 0.15,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Hormigón gris con bordillo de granito.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": []
+ },
+ {
+  "id": "SA-096",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, esquina de Taylor",
+  "x": -274.55,
+  "y": -50.16,
+  "alto_m": 9,
+  "ancho_m": 2,
+  "giro": 0,
+  "descripcion": "Poste metálico gris o verde oscuro con brazo curvo y luminaria de «cabeza de cobra». El tipo se ve en California en 1974; la posición es la de fotos de 2009-2016.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "California Street en 1974: farolas de brazo curvo",
+    "url": "https://www.sfmta.com/node/17101",
+    "ano": 1974,
+    "licencia": "con derechos, solo mirada"
+   },
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2912003",
+    "url": "https://api.kartaview.org/2.0/photo/2912003",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-097",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, junto al Huntington",
+  "x": -240.01,
+  "y": -44.45,
+  "alto_m": 9,
+  "ancho_m": 2,
+  "giro": 0,
+  "descripcion": "Poste metálico gris o verde oscuro con brazo curvo y luminaria de «cabeza de cobra». El tipo se ve en California en 1974; la posición es la de fotos de 2009-2016.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "California Street en 1974: farolas de brazo curvo",
+    "url": "https://www.sfmta.com/node/17101",
+    "ano": 1974,
+    "licencia": "con derechos, solo mirada"
+   },
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2912003",
+    "url": "https://api.kartaview.org/2.0/photo/2912003",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-098",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, ante el aparcamiento",
+  "x": -204.5,
+  "y": -38.58,
+  "alto_m": 9,
+  "ancho_m": 2,
+  "giro": 0,
+  "descripcion": "Poste metálico gris o verde oscuro con brazo curvo y luminaria de «cabeza de cobra». El tipo se ve en California en 1974; la posición es la de fotos de 2009-2016.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "California Street en 1974: farolas de brazo curvo",
+    "url": "https://www.sfmta.com/node/17101",
+    "ano": 1974,
+    "licencia": "con derechos, solo mirada"
+   },
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2912003",
+    "url": "https://api.kartaview.org/2.0/photo/2912003",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-099",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, esquina SE de Mason",
+  "x": -129.51,
+  "y": -26.18,
+  "alto_m": 9,
+  "ancho_m": 2,
+  "giro": 0,
+  "descripcion": "Poste metálico gris o verde oscuro con brazo curvo y luminaria de «cabeza de cobra». El tipo se ve en California en 1974; la posición es la de fotos de 2009-2016.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "California Street en 1974: farolas de brazo curvo",
+    "url": "https://www.sfmta.com/node/17101",
+    "ano": 1974,
+    "licencia": "con derechos, solo mirada"
+   },
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2912003",
+    "url": "https://api.kartaview.org/2.0/photo/2912003",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-100",
+  "tipo": "farola",
+  "nombre": "Farola de brazo curvo, ante el Stanford Court",
+  "x": -56.51,
+  "y": -14.11,
+  "alto_m": 9,
+  "ancho_m": 2,
+  "giro": 0,
+  "descripcion": "Poste metálico gris o verde oscuro con brazo curvo y luminaria de «cabeza de cobra». El tipo se ve en California en 1974; la posición es la de fotos de 2009-2016.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "California Street en 1974: farolas de brazo curvo",
+    "url": "https://www.sfmta.com/node/17101",
+    "ano": 1974,
+    "licencia": "con derechos, solo mirada"
+   },
+   {
+    "que": "Fachadas California y Taylor, rótulo, mástil, banderas",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-HuntingtonHotel.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   },
+   {
+    "que": "Foto de calle KartaView 2912003",
+    "url": "https://api.kartaview.org/2.0/photo/2912003",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-101",
+  "tipo": "semaforo",
+  "nombre": "Semáforo de Taylor, esquina SE",
+  "x": -282.5,
+  "y": -51.07,
+  "alto_m": 4,
+  "ancho_m": 0.5,
+  "giro": 0,
+  "descripcion": "Poste con cabeza de tres luces y señal de peatones.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Foto de calle KartaView 2026584",
+    "url": "https://api.kartaview.org/2.0/photo/2026584",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-102",
+  "tipo": "semaforo",
+  "nombre": "Semáforo de Mason, esquina SO",
+  "x": -148.33,
+  "y": -28.88,
+  "alto_m": 4,
+  "ancho_m": 0.5,
+  "giro": 0,
+  "descripcion": "Poste con cabeza de tres luces y señal de peatones.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Foto de calle KartaView 2026584",
+    "url": "https://api.kartaview.org/2.0/photo/2026584",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-103",
+  "tipo": "semaforo",
+  "nombre": "Semáforo de Mason, esquina SE",
+  "x": -131.39,
+  "y": -27.1,
+  "alto_m": 4,
+  "ancho_m": 0.5,
+  "giro": 0,
+  "descripcion": "Poste con cabeza de tres luces y señal de peatones.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Foto de calle KartaView 2026584",
+    "url": "https://api.kartaview.org/2.0/photo/2026584",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-104",
+  "tipo": "semaforo",
+  "nombre": "Semáforo de Powell, esquina SO",
+  "x": -3.29,
+  "y": -4.9,
+  "alto_m": 4,
+  "ancho_m": 0.5,
+  "giro": 0,
+  "descripcion": "Poste con cabeza de tres luces y señal de peatones.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fachada California: arco, toldos, hiedra, árboles, remate",
+    "url": "https://commons.wikimedia.org/wiki/File:Scarlet_Huntington_(formerly_the_Huntington_Hotel)_-_San_Francisco,_CA_-_DSC02405.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Foto de calle KartaView 2026584",
+    "url": "https://api.kartaview.org/2.0/photo/2026584",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SA-105",
+  "tipo": "senal",
+  "nombre": "Placa de calle Taylor / California",
+  "x": -283.38,
+  "y": -51.92,
+  "alto_m": 3,
+  "ancho_m": 0.8,
+  "giro": 0,
+  "descripcion": "En 1980 las placas del centro eran blancas con letras negras; las verdes de hoy son posteriores. Sin foto de época de este cruce.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": []
+ },
+ {
+  "id": "SA-106",
+  "tipo": "senal",
+  "nombre": "Placa de calle Mason / California",
+  "x": -130.95,
+  "y": -26.72,
+  "alto_m": 3,
+  "ancho_m": 0.8,
+  "giro": 0,
+  "descripcion": "En 1980 las placas del centro eran blancas con letras negras; las verdes de hoy son posteriores. Sin foto de época de este cruce.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": []
+ },
+ {
+  "id": "SA-107",
+  "tipo": "senal",
+  "nombre": "Placa de calle Powell / California",
+  "x": -4.17,
+  "y": -5.76,
+  "alto_m": 3,
+  "ancho_m": 0.8,
+  "giro": 0,
+  "descripcion": "En 1980 las placas del centro eran blancas con letras negras; las verdes de hoy son posteriores. Sin foto de época de este cruce.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": []
+ },
+ {
+  "id": "SA-108",
+  "tipo": "hidrante",
+  "nombre": "Boca de riego de la esquina SE de Mason",
+  "x": -129.99,
+  "y": -26.36,
+  "alto_m": 0.75,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Hidrante blanco.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de calle KartaView 2026584",
+    "url": "https://api.kartaview.org/2.0/photo/2026584",
+    "ano": 2016,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ }
+]

@@ -1,0 +1,995 @@
+{
+ "cota": "tools/cota.py",
+ "triangulos": {
+  "farola_plana": [
+   514,
+   164,
+   34
+  ],
+  "farola_plana_gris": [
+   514,
+   164,
+   34
+  ],
+  "farola_plana_larga": [
+   514,
+   164,
+   28
+  ],
+  "farola_cobra_gris": [
+   938,
+   304,
+   34
+  ],
+  "farol_negro": [
+   616,
+   216,
+   44
+  ],
+  "farola_dragon": [
+   8652,
+   1872,
+   167
+  ],
+  "semaforo_a": [
+   1038,
+   350,
+   56
+  ],
+  "semaforo_b": [
+   1038,
+   350,
+   56
+  ],
+  "semaforo_alto_b": [
+   1038,
+   350,
+   56
+  ],
+  "semaforo_garita": [
+   160,
+   92,
+   36
+  ],
+  "adorno_powell": [
+   450,
+   164,
+   36
+  ],
+  "senal_no_izq": [
+   24,
+   12,
+   12
+  ],
+  "senal_no_izq_texto": [
+   80,
+   47,
+   33
+  ],
+  "senal_aparcar": [
+   80,
+   47,
+   33
+  ],
+  "senal_dos_horas": [
+   80,
+   47,
+   33
+  ],
+  "senal_park_here": [
+   80,
+   47,
+   33
+  ],
+  "senal_parada": [
+   80,
+   47,
+   33
+  ],
+  "senal_peaton": [
+   68,
+   47,
+   33
+  ],
+  "bolardo": [
+   156,
+   78,
+   52
+  ],
+  "parquimetro": [
+   404,
+   110,
+   24
+  ],
+  "hidrante": [
+   969,
+   363,
+   25
+  ],
+  "buzon": [
+   226,
+   84,
+   64
+  ],
+  "periodico_chronicle": [
+   244,
+   88,
+   24
+  ],
+  "periodico_examiner": [
+   244,
+   88,
+   24
+  ],
+  "periodico_cubierta": [
+   124,
+   60,
+   28
+  ],
+  "papelera": [
+   460,
+   230,
+   138
+  ],
+  "garita": [
+   6286,
+   1914,
+   262
+  ],
+  "poste_bocinas": [
+   3788,
+   1720,
+   554
+  ],
+  "poste_sirena_stl10": [
+   1714,
+   530,
+   227
+  ],
+  "placa_taylor": [
+   68,
+   24,
+   12
+  ],
+  "placa_california": [
+   68,
+   24,
+   12
+  ],
+  "placa_powell": [
+   68,
+   24,
+   12
+  ],
+  "placa_stockton": [
+   68,
+   24,
+   12
+  ],
+  "placa_grant": [
+   80,
+   36,
+   24
+  ],
+  "placa_kearny_poste": [
+   88,
+   36,
+   20
+  ],
+  "placa_california_taylor_poste": [
+   112,
+   60,
+   32
+  ],
+  "placa_california_mason": [
+   92,
+   48,
+   24
+  ],
+  "placa_california_powell": [
+   92,
+   48,
+   24
+  ],
+  "farola_plana_fairmont": [
+   514,
+   164,
+   34
+  ],
+  "alarma_casita": [
+   476,
+   156,
+   70
+  ],
+  "maceton": [
+   1000,
+   324,
+   72
+  ],
+  "banco_plaza": [
+   332,
+   204,
+   204
+  ],
+  "garita_detalles": [
+   316,
+   96,
+   2
+  ],
+  "pegatinas_farola": [
+   6,
+   2,
+   2
+  ],
+  "hierbas_pie": [
+   68,
+   24,
+   8
+  ],
+  "esq_grant_se": [
+   3850,
+   1998,
+   280
+  ],
+  "esq_grant_ne": [
+   3494,
+   1495,
+   386
+  ],
+  "esq_grant_no": [
+   358,
+   226,
+   112
+  ],
+  "esq_mason": [
+   2308,
+   904,
+   254
+  ],
+  "senales_norte": [
+   456,
+   203,
+   80
+  ],
+  "senales_centro": [
+   292,
+   124,
+   46
+  ],
+  "baranda_750": [
+   388,
+   228,
+   128
+  ],
+  "rombo_750": [
+   82,
+   26,
+   24
+  ],
+  "placas_farolas": [
+   96,
+   24,
+   24
+  ],
+  "esq_kearny": [
+   3106,
+   1140,
+   129
+  ],
+  "enseres_kearny": [
+   324,
+   164,
+   44
+  ],
+  "entrada_mark": [
+   852,
+   400,
+   244
+  ],
+  "globo_mason": [
+   588,
+   275,
+   108
+  ]
+ },
+ "puestos": {
+  "CA-FAR-013": "esq_mason",
+  "CA-SEM-005": "esq_mason",
+  "SG-040": "esq_grant_ne",
+  "SG-041": "esq_grant_se",
+  "CA-PLA-003": "esq_mason",
+  "CA-PLA-010": "esq_grant_se",
+  "CA-SEN-005": "senales_norte",
+  "CA-SEN-006": "senales_norte",
+  "CA-SEM-001": "semaforo_b",
+  "CA-SEM-002": "semaforo_a",
+  "CA-SEM-003": "semaforo_a",
+  "CA-SEM-004": "semaforo_b",
+  "CA-SEM-006": "semaforo_a",
+  "CA-SEM-009": "semaforo_b",
+  "CA-SEM-010": "semaforo_a",
+  "CA-SEM-013": "semaforo_b",
+  "CA-SEM-014": "semaforo_a",
+  "CA-SEM-015": "semaforo_a",
+  "CA-SEM-016": "semaforo_b",
+  "CA-SEM-021": "semaforo_b",
+  "CA-SEM-022": "semaforo_a",
+  "CA-SEM-023": "semaforo_a",
+  "CA-SEM-024": "semaforo_b",
+  "SA-101": "semaforo_b",
+  "SA-102": "semaforo_a",
+  "SA-103": "semaforo_b",
+  "SA-104": "semaforo_a",
+  "SG-038": "semaforo_alto_b",
+  "SG-039": "semaforo_a",
+  "CA-PLA-001": "placa_taylor",
+  "CA-PLA-002": "placa_california",
+  "CA-PLA-004": "placa_california",
+  "CA-PLA-005": "placa_powell",
+  "CA-PLA-006": "placa_california",
+  "CA-PLA-007": "placa_stockton",
+  "CA-PLA-008": "placa_california",
+  "CA-PLA-009": "placa_grant",
+  "CA-PLA-011": "placa_kearny_poste",
+  "CA-PLA-012": "placa_california",
+  "SA-105": "placa_california_taylor_poste",
+  "SA-106": "placa_california_mason",
+  "SA-107": "placa_california_powell",
+  "CA-BUZ-001": "buzon",
+  "CA-BUZ-002": "buzon",
+  "CA-BUZ-003": "buzon",
+  "CA-FAR-001": "farola_plana_fairmont",
+  "CA-FAR-002": "farola_plana",
+  "CA-FAR-003": "farola_cobra_gris",
+  "CA-FAR-004": "farola_plana",
+  "CA-FAR-005": "farola_plana",
+  "CA-FAR-006": "farola_plana",
+  "CA-FAR-008": "farola_cobra_gris",
+  "CA-FAR-009": "farola_cobra_gris",
+  "CA-FAR-010": "farola_cobra_gris",
+  "CA-FAR-011": "farola_cobra_gris",
+  "CA-FAR-012": "farola_cobra_gris",
+  "CA-FAR-014": "farola_cobra_gris",
+  "CA-FAR-015": "farola_cobra_gris",
+  "CA-FAR-016": "farola_cobra_gris",
+  "CA-FAR-017": "farola_cobra_gris",
+  "CA-FAR-018": "farola_cobra_gris",
+  "CA-FAR-019": "farola_cobra_gris",
+  "CA-FAR-020": "farola_cobra_gris",
+  "CA-FAR-021": "farola_cobra_gris",
+  "CA-FAR-022": "farola_cobra_gris",
+  "CA-FAR-023": "farola_cobra_gris",
+  "CA-FAR-024": "farola_cobra_gris",
+  "CA-FAR-025": "farola_cobra_gris",
+  "CA-FAR-027": "farola_cobra_gris",
+  "CA-FAR-028": "farola_cobra_gris",
+  "CA-FAR-029": "farola_cobra_gris",
+  "CA-FAR-030": "farola_cobra_gris",
+  "CA-FAR-031": "farola_cobra_gris",
+  "IG-SM129": "farola_dragon",
+  "IG-SM130": "farola_dragon",
+  "IG-TY056": "farola_cobra_gris",
+  "PS-022": "farola_plana_larga",
+  "PS-027": "farola_plana_gris",
+  "PS-030": "farola_plana_gris",
+  "SA-028": "farol_negro",
+  "SA-029": "farol_negro",
+  "SG-031": "farola_dragon",
+  "SG-032": "farola_dragon",
+  "SG-034": "farola_dragon",
+  "SG-035": "farola_dragon",
+  "SG-036": "farola_dragon",
+  "SG-037": "farola_cobra_gris",
+  "PS-019": "garita",
+  "CA-HID-001": "hidrante",
+  "CA-HID-002": "hidrante",
+  "CA-HID-003": "hidrante",
+  "CA-HID-004": "hidrante",
+  "SA-030": "hidrante",
+  "SA-108": "hidrante",
+  "SG-046": "hidrante",
+  "CA-ALA-001": "alarma_casita",
+  "PZ-100": "papelera",
+  "PZ-101": "papelera",
+  "CA-PAR-002": "senal_parada",
+  "CA-PAR-003": "senal_parada",
+  "CA-PQM-001": "parquimetro",
+  "CA-PQM-002": "parquimetro",
+  "CA-PQM-003": "parquimetro",
+  "CA-PQM-004": "parquimetro",
+  "CA-PQM-005": "parquimetro",
+  "CA-PQM-006": "parquimetro",
+  "CA-PQM-007": "parquimetro",
+  "CA-PQM-008": "parquimetro",
+  "CA-PQM-009": "parquimetro",
+  "CA-PQM-010": "parquimetro",
+  "CA-PQM-012": "parquimetro",
+  "CA-PQM-013": "parquimetro",
+  "CA-PQM-014": "parquimetro",
+  "CA-PQM-015": "parquimetro",
+  "CA-PQM-016": "parquimetro",
+  "CA-PQM-017": "parquimetro",
+  "CA-PQM-018": "parquimetro",
+  "CA-PQM-019": "parquimetro",
+  "CA-PQM-020": "parquimetro",
+  "CA-PQM-021": "parquimetro",
+  "CA-PQM-022": "parquimetro",
+  "CA-PQM-023": "parquimetro",
+  "CA-PQM-024": "parquimetro",
+  "CA-PQM-025": "parquimetro",
+  "CA-PQM-026": "parquimetro",
+  "CA-PQM-027": "parquimetro",
+  "CA-PQM-028": "parquimetro",
+  "CA-PQM-029": "parquimetro",
+  "CA-PQM-031": "parquimetro",
+  "CA-PQM-034": "parquimetro",
+  "CA-PQM-035": "parquimetro",
+  "CA-PQM-036": "parquimetro",
+  "CA-PQM-037": "parquimetro",
+  "CA-PQM-038": "parquimetro",
+  "CA-PQM-039": "parquimetro",
+  "CA-PQM-040": "parquimetro",
+  "CA-PQM-041": "parquimetro",
+  "CA-PQM-042": "parquimetro",
+  "CA-PQM-043": "parquimetro",
+  "CA-PQM-044": "parquimetro",
+  "CA-PQM-045": "parquimetro",
+  "CA-PQM-046": "parquimetro",
+  "CA-PQM-047": "parquimetro",
+  "CA-PQM-048": "parquimetro",
+  "CA-PQM-049": "parquimetro",
+  "CA-PQM-050": "parquimetro",
+  "CA-PQM-051": "parquimetro",
+  "CA-PQM-052": "parquimetro",
+  "CA-PQM-053": "parquimetro",
+  "CA-PQM-054": "parquimetro",
+  "CA-PQM-055": "parquimetro",
+  "CA-PQM-056": "parquimetro",
+  "CA-PQM-057": "parquimetro",
+  "CA-PQM-058": "parquimetro",
+  "CA-PQM-059": "parquimetro",
+  "CA-PQM-060": "parquimetro",
+  "CA-PQM-061": "parquimetro",
+  "CA-PQM-062": "parquimetro",
+  "PZ-120": "parquimetro",
+  "PZ-121": "parquimetro",
+  "PZ-122": "parquimetro",
+  "PZ-123": "parquimetro",
+  "PZ-124": "parquimetro",
+  "PZ-125": "parquimetro",
+  "CA-PER-002": "periodico_chronicle",
+  "CA-PER-003": "periodico_examiner",
+  "CA-PER-005": "periodico_chronicle",
+  "CA-PER-006": "periodico_examiner",
+  "PS-021": "semaforo_garita",
+  "CA-SEN-001": "senal_no_izq",
+  "CA-SEN-002": "senal_no_izq",
+  "CA-SEN-003": "senal_park_here",
+  "CA-SEN-004": "senal_peaton",
+  "IG-TY058": "senal_dos_horas",
+  "PS-026": "senal_no_izq_texto",
+  "PS-031": "senal_peaton",
+  "SG-044": "senal_aparcar",
+  "PZ-112": "poste_bocinas"
+ },
+ "sin_poner": {
+  "CA-FAR-026": "z3-028: en la vista de 1982 desde Grant no está; la del sur va en s 540",
+  "CA-PQM-011": "z2-013: en la HAER de 1981 no hay parquímetros de s 215 a 285 en la acera norte",
+  "CA-PQM-030": "z2-013: en la HAER de 1981 no hay parquímetros de s 215 a 285 en la acera norte",
+  "CA-PQM-032": "z2-013: en la HAER de 1981 no hay parquímetros de s 215 a 285 en la acera norte",
+  "CA-PQM-033": "z2-013: en la HAER de 1981 no hay parquímetros de s 215 a 285 en la acera norte",
+  "CA-PQM-072": "z2-013: en la HAER de 1981 no hay parquímetros de s 215 a 285 en la acera norte",
+  "CA-PQM-063": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-064": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-065": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-066": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-067": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-068": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-069": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-070": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-071": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-073": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-074": "coincide con otro parquímetro en el mismo punto del inventario",
+  "CA-PQM-075": "coincide con otro parquímetro en el mismo punto del inventario"
+ },
+ "partes": [
+  [
+   "esq_grant_se",
+   "mastil_grant",
+   587.48,
+   -10.19,
+   0.01,
+   [
+    587.3,
+    587.66,
+    -10.36,
+    -10.01
+   ]
+  ],
+  [
+   "esq_grant_se",
+   "alarma",
+   590.5,
+   -9.7,
+   -0.001,
+   [
+    590.34,
+    590.66,
+    -9.85,
+    -9.54
+   ]
+  ],
+  [
+   "esq_grant_se",
+   "cabina_1",
+   596.8,
+   -10.2,
+   0.01,
+   [
+    596.34,
+    597.26,
+    -10.66,
+    -9.74
+   ]
+  ],
+  [
+   "esq_grant_se",
+   "cabina_2",
+   597.82,
+   -10.2,
+   0.01,
+   [
+    597.36,
+    598.28,
+    -10.66,
+    -9.74
+   ]
+  ],
+  [
+   "esq_grant_se",
+   "one_way",
+   586.81,
+   -10.91,
+   0.0,
+   null
+  ],
+  [
+   "esq_grant_ne",
+   "poste_ne",
+   586.6,
+   9.44,
+   -0.066,
+   [
+    586.45,
+    586.75,
+    9.29,
+    9.59
+   ]
+  ],
+  [
+   "esq_grant_ne",
+   "caja_blanca",
+   587.5,
+   9.45,
+   0.011,
+   [
+    587.19,
+    587.81,
+    9.24,
+    9.66
+   ]
+  ],
+  [
+   "esq_grant_ne",
+   "caja_amarilla",
+   589.0,
+   9.5,
+   -0.069,
+   [
+    588.73,
+    589.27,
+    9.27,
+    9.77
+   ]
+  ],
+  [
+   "esq_grant_ne",
+   "bolardo_blanco",
+   590.2,
+   8.6,
+   -0.032,
+   [
+    590.12,
+    590.29,
+    8.51,
+    8.69
+   ]
+  ],
+  [
+   "esq_grant_ne",
+   "papelera_arido",
+   589.3,
+   13.3,
+   0.01,
+   [
+    588.96,
+    589.64,
+    12.96,
+    13.64
+   ]
+  ],
+  [
+   "esq_grant_ne",
+   "cabina_pagoda",
+   590.2,
+   28.0,
+   0.01,
+   [
+    589.74,
+    590.66,
+    27.54,
+    28.46
+   ]
+  ],
+  [
+   "esq_grant_no",
+   "litter",
+   576.2,
+   10.4,
+   0.0,
+   null
+  ],
+  [
+   "esq_grant_no",
+   "caballete",
+   575.6,
+   12.4,
+   0.01,
+   [
+    575.26,
+    575.94,
+    12.09,
+    12.71
+   ]
+  ],
+  [
+   "esq_grant_no",
+   "expositor",
+   575.9,
+   13.6,
+   0.004,
+   [
+    575.63,
+    576.17,
+    13.37,
+    13.83
+   ]
+  ],
+  [
+   "esq_mason",
+   "farola_semaforo",
+   137.5,
+   11.4,
+   -0.053,
+   [
+    137.33,
+    137.67,
+    11.23,
+    11.57
+   ]
+  ],
+  [
+   "esq_mason",
+   "placas",
+   138.8,
+   13.7,
+   -0.033,
+   [
+    138.74,
+    138.86,
+    13.64,
+    13.76
+   ]
+  ],
+  [
+   "esq_mason",
+   "caja_verde",
+   138.0,
+   17.0,
+   -0.038,
+   [
+    137.81,
+    138.19,
+    16.8,
+    17.2
+   ]
+  ],
+  [
+   "esq_mason",
+   "aparcar_1",
+   138.4,
+   24.0,
+   -0.049,
+   [
+    138.35,
+    138.46,
+    23.94,
+    24.06
+   ]
+  ],
+  [
+   "esq_mason",
+   "aparcar_2",
+   138.4,
+   45.0,
+   -0.049,
+   [
+    138.35,
+    138.46,
+    44.94,
+    45.06
+   ]
+  ],
+  [
+   "senales_norte",
+   "aparcar_mansion",
+   116.0,
+   10.45,
+   -0.048,
+   [
+    115.94,
+    116.05,
+    10.39,
+    10.51
+   ]
+  ],
+  [
+   "senales_norte",
+   "bolardo_cable",
+   225.0,
+   9.85,
+   -0.021,
+   [
+    224.91,
+    226.33,
+    9.76,
+    9.94
+   ]
+  ],
+  [
+   "senales_norte",
+   "tow_pm",
+   234.0,
+   10.4,
+   -0.047,
+   [
+    233.94,
+    234.05,
+    10.09,
+    10.61
+   ]
+  ],
+  [
+   "senales_centro",
+   "tow46",
+   456.0,
+   8.85,
+   -0.035,
+   [
+    455.94,
+    456.05,
+    8.79,
+    8.91
+   ]
+  ],
+  [
+   "senales_centro",
+   "runaways",
+   385.0,
+   -9.65,
+   -0.045,
+   [
+    384.94,
+    385.05,
+    -9.71,
+    -9.59
+   ]
+  ],
+  [
+   "rombo_750",
+   "rombo",
+   505.0,
+   8.9,
+   0.0,
+   null
+  ],
+  [
+   "placas_farolas",
+   "placa_blanca",
+   540.0,
+   -9.8,
+   0.0,
+   null
+  ],
+  [
+   "placas_farolas",
+   "placa_cal",
+   567.0,
+   8.8,
+   0.0,
+   null
+  ],
+  [
+   "esq_kearny",
+   "señales_so",
+   707.92,
+   -10.58,
+   0.0,
+   null
+  ],
+  [
+   "esq_kearny",
+   "placa_kearny",
+   724.5,
+   10.33,
+   0.0,
+   null
+  ],
+  [
+   "esq_kearny",
+   "cono",
+   704.0,
+   -10.3,
+   0.01,
+   [
+    703.77,
+    704.23,
+    -10.53,
+    -10.07
+   ]
+  ],
+  [
+   "esq_kearny",
+   "quiosco",
+   725.2,
+   -12.4,
+   -0.022,
+   [
+    725.09,
+    725.31,
+    -13.56,
+    -11.24
+   ]
+  ],
+  [
+   "enseres_kearny",
+   "armario",
+   675.0,
+   8.6,
+   0.01,
+   [
+    674.68,
+    675.32,
+    8.33,
+    8.87
+   ]
+  ],
+  [
+   "enseres_kearny",
+   "aparcar_662",
+   662.0,
+   -9.85,
+   -0.046,
+   [
+    661.95,
+    662.06,
+    -9.91,
+    -9.79
+   ]
+  ],
+  [
+   "entrada_mark",
+   "felpudo_0",
+   176.18,
+   -25.77,
+   0.0,
+   [
+    174.77,
+    177.59,
+    -27.17,
+    -24.37
+   ]
+  ],
+  [
+   "entrada_mark",
+   "felpudo_1",
+   173.35,
+   -28.53,
+   0.0,
+   [
+    171.94,
+    174.77,
+    -29.93,
+    -27.13
+   ]
+  ],
+  [
+   "entrada_mark",
+   "felpudo_2",
+   170.53,
+   -31.29,
+   0.0,
+   [
+    169.12,
+    171.94,
+    -32.69,
+    -29.89
+   ]
+  ],
+  [
+   "entrada_mark",
+   "bolardo_0",
+   177.05,
+   -23.87,
+   0.0,
+   [
+    176.96,
+    177.13,
+    -23.96,
+    -23.79
+   ]
+  ],
+  [
+   "entrada_mark",
+   "bolardo_1",
+   174.25,
+   -26.61,
+   0.0,
+   [
+    174.16,
+    174.33,
+    -26.7,
+    -26.53
+   ]
+  ],
+  [
+   "entrada_mark",
+   "bolardo_2",
+   171.41,
+   -29.38,
+   0.0,
+   [
+    171.33,
+    171.5,
+    -29.46,
+    -29.29
+   ]
+  ],
+  [
+   "entrada_mark",
+   "bolardo_3",
+   168.61,
+   -32.12,
+   0.0,
+   [
+    168.53,
+    168.7,
+    -32.2,
+    -32.03
+   ]
+  ],
+  [
+   "globo_mason",
+   "globo",
+   155.0,
+   -44.0,
+   0.009,
+   [
+    154.85,
+    155.15,
+    -44.15,
+    -43.85
+   ]
+  ]
+ ]
+}

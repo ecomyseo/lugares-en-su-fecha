@@ -1,0 +1,18 @@
+{
+ "id": "pz_135",
+ "buscado": [
+  "datos/observado1981.json"
+ ],
+ "encontrado": [
+  {
+   "que": "Filas de coches en s 677, 683,6 y 696",
+   "enlace": "historicaerials.com (solo mirada)",
+   "fecha": "1981",
+   "autor": "sesión principal"
+  }
+ ],
+ "cambiado": "Pendiente: las mal puestas son las rayas pintadas, en salida/plaza/suelo.py, que ahora lleva otra sesión.",
+ "sin_prueba": [
+  "Sitio exacto de cada raya."
+ ]
+}

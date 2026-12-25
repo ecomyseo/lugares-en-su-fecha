@@ -1,0 +1,30 @@
+{
+ "id": "masonic_1111",
+ "buscado": [
+  "paisajista del Masonic (Albert Roller y otros)",
+  "fotos 1970-1991 en SF Memory, Commons y Calisphere",
+  "HABS y Highsmith",
+  "censo DPW"
+ ],
+ "encontrado": [
+  {
+   "que": "Solo consta el arquitecto, Albert Roller, y la obra de 1958; no aparece paisajista ni plano de plantación",
+   "enlace": "https://en.wikipedia.org/wiki/SF_Masonic_Auditorium",
+   "fecha": "sin fecha",
+   "autor": "Wikipedia"
+  },
+  {
+   "que": "El censo actual no da árboles de acera en 1111 California",
+   "enlace": "https://data.sfgov.org/d/tkzw-k3nq (copia local datos/base/arboles_calle.geojson)",
+   "fecha": "actual",
+   "autor": "DPW"
+  }
+ ],
+ "diferencias": [],
+ "cambiado": [],
+ "sin_prueba": [
+  "Jardineras, arbolado de acera y terraza entre 1976 y 1991: ninguna foto hallada; no se cambia nada.",
+  "Paisajista y plano: no hallados (habría que preguntar al archivo de los masones de California).",
+  "La galería Nob Hill de SF Memory no respondió; puede tener diapositivas sin revisar."
+ ]
+}

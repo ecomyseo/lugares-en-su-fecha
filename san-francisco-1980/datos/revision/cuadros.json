@@ -1,0 +1,6356 @@
+{
+ "_nota": "Cuenta de la revisión metro cuadrado a metro cuadrado (CLAUDE.md, «Revisión»).\n\n    python -X utf8 tools/cuadros.py                              rehace datos/revision/cuadros.json sin perder lo apuntado\n    python -X utf8 tools/cuadros.py laminas planta.png carpeta   láminas: planta del juego junto a la aérea transcrita\n\nLa planta se saca antes, entera y a 8 px/m:  python -X utf8 tools/planta.py -145 805 -105 105 planta.png 8\n\nNo hay ninguna imagen aérea de 1976-1991 guardada: las de 1981 y 1982 (historicaerials.com) solo se miraron y lo leído está\nen datos/observado1981.json y datos/revision/parque_1981.json. La mitad derecha de cada lámina es el dibujo de esa lectura, sobre\nel relieve del láser (solo forma, no prueba la época).\n\nLo apuntado a mano vive en cuadros.json (estado, notas, diferencias, mirado) y no se pisa al relanzar.",
+ "cuenta": {
+  "pendiente": 13,
+  "comparado": 24,
+  "arreglado": 4,
+  "sin prueba": 54
+ },
+ "cuadros": [
+  {
+   "id": "C00A",
+   "caja_calle": {
+    "s0": -145,
+    "s1": -95,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     -412.8,
+     -170.4
+    ],
+    [
+     -419.6,
+     -129.0
+    ],
+    [
+     -363.4,
+     -162.3
+    ],
+    [
+     -370.3,
+     -120.8
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C00.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C00B",
+   "caja_calle": {
+    "s0": -145,
+    "s1": -95,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     -419.6,
+     -129.0
+    ],
+    [
+     -426.5,
+     -87.5
+    ],
+    [
+     -370.3,
+     -120.8
+    ],
+    [
+     -377.2,
+     -79.4
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C00.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C00C",
+   "caja_calle": {
+    "s0": -145,
+    "s1": -95,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     -426.5,
+     -87.5
+    ],
+    [
+     -433.3,
+     -46.1
+    ],
+    [
+     -377.2,
+     -79.4
+    ],
+    [
+     -384.0,
+     -37.9
+    ]
+   ],
+   "parcelas": [
+    "catedral",
+    "aceras_california"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C00.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 4,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_desmochado",
+     -124.0,
+     10.0,
+     1.6
+    ],
+    [
+     "pl_desmochado",
+     -115.0,
+     10.0,
+     1.7
+    ],
+    [
+     "pl_desmochado",
+     -106.0,
+     10.0,
+     1.7
+    ],
+    [
+     "pl_desmochado",
+     -97.0,
+     10.0,
+     1.6
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C00D",
+   "caja_calle": {
+    "s0": -145,
+    "s1": -95,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     -433.3,
+     -46.1
+    ],
+    [
+     -440.2,
+     -4.7
+    ],
+    [
+     -384.0,
+     -37.9
+    ],
+    [
+     -390.9,
+     3.5
+    ]
+   ],
+   "parcelas": [
+    "catedral"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C00.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C00E",
+   "caja_calle": {
+    "s0": -145,
+    "s1": -95,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     -440.2,
+     -4.7
+    ],
+    [
+     -447.0,
+     36.8
+    ],
+    [
+     -390.9,
+     3.5
+    ],
+    [
+     -397.7,
+     44.9
+    ]
+   ],
+   "parcelas": [
+    "catedral"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C00.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C01A",
+   "caja_calle": {
+    "s0": -95,
+    "s1": -45,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     -363.4,
+     -162.3
+    ],
+    [
+     -370.3,
+     -120.8
+    ],
+    [
+     -314.1,
+     -154.1
+    ],
+    [
+     -321.0,
+     -112.7
+    ]
+   ],
+   "parcelas": [
+    "masonic",
+    "masonic_1111"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C01.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C01B",
+   "caja_calle": {
+    "s0": -95,
+    "s1": -45,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     -370.3,
+     -120.8
+    ],
+    [
+     -377.2,
+     -79.4
+    ],
+    [
+     -321.0,
+     -112.7
+    ],
+    [
+     -327.8,
+     -71.2
+    ]
+   ],
+   "parcelas": [
+    "masonic",
+    "masonic_1111"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C01.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C01C",
+   "caja_calle": {
+    "s0": -95,
+    "s1": -45,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     -377.2,
+     -79.4
+    ],
+    [
+     -384.0,
+     -37.9
+    ],
+    [
+     -327.8,
+     -71.2
+    ],
+    [
+     -334.7,
+     -29.8
+    ]
+   ],
+   "parcelas": [
+    "catedral",
+    "masonic",
+    "masonic_1111",
+    "aceras_california"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C01.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [
+    {
+     "id": "z1-012",
+     "que": "Plátanos de California ante la catedral (IG-TY059 a 067) sin colocar y sin foto de época",
+     "prueba": "censo e inventario; ninguna foto hallada de 1975-1982 de esa acera",
+     "arreglo_apuntado": "no: sin prueba suficiente, en dudas"
+    }
+   ],
+   "arboles_juego": 5,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_desmochado",
+     -88.0,
+     10.0,
+     1.4
+    ],
+    [
+     "pl_desmochado",
+     -78.9,
+     10.0,
+     1.8
+    ],
+    [
+     "pl_desmochado",
+     -69.9,
+     10.0,
+     1.6
+    ],
+    [
+     "pl_desmochado",
+     -60.9,
+     10.0,
+     1.5
+    ],
+    [
+     "pl_desmochado",
+     -51.9,
+     10.0,
+     1.6
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C01D",
+   "caja_calle": {
+    "s0": -95,
+    "s1": -45,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     -384.0,
+     -37.9
+    ],
+    [
+     -390.9,
+     3.5
+    ],
+    [
+     -334.7,
+     -29.8
+    ],
+    [
+     -341.5,
+     11.6
+    ]
+   ],
+   "parcelas": [
+    "catedral"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C01.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C01E",
+   "caja_calle": {
+    "s0": -95,
+    "s1": -45,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     -390.9,
+     3.5
+    ],
+    [
+     -397.7,
+     44.9
+    ],
+    [
+     -341.5,
+     11.6
+    ],
+    [
+     -348.4,
+     53.1
+    ]
+   ],
+   "parcelas": [
+    "catedral"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C01.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C02A",
+   "caja_calle": {
+    "s0": -45,
+    "s1": 5,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     -314.1,
+     -154.1
+    ],
+    [
+     -321.0,
+     -112.7
+    ],
+    [
+     -264.8,
+     -145.9
+    ],
+    [
+     -271.6,
+     -104.5
+    ]
+   ],
+   "parcelas": [
+    "masonic",
+    "masonic_1111"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C02.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C02B",
+   "caja_calle": {
+    "s0": -45,
+    "s1": 5,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     -321.0,
+     -112.7
+    ],
+    [
+     -327.8,
+     -71.2
+    ],
+    [
+     -271.6,
+     -104.5
+    ],
+    [
+     -278.5,
+     -63.1
+    ]
+   ],
+   "parcelas": [
+    "masonic",
+    "masonic_1111"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C02.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C02C",
+   "caja_calle": {
+    "s0": -45,
+    "s1": 5,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     -327.8,
+     -71.2
+    ],
+    [
+     -334.7,
+     -29.8
+    ],
+    [
+     -278.5,
+     -63.1
+    ],
+    [
+     -285.3,
+     -21.6
+    ]
+   ],
+   "parcelas": [
+    "catedral",
+    "masonic",
+    "masonic_1111",
+    "aceras_california"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C02.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm008-00270",
+     "ano": "1964 (mayo)",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z1-020",
+     "que": "Olivos en jardinera de la terraza del Masonic (IG-MA081-083) sin colocar",
+     "prueba": "https://www.sfmemory.org/Display/sfm008-00270 (arbolillo ante el muro, a la izquierda); fotos modernas",
+     "arreglo_apuntado": "cerrada de otro modo: son cinco arbolillos de varios pies (s -30, -39, -46, -54 y -60), de unos 6 m, los de las fotos de 1958-1961; los tres olivos eran los de la foto moderna."
+    }
+   ],
+   "arboles_juego": 1,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_desmochado",
+     -42.9,
+     10.0,
+     1.5
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C02D",
+   "caja_calle": {
+    "s0": -45,
+    "s1": 5,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     -334.7,
+     -29.8
+    ],
+    [
+     -341.5,
+     11.6
+    ],
+    [
+     -285.3,
+     -21.6
+    ],
+    [
+     -292.2,
+     19.8
+    ]
+   ],
+   "parcelas": [
+    "catedral"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C02.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 3,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm005-01290",
+     "ano": "1974 (octubre)",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/iglesias/Contextual_view_from_east-southeast_showing_cathedral_house_and_cathedral_in_rea.jpg",
+     "ano": "HABS, hacia 1993 (por los coches)",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z1-019",
+     "que": "Macetones con olivos de la terraza de Cathedral House (IG-CH017-019) sin colocar",
+     "prueba": "referencia/iglesias/East_Taylor_Street_and_south_elevations_perspective_view_from_southwest_-_Grace_.jpg",
+     "arreglo_apuntado": "cerrada: tres cubas redondas de 1,2 m de diámetro y 0,8 m de alto con olivo de varios pies en la terraza de Cathedral House (s -28; t 43, 49,5 y 56), malla catedral_cubas (salida/catedral/terraza.py)"
+    }
+   ],
+   "arboles_juego": 3,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C02E",
+   "caja_calle": {
+    "s0": -45,
+    "s1": 5,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     -341.5,
+     11.6
+    ],
+    [
+     -348.4,
+     53.1
+    ],
+    [
+     -292.2,
+     19.8
+    ],
+    [
+     -299.0,
+     61.2
+    ]
+   ],
+   "parcelas": [
+    "catedral"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C02.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 2,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/iglesias/Crocker_fence_along_Taylor_Street_oblique_view_from_northeast_-_Grace_Cathedral_.jpg",
+     "ano": "HABS, hacia 1993",
+     "fiable": "baja"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z1-018",
+     "que": "Palmeras canarias tras Cathedral House (IG-AP049/050) sin colocar",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-00038 (palmera a la derecha de Cathedral House); referencia/iglesias/Contextual_view_from_northwest_-_Grace_Cathedral_Ge",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    }
+   ],
+   "arboles_juego": 4,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "palmera",
+     -40.0,
+     93.0,
+     3.3
+    ],
+    [
+     "palmera",
+     -32.0,
+     93.0,
+     3.0
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C03A",
+   "caja_calle": {
+    "s0": 5,
+    "s1": 55,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     -264.8,
+     -145.9
+    ],
+    [
+     -271.6,
+     -104.5
+    ],
+    [
+     -215.5,
+     -137.8
+    ],
+    [
+     -222.3,
+     -96.4
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C03.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C03B",
+   "caja_calle": {
+    "s0": 5,
+    "s1": 55,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     -271.6,
+     -104.5
+    ],
+    [
+     -278.5,
+     -63.1
+    ],
+    [
+     -222.3,
+     -96.4
+    ],
+    [
+     -229.2,
+     -54.9
+    ]
+   ],
+   "parcelas": [],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C03.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/parque/Huntington_Park_-_San_Francisco_CA_-_DSC02445.JPG",
+     "ano": "2015",
+     "fiable": "baja"
+    }
+   ],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C03C",
+   "caja_calle": {
+    "s0": 5,
+    "s1": 55,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     -278.5,
+     -63.1
+    ],
+    [
+     -285.3,
+     -21.6
+    ],
+    [
+     -229.2,
+     -54.9
+    ],
+    [
+     -236.0,
+     -13.5
+    ]
+   ],
+   "parcelas": [
+    "huntington_park",
+    "aceras_california"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C03.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/iglesias/Contextual_view_from_northwest_-_Grace_Cathedral_George_William_Gibbs_Memorial_H.jpg",
+     "ano": "HABS, hacia 1993",
+     "fiable": "baja"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z1-013",
+     "que": "Ficus en bola ante el Huntington y plátanos ante 1055 California (SA-022 a 027) sin colocar",
+     "prueba": "solo censo y fotos modernas",
+     "arreglo_apuntado": "no: sin prueba suficiente, en dudas"
+    },
+    {
+     "id": "z5-006",
+     "que": "Faltaban cinco árboles jóvenes en la acera ante Huntington Park (aéreas de 1982 y 1984).",
+     "prueba": "",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    }
+   ],
+   "arboles_juego": 6,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_desmochado",
+     6.8,
+     13.6,
+     1.6
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C03D",
+   "caja_calle": {
+    "s0": 5,
+    "s1": 55,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     -285.3,
+     -21.6
+    ],
+    [
+     -292.2,
+     19.8
+    ],
+    [
+     -236.0,
+     -13.5
+    ],
+    [
+     -242.9,
+     28.0
+    ]
+   ],
+   "parcelas": [
+    "huntington_park"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C03.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 15,
+    "superficies_leidas": [
+     "cesped_noreste",
+     "cesped_noroeste"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm005-01290",
+     "ano": "1974 (octubre)",
+     "fiable": "alta"
+    },
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm008-00270",
+     "ano": "1964 (mayo)",
+     "fiable": "media"
+    },
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm005-00038",
+     "ano": "hacia 1960",
+     "fiable": "baja"
+    },
+    {
+     "foto": "referencia/iglesias/Contextual_view_from_east-southeast_showing_cathedral_house_and_cathedral_in_rea.jpg",
+     "ano": "HABS, hacia 1993 (por los coches)",
+     "fiable": "media"
+    },
+    {
+     "foto": "referencia/parque/Huntington_Park_-_San_Francisco_CA_-_DSC02445.JPG",
+     "ano": "2015",
+     "fiable": "baja"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z1-006",
+     "que": "Acera de Taylor del lado del parque sin árboles: había una hilera de plátanos desmochados",
+     "prueba": "referencia/iglesias/Contextual_view_from_east-southeast_showing_cathedral_house_and_cathedral_in_rea.jpg (primer término); https://www.sfmemory.org/Display/sfm0",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z1-008",
+     "que": "Seto del anillo de la plaza, tras los bancos, demasiado bajo (módulo de 1,2 m)",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-01290 recorte central; https://www.sfmemory.org/Display/sfm008-00270",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z1-021",
+     "que": "Palomas posadas en el borde de la copa de la Fuente de las Tortugas",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-01290 recorte central",
+     "arreglo_apuntado": "cerrada: cinco palomas en el borde de la taza alta de la Fuente de las Tortugas (diapositiva de 1974)."
+    }
+   ],
+   "arboles_juego": 19,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_desmochado",
+     6.8,
+     22.6,
+     1.7
+    ],
+    [
+     "pl_desmochado",
+     6.8,
+     31.6,
+     1.7
+    ],
+    [
+     "pl_desmochado",
+     6.8,
+     40.6,
+     1.7
+    ],
+    [
+     "pl_desmochado",
+     6.8,
+     49.6,
+     1.5
+    ],
+    [
+     "pl_desmochado",
+     6.8,
+     58.7,
+     1.6
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C03E",
+   "caja_calle": {
+    "s0": 5,
+    "s1": 55,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     -292.2,
+     19.8
+    ],
+    [
+     -299.0,
+     61.2
+    ],
+    [
+     -242.9,
+     28.0
+    ],
+    [
+     -249.7,
+     69.4
+    ]
+   ],
+   "parcelas": [
+    "huntington_park"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C03.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 6,
+    "superficies_leidas": [
+     "AH-S1",
+     "cesped_noreste",
+     "cesped_noroeste",
+     "explanada_norte"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [
+    {
+     "id": "z5-002",
+     "que": "La mitad norte del parque no son dos céspedes con camino central: en 1981 y 1982 es una explanada parda continua con una isla verde ovalada al noroeste y cuñas ",
+     "prueba": "",
+     "arreglo_apuntado": "cerrada: explanada parda continua, isla oval con un juego de trepar azul, cuñas de césped junto al círculo y paseo perimetral claro; quitados el camino central norte (PQ-007), los céspedes rectos (PQ-"
+    }
+   ],
+   "arboles_juego": 11,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_desmochado",
+     6.8,
+     67.7,
+     1.5
+    ],
+    [
+     "pl_desmochado",
+     6.8,
+     76.7,
+     1.7
+    ],
+    [
+     "pl_desmochado",
+     6.8,
+     85.7,
+     1.5
+    ],
+    [
+     "pl_desmochado",
+     6.8,
+     94.7,
+     1.6
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C04A",
+   "caja_calle": {
+    "s0": 55,
+    "s1": 105,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     -215.5,
+     -137.8
+    ],
+    [
+     -222.3,
+     -96.4
+    ],
+    [
+     -166.1,
+     -129.6
+    ],
+    [
+     -173.0,
+     -88.2
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C04.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C04B",
+   "caja_calle": {
+    "s0": 55,
+    "s1": 105,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     -222.3,
+     -96.4
+    ],
+    [
+     -229.2,
+     -54.9
+    ],
+    [
+     -173.0,
+     -88.2
+    ],
+    [
+     -179.8,
+     -46.8
+    ]
+   ],
+   "parcelas": [],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C04.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "coches en cubierta"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C04C",
+   "caja_calle": {
+    "s0": 55,
+    "s1": 105,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     -229.2,
+     -54.9
+    ],
+    [
+     -236.0,
+     -13.5
+    ],
+    [
+     -179.8,
+     -46.8
+    ],
+    [
+     -186.7,
+     -5.3
+    ]
+   ],
+   "parcelas": [
+    "huntington_park",
+    "flood",
+    "pacific_union_club",
+    "aceras_california"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C04.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "coches en cubierta"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm005-01291",
+     "ano": "1974 (octubre)",
+     "fiable": "alta"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z1-001",
+     "que": "No hay ningún árbol en la acera de California ante la mansión; en la época había cuatro plátanos de copa densa y redonda",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recortes de medio cuerpo izquierdo y derecho; https://www.sfmemory.org/Display/sfm005-00851",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z1-002",
+     "que": "Jardín de la mansión pelado: falta el seto recortado corrido detrás de la verja de California",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte izquierdo; https://www.sfmemory.org/Display/sfm005-00038",
+     "arreglo_apuntado": "cerrada: seto recortado corrido a t 14,75 de s 72 a 95,4 y de s 106,6 a 134,6 (mallas seto_casa, instancias), algo por encima de la verja"
+    },
+    {
+     "id": "z1-007",
+     "que": "Faltan las flores rojas/rosas que se ven por encima y a través de la verja",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte izquierdo (s 80-90) y extremo derecho; arriates rojos en https://www.sfmemory.org/Display/sfm005-00038",
+     "arreglo_apuntado": "cerrada: arriate de matas con flor roja rosada tras la verja de California (t 13,95) y borde oeste del césped (malla flores_casa), con el jardín a la altura del murete"
+    },
+    {
+     "id": "z1-017",
+     "que": "Escalinata de la mansión: en la foto el pasamanos baja casi por el centro y hay otro junto al zócalo derecho; puestos dos simétricos a ±2,3 m del eje",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte derecho",
+     "arreglo_apuntado": "cerrada: pasamanos de hierro casi en el eje en los dos tramos y el descansillo, y otro pegado al muro derecho; se quedan las barandillas de bronce laterales, que también se ven"
+    }
+   ],
+   "arboles_juego": 3,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_joven_a",
+     96.0,
+     10.3,
+     1.7
+    ],
+    [
+     "pl_joven_b",
+     85.0,
+     10.3,
+     1.5
+    ],
+    [
+     "laurel",
+     89.5,
+     20.5,
+     1.7
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C04D",
+   "caja_calle": {
+    "s0": 55,
+    "s1": 105,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     -236.0,
+     -13.5
+    ],
+    [
+     -242.9,
+     28.0
+    ],
+    [
+     -186.7,
+     -5.3
+    ],
+    [
+     -193.5,
+     36.1
+    ]
+   ],
+   "parcelas": [
+    "huntington_park",
+    "flood",
+    "pacific_union_club"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C04.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 4,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm005-01291",
+     "ano": "1974 (octubre)",
+     "fiable": "alta"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z1-004",
+     "que": "Faltan los arbustos grandes redondos a la izquierda de la escalinata",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte izquierdo, x 475-1000",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    }
+   ],
+   "arboles_juego": 5,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "laurel",
+     93.5,
+     22.5,
+     1.5
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C04E",
+   "caja_calle": {
+    "s0": 55,
+    "s1": 105,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     -242.9,
+     28.0
+    ],
+    [
+     -249.7,
+     69.4
+    ],
+    [
+     -193.5,
+     36.1
+    ],
+    [
+     -200.4,
+     77.6
+    ]
+   ],
+   "parcelas": [
+    "huntington_park",
+    "flood",
+    "pacific_union_club",
+    "945_sacramento"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C04.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 3,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 3,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C05A",
+   "caja_calle": {
+    "s0": 105,
+    "s1": 155,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     -166.1,
+     -129.6
+    ],
+    [
+     -173.0,
+     -88.2
+    ],
+    [
+     -116.8,
+     -121.5
+    ],
+    [
+     -123.6,
+     -80.0
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C05.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C05B",
+   "caja_calle": {
+    "s0": 105,
+    "s1": 155,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     -173.0,
+     -88.2
+    ],
+    [
+     -179.8,
+     -46.8
+    ],
+    [
+     -123.6,
+     -80.0
+    ],
+    [
+     -130.5,
+     -38.6
+    ]
+   ],
+   "parcelas": [],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C05.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "coches en cubierta"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://sfmemory.org/Display/sfm005-01294",
+     "ano": "1974",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C05C",
+   "caja_calle": {
+    "s0": 105,
+    "s1": 155,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     -179.8,
+     -46.8
+    ],
+    [
+     -186.7,
+     -5.3
+    ],
+    [
+     -130.5,
+     -38.6
+    ],
+    [
+     -137.4,
+     2.8
+    ]
+   ],
+   "parcelas": [
+    "flood",
+    "pacific_union_club",
+    "aceras_california"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C05.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "coches en cubierta"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [
+    {
+     "id": "z1-009",
+     "que": "Falta la señal de aparcamiento en la acera de California ante la mansión",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-01291 extremo derecho",
+     "arreglo_apuntado": "cerrada: poste algo inclinado con chapa blanca y roja de 0,30 x 0,60 m en s 116"
+    },
+    {
+     "id": "z1-010",
+     "que": "Esquina California-Mason: la farola de cuello largo, el semáforo y la caja peatonal van en un solo poste en la esquina (hoy farola a s 130 y semáforo aparte)",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recorte izquierdo",
+     "arreglo_apuntado": "cerrada: poste único con farola de cuello largo, semáforo y caja peatonal (esq_mason); fuera la farola de s 130 y el semáforo suelto"
+    },
+    {
+     "id": "z1-011",
+     "que": "Bordillo pintado de rojo en la esquina noroeste de California con Mason",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recortes",
+     "arreglo_apuntado": "cerrada: bordillo rojo gastado (canto, chaflán y losa) en la esquina noroeste de Mason, s 131-141,5"
+    },
+    {
+     "id": "z1-014",
+     "que": "Placas CALIFORNIA / MASON: poste fino propio con dos láminas blancas cruzadas y remate",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recorte derecho",
+     "arreglo_apuntado": "cerrada: poste fino con láminas CALIFORNIA y MASON cruzadas y bolita"
+    },
+    {
+     "id": "z1-015",
+     "que": "Falta en la acera de Mason una caja/poste oscuro a la altura del segundo paño de verja",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recorte derecho, junto al descapotable rojo",
+     "arreglo_apuntado": "cerrada: caja verde muy oscura de 0,35 x 0,35 x 1,5 m en s 138, t 17"
+    }
+   ],
+   "arboles_juego": 2,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_joven_c",
+     107.0,
+     10.3,
+     1.6
+    ],
+    [
+     "pl_joven_b",
+     117.0,
+     10.3,
+     1.6
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C05D",
+   "caja_calle": {
+    "s0": 105,
+    "s1": 155,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     -186.7,
+     -5.3
+    ],
+    [
+     -193.5,
+     36.1
+    ],
+    [
+     -137.4,
+     2.8
+    ],
+    [
+     -144.2,
+     44.3
+    ]
+   ],
+   "parcelas": [
+    "flood",
+    "pacific_union_club"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C05.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm005-00851",
+     "ano": "1971 (septiembre)",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z1-003",
+     "que": "Falta el cedro (deodara) a la derecha de la escalinata",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-01291 recorte derecho, x 390-780; https://www.sfmemory.org/Display/sfm005-00038",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z1-005",
+     "que": "Falta la fila de arbustos y cipreses al pie de las fachadas sur (este de la escalinata) y este (Mason)",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-00038 recorte inferior derecho; https://www.sfmemory.org/Display/sfm005-00851 recorte derecho",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z1-016",
+     "que": "Faltan las señales de aparcamiento de la acera de Mason",
+     "prueba": "https://www.sfmemory.org/Display/sfm005-00851 recorte derecho",
+     "arreglo_apuntado": "cerrada: dos señales en la acera de Mason (t 24 y t 45)"
+    }
+   ],
+   "arboles_juego": 2,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "cedro",
+     107.0,
+     22.5,
+     1.9
+    ],
+    [
+     "claro_fino",
+     131.5,
+     44.0,
+     1.2
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C05E",
+   "caja_calle": {
+    "s0": 105,
+    "s1": 155,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     -193.5,
+     36.1
+    ],
+    [
+     -200.4,
+     77.6
+    ],
+    [
+     -144.2,
+     44.3
+    ],
+    [
+     -151.1,
+     85.7
+    ]
+   ],
+   "parcelas": [
+    "flood",
+    "pacific_union_club",
+    "945_sacramento"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C05.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C06A",
+   "caja_calle": {
+    "s0": 155,
+    "s1": 205,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     -116.8,
+     -121.5
+    ],
+    [
+     -123.6,
+     -80.0
+    ],
+    [
+     -67.5,
+     -113.3
+    ],
+    [
+     -74.3,
+     -71.9
+    ]
+   ],
+   "parcelas": [
+    "mark_hopkins"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C06.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C06B",
+   "caja_calle": {
+    "s0": 155,
+    "s1": 205,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     -123.6,
+     -80.0
+    ],
+    [
+     -130.5,
+     -38.6
+    ],
+    [
+     -74.3,
+     -71.9
+    ],
+    [
+     -81.2,
+     -30.4
+    ]
+   ],
+   "parcelas": [
+    "mark_hopkins"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C06.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm005-00038",
+     "ano": "hacia 1960",
+     "fiable": "baja"
+    },
+    {
+     "foto": "https://sfmemory.org/Display/sfm005-01292",
+     "ano": "1974",
+     "fiable": "media"
+    },
+    {
+     "foto": "https://sfmemory.org/Display/sfm005-01294",
+     "ano": "1974",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z2-005",
+     "que": "Mark Hopkins sin nada de vegetación en la entrada: faltan los dos arbolillos de bola en macetas blancas junto a la marquesina y las jardineras con flor roja",
+     "prueba": "https://sfmemory.org/Display/sfm005-01292",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z2-006",
+     "que": "Falta el seto alto recortado y las matas del Mark Hopkins (seto a la derecha del pórtico, arbustos a la izquierda, tres matas en bola tras la balaustrada y una ",
+     "prueba": "https://sfmemory.org/Display/sfm005-01292 y https://sfmemory.org/Display/sfm005-01294",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z2-008",
+     "que": "Faltan las banderas azul (con monograma) y de California en astas blancas del patio de Mason del Mark Hopkins (SA-043 a SA-046 sin colocar)",
+     "prueba": "https://sfmemory.org/Display/sfm005-01294",
+     "arreglo_apuntado": "cerrada: astas blancas en s 159, t -28 y -33, con la bandera azul del monograma y la de California; la de EE. UU. pequeña en t -22,5"
+    },
+    {
+     "id": "z2-019",
+     "que": "Faltan los bolardos blancos y los felpudos oscuros ante las puertas del Mark Hopkins",
+     "prueba": "https://sfmemory.org/Display/sfm005-01292",
+     "arreglo_apuntado": "cerrada: cuatro bolardos blancos y tres felpudos ante los arcos del Mark, a la cota del patio"
+    },
+    {
+     "id": "z2-020",
+     "que": "Falta la farola de poste negro con globo blanco en la acera de Mason ante el muro del Mark Hopkins",
+     "prueba": "https://sfmemory.org/Display/sfm005-01294",
+     "arreglo_apuntado": "cerrada: poste negro de 3,5 m con globo blanco en s 155, t -44"
+    }
+   ],
+   "arboles_juego": 2,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "bola_copa",
+     177.5,
+     -24.4,
+     0.6
+    ],
+    [
+     "bola_copa",
+     169.2,
+     -32.6,
+     0.5
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C06C",
+   "caja_calle": {
+    "s0": 155,
+    "s1": 205,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     -130.5,
+     -38.6
+    ],
+    [
+     -137.4,
+     2.8
+    ],
+    [
+     -81.2,
+     -30.4
+    ],
+    [
+     -88.0,
+     11.0
+    ]
+   ],
+   "parcelas": [
+    "fairmont",
+    "mark_hopkins",
+    "aceras_california"
+   ],
+   "estado": "arreglado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C06.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "tejado"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.sfmemory.org/Display/sfm005-00851",
+     "ano": "1971 (septiembre)",
+     "fiable": "media"
+    },
+    {
+     "foto": "https://sfmemory.org/Display/sfm005-01292",
+     "ano": "1974",
+     "fiable": "media"
+    },
+    {
+     "foto": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+     "ano": "c. 1981",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/calle/HAER_CA-12-4_California_hacia_el_este_1981_mini.jpg",
+     "ano": "1981-09",
+     "fiable": "baja"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z5-008",
+     "que": "La cubierta del cuerpo principal es rojo teja (#b8604c) entre s 171 y 203, con un patio oscuro hacia s 186-195, t 17-24; entre s 205 y 238 es oscura, con una cú",
+     "prueba": "aéreas de 1981 y 1984",
+     "arreglo_apuntado": ""
+    }
+   ],
+   "arboles_juego": 5,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_joven_c",
+     172.2,
+     10.3,
+     1.7
+    ],
+    [
+     "pl_joven_c",
+     204.2,
+     10.1,
+     1.8
+    ],
+    [
+     "pl_joven_a",
+     161.2,
+     10.1,
+     1.8
+    ],
+    [
+     "pl_joven_a",
+     191.8,
+     10.3,
+     1.6
+    ],
+    [
+     "pl_joven_b",
+     182.3,
+     10.2,
+     1.7
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Al sur de la entrada de Mason faltaban el césped, el paseo que lo rodea y el arriate triangular contra California; había un arriate rectangular que no sale en la aérea.",
+     "s": 163,
+     "t": 25,
+     "prueba": "aéreas de 1981 y 1984 (z5-007, lectura con rejilla)",
+     "estado": "arreglada"
+    },
+    {
+     "que": "Dos paños de cubierta rojo teja del Fairmont junto a California salían oscuros.",
+     "s": 195,
+     "t": 24,
+     "prueba": "aéreas de 1981 y 1984 (z5-008 y «tejados» de observado1981.json)",
+     "estado": "arreglada"
+    }
+   ],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, mirado otra vez en planta tras el cambio. Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C06D",
+   "caja_calle": {
+    "s0": 155,
+    "s1": 205,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     -137.4,
+     2.8
+    ],
+    [
+     -144.2,
+     44.3
+    ],
+    [
+     -88.0,
+     11.0
+    ],
+    [
+     -94.9,
+     52.4
+    ]
+   ],
+   "parcelas": [
+    "fairmont"
+   ],
+   "estado": "arreglado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C06.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "tejado"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [
+    {
+     "id": "z2-009",
+     "que": "El pórtico de Mason del Fairmont tiene la corona de astas sin ningún paño: las banderas internacionales son fijas desde 1945",
+     "prueba": "https://ronhenggeler.com/Newsletters/2019/2.6/Newsletter.html (texto) y referencia/mansion/The_Fairmont_San_Francisco_CA.JPG (forma, actual)",
+     "arreglo_apuntado": "cerrada: un paño de unos 0,9 x 0,8 m en cada una de las 51 astas; países sin probar."
+    },
+    {
+     "id": "z2-029",
+     "que": "Cipreses a los lados del pórtico de Mason y jardineras actuales del Stanford Court: solo en fotos modernas",
+     "prueba": "referencia/mansion/The_Fairmont_San_Francisco_CA.JPG; referencia/sur_alto/Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z5-007",
+     "que": "La plazoleta de Mason no es un rectángulo de césped: al sur de la entrada hay un césped grande casi trapezoidal, un paseo de coches claro de unos 3 m que lo rod",
+     "prueba": "aéreas de 1981 y 1984 leídas con rejilla de 5 m",
+     "arreglo_apuntado": ""
+    }
+   ],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [
+    {
+     "que": "Al sur de la entrada de Mason faltaban el césped, el paseo que lo rodea y el arriate triangular contra California; había un arriate rectangular que no sale en la aérea.",
+     "s": 163,
+     "t": 25,
+     "prueba": "aéreas de 1981 y 1984 (z5-007, lectura con rejilla)",
+     "estado": "arreglada"
+    },
+    {
+     "que": "Dos paños de cubierta rojo teja del Fairmont junto a California salían oscuros.",
+     "s": 195,
+     "t": 24,
+     "prueba": "aéreas de 1981 y 1984 (z5-008 y «tejados» de observado1981.json)",
+     "estado": "arreglada"
+    }
+   ],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, mirado otra vez en planta tras el cambio. Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C06E",
+   "caja_calle": {
+    "s0": 155,
+    "s1": 205,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     -144.2,
+     44.3
+    ],
+    [
+     -151.1,
+     85.7
+    ],
+    [
+     -94.9,
+     52.4
+    ],
+    [
+     -101.7,
+     93.9
+    ]
+   ],
+   "parcelas": [
+    "fairmont",
+    "945_sacramento"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C06.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C07A",
+   "caja_calle": {
+    "s0": 205,
+    "s1": 255,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     -67.5,
+     -113.3
+    ],
+    [
+     -74.3,
+     -71.9
+    ],
+    [
+     -18.1,
+     -105.2
+    ],
+    [
+     -25.0,
+     -63.7
+    ]
+   ],
+   "parcelas": [
+    "mark_hopkins",
+    "stanford_court"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C07.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C07B",
+   "caja_calle": {
+    "s0": 205,
+    "s1": 255,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     -74.3,
+     -71.9
+    ],
+    [
+     -81.2,
+     -30.4
+    ],
+    [
+     -25.0,
+     -63.7
+    ],
+    [
+     -31.8,
+     -22.3
+    ]
+   ],
+   "parcelas": [
+    "mark_hopkins",
+    "stanford_court"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C07.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C07C",
+   "caja_calle": {
+    "s0": 205,
+    "s1": 255,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     -81.2,
+     -30.4
+    ],
+    [
+     -88.0,
+     11.0
+    ],
+    [
+     -31.8,
+     -22.3
+    ],
+    [
+     -38.7,
+     19.1
+    ]
+   ],
+   "parcelas": [
+    "fairmont",
+    "mark_hopkins",
+    "stanford_court",
+    "aceras_california"
+   ],
+   "estado": "arreglado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C07.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "tejado"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+     "ano": "1981",
+     "fiable": "alta"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z2-001",
+     "que": "Faltan las jardineras inclinadas del Fairmont en California: dos muros en rampa de hormigón con albardilla clara, llenos de arbustos densos y trepadora",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte x 100-1700, y 3100-4300",
+     "arreglo_apuntado": "cerrada: dos jardineras en rampa con albardilla, s 199,8-208 y 216,4-222,4, cara en t 12,0 (s corregidas con la cámara recalibrada). En la v4: albardilla continua, tierra por encima del terreno y entr"
+    },
+    {
+     "id": "z2-002",
+     "que": "Canlis' está unos 13 m al oeste de donde sale en la foto (la cámara de 1981 está en s 212,7: con el toldo en s 218-222 llenaría el encuadre)",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte x 0-1700, y 1900-3300",
+     "arreglo_apuntado": "cerrada: marquesina centrada en s 232,1 (s 230,3-233,9, t 9,75-13,3), letras corpóreas, flecos; disco, asta y tirantes movidos con ella. La puerta del zócalo en s 233,5 ya la pone fairmont"
+    },
+    {
+     "id": "z2-007",
+     "que": "Ninguna persona en la calle: en la foto hay viandantes en la acera y en la calzada y pasajeros colgados de los estribos del tranvía",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recortes x 1300-2500, y 2850-3800 y x 3100-3760, y 2900-3700",
+     "arreglo_apuntado": "no: las figuras son de la pieza «gente», no de vehículos; salida/gente/pasajeros.json ya sube pasajeros a los cinco tranvías. Los viandantes de la foto quedan para «gente»."
+    },
+    {
+     "id": "z2-010",
+     "que": "Farola grande de la acera norte 8-12 m al oeste de donde sale (CA-FAR-001 en s 228)",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · poste x 1394, luminaria x 1933, y 2000",
+     "arreglo_apuntado": "cerrada: farola plana de brazo largo (2,7 m) en s 237, t 10,2"
+    },
+    {
+     "id": "z2-011",
+     "que": "Falta el toldo blanco de faldón ondulado sobre la entrada con escalera, y el paño blanco con barandilla que sube desde la acera, pasado el Canlis'",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h9 x 1100-1400, y 3420-3800",
+     "arreglo_apuntado": "cerrada: paño blanco en rampa con pasamanos, peldaños y toldo blanco festoneado, s 228-240."
+    },
+    {
+     "id": "z2-013",
+     "que": "Parquímetros en la acera norte ante el Fairmont que no salen en la foto (de s 215 a 285 no hay ninguna cabeza)",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h2/h7, x 800-2000, y 3200-4200",
+     "arreglo_apuntado": "cerrada: quitados los parquímetros de s 225,7 a 243,2; el de s 206 se deja (no hay prueba en contra)"
+    },
+    {
+     "id": "z2-014",
+     "que": "El bolardo oscuro está 20 m al oeste (s 205)",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · poste x 1040, y 3870-4215",
+     "arreglo_apuntado": "cerrada: poste negro de 0,92 m con cable inclinado en s 225"
+    },
+    {
+     "id": "z2-015",
+     "que": "La señal de aparcamiento «P.M.» está 19 m al oeste (s 215) y le faltan sus dos placas",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h9 x 1100-1190, y 3500-3640",
+     "arreglo_apuntado": "cerrada: dos placas solapadas TOW-AWAY NO PARKING en s 234; a 3 m quedan las señales de carteles (RO-018 y RO-019), que conviene revisar"
+    },
+    {
+     "id": "z2-016",
+     "que": "Falta la franja de hormigón estriado vertical y la repisa oscura inclinada entre el granito y la marquesina",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h1 x 300-1300, y 2500-2750",
+     "arreglo_apuntado": "cerrada: franja estriada cada 0,3 m y vierteaguas oscuro inclinado justo bajo el granito (z 87,0 a 88,0, medida con la cámara recalibrada)."
+    },
+    {
+     "id": "z2-017",
+     "que": "Falta la pilastra de piedra moteada con trepadora junto a la puerta de Canlis'",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h8/h2 x 100-700, y 3000-4100",
+     "arreglo_apuntado": "cerrada: machón de granito jaspeado de 0,8 x 4,3 m en s 196,2-197; la hiedra, en jardineras.json (fm-J5) para vegetacion."
+    },
+    {
+     "id": "z2-021",
+     "que": "Alcorques pelados: el plátano más cercano de la foto tiene matas bajas al pie",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · base x 930, y 4237",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z2-022",
+     "que": "Copas de los plátanos del Fairmont algo ralas y separadas: en 1981 forman una banda casi continua y muy oscura",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h4 x 1300-1900, y 2900-3600 frente a renders/veg_fairmont.png",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z2-023",
+     "que": "Faltan los dos tirantes oscuros de la marquesina y la cruceta bajo la bola del asta de Canlis'",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h8 x 200-800, y 2000-3200",
+     "arreglo_apuntado": "cerrada: asta con bola y cruceta, y dos tirantes a la lona"
+    },
+    {
+     "id": "z2-030",
+     "que": "Puerta cochera, rótulo, toldillos y plantas de la entrada del Stanford Court sin ninguna foto de época",
+     "prueba": "búsqueda sin resultados",
+     "arreglo_apuntado": "no: sigue sin foto de 1972-1982 de la entrada; queda la puerta cochera sobria (arco, balcón de piedra, cúpula de vidrieras de guía), sin toldillos; las plantas van en plantas.json"
+    }
+   ],
+   "arboles_juego": 5,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_joven_c",
+     235.3,
+     10.2,
+     1.9
+    ],
+    [
+     "pl_joven_a",
+     224.8,
+     10.4,
+     1.7
+    ],
+    [
+     "pl_joven_a",
+     253.9,
+     10.5,
+     1.7
+    ],
+    [
+     "pl_joven_b",
+     214.1,
+     10.4,
+     1.7
+    ],
+    [
+     "pl_joven_b",
+     244.9,
+     10.5,
+     1.6
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "Dos paños de cubierta rojo teja del Fairmont junto a California salían oscuros.",
+     "s": 195,
+     "t": 24,
+     "prueba": "aéreas de 1981 y 1984 (z5-008 y «tejados» de observado1981.json)",
+     "estado": "arreglada"
+    },
+    {
+     "que": "Falta la cúpula blanca de unos 10 m (s 225, t 28) y el cuadrado blanco (s 222, t 15) de la azotea.",
+     "s": 225,
+     "t": 28,
+     "prueba": "aéreas de 1981 y 1984 (z5-008)",
+     "estado": "abierta: choca con el ático medido con láser en el mismo sitio"
+    }
+   ],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, mirado otra vez en planta tras el cambio. Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C07D",
+   "caja_calle": {
+    "s0": 205,
+    "s1": 255,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     -88.0,
+     11.0
+    ],
+    [
+     -94.9,
+     52.4
+    ],
+    [
+     -38.7,
+     19.1
+    ],
+    [
+     -45.5,
+     60.6
+    ]
+   ],
+   "parcelas": [
+    "fairmont"
+   ],
+   "estado": "arreglado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C07.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "tejado"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [
+    {
+     "que": "Dos paños de cubierta rojo teja del Fairmont junto a California salían oscuros.",
+     "s": 195,
+     "t": 24,
+     "prueba": "aéreas de 1981 y 1984 (z5-008 y «tejados» de observado1981.json)",
+     "estado": "arreglada"
+    }
+   ],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, mirado otra vez en planta tras el cambio. Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C07E",
+   "caja_calle": {
+    "s0": 205,
+    "s1": 255,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     -94.9,
+     52.4
+    ],
+    [
+     -101.7,
+     93.9
+    ],
+    [
+     -45.5,
+     60.6
+    ],
+    [
+     -52.4,
+     102.0
+    ]
+   ],
+   "parcelas": [
+    "fairmont"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C07.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C08A",
+   "caja_calle": {
+    "s0": 255,
+    "s1": 305,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     -18.1,
+     -105.2
+    ],
+    [
+     -25.0,
+     -63.7
+    ],
+    [
+     31.2,
+     -97.0
+    ],
+    [
+     24.3,
+     -55.6
+    ]
+   ],
+   "parcelas": [
+    "stanford_court"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C08.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C08B",
+   "caja_calle": {
+    "s0": 255,
+    "s1": 305,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     -25.0,
+     -63.7
+    ],
+    [
+     -31.8,
+     -22.3
+    ],
+    [
+     24.3,
+     -55.6
+    ],
+    [
+     17.5,
+     -14.1
+    ]
+   ],
+   "parcelas": [
+    "stanford_court"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C08.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C08C",
+   "caja_calle": {
+    "s0": 255,
+    "s1": 305,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     -31.8,
+     -22.3
+    ],
+    [
+     -38.7,
+     19.1
+    ],
+    [
+     17.5,
+     -14.1
+    ],
+    [
+     10.6,
+     27.3
+    ]
+   ],
+   "parcelas": [
+    "fairmont",
+    "stanford_court",
+    "university_club",
+    "aceras_california"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C08.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/powell_stockton/3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_26931362616_.jpg",
+     "ano": "1967",
+     "fiable": "baja"
+    },
+    {
+     "foto": "referencia/powell_stockton/3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_26359375264_.jpg",
+     "ano": "1967",
+     "fiable": "baja"
+    },
+    {
+     "foto": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+     "ano": "1975-1979 (postal de los 70)",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z2-003",
+     "que": "El pabellón de cubierta curva está en s 240,5-255 y debe ir en la esquina de Powell; desde la calle, en la foto, el sitio actual no se vería",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte x 1200-1700, y 2100-2800 y datos/observado1981.json («pabellón de la esquina c",
+     "arreglo_apuntado": "cerrada: pabellón en s 267,6-281,4, t 15-31,8, con el vuelo del arco de 266,5 a 282,5."
+    },
+    {
+     "id": "z2-004",
+     "que": "La esquina de Powell del anexo es un paño ciego de ladrillo gris hasta z 93,5; en 1981 el ladrillo acaba a z ≈ 87,8, encima hay balaustrada con arquillos (hasta",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h1 x 1250-1530, y 2300-2800",
+     "arreglo_apuntado": "cerrada: ladrillo hasta z 88,2 y peto de arquillos hasta 89,34; también en la cara de Powell."
+    },
+    {
+     "id": "z2-012",
+     "que": "Rótulo Fairmont / Tonga demasiado al oeste y bajo (FM-163 en s 236, a 4,9 m): desde la cámara calculada, en s 236 caería sobre la calzada",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · x 1340-1630, y 2820-2980",
+     "arreglo_apuntado": "cerrada: rótulo de 2,9 x 1,85 m en s 258, t 11,55, borde bajo a 3,4 m (medido desde la cámara; 6 m no cuadraba con la foto), con cajitas de bombillas"
+    },
+    {
+     "id": "z2-018",
+     "que": "Banderas del Mark/Stanford: en el Stanford Court la foto enseña las astas inclinadas cerca del extremo este, más altas que las puestas (RO-024 en s 241-253)",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h5 x 3480-3740, y 2700-2950",
+     "arreglo_apuntado": "cerrada: dos astas inclinadas en s 259 y 264 con EE. UU. y California, punta a 9,1 m"
+    },
+    {
+     "id": "z2-024",
+     "que": "Falta la flecha blanca pintada en el cruce de Powell",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · x 2960, y 3510",
+     "arreglo_apuntado": "cerrada: flecha blanca de 3 m en el carril de Powell hacia el norte, s 294,7, t -10 a -7"
+    },
+    {
+     "id": "z2-025",
+     "que": "Falta el número «52» pintado en el paño derecho de la garita",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h3 x 2940-3000, y 3380-3400",
+     "arreglo_apuntado": "cerrada: «52» en el paño suroeste de la garita"
+    },
+    {
+     "id": "z2-026",
+     "que": "La enredadera del Stanford Court está unos 6 m al este de donde sale",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h5 x 3660-3730, y 2830-3350",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z2-027",
+     "que": "Falta el remate con cúpula pequeña sobre tejadillo inclinado en el extremo de Powell del Stanford Court",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h5 x 3400-3550, y 3120-3250",
+     "arreglo_apuntado": "cerrada: tejadillo de chapa de 5 x 1,5 m a 4,6-5,7 m sobre la acera con su cupulita redonda, en s 277 junto a la esquina de Powell (stanford.py, tejadillo); sitio y medidas aproximados"
+    },
+    {
+     "id": "z2-028",
+     "que": "El árbol tras la garita es más ancho (≈ 5-6 m) que el puesto (4 m)",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · x 3030-3300, y 3260-3460",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z2-031",
+     "que": "Farola cobra de la acera sur algo corrida (s 262)",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · luminaria x 3480-3590, y 2700",
+     "arreglo_apuntado": "cerrada: farola de cobra del sur en s 256"
+    },
+    {
+     "id": "z3-016",
+     "que": "En el cruce de Powell las marcas amarillas de soltar el cable son dos grandes galones en flecha, no una barra.",
+     "prueba": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg (mitad superior, abajo a la izquierda)",
+     "arreglo_apuntado": "cerrada en parte: dos galones amarillos ante la garita (vía norte, s 297-298); las letras blancas entre raíles no se ponen porque no se leen en la foto"
+    },
+    {
+     "id": "z3-023",
+     "que": "A la garita le faltan detalles de los años 70: placa amarilla SIGNALS GOVERN CABLE CARS ONLY, semáforo de dos focos en el paño de la calle, luz redonda, cartel ",
+     "prueba": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+     "arreglo_apuntado": "cerrada: placa amarilla SIGNALS GOVERN CABLE CARS ONLY, dos focos con visera, ojo de buey, cartel en la ventana y cintas doradas rellenas"
+    }
+   ],
+   "arboles_juego": 5,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_joven_c",
+     263.1,
+     10.3,
+     1.8
+    ],
+    [
+     "pl_joven_c",
+     281.8,
+     10.7,
+     1.7
+    ],
+    [
+     "pl_joven_a",
+     277.9,
+     10.5,
+     1.8
+    ],
+    [
+     "pl_joven_b",
+     269.4,
+     10.3,
+     1.6
+    ],
+    [
+     "sur_bola",
+     300.8,
+     -17.0,
+     2.9
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C08D",
+   "caja_calle": {
+    "s0": 255,
+    "s1": 305,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     -38.7,
+     19.1
+    ],
+    [
+     -45.5,
+     60.6
+    ],
+    [
+     10.6,
+     27.3
+    ],
+    [
+     3.8,
+     68.7
+    ]
+   ],
+   "parcelas": [
+    "fairmont",
+    "university_club"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C08.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [
+    {
+     "id": "z2-032",
+     "que": "Jardín de azotea y claraboyas del Fairmont que da la aérea (estanque, césped, plazoleta) sin hacer; desde la acera no se ve",
+     "prueba": "datos/observado1981.json, manchas",
+     "arreglo_apuntado": "cerrada: césped, plazoleta, estanque, tres claraboyas redondas y cubierta cónica."
+    }
+   ],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C08E",
+   "caja_calle": {
+    "s0": 255,
+    "s1": 305,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     -45.5,
+     60.6
+    ],
+    [
+     -52.4,
+     102.0
+    ],
+    [
+     3.8,
+     68.7
+    ],
+    [
+     -3.1,
+     110.2
+    ]
+   ],
+   "parcelas": [
+    "fairmont"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C08.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C09A",
+   "caja_calle": {
+    "s0": 305,
+    "s1": 355,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     31.2,
+     -97.0
+    ],
+    [
+     24.3,
+     -55.6
+    ],
+    [
+     80.5,
+     -88.9
+    ],
+    [
+     73.7,
+     -47.4
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C09.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C09B",
+   "caja_calle": {
+    "s0": 305,
+    "s1": 355,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     24.3,
+     -55.6
+    ],
+    [
+     17.5,
+     -14.1
+    ],
+    [
+     73.7,
+     -47.4
+    ],
+    [
+     66.8,
+     -6.0
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C09.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C09C",
+   "caja_calle": {
+    "s0": 305,
+    "s1": 355,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     17.5,
+     -14.1
+    ],
+    [
+     10.6,
+     27.3
+    ],
+    [
+     66.8,
+     -6.0
+    ],
+    [
+     60.0,
+     35.5
+    ]
+   ],
+   "parcelas": [
+    "university_club",
+    "105_miles_0005269",
+    "aceras_california"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C09.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 2,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+     "ano": "1981",
+     "fiable": "alta"
+    },
+    {
+     "foto": "https://sfmemory.org/Display/sfm005-01299",
+     "ano": "1974 (octubre; un año antes del intervalo)",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z3-001",
+     "que": "Faltan los tres árboles grandes ante la fachada de California del University Club: dos de hoja ancha de copa densa y un pino o ciprés oscuro más alto detrás. Lo",
+     "prueba": "https://sfmemory.org/Display/sfm005-01299 (mitad izquierda)",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z3-002",
+     "que": "La acera norte entre Miles y Joice no tiene árboles en la acera: los dos leídos en la aérea (AC-01, AC-02) están en t 17, dentro de la línea de fachada.",
+     "prueba": "https://sfmemory.org/Display/sfm005-01299",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z3-007",
+     "que": "Al oeste de la casa de miradores hay una casa de dos plantas blanca con zócalo negro, seis ventanitas en banda, cornisa oscura con canes y portal con reja; al l",
+     "prueba": "https://sfmemory.org/Display/sfm005-01299",
+     "arreglo_apuntado": "cerrada: 105 Miles con zócalo negro, cuerpo #e8e4da, seis ventanas en banda, cornisa oscura con canes, portal con reja y puerta; verja de Miles sobre murete rosado en s 321,3-327,5 (salida/powell_stoc"
+    },
+    {
+     "id": "z3-008",
+     "que": "851 California: en c. 1981 es una casa blanca alta con escaleras de incendios en dos columnas, piñones puntiagudos y mansarda de pizarra oscura, con la pancarta",
+     "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg x 1550-1900, y 2500-3400; https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.j",
+     "arreglo_apuntado": "cerrada: la casa de los piñones es la parcela 851 (su testero blanco queda detrás), no la 845. 851 con piñones agudos, mansarda de pizarra, escaleras de incendios negras en dos columnas y muro claro; "
+    }
+   ],
+   "arboles_juego": 5,
+   "arboles_aerea_sin_pareja": [
+    {
+     "id": "AC-01",
+     "s": 331.2,
+     "t": 17.9,
+     "radio": 3.4,
+     "anos": "1981 1982"
+    },
+    {
+     "id": "AC-02",
+     "s": 338.2,
+     "t": 17.2,
+     "radio": 3.6,
+     "anos": "1981 1982"
+    }
+   ],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_bola_a",
+     307.8,
+     9.5,
+     2.6
+    ],
+    [
+     "pl_bola_a",
+     336.5,
+     10.0,
+     2.8
+    ],
+    [
+     "pl_bola_b",
+     315.2,
+     9.3,
+     2.9
+    ],
+    [
+     "cipres",
+     327.5,
+     15.5,
+     4.0
+    ],
+    [
+     "fino",
+     345.5,
+     13.5,
+     1.5
+    ]
+   ],
+   "diferencias": [
+    {
+     "que": "De s 322 a 345 el juego levanta una sola pieza; en 1981 hay cuerpo bajo delante, cuerpo alto retranqueado y jardín lateral.",
+     "s": 336,
+     "t": 22,
+     "prueba": "aéreas de 1981 y 1982 (z5-009)",
+     "estado": "abierta: es volumen de fachada, no se ha tocado"
+    },
+    {
+     "que": "El ciprés AC-01 queda a 4,4 m de la copa leída en la aérea (r 3,4 m).",
+     "s": 331,
+     "t": 18,
+     "prueba": "aérea de 1981-1982 frente a la foto a pie que fijó el ciprés",
+     "estado": "sin decidir: las dos pruebas no coinciden"
+    }
+   ],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C09D",
+   "caja_calle": {
+    "s0": 305,
+    "s1": 355,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     10.6,
+     27.3
+    ],
+    [
+     3.8,
+     68.7
+    ],
+    [
+     60.0,
+     35.5
+    ],
+    [
+     53.1,
+     76.9
+    ]
+   ],
+   "parcelas": [
+    "university_club",
+    "105_miles_0005269"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C09.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [
+    {
+     "id": "z5-009",
+     "que": "Entre s 322 y 345 el juego levanta un edificio de una pieza desde t 15 hasta 52. En 1981 el cuerpo alto va de s 333 a 344 y empieza en t 28; delante, de t 14 a ",
+     "prueba": "aéreas de 1981 y 1982 con rejilla de 5 m",
+     "arreglo_apuntado": ""
+    }
+   ],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C09E",
+   "caja_calle": {
+    "s0": 305,
+    "s1": 355,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     3.8,
+     68.7
+    ],
+    [
+     -3.1,
+     110.2
+    ],
+    [
+     53.1,
+     76.9
+    ],
+    [
+     46.3,
+     118.3
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C09.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C10A",
+   "caja_calle": {
+    "s0": 355,
+    "s1": 405,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     80.5,
+     -88.9
+    ],
+    [
+     73.7,
+     -47.4
+    ],
+    [
+     129.9,
+     -80.7
+    ],
+    [
+     123.0,
+     -39.3
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C10.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C10B",
+   "caja_calle": {
+    "s0": 355,
+    "s1": 405,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     73.7,
+     -47.4
+    ],
+    [
+     66.8,
+     -6.0
+    ],
+    [
+     123.0,
+     -39.3
+    ],
+    [
+     116.2,
+     2.2
+    ]
+   ],
+   "parcelas": [
+    "151_joice"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C10.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C10C",
+   "caja_calle": {
+    "s0": 355,
+    "s1": 405,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     66.8,
+     -6.0
+    ],
+    [
+     60.0,
+     35.5
+    ],
+    [
+     116.2,
+     2.2
+    ],
+    [
+     109.3,
+     43.6
+    ]
+   ],
+   "parcelas": [
+    "university_club",
+    "151_joice",
+    "105_miles_0005269",
+    "aceras_california"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C10.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 2,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.flickr.com/photos/dpirmann/32761897573/",
+     "ano": "1975-1979 (hay un VW Rabbit)",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z3-009",
+     "que": "Falta la señal PREVENT RUNAWAYS / CURB WHEELS / PARK IN GEAR / SET BRAKE en la acera sur entre Joice y Stockton.",
+     "prueba": "https://www.flickr.com/photos/dpirmann/32761897573/ (derecha)",
+     "arreglo_apuntado": "cerrada: PREVENT RUNAWAYS en la acera sur, s 385"
+    },
+    {
+     "id": "z3-010",
+     "que": "Los plátanos ante 814 California / 707 Stockton son arbolitos (AC-03/04, copa 3,4-4 m); en los años 70 eran árboles grandes y tupidos.",
+     "prueba": "https://www.flickr.com/photos/dpirmann/32761897573/ (izquierda)",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z3-017",
+     "que": "La casa de miradores junto a Joice es gris claro con carpinterías oscuras, escalera de entrada y murete rojos y marquesina negra con placa blanca; no rosa y bla",
+     "prueba": "https://sfmemory.org/Display/sfm005-01299 (derecha)",
+     "arreglo_apuntado": "cerrada: casa de miradores gris claro con carpintería oscura, puerta, escalera y murete rojos y marquesina negra con placa blanca; a su poniente, la casa baja blanca de la foto de 1974"
+    }
+   ],
+   "arboles_juego": 5,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_fila_c",
+     357.0,
+     10.0,
+     2.5
+    ],
+    [
+     "pl_fila_c",
+     386.3,
+     10.2,
+     3.0
+    ],
+    [
+     "sur_alto",
+     359.0,
+     -10.0,
+     2.5
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C10D",
+   "caja_calle": {
+    "s0": 355,
+    "s1": 405,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     60.0,
+     35.5
+    ],
+    [
+     53.1,
+     76.9
+    ],
+    [
+     109.3,
+     43.6
+    ],
+    [
+     102.4,
+     85.1
+    ]
+   ],
+   "parcelas": [
+    "university_club",
+    "105_miles_0005269"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C10.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C10E",
+   "caja_calle": {
+    "s0": 355,
+    "s1": 405,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     53.1,
+     76.9
+    ],
+    [
+     46.3,
+     118.3
+    ],
+    [
+     102.4,
+     85.1
+    ],
+    [
+     95.6,
+     126.5
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C10.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C11A",
+   "caja_calle": {
+    "s0": 405,
+    "s1": 455,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     129.9,
+     -80.7
+    ],
+    [
+     123.0,
+     -39.3
+    ],
+    [
+     179.2,
+     -72.5
+    ],
+    [
+     172.3,
+     -31.1
+    ]
+   ],
+   "parcelas": [
+    "720_stockton"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C11.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C11B",
+   "caja_calle": {
+    "s0": 405,
+    "s1": 455,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     123.0,
+     -39.3
+    ],
+    [
+     116.2,
+     2.2
+    ],
+    [
+     172.3,
+     -31.1
+    ],
+    [
+     165.5,
+     10.3
+    ]
+   ],
+   "parcelas": [
+    "720_stockton"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C11.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C11C",
+   "caja_calle": {
+    "s0": 405,
+    "s1": 455,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     116.2,
+     2.2
+    ],
+    [
+     109.3,
+     43.6
+    ],
+    [
+     165.5,
+     10.3
+    ],
+    [
+     158.6,
+     51.8
+    ]
+   ],
+   "parcelas": [
+    "aceras_california"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C11.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 2,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg",
+     "ano": "1983",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+     "ano": "c. 1981",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+     "ano": "1983-05",
+     "fiable": "media"
+    },
+    {
+     "foto": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg",
+     "ano": "1983-05",
+     "fiable": "media"
+    },
+    {
+     "foto": "referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+     "ano": "1983-05",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z3-003",
+     "que": "790 California sí se ve: estuco gris, zócalo almohadillado de llagas horizontales, ventana alta y estrecha con antepecho, cornisa sencilla sobre la planta baja.",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 0-550, y 0-2500",
+     "arreglo_apuntado": "cerrada: el 790 California ya tenía zócalo almohadillado, ventanas altas y cornisa; comprobado desde la cámara de Tim Welsh 1983"
+    },
+    {
+     "id": "z3-011",
+     "que": "655 Stockton en los años 70 es claro (gris azulado muy pálido), con escalera de incendios, imposta inclinada que sigue la cuesta y portal en arco en el extremo ",
+     "prueba": "https://www.flickr.com/photos/dpirmann/32761897573/ (derecha)",
+     "arreglo_apuntado": "cerrada: 655 Stockton gris azulado muy pálido, carpintería oscura, imposta inclinada, portal de medio punto en s 425 y escalera de incendios negra"
+    }
+   ],
+   "arboles_juego": 2,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C11D",
+   "caja_calle": {
+    "s0": 405,
+    "s1": 455,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     109.3,
+     43.6
+    ],
+    [
+     102.4,
+     85.1
+    ],
+    [
+     158.6,
+     51.8
+    ],
+    [
+     151.8,
+     93.2
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C11.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C11E",
+   "caja_calle": {
+    "s0": 405,
+    "s1": 455,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     102.4,
+     85.1
+    ],
+    [
+     95.6,
+     126.5
+    ],
+    [
+     151.8,
+     93.2
+    ],
+    [
+     144.9,
+     134.6
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C11.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C12A",
+   "caja_calle": {
+    "s0": 455,
+    "s1": 505,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     179.2,
+     -72.5
+    ],
+    [
+     172.3,
+     -31.1
+    ],
+    [
+     228.5,
+     -64.4
+    ],
+    [
+     221.7,
+     -22.9
+    ]
+   ],
+   "parcelas": [
+    "720_stockton"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C12.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C12B",
+   "caja_calle": {
+    "s0": 455,
+    "s1": 505,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     172.3,
+     -31.1
+    ],
+    [
+     165.5,
+     10.3
+    ],
+    [
+     221.7,
+     -22.9
+    ],
+    [
+     214.8,
+     18.5
+    ]
+   ],
+   "parcelas": [
+    "720_stockton"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C12.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C12C",
+   "caja_calle": {
+    "s0": 455,
+    "s1": 505,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     165.5,
+     10.3
+    ],
+    [
+     158.6,
+     51.8
+    ],
+    [
+     214.8,
+     18.5
+    ],
+    [
+     208.0,
+     59.9
+    ]
+   ],
+   "parcelas": [
+    "aceras_california"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C12.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 1,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+     "ano": "1983",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+     "ano": "1983",
+     "fiable": "alta"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z3-004",
+     "que": "Falta la señal TOW-AWAY / NO STOPPING / 4 TO 6 P.M. ante 790 California.",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 550-750, y 1380-1650",
+     "arreglo_apuntado": "cerrada: poste con el metro de abajo negro y chapa TOW-AWAY NO STOPPING 4 TO 6 P.M. en s 456"
+    },
+    {
+     "id": "z3-005",
+     "que": "770 California sí se ve: estuco gris claro, portada en arco labrada de estilo español, ventanas con rejas y adornos, arcos ciegos apuntados, puerta de servicio ",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 550-1350, y 0-2500",
+     "arreglo_apuntado": "cerrada: el 770 California ya tenía portada en arco, arcos ciegos, puerta de servicio y escalera de incendios clara; comprobado desde la misma cámara"
+    },
+    {
+     "id": "z3-012",
+     "que": "Falta la baranda oscura del solar 750 a lo largo de la acera.",
+     "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg x 0-420, y 2250-2420",
+     "arreglo_apuntado": "cerrada: baranda negra de s 485 a 503 siguiendo la cuesta y bolardo en la entrada"
+    },
+    {
+     "id": "z3-018",
+     "que": "El plátano ante 770 California es en 1983 un árbol desmochado «en cabeza de gato»: tronco pálido grueso con nudo, ramas cortas y copa estrecha con huecos. El pu",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 1400-1850, y 1700-2600",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z3-019",
+     "que": "Parquímetros rojos en la acera sur y en el norte junto a Grant: en las fotos en color todos son grises, poste galvanizado y cabeza gris plata.",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg; referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jp",
+     "arreglo_apuntado": "cerrada: todos los parquímetros grises"
+    },
+    {
+     "id": "z3-020",
+     "que": "Falta el rombo de peatones con plaquita en la farola del norte ante el solar 750, y su pegatina roja y blanca.",
+     "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg x 500-650, y 1900-2150; referencia/usuario/California_St_hacia_Grant_acera_norte",
+     "arreglo_apuntado": "cerrada: rombo de 0,75 m, plaquita y cartel en la farola de s 505"
+    },
+    {
+     "id": "z3-032",
+     "que": "La acera sur ante 600 Stockton tiene junto al bordillo pintadas blancas y una tapa redonda de registro; lo colocado son paños uniformes.",
+     "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg y 2200-2400, x 2100-2400",
+     "arreglo_apuntado": "cerrada: tapa de 0,6 m en (468, -10,8), dos rayas blancas en s 479-481 y hojas, colillas y papeles en el arroyo"
+    },
+    {
+     "id": "z3-033",
+     "que": "Falta el taxi granate de techo azulado con el número 79 y luminoso blanco.",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 3500-4100, y 2400-2650",
+     "arreglo_apuntado": "cerrada: taxi granate #8c2432 de techo azulado, luminoso blanco con el 79, berlina grande de los 70 (movil_taxi_79); circula hacia el este desde s 500 por el carril derecho, no está aparcado."
+    }
+   ],
+   "arboles_juego": 1,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C12D",
+   "caja_calle": {
+    "s0": 455,
+    "s1": 505,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     158.6,
+     51.8
+    ],
+    [
+     151.8,
+     93.2
+    ],
+    [
+     208.0,
+     59.9
+    ],
+    [
+     201.1,
+     101.4
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C12.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C12E",
+   "caja_calle": {
+    "s0": 455,
+    "s1": 505,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     151.8,
+     93.2
+    ],
+    [
+     144.9,
+     134.6
+    ],
+    [
+     201.1,
+     101.4
+    ],
+    [
+     194.3,
+     142.8
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C12.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C13A",
+   "caja_calle": {
+    "s0": 505,
+    "s1": 555,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     228.5,
+     -64.4
+    ],
+    [
+     221.7,
+     -22.9
+    ],
+    [
+     277.8,
+     -56.2
+    ],
+    [
+     271.0,
+     -14.8
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C13.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C13B",
+   "caja_calle": {
+    "s0": 505,
+    "s1": 555,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     221.7,
+     -22.9
+    ],
+    [
+     214.8,
+     18.5
+    ],
+    [
+     271.0,
+     -14.8
+    ],
+    [
+     264.1,
+     26.6
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C13.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C13C",
+   "caja_calle": {
+    "s0": 505,
+    "s1": 555,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     214.8,
+     18.5
+    ],
+    [
+     208.0,
+     59.9
+    ],
+    [
+     264.1,
+     26.6
+    ],
+    [
+     257.3,
+     68.1
+    ]
+   ],
+   "parcelas": [
+    "aceras_california"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C13.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+     "ano": "1982",
+     "fiable": "alta"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z3-006",
+     "que": "Las farolas de cobra entre Stockton y Grant y la de Joice están en verde negruzco; en las fotos son de acero galvanizado gris claro con cabeza gris.",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg; referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jp",
+     "arreglo_apuntado": "cerrada: todas las farolas de cobra en galvanizado gris claro"
+    },
+    {
+     "id": "z3-013",
+     "que": "720-726: balcón corrido de hierro crema en celosía de aspas sobre la planta baja en el flanco oeste, parejas de balconcillos con colgantes de volutas en Califor",
+     "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg; referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+     "arreglo_apuntado": "cerrada: en el 720-726, balcón corrido de aspas crema en el flanco oeste, balaustrada blanca bajo la ventana del extremo y colgantes de volutas de 1,6 m bajo las parejas de balconcillos de California"
+    },
+    {
+     "id": "z3-021",
+     "que": "Faltan los vados: la acera llega a los garajes con el bordillo entero (cota.VADOS no tiene ninguno en z3).",
+     "prueba": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg (portal de 600 Stockton); referencia/usuario/California_St_Old_St",
+     "arreglo_apuntado": "cerrada: vados en s 536 (sur, 5 m), s 500 (norte, 4 m) y s 310 (aparcamiento de Powell, dudoso); el de 875 California no se pone por falta de prueba de su sitio"
+    },
+    {
+     "id": "z3-024",
+     "que": "Faltan las matas al pie de 720 California, junto al solar 750.",
+     "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg x 1000-1300, y 2350",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z3-025",
+     "que": "Hay parquímetros duplicados en el mismo punto (dos instancias superpuestas).",
+     "prueba": "datos/objetos.json: CA-PQM-060/069, 027/068, 045/067, 061/075, 046/070, 048/071",
+     "arreglo_apuntado": "parcial: ningún parquímetro repetido en un punto; no se han repartido de nuevo cada 6 m (se respetan las posiciones del inventario, ahora a 45 cm del bordillo)"
+    },
+    {
+     "id": "z3-026",
+     "que": "Anuncio pintado de la medianera oeste del Sing Fat: es un panel enmarcado con texto desvaído, se lee «...BRANCH 550». Comprobar que está.",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 3300-3500, y 1850-2000",
+     "arreglo_apuntado": "cerrada: panel de 4,2 x 4,2 m con remate recortado, «BRANCH / 550» desvaído"
+    }
+   ],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C13D",
+   "caja_calle": {
+    "s0": 505,
+    "s1": 555,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     208.0,
+     59.9
+    ],
+    [
+     201.1,
+     101.4
+    ],
+    [
+     257.3,
+     68.1
+    ],
+    [
+     250.4,
+     109.5
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C13.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C13E",
+   "caja_calle": {
+    "s0": 505,
+    "s1": 555,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     201.1,
+     101.4
+    ],
+    [
+     194.3,
+     142.8
+    ],
+    [
+     250.4,
+     109.5
+    ],
+    [
+     243.6,
+     151.0
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C13.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C14A",
+   "caja_calle": {
+    "s0": 555,
+    "s1": 605,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     277.8,
+     -56.2
+    ],
+    [
+     271.0,
+     -14.8
+    ],
+    [
+     327.2,
+     -48.1
+    ],
+    [
+     320.3,
+     -6.6
+    ]
+   ],
+   "parcelas": [
+    "quincy_traseras"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C14.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": [
+     "plaza K"
+    ]
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Solo trazado de 1956 (forma).",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C14B",
+   "caja_calle": {
+    "s0": 555,
+    "s1": 605,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     271.0,
+     -14.8
+    ],
+    [
+     264.1,
+     26.6
+    ],
+    [
+     320.3,
+     -6.6
+    ],
+    [
+     313.5,
+     34.8
+    ]
+   ],
+   "parcelas": [
+    "sing_chong",
+    "quincy_traseras"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C14.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C14C",
+   "caja_calle": {
+    "s0": 555,
+    "s1": 605,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     264.1,
+     26.6
+    ],
+    [
+     257.3,
+     68.1
+    ],
+    [
+     313.5,
+     34.8
+    ],
+    [
+     306.6,
+     76.2
+    ]
+   ],
+   "parcelas": [
+    "sing_chong",
+    "old_st_marys",
+    "old_st_marys_grant",
+    "600_california",
+    "aceras_california"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C14.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 1,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+     "ano": "1982",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/usuario/54949525153_d559d174b3_o.png",
+     "ano": "1979-1981",
+     "fiable": "media"
+    },
+    {
+     "foto": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "ano": "1979",
+     "fiable": "alta"
+    },
+    {
+     "foto": "https://www.flickr.com/photos/dpirmann/32761897573/",
+     "ano": "1975-1979 (hay un VW Rabbit)",
+     "fiable": "media"
+    },
+    {
+     "foto": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "ano": "1979-08-03",
+     "fiable": "alta"
+    },
+    {
+     "foto": "https://www.flickr.com/photos/127850938@N05/49899506587/",
+     "ano": "1979-08-03 (fecha de toma en Flickr; antes no constaba)",
+     "fiable": "alta"
+    },
+    {
+     "foto": "https://www.flickr.com/photos/127850938@N05/49898675463/",
+     "ano": "1979-08-03",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/usuario/54949525153_d559d174b3_o.png",
+     "ano": "c. 1979-1981",
+     "fiable": "media"
+    },
+    {
+     "foto": "referencia/usuario/Grant_y_California_Old_St_Marys_1983_Tim_Welsh.jpg",
+     "ano": "finales de los 80",
+     "fiable": "baja"
+    },
+    {
+     "foto": "https://sfinfilm.com/wp-content/uploads/2021/08/footstepsctownuse.jpg",
+     "ano": "atribuida a 1983 por su autor",
+     "fiable": "baja"
+    },
+    {
+     "foto": "referencia/calle/HAER_CA-12-4_California_hacia_el_este_1981_mini.jpg",
+     "ano": "1981-09",
+     "fiable": "baja"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z3-014",
+     "que": "No hay ningún tramo de bordillo pintado de rojo en la zona.",
+     "prueba": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg esquina inferior derecha; referencia/usuario/California_St_hacia_",
+     "arreglo_apuntado": "cerrada: rojo en la curva noroeste de Grant, junto a la boca de incendio y a los lados del vado del solar 750"
+    },
+    {
+     "id": "z3-015",
+     "que": "No hay personas: las fotos de la esquina de Grant muestran grupos de 8 a 12 esperando y cruzando, y gente en las aceras.",
+     "prueba": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg; referencia/usuario/54949525153_d559d174b3_o.png; referencia/usua",
+     "arreglo_apuntado": "cerrada: salida/gente con la gente quieta (15 en la esquina sureste de Grant, 14 en la noroeste, aceras, hoteles, plaza y parque), pasajeros en los coches (18 a 21) y 56 caminantes (módulo caminantes."
+    },
+    {
+     "id": "z3-022",
+     "que": "Yamato tenía en 1983 dos banderolas naranjas con travesaño de torii, no una sola.",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 2700-3100, y 1850-2200",
+     "arreglo_apuntado": "cerrada: dos banderolas naranjas con torii en s 548 y 563"
+    },
+    {
+     "id": "z3-027",
+     "que": "El arbusto grande y redondo de la acera sur junto a Yamato no se corresponde con lo puesto (arbolillos de 2,4-2,8 m).",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg x 2750-3050, y 1900-2150; referencia/stockton_grant/1982-07_Californie_USA_-_Ri",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z3-028",
+     "que": "Sobra la farola de cobra de la acera sur en s 565 (posición repartida sin prueba): en la vista de 1982 desde Grant no está; la siguiente hacia Stockton es la de",
+     "prueba": "referencia/stockton_grant/1982-07_Californie_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg; referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_19",
+     "arreglo_apuntado": "cerrada: quitada CA-FAR-026; cobra en s 540 con placa blanca"
+    },
+    {
+     "id": "z3-029",
+     "que": "La farola de cobra del norte junto a la esquina de Grant lleva la placa CALIFORNIA y está más abajo que la puesta en s 555.",
+     "prueba": "referencia/usuario/54949525153_d559d174b3_o.png (poste central)",
+     "arreglo_apuntado": "cerrada: CA-FAR-025 en s 567 con placa CALIFORNIA"
+    },
+    {
+     "id": "z3-030",
+     "que": "Rótulos del museo de cera: banderola vertical roja con letras blancas y «Chinatown» pequeño encima (el inventario la describe en blanco y negro); comprobar colo",
+     "prueba": "referencia/usuario/54949525153_d559d174b3_o.png; referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+     "arreglo_apuntado": "cerrada: banderola roja 0,8 x 6,5 m con caja ocre y bombillas, «Chinatown» y «wax museum» en blanco"
+    },
+    {
+     "id": "z3-031",
+     "que": "Comprobar las tres equis amarillas pintadas entre los raíles junto a Grant.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg x 600-1050, y 2550-2650",
+     "arreglo_apuntado": "cerrada con z4-012: es la misma marca de la foto de Porter (dos equis y barra, no tres), puesta en s 590"
+    },
+    {
+     "id": "z4-002",
+     "que": "Falta el poste rojo de alarma (casita con tejado a dos aguas) de la esquina SE de Grant.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "arreglo_apuntado": "cerrada: poste rojo de alarma con casita a dos aguas en la esquina SE"
+    },
+    {
+     "id": "z4-003",
+     "que": "Faltan las dos cabinas de teléfono de marco dorado junto a la fachada de 675 California.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "arreglo_apuntado": "cerrada: dos cabinas de marco dorado ante 675 California"
+    },
+    {
+     "id": "z4-007",
+     "que": "Falta la señal ONE WAY en la farola de dragón de la esquina SE de Grant.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "arreglo_apuntado": "cerrada: ONE WAY a la izquierda en la farola de dragón SE"
+    },
+    {
+     "id": "z4-008",
+     "que": "Placas de calle de Grant cambiadas de esquina: en la SE va GRANT / 都板街 con «← 600», y en la NE va CALIFORNIA / 加利福尼亞街 con su número de manzana encima. Ahora la ",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg (GRANT en SE) y https://www.flickr.com/photos/127850938@N05/49899506587/ (CALIFORNIA en NE)",
+     "arreglo_apuntado": "cerrada: GRANT «← 600» y 都板街 en el mástil SE; CALIFORNIA «← 700» y china en el poste NE"
+    },
+    {
+     "id": "z4-009",
+     "que": "Los bordillos de las esquinas norte de Grant están pintados de rojo.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/ (NE y NO)",
+     "arreglo_apuntado": "cerrada: rojo en las esquinas NE y NO de Grant y tramo corto en el SE"
+    },
+    {
+     "id": "z4-010",
+     "que": "Falta el hidrante blanco de la esquina NE de Grant, al lado de la farola de dragón.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/",
+     "arreglo_apuntado": "cerrada: boca de incendio blanca junto al dragón NE"
+    },
+    {
+     "id": "z4-011",
+     "que": "Falta el mástil gris alto de la esquina SE de Grant con brazo y luminaria de cabeza de cobra sobre la calzada.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg (poste junto a la placa GRANT, sube hasta el borde superior)",
+     "arreglo_apuntado": "cerrada: mástil gris de 9,4 m con brazo, cabeza de cobra, semáforo y caja peatonal"
+    },
+    {
+     "id": "z4-012",
+     "que": "Falta la marca amarilla de la vía al este de Grant: barra transversal entre carriles con dos equis encima.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recorte x 0-0,5 y 0,64-1",
+     "arreglo_apuntado": "cerrada: barra amarilla y dos equis en la vía norte, s 589-590"
+    },
+    {
+     "id": "z4-014",
+     "que": "Los árboles AC-08 y AC-09, junto a la iglesia, son demasiado bajos (6 m).",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (copa que sube por encima del tejado de la nave) y P79 (árbol primero de la izquierda)",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z4-018",
+     "que": "Faltan el caballete de anuncios y la papelera roja de la esquina NO de Grant, junto a la farola del rótulo PLEASE NO LITTER.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/ (izquierda)",
+     "arreglo_apuntado": "cerrada: caballete con carteles y expositor rojo en la esquina NO de Grant; PLEASE NO LITTER en el dragón"
+    },
+    {
+     "id": "z4-019",
+     "que": "En el pavimento del cruce hay una línea blanca diagonal y otra curva que cruzan la mitad sureste, además de los pasos.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recorte x 0,62-1; y 0,62-1",
+     "arreglo_apuntado": "cerrada: raya diagonal y arco blancos en la mitad sureste del cruce de Grant"
+    },
+    {
+     "id": "z4-020",
+     "que": "Falta la señal de giro (placa blanca con símbolo rojo) en el poste del semáforo NE de Grant y la caja amarilla de periódicos con un poste blanco a su lado.",
+     "prueba": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg recorte x 0,44-0,56; y 0,74-0,86; referencia/usuario/California_St_obras_tranvia",
+     "arreglo_apuntado": "cerrada: señal de giro en el poste NE, caja amarilla y bolardo blanco (prueba de 1983)"
+    },
+    {
+     "id": "z4-031",
+     "que": "Tapas reales en la calzada del cruce: una grande redonda al norte de la vía norte y dos pequeñas junto al paso este; las del juego se reparten al azar.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recortes inferiores",
+     "arreglo_apuntado": "cerrada: registro de 0,75 m en (588, 5) y llaves en (585, -4) y (583, -2); los registros al azar ya no caen en el cruce"
+    },
+    {
+     "id": "z4-035",
+     "que": "Registro redondo en mitad de Grant, al norte del paso.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/",
+     "arreglo_apuntado": "cerrada: tapa de 0,75 m en el eje de Grant (581,5, 18)"
+    },
+    {
+     "id": "z5-003",
+     "que": "entorno() pone macetones propios en s 586,4 encima de los de mobiliario (salida/mobiliario/macetones.json).",
+     "prueba": "",
+     "arreglo_apuntado": ""
+    },
+    {
+     "id": "z5-004",
+     "que": "Tres cajas blancas de expendedores de periódicos (oeste.py) plantadas en la calzada en la esquina noroeste de Grant.",
+     "prueba": "",
+     "arreglo_apuntado": "cerrada: quitados de oeste.py los tres expendedores que estaban en la calzada"
+    },
+    {
+     "id": "z5-005",
+     "que": "Cajas de newspaper en s 585-586, t 11, sobre el semáforo NE de Grant, y en s 281 y 286 junto a la garita de Powell. RO-018 y RO-019 quedan a 3 m del TOW-AWAY de",
+     "prueba": "",
+     "arreglo_apuntado": "cerrada: quitadas las cajas de periódicos de s 281-286 y 585 y las señales RO-018 y RO-019; queda la TOW-AWAY de mobiliario"
+    }
+   ],
+   "arboles_juego": 3,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "arbolillo",
+     560.0,
+     -10.4,
+     1.8
+    ],
+    [
+     "cedro",
+     599.1,
+     16.5,
+     0.9
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C14D",
+   "caja_calle": {
+    "s0": 555,
+    "s1": 605,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     257.3,
+     68.1
+    ],
+    [
+     250.4,
+     109.5
+    ],
+    [
+     306.6,
+     76.2
+    ],
+    [
+     299.8,
+     117.7
+    ]
+   ],
+   "parcelas": [
+    "old_st_marys",
+    "old_st_marys_grant",
+    "600_california"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C14.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.flickr.com/photos/127850938@N05/49899506587/",
+     "ano": "1979-08-03 (fecha de toma en Flickr; antes no constaba)",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/usuario/Grant_y_California_Old_St_Marys_1983_Tim_Welsh.jpg",
+     "ano": "finales de los 80",
+     "fiable": "baja"
+    },
+    {
+     "foto": "https://sfinfilm.com/wp-content/uploads/2021/08/footstepsctownuse.jpg",
+     "ano": "atribuida a 1983 por su autor",
+     "fiable": "baja"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z4-001",
+     "que": "No están los macetones redondos de hormigón con arbolito de la acera este de Grant, ante Old St. Mary's: al menos seis en fila.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/ recorte derecho (x 0,58-1; y 0,35-0,9)",
+     "arreglo_apuntado": "cerrada: seis macetones en la acera este de Grant; posiciones de la tierra en macetones.json. OJO: old_st_marys sigue poniendo los suyos en s 586,4 y hay que quitarlos"
+    },
+    {
+     "id": "z4-013",
+     "que": "Falta la cabina de teléfono con tejadillo de pagoda junto a la iglesia, en Grant.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49899506587/ (tejadillo rojo detrás de los macetones) y WG",
+     "arreglo_apuntado": "cerrada: cabina con doble tejadillo de pagoda junto a la iglesia"
+    }
+   ],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C14E",
+   "caja_calle": {
+    "s0": 555,
+    "s1": 605,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     250.4,
+     109.5
+    ],
+    [
+     243.6,
+     151.0
+    ],
+    [
+     299.8,
+     117.7
+    ],
+    [
+     292.9,
+     159.1
+    ]
+   ],
+   "parcelas": [
+    "old_st_marys",
+    "old_st_marys_grant",
+    "600_california"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C14.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C15A",
+   "caja_calle": {
+    "s0": 605,
+    "s1": 655,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     327.2,
+     -48.1
+    ],
+    [
+     320.3,
+     -6.6
+    ],
+    [
+     376.5,
+     -39.9
+    ],
+    [
+     369.7,
+     1.5
+    ]
+   ],
+   "parcelas": [
+    "quincy_traseras",
+    "st_marys_square",
+    "hartford_650"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C15.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 6,
+    "superficies_leidas": [
+     "AP-M1",
+     "AP-S1"
+    ],
+    "trazado_1956": [
+     "plaza D",
+     "plaza F",
+     "plaza H",
+     "plaza I",
+     "plaza I2",
+     "plaza J",
+     "plaza K"
+    ]
+   },
+   "fotos": [],
+   "diferencias_fotos": [
+    {
+     "id": "z5-001",
+     "que": "Falta una jardinera cuadrada de unos 1,8 m con un arbolito: la copa AP-16 se ve en las aéreas de 1981 y 1987 y ningún arriate de 1956 queda debajo.",
+     "prueba": "",
+     "arreglo_apuntado": ""
+    }
+   ],
+   "arboles_juego": 10,
+   "arboles_aerea_sin_pareja": [
+    {
+     "id": "AP-12",
+     "s": 642.8,
+     "t": -65.2,
+     "radio": 5.8,
+     "anos": "1981 1982"
+    },
+    {
+     "id": "AP-14",
+     "s": 630.0,
+     "t": -77.0,
+     "radio": 2.5,
+     "anos": "1981 1982"
+    },
+    {
+     "id": "AP-15",
+     "s": 638.3,
+     "t": -82.5,
+     "radio": 2.6,
+     "anos": "1981"
+    },
+    {
+     "id": "AP-16",
+     "s": 644.8,
+     "t": -84.0,
+     "radio": 2.1,
+     "anos": "1981"
+    }
+   ],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "plaza_m",
+     616.2,
+     -68.5,
+     3.0
+    ],
+    [
+     "plaza_m",
+     616.2,
+     -76.6,
+     2.9
+    ],
+    [
+     "chopo",
+     610.4,
+     -64.7,
+     2.2
+    ],
+    [
+     "chopo",
+     610.6,
+     -67.6,
+     2.2
+    ],
+    [
+     "chopo",
+     610.4,
+     -70.5,
+     2.0
+    ],
+    [
+     "chopo",
+     610.6,
+     -73.4,
+     2.3
+    ],
+    [
+     "chopo",
+     610.4,
+     -76.3,
+     2.0
+    ],
+    [
+     "chopo",
+     610.6,
+     -79.2,
+     2.0
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C15B",
+   "caja_calle": {
+    "s0": 605,
+    "s1": 655,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     320.3,
+     -6.6
+    ],
+    [
+     313.5,
+     34.8
+    ],
+    [
+     369.7,
+     1.5
+    ],
+    [
+     362.8,
+     43.0
+    ]
+   ],
+   "parcelas": [
+    "sing_chong",
+    "quincy_traseras",
+    "st_marys_square",
+    "hartford_650"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C15.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 7,
+    "superficies_leidas": [
+     "AP-M1",
+     "AP-M2",
+     "AP-S1"
+    ],
+    "trazado_1956": [
+     "plaza A",
+     "plaza B",
+     "plaza C",
+     "plaza D",
+     "plaza ESCALERA",
+     "plaza F",
+     "plaza G"
+    ]
+   },
+   "fotos": [],
+   "diferencias_fotos": [
+    {
+     "id": "z4-037",
+     "que": "Planta de la plaza: céspedes, bordillos-asiento, 23 bancos, 7 farolas, jardineras, arenero y sombrillas salen de fotos modernas; no hay ninguna foto de 1975-198",
+     "prueba": "ninguna",
+     "arreglo_apuntado": "cerrada en parte: arriates, jardineras, paseos y escalera según la aérea de 1956 (igual en 1968-1984, datos/revision/plaza_1956.json); bancos, farolas, estatua y placa recolocados. Sigue sin foto a pi"
+    }
+   ],
+   "arboles_juego": 23,
+   "arboles_aerea_sin_pareja": [
+    {
+     "id": "AP-11",
+     "s": 623.9,
+     "t": -62.6,
+     "radio": 4.4,
+     "anos": "1981 1982"
+    }
+   ],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "plaza_m",
+     616.2,
+     -32.5,
+     3.0
+    ],
+    [
+     "plaza_m",
+     616.2,
+     -41.0,
+     3.2
+    ],
+    [
+     "plaza_m",
+     616.2,
+     -58.0,
+     2.9
+    ],
+    [
+     "plaza_g",
+     624.3,
+     -59.4,
+     4.7
+    ],
+    [
+     "plaza_xg",
+     643.5,
+     -61.4,
+     6.2
+    ],
+    [
+     "chopo",
+     610.6,
+     -27.0,
+     2.2
+    ],
+    [
+     "chopo",
+     610.4,
+     -29.9,
+     2.3
+    ],
+    [
+     "chopo",
+     610.6,
+     -32.8,
+     2.2
+    ],
+    [
+     "chopo",
+     610.4,
+     -35.7,
+     2.3
+    ],
+    [
+     "chopo",
+     610.6,
+     -38.6,
+     2.2
+    ],
+    [
+     "chopo",
+     610.4,
+     -41.5,
+     2.1
+    ],
+    [
+     "chopo",
+     610.6,
+     -44.4,
+     2.2
+    ],
+    [
+     "chopo",
+     610.4,
+     -47.3,
+     2.3
+    ],
+    [
+     "chopo",
+     610.4,
+     -53.1,
+     2.2
+    ],
+    [
+     "chopo",
+     610.6,
+     -56.0,
+     2.2
+    ],
+    [
+     "chopo",
+     610.4,
+     -58.9,
+     2.1
+    ],
+    [
+     "chopo",
+     610.6,
+     -61.8,
+     2.0
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C15C",
+   "caja_calle": {
+    "s0": 605,
+    "s1": 655,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     313.5,
+     34.8
+    ],
+    [
+     306.6,
+     76.2
+    ],
+    [
+     362.8,
+     43.0
+    ],
+    [
+     356.0,
+     84.4
+    ]
+   ],
+   "parcelas": [
+    "sing_chong",
+    "old_st_marys",
+    "st_marys_square",
+    "600_california",
+    "hartford_650",
+    "international_601",
+    "aceras_california"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C15.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 5,
+    "superficies_leidas": [],
+    "trazado_1956": [
+     "plaza A",
+     "plaza ESCALERA"
+    ]
+   },
+   "fotos": [
+    {
+     "foto": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "ano": "1979-08-03",
+     "fiable": "alta"
+    },
+    {
+     "foto": "https://www.flickr.com/photos/127850938@N05/49873848131/",
+     "ano": "1979-08-03 (fecha de toma en Flickr; antes no constaba)",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+     "ano": "1983-05",
+     "fiable": "media"
+    },
+    {
+     "foto": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg",
+     "ano": "1983-05",
+     "fiable": "media"
+    },
+    {
+     "foto": "referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+     "ano": "1983-05",
+     "fiable": "media"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z4-004",
+     "que": "Los árboles de la acera norte son pequeños, ralos o recortados (plátano «formado», copa de 4 m, 6,8 m de alto). En 1979 son árboles grandes, de copa natural, de",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (mitad derecha); P79, recorte x 0-0,25 y 0,3-0,68; WS y WO centro",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z4-005",
+     "que": "En la entrada de la plaza por Quincy falta el pino: detrás del frondoso claro hay una copa grande, oscura y de acículas que llega hasta media fachada del Intern",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z4-006",
+     "que": "Faltan árboles en la acera norte: hay huecos de 15-20 m donde las fotos enseñan copa seguida.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/; P79 fondo izquierdo",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z4-021",
+     "que": "Faltan las matas verdes que asoman por detrás de la mejilla de la escalera y junto al barandal de la plaza.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z4-022",
+     "que": "Falta el árbol seco o podado, de ramas oscuras retorcidas, a ras de losa junto a la escalera de Quincy.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recorte x 0,5-0,72; y 0,22-0,66",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z4-023",
+     "que": "En lo alto de la escalera se ve una pieza larga horizontal de madera rojiza (banco o barandal) de cara a California y césped detrás.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "arreglo_apuntado": "cerrada: banco de madera rojiza de 4 m sobre la losa de la plaza; el césped de detrás es de plaza"
+    },
+    {
+     "id": "z4-024",
+     "que": "Faltan los escalones con barandilla y el murete de ladrillo de la acera norte entre la iglesia y el Hartford.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte x 0,45-0,75; referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+     "arreglo_apuntado": "no: ya la ha cerrado kearny (kearny/calle_1979, ver hecho_kearny.json)"
+    },
+    {
+     "id": "z4-025",
+     "que": "Coches aparcados de la acera norte: la serie de 1979 desde Grant es camioneta pick-up negra, berlina europea gris azulada, berlina oscura con intermitentes nara",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg recorte izquierdo",
+     "arreglo_apuntado": "cerrada: acera norte desde s 622 a 656, en orden: camioneta negra, berlina gris azulada, berlina oscura, cupé verde oliva, Escarabajo amarillo y cupé blanco, morro al oeste. Los modelos son los dispon"
+    },
+    {
+     "id": "z4-026",
+     "que": "Rótulo blanco de PARKING con flecha volado sobre la acera sur, hacia el garaje.",
+     "prueba": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg y referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.j",
+     "arreglo_apuntado": "cerrada: bandera PARKING con flecha, 1,8 x 0,5 m a 4 m, en s 640"
+    },
+    {
+     "id": "z4-038",
+     "que": "Altura del poste de las bocinas: de la foto salen entre 11,5 y 14 m según la distancia supuesta; el modelo mide unos 14,7 m.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "arreglo_apuntado": "cerrada: palo de las bocinas bajado a unos 12,5 m"
+    },
+    {
+     "id": "z5-011",
+     "que": "La boca de la escalera en chaflán invade la calzada de Quincy, que se ha tenido que estrechar a 1,5 m.",
+     "prueba": "aérea de 1956",
+     "arreglo_apuntado": ""
+    }
+   ],
+   "arboles_juego": 9,
+   "arboles_aerea_sin_pareja": [
+    {
+     "id": "AP-02",
+     "s": 624.6,
+     "t": -14.9,
+     "radio": 4.4,
+     "anos": "1981 1982"
+    },
+    {
+     "id": "AP-03",
+     "s": 626.5,
+     "t": -20.7,
+     "radio": 3.6,
+     "anos": "1981 1982"
+    }
+   ],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "alamo",
+     607.5,
+     14.0,
+     2.6
+    ],
+    [
+     "pl_fila_a",
+     618.4,
+     9.9,
+     3.5
+    ],
+    [
+     "pl_fila_a",
+     644.5,
+     10.6,
+     3.6
+    ],
+    [
+     "pl_fila_b",
+     629.0,
+     10.0,
+     3.5
+    ],
+    [
+     "pino",
+     625.5,
+     -18.0,
+     5.1
+    ],
+    [
+     "seco",
+     621.5,
+     -17.6,
+     1.6
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C15D",
+   "caja_calle": {
+    "s0": 605,
+    "s1": 655,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     306.6,
+     76.2
+    ],
+    [
+     299.8,
+     117.7
+    ],
+    [
+     356.0,
+     84.4
+    ],
+    [
+     349.1,
+     125.8
+    ]
+   ],
+   "parcelas": [
+    "old_st_marys",
+    "600_california",
+    "international_601"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C15.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C15E",
+   "caja_calle": {
+    "s0": 605,
+    "s1": 655,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     299.8,
+     117.7
+    ],
+    [
+     292.9,
+     159.1
+    ],
+    [
+     349.1,
+     125.8
+    ],
+    [
+     342.2,
+     167.3
+    ]
+   ],
+   "parcelas": [
+    "old_st_marys",
+    "600_california",
+    "international_601"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C15.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C16A",
+   "caja_calle": {
+    "s0": 655,
+    "s1": 705,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     376.5,
+     -39.9
+    ],
+    [
+     369.7,
+     1.5
+    ],
+    [
+     425.8,
+     -31.8
+    ],
+    [
+     419.0,
+     9.7
+    ]
+   ],
+   "parcelas": [
+    "pz_135",
+    "hartford_650"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C16.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "AP-S1"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C16B",
+   "caja_calle": {
+    "s0": 655,
+    "s1": 705,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     369.7,
+     1.5
+    ],
+    [
+     362.8,
+     43.0
+    ],
+    [
+     419.0,
+     9.7
+    ],
+    [
+     412.1,
+     51.1
+    ]
+   ],
+   "parcelas": [
+    "pz_135",
+    "hartford_650"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C16.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "AP-S1"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [
+    {
+     "id": "z5-010",
+     "que": "La azotea baja del International Building junto a la plaza (s 647-671, t -12 a -45) es de pavimento muy claro, casi blanco, con tres o cuatro jardineras o arbol",
+     "prueba": "aéreas de 1956 a 1984 y cenital de 1987",
+     "arreglo_apuntado": ""
+    }
+   ],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C16C",
+   "caja_calle": {
+    "s0": 655,
+    "s1": 705,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     362.8,
+     43.0
+    ],
+    [
+     356.0,
+     84.4
+    ],
+    [
+     412.1,
+     51.1
+    ],
+    [
+     405.3,
+     92.6
+    ]
+   ],
+   "parcelas": [
+    "pz_135",
+    "hartford_650",
+    "international_601",
+    "aceras_california"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C16.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "referencia/usuario/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg",
+     "ano": "1983",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/usuario/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+     "ano": "1983",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/usuario/California_St_obras_tranvia_1983_Tim_Welsh.jpg",
+     "ano": "1983",
+     "fiable": "alta"
+    },
+    {
+     "foto": "referencia/usuario/54705032815_cd8632e91f_o.jpg",
+     "ano": "1979",
+     "fiable": "alta"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z4-015",
+     "que": "La acera norte de Grant a Kearny no enseña árboles delante de Pacific Mutual; en las fotos la fila sigue casi hasta Kearny.",
+     "prueba": "referencia/usuario/54705032815_cd8632e91f_o.jpg fondo (tronco claro lejano) y https://www.flickr.com/photos/127850938@N05/49873848131/",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z4-016",
+     "que": "Bajo del International Building en Kearny: falta el rótulo del banco («…NG … BANK LTD. / SAN FRANCISCO AGENCY», nombre incompleto en la foto, y cinco caracteres",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte x 0,02-0,22; y 0,42-0,62",
+     "arreglo_apuntado": "cerrada: «NG HING BANK LTD. / SAN FRANCISCO AGENCY» y cinco caracteres como trazo, en el paño que mira a Kearny"
+    },
+    {
+     "id": "z4-027",
+     "que": "Faltan las cajas o buzón oscuros en el bordillo norte junto a los árboles, hacia s 680.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte junto a la camioneta amarilla",
+     "arreglo_apuntado": "cerrada: armario verde oscuro en el bordillo norte, s 675"
+    },
+    {
+     "id": "z4-028",
+     "que": "Falta la jardinera con arbustos oscuros al pie del International, hacia Kearny.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (izquierda)",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    },
+    {
+     "id": "z4-032",
+     "que": "Falta la señal de estacionamiento en un poste de la acera sur a media manzana.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (poste a media distancia, izquierda)",
+     "arreglo_apuntado": "cerrada: señal de estacionamiento en s 662, acera sur"
+    },
+    {
+     "id": "z4-033",
+     "que": "Hacia Kearny, en el bordillo norte, hay una pick-up amarillo mostaza y otra roja y blanca con capota.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte derecho",
+     "arreglo_apuntado": "cerrada: camioneta mostaza en s 689 y roja con capota blanca en s 697, acera norte."
+    },
+    {
+     "id": "z4-036",
+     "que": "Falta un cono naranja en la acera sur junto a Kearny.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/",
+     "arreglo_apuntado": "cerrada: cono naranja en s 704"
+    }
+   ],
+   "arboles_juego": 2,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "pl_fila_c",
+     668.5,
+     10.5,
+     3.2
+    ],
+    [
+     "pl_fila_b",
+     664.7,
+     10.5,
+     3.3
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C16D",
+   "caja_calle": {
+    "s0": 655,
+    "s1": 705,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     356.0,
+     84.4
+    ],
+    [
+     349.1,
+     125.8
+    ],
+    [
+     405.3,
+     92.6
+    ],
+    [
+     398.4,
+     134.0
+    ]
+   ],
+   "parcelas": [
+    "international_601"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C16.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C16E",
+   "caja_calle": {
+    "s0": 655,
+    "s1": 705,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     349.1,
+     125.8
+    ],
+    [
+     342.2,
+     167.3
+    ],
+    [
+     398.4,
+     134.0
+    ],
+    [
+     391.6,
+     175.4
+    ]
+   ],
+   "parcelas": [
+    "international_601"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C16.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C17A",
+   "caja_calle": {
+    "s0": 705,
+    "s1": 755,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     425.8,
+     -31.8
+    ],
+    [
+     419.0,
+     9.7
+    ],
+    [
+     475.2,
+     -23.6
+    ],
+    [
+     468.3,
+     17.8
+    ]
+   ],
+   "parcelas": [
+    "hartford_650"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C17.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C17B",
+   "caja_calle": {
+    "s0": 705,
+    "s1": 755,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     419.0,
+     9.7
+    ],
+    [
+     412.1,
+     51.1
+    ],
+    [
+     468.3,
+     17.8
+    ],
+    [
+     461.5,
+     59.3
+    ]
+   ],
+   "parcelas": [
+    "hartford_650"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C17.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C17C",
+   "caja_calle": {
+    "s0": 705,
+    "s1": 755,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     412.1,
+     51.1
+    ],
+    [
+     405.3,
+     92.6
+    ],
+    [
+     461.5,
+     59.3
+    ],
+    [
+     454.6,
+     100.7
+    ]
+   ],
+   "parcelas": [
+    "hartford_650",
+    "international_601",
+    "bank_america_555",
+    "aceras_california"
+   ],
+   "estado": "pendiente",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C17.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [
+    {
+     "foto": "https://www.flickr.com/photos/127850938@N05/49873848131/",
+     "ano": "1979-08-03 (fecha de toma en Flickr; antes no constaba)",
+     "fiable": "alta"
+    }
+   ],
+   "diferencias_fotos": [
+    {
+     "id": "z4-017",
+     "que": "Faltan en la esquina de Kearny el ONE WAY (flecha a la derecha), la señal de estacionamiento blanca y roja de dos paneles y la cabeza de semáforo junto a ellas,",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ recorte x 0-0,52; y 0,3-1",
+     "arreglo_apuntado": "cerrada: ONE WAY a la derecha y placa de dos paneles en el poste del semáforo SO de Kearny"
+    },
+    {
+     "id": "z4-029",
+     "que": "Falta la placa KEARNY con «500 →» en el poste de la esquina este de Kearny.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (derecha)",
+     "arreglo_apuntado": "cerrada: KEARNY «500 →» en el poste del semáforo NE de Kearny"
+    },
+    {
+     "id": "z4-030",
+     "que": "Falta el quiosco o marquesina oscura con hilera de bombillas en la esquina de Kearny (abajo de la foto).",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (abajo, x 0,37-0,56)",
+     "arreglo_apuntado": "cerrada: cubierta negra con bombillas en la esquina de Kearny (sitio con ±6 m)"
+    },
+    {
+     "id": "z4-034",
+     "que": "Árbol joven y estrecho, verde claro, en primer término junto a la esquina este de Kearny.",
+     "prueba": "https://www.flickr.com/photos/127850938@N05/49873848131/ (borde derecho)",
+     "arreglo_apuntado": "cerrada: colocar.py v3, modelos nuevos por especie (datos/revision/especies.json)"
+    }
+   ],
+   "arboles_juego": 1,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [
+    [
+     "claro_fino",
+     724.0,
+     10.0,
+     1.8
+    ]
+   ],
+   "diferencias": [],
+   "notas": "Sin nada leído de la aérea: hay fotos o diferencias a pie (z1-z5), falta compararlo desde sus cámaras.",
+   "mirado": ""
+  },
+  {
+   "id": "C17D",
+   "caja_calle": {
+    "s0": 705,
+    "s1": 755,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     405.3,
+     92.6
+    ],
+    [
+     398.4,
+     134.0
+    ],
+    [
+     454.6,
+     100.7
+    ],
+    [
+     447.8,
+     142.1
+    ]
+   ],
+   "parcelas": [
+    "international_601",
+    "bank_america_555"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C17.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "KE-1",
+     "KE-2",
+     "KE-3",
+     "KE-5"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C17E",
+   "caja_calle": {
+    "s0": 705,
+    "s1": 755,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     398.4,
+     134.0
+    ],
+    [
+     391.6,
+     175.4
+    ],
+    [
+     447.8,
+     142.1
+    ],
+    [
+     440.9,
+     183.6
+    ]
+   ],
+   "parcelas": [
+    "international_601",
+    "bank_america_555"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C17.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C18A",
+   "caja_calle": {
+    "s0": 755,
+    "s1": 805,
+    "t0": -105,
+    "t1": -63
+   },
+   "esquinas_xy": [
+    [
+     475.2,
+     -23.6
+    ],
+    [
+     468.3,
+     17.8
+    ],
+    [
+     524.5,
+     -15.4
+    ],
+    [
+     517.6,
+     26.0
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C18.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C18B",
+   "caja_calle": {
+    "s0": 755,
+    "s1": 805,
+    "t0": -63,
+    "t1": -21
+   },
+   "esquinas_xy": [
+    [
+     468.3,
+     17.8
+    ],
+    [
+     461.5,
+     59.3
+    ],
+    [
+     517.6,
+     26.0
+    ],
+    [
+     510.8,
+     67.4
+    ]
+   ],
+   "parcelas": [],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C18.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  },
+  {
+   "id": "C18C",
+   "caja_calle": {
+    "s0": 755,
+    "s1": 805,
+    "t0": -21,
+    "t1": 21
+   },
+   "esquinas_xy": [
+    [
+     461.5,
+     59.3
+    ],
+    [
+     454.6,
+     100.7
+    ],
+    [
+     510.8,
+     67.4
+    ],
+    [
+     503.9,
+     108.9
+    ]
+   ],
+   "parcelas": [
+    "bank_america_555",
+    "aceras_california"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C18.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "KE-4"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C18D",
+   "caja_calle": {
+    "s0": 755,
+    "s1": 805,
+    "t0": 21,
+    "t1": 63
+   },
+   "esquinas_xy": [
+    [
+     454.6,
+     100.7
+    ],
+    [
+     447.8,
+     142.1
+    ],
+    [
+     503.9,
+     108.9
+    ],
+    [
+     497.1,
+     150.3
+    ]
+   ],
+   "parcelas": [
+    "bank_america_555"
+   ],
+   "estado": "comparado",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C18.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [
+     "KE-2",
+     "KE-3",
+     "KE-4",
+     "KE-5"
+    ],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Comparado lo que hay leído (árboles, superficies o cubiertas); el resto del cuadro no tiene lectura de aérea.",
+   "mirado": "25/12/2026, planta cenital junto a la lectura de la aérea (lámina de la columna). Falta mirarlo a la altura de los ojos."
+  },
+  {
+   "id": "C18E",
+   "caja_calle": {
+    "s0": 755,
+    "s1": 805,
+    "t0": 63,
+    "t1": 105
+   },
+   "esquinas_xy": [
+    [
+     447.8,
+     142.1
+    ],
+    [
+     440.9,
+     183.6
+    ],
+    [
+     497.1,
+     150.3
+    ],
+    [
+     490.2,
+     191.7
+    ]
+   ],
+   "parcelas": [
+    "bank_america_555"
+   ],
+   "estado": "sin prueba",
+   "aerea": {
+    "imagen": "datos/revision/laminas/C18.png",
+    "lectura": "datos/observado1981.json y datos/revision/parque_1981.json (aéreas de 1981 y 1982, solo miradas)",
+    "arboles_leidos": 0,
+    "superficies_leidas": [],
+    "trazado_1956": []
+   },
+   "fotos": [],
+   "diferencias_fotos": [],
+   "arboles_juego": 0,
+   "arboles_aerea_sin_pareja": [],
+   "arboles_juego_sin_copa_en_aerea": [],
+   "diferencias": [],
+   "notas": "Ni lectura de aérea de la época ni foto colocada: solo catastro y láser, que sitúan pero no prueban cómo era.",
+   "mirado": ""
+  }
+ ]
+}

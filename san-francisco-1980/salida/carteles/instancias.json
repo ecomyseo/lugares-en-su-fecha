@@ -1,0 +1,226 @@
+{
+ "mallas": {
+  "carteles_catedral": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_fairmont": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_fairmont_antes": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_garaje_antes": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_grant": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_grant_antes": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_mark": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_masonic": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_plaza": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_powell": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "carteles_powell_antes": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "carteles_catedral": [
+   [
+    -324.06,
+    -16.31,
+    94.84,
+    0,
+    1
+   ]
+  ],
+  "carteles_fairmont": [
+   [
+    -50.42,
+    8.25,
+    83.15,
+    0,
+    1
+   ]
+  ],
+  "carteles_fairmont_antes": [
+   [
+    -26.5,
+    14.09,
+    78.44,
+    0,
+    1
+   ]
+  ],
+  "carteles_garaje_antes": [
+   [
+    37.66,
+    -0.58,
+    73.63,
+    0,
+    1
+   ]
+  ],
+  "carteles_grant": [
+   [
+    235.94,
+    77.5,
+    47.23,
+    0,
+    1
+   ]
+  ],
+  "carteles_grant_antes": [
+   [
+    278.5,
+    72.62,
+    37.76,
+    0,
+    1
+   ]
+  ],
+  "carteles_mark": [
+   [
+    -77.42,
+    -30.21,
+    87.22,
+    0,
+    1
+   ]
+  ],
+  "carteles_masonic": [
+   [
+    -261.26,
+    -53.85,
+    111.51,
+    0,
+    1
+   ]
+  ],
+  "carteles_plaza": [
+   [
+    352.12,
+    39.57,
+    28.72,
+    0,
+    1
+   ]
+  ],
+  "carteles_powell": [
+   [
+    39.36,
+    12.38,
+    70.32,
+    0,
+    1
+   ]
+  ],
+  "carteles_powell_antes": [
+   [
+    -0.31,
+    6.02,
+    77.52,
+    0,
+    1
+   ]
+  ]
+ }
+}

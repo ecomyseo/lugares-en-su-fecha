@@ -1,0 +1,24 @@
+{
+  "id": "masonic_busqueda",
+  "buscado": [
+    "Masonic Auditorium 1111 California: jardineras, plaza, escultura de Emile Norman, paisajismo"
+  ],
+  "hallado": [
+    {
+      "dato": "Templo Masónico diseñado por Albert Roller y dedicado el 29 de septiembre de 1958",
+      "fecha": "1958",
+      "fuente_url": "https://en.wikipedia.org/wiki/SF_Masonic_Auditorium",
+      "seguridad": "probable"
+    },
+    {
+      "dato": "Friso de Emile Norman en la fachada de la calle: memorial de guerra con cuatro figuras de 12 pies y 14 figuras de marfil (mármol) en tira y afloja",
+      "fecha": "sin fecha",
+      "fuente_url": "https://en.wikipedia.org/wiki/SF_Masonic_Auditorium",
+      "seguridad": "probable"
+    }
+  ],
+  "falta": [
+    "Plaza, jardineras y arbolado de California y Taylor en 1976-1991: no hay fuente leída",
+    "Planos de paisajismo del recinto"
+  ]
+}

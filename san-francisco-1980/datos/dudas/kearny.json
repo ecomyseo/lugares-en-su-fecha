@@ -1,0 +1,52 @@
+[
+ {
+  "que": "KE-1 a KE-4 llevados a la línea de calle (hasta 7 m al sur de su contorno en la aérea)",
+  "por_que": "El contorno de la aérea de 1981 dejaba un retranqueo que no casa con la foto del derribo",
+  "que_haria_falta": "Plano de parcelas o Sanborn de la época"
+ },
+ {
+  "que": "Color y vanos de KE-2 a KE-5",
+  "por_que": "No hay foto de sus fachadas",
+  "que_haria_falta": "Foto de California al este de Kearny antes de 1982"
+ },
+ {
+  "que": "Fachadas norte y este de Fireman's Fund y número exacto de sus ventanas",
+  "por_que": "La foto del derribo solo enseña parte",
+  "que_haria_falta": "Foto del edificio entero"
+ },
+ {
+  "que": "Planta baja, altura exacta y cara norte del Pacific Mutual",
+  "por_que": "Solo se ve de la tercera planta arriba y de lejos",
+  "que_haria_falta": "OpenSFHistory wnp28.3624, wnp25.6238 o wnp27.7610"
+ },
+ {
+  "que": "Planta baja del International a California y al este",
+  "por_que": "La foto de 1979 enseña la fachada de Kearny",
+  "que_haria_falta": "Foto a pie de 1979-1982"
+ },
+ {
+  "que": "Nombre completo del banco del rótulo",
+  "por_que": "La primera letra queda tapada",
+  "que_haria_falta": "Guía comercial de 1979"
+ },
+ {
+  "que": "Remate y número de miradores del 555 California",
+  "por_que": "Se ha hecho con la huella oficial y un remate escalonado aproximado",
+  "que_haria_falta": "Alzado o foto lejana nítida"
+ },
+ {
+  "que": "Escultura «Transcendence» de la plaza del 555 (1969)",
+  "por_que": "No está en el inventario de la pieza y no se ha puesto",
+  "que_haria_falta": "Añadirla a objetos.json con posición y foto"
+ },
+ {
+  "que": "Posición de la marquesina de bombillas (z4-030)",
+  "por_que": "Cámara estimada, ±6 m",
+  "que_haria_falta": "Otra foto de la esquina"
+ },
+ {
+  "que": "Alzado del Bank of America y planta baja del Pacific Mutual, fachada a fachada",
+  "por_que": "Las fotos de 1976-1991 reunidas solo los enseñan lejos o en escorzo.",
+  "que_haria_falta": "Fotos a pie de California y Kearny, 1976-1982."
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "que": "KSFO: sitio exacto (s 266,2; t 14,45) y altura",
+  "por_que": "Sale de la foto del usuario y del escalón de la huella en s 266,5 (ahí se supone que empieza el ladrillo gris). El inventario decía s 272. La pieza fairmont no existía al montarlo.",
+  "que_haria_falta": "Que fairmont ponga el cambio de piedra blanca a ladrillo gris en s 266,5 y comprobar encima."
+ },
+ {
+  "que": "KSFO: presencia en septiembre de 1980",
+  "por_que": "El inventario la da como dudosa; la HAER de 1981 no la enseña de forma legible. La emisora siguió en el hotel hasta 1983.",
+  "que_haria_falta": "Una foto de la esquina de Powell de 1978 a 1982."
+ },
+ {
+  "que": "Garaje del 875: A con alas, Mohawk, ROLLS, flecha, Crest, Chevron y Atlas",
+  "por_que": "Son de épocas distintas (años veinte a sesenta) y se han repartido a lo largo del garaje para que no se monten; las posiciones relativas entre épocas no son reales. Van en mallas _antes.",
+  "que_haria_falta": "Fotos fechadas de cada época; decidir cuáles se encienden juntas."
+ },
+ {
+  "que": "A con alas: dibujo interior del disco",
+  "por_que": "El fotograma de la película está borroso: la A con puntas de estrella y las palabras FLYING y SERVICE son lo mejor que se puede leer.",
+  "que_haria_falta": "Una foto nítida de ese disco."
+ },
+ {
+  "que": "Canlis': color de la lona y de las letras",
+  "por_que": "La HAER es en blanco y negro; se ha hecho blanca con letras claras perfiladas en oscuro.",
+  "que_haria_falta": "Foto en color de la marquesina."
+ },
+ {
+  "que": "Tonga Room: altura y dibujo de las letras tiki",
+  "por_que": "El inventario daba 6,5 m; se ha puesto a 4,9 m comparando con la HAER. Las letras son un dibujo propio.",
+  "que_haria_falta": "Foto frontal del rótulo."
+ },
+ {
+  "que": "Rótulos ilegibles (óvalo junto a Joice, carteles cuadrados de 600 Stockton, prensa, lámina de la garita, renglones de PARK HERE y del tablón parroquial)",
+  "por_que": "No se leen en ninguna foto: se han dejado como mancha de renglones.",
+  "que_haria_falta": "Fotos a mayor resolución."
+ },
+ {
+  "que": "Sinogramas de la banderola de Grant (RO-091), del sello de Cathay House y del emblema",
+  "por_que": "No se leen: son trazos sin significado, a propósito. Solo llevan texto 都板街 y 華際人文 (los cuatro primeros que constan en el inventario).",
+  "que_haria_falta": "Foto de cerca."
+ },
+ {
+  "que": "Rótulos sin texto probado: GARAGE del 1045, Stanford Court, PARKING vertical, TOP of the MARK, Grace Cathedral y su tablero, Gibbs Hall",
+  "por_que": "Nombre o letra de 1980 sin foto; se han hecho lo más sobrios posible.",
+  "que_haria_falta": "Fotos de 1979 a 1982."
+ },
+ {
+  "que": "Escudo de Gibbs Hall (IG-CH013)",
+  "por_que": "Se ha puesto en la línea de huella s -42, no en el s -15 del inventario.",
+  "que_haria_falta": "Que la pieza catedral confirme el plano de la puerta."
+ },
+ {
+  "que": "Banderas del Hartford (NU-005) y toldo, cartel de alquiler y aparcamiento de la esquina sureste de Grant (NU-001 a NU-003)",
+  "por_que": "Vistos en la foto de agosto de 1979; las medidas son estimadas sobre la foto. El teléfono del cartel de alquiler se ha cambiado por 999-0000.",
+  "que_haria_falta": "Comprobar encima de las piezas kearny y plaza terminadas."
+ },
+ {
+  "que": "Cartel «Julo...» con monograma en Grant, al norte del Sing Chong",
+  "por_que": "Se ve en la foto del Sing Chong pero no está en California Street y no se lee: no se ha hecho.",
+  "que_haria_falta": "Foto legible de ese tramo de Grant."
+ },
+ {
+  "que": "Banco del International: comienzo del nombre y los cinco caracteres chinos",
+  "por_que": "En la única foto el principio queda tapado y los caracteres no se leen: van como trazo.",
+  "que_haria_falta": "Guía de 1980 o foto de frente."
+ },
+ {
+  "que": "«Jade …», franja de «Far East Restaurant», renglón de «SALE», láminas del museo de cera",
+  "por_que": "Texto ilegible: trazo sin significado.",
+  "que_haria_falta": "Fotos a mayor resolución."
+ },
+ {
+  "que": "«SING FAT CO. / ORIENTAL BAZAAR» sobre «BRANCH 550»",
+  "por_que": "La foto de 1983 solo deja leer BRANCH y 550; lo de arriba viene del inventario y va casi borrado.",
+  "que_haria_falta": "Foto de cerca de la medianera."
+ },
+ {
+  "que": "Bandera PARKING de s 640 en 1980",
+  "por_que": "Solo consta en mayo de 1983.",
+  "que_haria_falta": "Foto de 1979-1981."
+ },
+ {
+  "que": "«CITY OF SHANGHAI» vertical en Grant",
+  "por_que": "La foto de SFMTA parece de finales de los ochenta: no se ha puesto.",
+  "que_haria_falta": "Foto fechada."
+ },
+ {
+  "que": "TOP of the MARK en la fachada de Mason (SA-052): retirado",
+  "por_que": "Ninguna foto anterior a 1982 lo sitúa; la de la fachada de Mason de 1974 no lo enseña y el punto deducido caía dentro de la terraza.",
+  "que_haria_falta": "Foto de 1975-1982 de la entrada o de los pilares del Mark."
+ }
+]

@@ -1,0 +1,3246 @@
+[
+ {
+  "id": "SG-001",
+  "tipo": "edificio",
+  "nombre": "790 California Street (esquina NE con Stockton)",
+  "poligono": [
+   [
+    171.86,
+    47.87
+   ],
+   [
+    153.75,
+    44.78
+   ],
+   [
+    152.24,
+    53.86
+   ],
+   [
+    152.14,
+    53.98
+   ],
+   [
+    151.47,
+    58.06
+   ],
+   [
+    151.77,
+    58.11
+   ],
+   [
+    169.7,
+    61.05
+   ],
+   [
+    171.86,
+    47.87
+   ]
+  ],
+  "alto_m": 20.6,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Apartamentos de 1911, 6 plantas. Fachada no vista en ninguna foto: material y vanos sin probar.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-002",
+  "tipo": "edificio",
+  "nombre": "770 California Street",
+  "poligono": [
+   [
+    184.14,
+    68.23
+   ],
+   [
+    187.3,
+    50.13
+   ],
+   [
+    176.18,
+    48.28
+   ],
+   [
+    174.77,
+    56.85
+   ],
+   [
+    174.72,
+    56.84
+   ],
+   [
+    174.29,
+    59.11
+   ],
+   [
+    174.29,
+    59.11
+   ],
+   [
+    174.39,
+    59.13
+   ],
+   [
+    170.05,
+    85.33
+   ],
+   [
+    183.64,
+    87.59
+   ],
+   [
+    184.49,
+    82.01
+   ],
+   [
+    184.49,
+    82.01
+   ],
+   [
+    182.5,
+    81.78
+   ],
+   [
+    184.26,
+    71.49
+   ],
+   [
+    184.14,
+    68.23
+   ]
+  ],
+  "alto_m": 24.1,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Apartamentos de 1927, 6 plantas. Fachada no vista en ninguna foto: material y vanos sin probar.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-003",
+  "tipo": "pavimento",
+  "nombre": "Aparcamiento de 750 California (solar entre 770 y 720)",
+  "poligono": [
+   [
+    190.52,
+    48.93
+   ],
+   [
+    219.13,
+    53.67
+   ],
+   [
+    213.1,
+    90.17
+   ],
+   [
+    184.48,
+    85.44
+   ]
+  ],
+  "alto_m": null,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Solar de aparcamiento en superficie, asfalto #4a4a4c. Figura como aparcamiento en catastro 2007 y en la foto de 2013; no probado en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "California desde Stockton hacia el este",
+    "url": "https://commons.wikimedia.org/wiki/File:2013,_View_E,_California_St._and_Stockton_St._-_panoramio.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-004",
+  "tipo": "edificio",
+  "nombre": "720-726 California Street",
+  "poligono": [
+   [
+    252.94,
+    66.81
+   ],
+   [
+    253.42,
+    61.18
+   ],
+   [
+    219.08,
+    55.39
+   ],
+   [
+    216.21,
+    72.71
+   ],
+   [
+    216.2,
+    72.71
+   ],
+   [
+    216.08,
+    73.49
+   ],
+   [
+    213.22,
+    90.78
+   ],
+   [
+    233.91,
+    94.18
+   ],
+   [
+    233.91,
+    94.18
+   ],
+   [
+    233.91,
+    94.19
+   ],
+   [
+    235.52,
+    94.44
+   ],
+   [
+    247.78,
+    96.46
+   ],
+   [
+    252.94,
+    66.81
+   ]
+  ],
+  "alto_m": 29.8,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Oficinas de 1926, 7 plantas, ladrillo rojo oscuro #7a4034 con recercados y bandas crema #d9cdb4; balconcillos de hierro pintado claro en la 2.a planta; flanco oeste visible con columna de balcones abiertos; portal en arco.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "California desde Stockton hacia el este",
+    "url": "https://commons.wikimedia.org/wiki/File:2013,_View_E,_California_St._and_Stockton_St._-_panoramio.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-005",
+  "tipo": "edificio",
+  "nombre": "Sing Chong Building (601-615 Grant / 718 California), esquina NO",
+  "poligono": [
+   [
+    262.06,
+    80.02
+   ],
+   [
+    276.09,
+    82.37
+   ],
+   [
+    275.96,
+    82.35
+   ],
+   [
+    276.58,
+    78.35
+   ],
+   [
+    276.69,
+    78.37
+   ],
+   [
+    277.0,
+    78.42
+   ],
+   [
+    278.46,
+    69.53
+   ],
+   [
+    278.11,
+    69.47
+   ],
+   [
+    278.99,
+    64.4
+   ],
+   [
+    278.95,
+    64.39
+   ],
+   [
+    278.96,
+    64.38
+   ],
+   [
+    273.89,
+    63.48
+   ],
+   [
+    273.88,
+    63.51
+   ],
+   [
+    273.51,
+    63.45
+   ],
+   [
+    273.57,
+    63.06
+   ],
+   [
+    258.65,
+    60.58
+   ],
+   [
+    258.63,
+    60.72
+   ],
+   [
+    257.89,
+    60.61
+   ],
+   [
+    258.03,
+    59.53
+   ],
+   [
+    255.0,
+    59.12
+   ],
+   [
+    254.86,
+    60.14
+   ],
+   [
+    253.61,
+    59.94
+   ],
+   [
+    253.42,
+    61.18
+   ],
+   [
+    252.94,
+    66.81
+   ],
+   [
+    253.74,
+    66.93
+   ],
+   [
+    251.93,
+    78.42
+   ],
+   [
+    262.06,
+    80.02
+   ]
+  ],
+  "alto_m": 16.3,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Bazar de 1908 (Ross y Burgren). Ladrillo crema #d8c08a, carpintería rojo #8e2f28, tejadillos chinos de puntas curvas, torre pagoda en la esquina SE, medallones dorados. En 1982, bajo con pilastra roja #9c1f1a con caracteres dorados y azulejo rojo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Torre del Sing Chong y esquina NO (Cushman)",
+    "url": "https://commons.wikimedia.org/wiki/File:View_north_past_intersectionof_Grant_Ave._and_California_St._San_Francisco._(4158700148).jpg",
+    "ano": 1952,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Grant Avenue mirando al norte con el Sing Chong, años 60",
+    "url": "https://commons.wikimedia.org/wiki/File:Grant_Avenue,_San_Francisco_Chinatown,_1960s_(6875366608).jpg",
+    "ano": 1965,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Sing Chong desde St. Mary's Square",
+    "url": "https://commons.wikimedia.org/wiki/File:Sing_Chong_building,_Chinatown_San_Francisco_(33847293598).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   },
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-006",
+  "tipo": "edificio",
+  "nombre": "615-625 Grant Avenue",
+  "poligono": [
+   [
+    276.09,
+    82.37
+   ],
+   [
+    262.06,
+    80.02
+   ],
+   [
+    252.5,
+    78.53
+   ],
+   [
+    249.71,
+    96.86
+   ],
+   [
+    267.13,
+    99.77
+   ],
+   [
+    267.11,
+    99.9
+   ],
+   [
+    273.02,
+    100.83
+   ],
+   [
+    273.71,
+    95.94
+   ],
+   [
+    273.97,
+    95.99
+   ],
+   [
+    276.09,
+    82.37
+   ]
+  ],
+  "alto_m": 15.9,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Comercial de 1907, 4 plantas. Aspecto de 1980 sin comprobar.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-007",
+  "tipo": "edificio",
+  "nombre": "627-629 Grant Avenue",
+  "poligono": [
+   [
+    271.77,
+    100.68
+   ],
+   [
+    250.4,
+    97.33
+   ],
+   [
+    249.53,
+    102.9
+   ],
+   [
+    270.9,
+    106.25
+   ],
+   [
+    271.77,
+    100.68
+   ]
+  ],
+  "alto_m": 11.8,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Comercial de 1908, 3 plantas. Aspecto de 1980 sin comprobar.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-008",
+  "tipo": "edificio",
+  "nombre": "631-645 Grant Avenue (Far East Cafe en el 631)",
+  "poligono": [
+   [
+    246.85,
+    124.87
+   ],
+   [
+    247.48,
+    124.96
+   ],
+   [
+    256.55,
+    126.37
+   ],
+   [
+    256.69,
+    126.39
+   ],
+   [
+    267.57,
+    128.07
+   ],
+   [
+    267.72,
+    127.18
+   ],
+   [
+    267.42,
+    127.15
+   ],
+   [
+    271.0,
+    106.29
+   ],
+   [
+    229.9,
+    99.89
+   ],
+   [
+    228.61,
+    108.17
+   ],
+   [
+    228.53,
+    108.15
+   ],
+   [
+    228.21,
+    110.09
+   ],
+   [
+    228.31,
+    110.1
+   ],
+   [
+    226.7,
+    120.44
+   ],
+   [
+    247.0,
+    123.9
+   ],
+   [
+    246.85,
+    124.87
+   ]
+  ],
+  "alto_m": 8.6,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Comercial de 1908, 2 plantas; rótulo vertical Far East Cafe visto en fotos recientes.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-009",
+  "tipo": "edificio",
+  "nombre": "600 Stockton: Cogswell College (Swig Hall), antes Metropolitan Life",
+  "poligono": [
+   [
+    237.22,
+    31.3
+   ],
+   [
+    238.28,
+    25.91
+   ],
+   [
+    238.5,
+    27.3
+   ],
+   [
+    238.5,
+    27.31
+   ],
+   [
+    238.5,
+    27.31
+   ],
+   [
+    248.42,
+    29.02
+   ],
+   [
+    250.67,
+    15.48
+   ],
+   [
+    250.66,
+    15.48
+   ],
+   [
+    240.74,
+    13.78
+   ],
+   [
+    240.74,
+    13.79
+   ],
+   [
+    240.6,
+    14.03
+   ],
+   [
+    241.6,
+    8.9
+   ],
+   [
+    241.6,
+    8.9
+   ],
+   [
+    195.63,
+    1.4
+   ],
+   [
+    196.94,
+    -5.73
+   ],
+   [
+    201.08,
+    -5.04
+   ],
+   [
+    204.33,
+    -24.56
+   ],
+   [
+    204.33,
+    -24.56
+   ],
+   [
+    200.52,
+    -25.17
+   ],
+   [
+    202.61,
+    -36.58
+   ],
+   [
+    205.03,
+    -36.21
+   ],
+   [
+    204.84,
+    -35.34
+   ],
+   [
+    204.66,
+    -34.49
+   ],
+   [
+    204.66,
+    -34.49
+   ],
+   [
+    247.05,
+    -27.89
+   ],
+   [
+    251.12,
+    -50.46
+   ],
+   [
+    251.12,
+    -50.46
+   ],
+   [
+    209.63,
+    -56.99
+   ],
+   [
+    209.45,
+    -56.17
+   ],
+   [
+    209.21,
+    -55.1
+   ],
+   [
+    209.21,
+    -55.1
+   ],
+   [
+    206.23,
+    -55.58
+   ],
+   [
+    205.08,
+    -55.76
+   ],
+   [
+    180.58,
+    -60.08
+   ],
+   [
+    175.16,
+    -28.66
+   ],
+   [
+    172.89,
+    -29.05
+   ],
+   [
+    172.26,
+    -25.49
+   ],
+   [
+    166.73,
+    -26.46
+   ],
+   [
+    166.76,
+    -26.63
+   ],
+   [
+    165.63,
+    -26.81
+   ],
+   [
+    165.41,
+    -25.42
+   ],
+   [
+    165.47,
+    -25.41
+   ],
+   [
+    165.14,
+    -23.6
+   ],
+   [
+    165.12,
+    -23.6
+   ],
+   [
+    164.91,
+    -22.27
+   ],
+   [
+    164.58,
+    -20.46
+   ],
+   [
+    164.55,
+    -20.46
+   ],
+   [
+    164.33,
+    -19.07
+   ],
+   [
+    164.0,
+    -17.2
+   ],
+   [
+    163.97,
+    -17.2
+   ],
+   [
+    163.78,
+    -16.0
+   ],
+   [
+    163.75,
+    -15.79
+   ],
+   [
+    170.36,
+    -14.64
+   ],
+   [
+    169.82,
+    -11.56
+   ],
+   [
+    172.14,
+    -11.15
+   ],
+   [
+    166.68,
+    20.57
+   ],
+   [
+    191.37,
+    24.39
+   ],
+   [
+    191.44,
+    23.98
+   ],
+   [
+    191.47,
+    23.99
+   ],
+   [
+    191.5,
+    23.85
+   ],
+   [
+    237.22,
+    31.3
+   ]
+  ],
+  "alto_m": 29.8,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Neoclásico en terracota blanca #e8e4da. Ala de California (1954, Thomsen y Wilson): sillería con llagas horizontales, ventanas altas y estrechas por parejas, cornisa y ático. Frente de Stockton: pórtico jónico y frontón de Patigian (1920).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Expediente del Landmark 167 (informe de 1983)",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM167.pdf",
+    "ano": 1983,
+    "licencia": "documento municipal"
+   },
+   {
+    "que": "California desde Stockton hacia el este",
+    "url": "https://commons.wikimedia.org/wiki/File:2013,_View_E,_California_St._and_Stockton_St._-_panoramio.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "Frontón y columnata de Stockton",
+    "url": "https://commons.wikimedia.org/wiki/File:Metropolitan_Life_Insurance_Building.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-010",
+  "tipo": "edificio",
+  "nombre": "Sing Fat Building (717 California / 555-597 Grant), esquina SO",
+  "poligono": [
+   [
+    285.79,
+    18.83
+   ],
+   [
+    255.34,
+    14.48
+   ],
+   [
+    251.69,
+    34.64
+   ],
+   [
+    274.97,
+    38.11
+   ],
+   [
+    274.59,
+    40.23
+   ],
+   [
+    283.39,
+    41.8
+   ],
+   [
+    285.01,
+    32.76
+   ],
+   [
+    283.44,
+    32.48
+   ],
+   [
+    285.79,
+    18.83
+   ]
+  ],
+  "alto_m": 12.3,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Bazar de 1908 (Ross y Burgren). Ladrillo ocre #b08a5c con bandas de azulejo verde #3f7a58, cornisa blanca dentada, torre pagoda en la esquina NE. Arriba, restaurante Yamato (1946-1998).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Sing Fat, fachada de California desde la acera norte",
+    "url": "https://commons.wikimedia.org/wiki/File:5778_Sing_Fat_Reverse_(46949174164).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   },
+   {
+    "que": "Sing Fat desde la esquina",
+    "url": "https://commons.wikimedia.org/wiki/File:5781_Sing_Fat_(46949173774).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   },
+   {
+    "que": "Carta al Planning: Sing Fat en 1908 y Yamato desde 1946 hasta 1998",
+    "url": "https://commissions.sfplanning.org/cpcpackets/20200903pre.pdf",
+    "ano": 2020,
+    "licencia": ""
+   },
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-011",
+  "tipo": "edificio",
+  "nombre": "531-545 Grant Avenue",
+  "poligono": [
+   [
+    289.03,
+    -1.69
+   ],
+   [
+    279.42,
+    -3.3
+   ],
+   [
+    276.69,
+    13.54
+   ],
+   [
+    274.21,
+    13.14
+   ],
+   [
+    276.95,
+    -3.72
+   ],
+   [
+    272.02,
+    -4.31
+   ],
+   [
+    268.26,
+    -4.76
+   ],
+   [
+    265.59,
+    11.73
+   ],
+   [
+    263.12,
+    11.34
+   ],
+   [
+    265.79,
+    -5.13
+   ],
+   [
+    259.59,
+    -6.64
+   ],
+   [
+    254.86,
+    -7.46
+   ],
+   [
+    251.58,
+    11.49
+   ],
+   [
+    254.2,
+    11.94
+   ],
+   [
+    253.97,
+    13.34
+   ],
+   [
+    285.76,
+    18.46
+   ],
+   [
+    289.03,
+    -1.69
+   ]
+  ],
+  "alto_m": 7.1,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Edificio de 1906, 3 plantas. Aspecto de 1980 sin comprobar.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-012",
+  "tipo": "edificio",
+  "nombre": "562-574 Grant Avenue, esquina SE",
+  "poligono": [
+   [
+    302.12,
+    43.29
+   ],
+   [
+    304.81,
+    25.69
+   ],
+   [
+    298.05,
+    24.58
+   ],
+   [
+    297.53,
+    24.49
+   ],
+   [
+    294.62,
+    42.14
+   ],
+   [
+    299.08,
+    42.97
+   ],
+   [
+    301.15,
+    43.26
+   ],
+   [
+    301.17,
+    43.14
+   ],
+   [
+    302.12,
+    43.29
+   ]
+  ],
+  "alto_m": 13.8,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "De 1909, estuco crema #cbb48e, hastial con tejado oscuro, ventanas en arco, bajo comercial. Visto solo en foto de 2019.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Sing Fat, fachada de California desde la acera norte",
+    "url": "https://commons.wikimedia.org/wiki/File:5778_Sing_Fat_Reverse_(46949174164).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-013",
+  "tipo": "edificio",
+  "nombre": "675 California / Grant (cuerpo sur)",
+  "poligono": [
+   [
+    314.07,
+    21.54
+   ],
+   [
+    299.16,
+    18.57
+   ],
+   [
+    299.06,
+    18.56
+   ],
+   [
+    298.22,
+    24.2
+   ],
+   [
+    298.11,
+    24.19
+   ],
+   [
+    298.05,
+    24.58
+   ],
+   [
+    304.81,
+    25.69
+   ],
+   [
+    313.13,
+    27.06
+   ],
+   [
+    313.25,
+    27.07
+   ],
+   [
+    313.25,
+    27.02
+   ],
+   [
+    313.4,
+    27.04
+   ],
+   [
+    313.47,
+    26.57
+   ],
+   [
+    313.32,
+    26.55
+   ],
+   [
+    314.07,
+    21.54
+   ]
+  ],
+  "alto_m": 12.2,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Parcela de 675 California (1958), 3 plantas.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-014",
+  "tipo": "edificio",
+  "nombre": "675 California Street",
+  "poligono": [
+   [
+    304.81,
+    25.69
+   ],
+   [
+    302.12,
+    43.29
+   ],
+   [
+    302.95,
+    43.42
+   ],
+   [
+    302.94,
+    43.47
+   ],
+   [
+    305.17,
+    43.96
+   ],
+   [
+    305.21,
+    43.77
+   ],
+   [
+    310.39,
+    44.58
+   ],
+   [
+    313.13,
+    27.06
+   ],
+   [
+    304.81,
+    25.69
+   ]
+  ],
+  "alto_m": 8.9,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Oficinas de 1958, muro cortina de aluminio #a9adae y vidrio, paneles blancos y negros, zócalo de azulejo negro #17191b, escalera visible tras el vidrio en el lado este.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Sing Chong desde St. Mary's Square",
+    "url": "https://commons.wikimedia.org/wiki/File:Sing_Chong_building,_Chinatown_San_Francisco_(33847293598).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-015",
+  "tipo": "otro",
+  "nombre": "Torre pagoda del Sing Chong",
+  "x": 276.11,
+  "y": 64.61,
+  "alto_m": 10.6,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Tres cuerpos sobre la cornisa en la esquina, con tejados de puntas curvas. Color de 1980 sin probar (1952: rojo pardo; 2019: gris verdoso).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Torre del Sing Chong y esquina NO (Cushman)",
+    "url": "https://commons.wikimedia.org/wiki/File:View_north_past_intersectionof_Grant_Ave._and_California_St._San_Francisco._(4158700148).jpg",
+    "ano": 1952,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Grant Avenue mirando al norte con el Sing Chong, años 60",
+    "url": "https://commons.wikimedia.org/wiki/File:Grant_Avenue,_San_Francisco_Chinatown,_1960s_(6875366608).jpg",
+    "ano": 1965,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Sing Chong desde St. Mary's Square",
+    "url": "https://commons.wikimedia.org/wiki/File:Sing_Chong_building,_Chinatown_San_Francisco_(33847293598).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-016",
+  "tipo": "otro",
+  "nombre": "Torre pagoda del Sing Fat",
+  "x": 280.84,
+  "y": 36.0,
+  "alto_m": 17,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Varios tejados decrecientes con barandillas verdes #2f7a66 y remate acampanado rojo #9b2f3a. Sofitos amarillos en 2017 y oscuros en 2019: color de 1980 sin probar.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Sing Fat desde la esquina",
+    "url": "https://commons.wikimedia.org/wiki/File:5781_Sing_Fat_(46949173774).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   },
+   {
+    "que": "Sing Fat, fachada de California desde la acera norte",
+    "url": "https://commons.wikimedia.org/wiki/File:5778_Sing_Fat_Reverse_(46949174164).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-017",
+  "tipo": "muro",
+  "nombre": "Portal de garaje del ala de California de 600 Stockton",
+  "linea": [
+   [
+    237.35,
+    31.14
+   ],
+   [
+    251.85,
+    33.53
+   ]
+  ],
+  "alto_m": 6,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Cuerpo bajo de una planta adelantado, terracota blanca con llagas horizontales y hueco rectangular oscuro de unos 5 m.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Sing Fat, fachada de California desde la acera norte",
+    "url": "https://commons.wikimedia.org/wiki/File:5778_Sing_Fat_Reverse_(46949174164).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-018",
+  "tipo": "barandilla",
+  "nombre": "Antepecho calado sobre el portal de garaje",
+  "linea": [
+   [
+    237.35,
+    31.14
+   ],
+   [
+    251.85,
+    33.53
+   ]
+  ],
+  "alto_m": 1.0,
+  "ancho_m": 0.3,
+  "giro": 0,
+  "descripcion": "Balaustrada de terracota blanca con paños de flores caladas y pilastrillas.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Sing Fat, fachada de California desde la acera norte",
+    "url": "https://commons.wikimedia.org/wiki/File:5778_Sing_Fat_Reverse_(46949174164).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-019",
+  "tipo": "rotulo",
+  "nombre": "Placa blanca saliente junto al portal",
+  "x": 238.83,
+  "y": 32.6,
+  "alto_m": 1.0,
+  "ancho_m": 1.0,
+  "giro": 0,
+  "descripcion": "Rótulo cuadrado claro en bandera, texto ilegible.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-020",
+  "tipo": "escalera",
+  "nombre": "Entrada de 717 California (Yamato) en la planta baja oeste",
+  "x": 255.7,
+  "y": 34.78,
+  "alto_m": 3,
+  "ancho_m": 2.5,
+  "giro": 0,
+  "descripcion": "Portal con marco crema #e6dcc2 y hueco oscuro; peldaños.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Sing Fat, fachada de California desde la acera norte",
+    "url": "https://commons.wikimedia.org/wiki/File:5778_Sing_Fat_Reverse_(46949174164).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-021",
+  "tipo": "rotulo",
+  "nombre": "Rótulo rojo colgante de 717 California",
+  "x": 258.5,
+  "y": 36.25,
+  "alto_m": 1.6,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Paño trapezoidal rojo #c8261c bajo un travesaño negro de puntas curvas, letras claras ilegibles. Atribuido al restaurante Yamato.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Carta al Planning: Sing Fat en 1908 y Yamato desde 1946 hasta 1998",
+    "url": "https://commissions.sfplanning.org/cpcpackets/20200903pre.pdf",
+    "ano": 2020,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "SG-022",
+  "tipo": "rotulo",
+  "nombre": "Pintura mural antigua SING FAT en la medianera oeste",
+  "x": 254.11,
+  "y": 26.0,
+  "alto_m": 3,
+  "ancho_m": 9,
+  "giro": 0,
+  "descripcion": "Letras blancas desvaídas sobre ladrillo, en lo alto. Vista en 2019; no comprobada en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Sing Fat, fachada de California desde la acera norte",
+    "url": "https://commons.wikimedia.org/wiki/File:5778_Sing_Fat_Reverse_(46949174164).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-023",
+  "tipo": "otro",
+  "nombre": "Escalera de incendios del Sing Fat (California)",
+  "x": 269.4,
+  "y": 37.75,
+  "alto_m": 10,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Hierro pintado crema, dos rellanos con tramos inclinados.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Sing Fat, fachada de California desde la acera norte",
+    "url": "https://commons.wikimedia.org/wiki/File:5778_Sing_Fat_Reverse_(46949174164).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-024",
+  "tipo": "otro",
+  "nombre": "Escalera de incendios del Sing Fat (Grant)",
+  "x": 286.14,
+  "y": 27.24,
+  "alto_m": 10,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Hierro pintado crema.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Sing Fat desde la esquina",
+    "url": "https://commons.wikimedia.org/wiki/File:5781_Sing_Fat_(46949173774).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-025",
+  "tipo": "rotulo",
+  "nombre": "Caja luminosa roja saliente del Sing Chong",
+  "x": 280.71,
+  "y": 61.31,
+  "alto_m": 1.4,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Caja roja #c93a26 con letra blanca grande, marco oscuro, en bandera sobre la acera a unos 4,5 m. Texto no identificado.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-026",
+  "tipo": "rotulo",
+  "nombre": "Panel azul con langosta",
+  "x": 279.45,
+  "y": 64.65,
+  "alto_m": 1.3,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Panel cuadrado azul noche #141c3a con langosta naranja #d2552a, en la fachada de Grant.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-027",
+  "tipo": "rotulo",
+  "nombre": "Placa vertical roja con caracteres dorados",
+  "x": 279.54,
+  "y": 63.45,
+  "alto_m": 2.6,
+  "ancho_m": 0.5,
+  "giro": 0,
+  "descripcion": "Tira roja #b3201a con ocho caracteres dorados sobre la pilastra de la esquina.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-028",
+  "tipo": "rotulo",
+  "nombre": "Neón vertical CATHAY HOUSE",
+  "x": 279.97,
+  "y": 62.71,
+  "alto_m": 6,
+  "ancho_m": 0.8,
+  "giro": 0,
+  "descripcion": "Vertical blanco con letras rojas en la esquina (1952 y 1962). Su presencia en 1980 es probable, no vista.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Torre del Sing Chong y esquina NO (Cushman)",
+    "url": "https://commons.wikimedia.org/wiki/File:View_north_past_intersectionof_Grant_Ave._and_California_St._San_Francisco._(4158700148).jpg",
+    "ano": 1952,
+    "licencia": "CC BY 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-029",
+  "tipo": "rotulo",
+  "nombre": "Rótulo vertical SING CHONG",
+  "x": 278.34,
+  "y": 72.58,
+  "alto_m": 5,
+  "ancho_m": 0.7,
+  "giro": 0,
+  "descripcion": "Vertical en la fachada de Grant (1952 y años 60). No comprobado en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Torre del Sing Chong y esquina NO (Cushman)",
+    "url": "https://commons.wikimedia.org/wiki/File:View_north_past_intersectionof_Grant_Ave._and_California_St._San_Francisco._(4158700148).jpg",
+    "ano": 1952,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Grant Avenue mirando al norte con el Sing Chong, años 60",
+    "url": "https://commons.wikimedia.org/wiki/File:Grant_Avenue,_San_Francisco_Chinatown,_1960s_(6875366608).jpg",
+    "ano": 1965,
+    "licencia": "CC BY 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-030",
+  "tipo": "rotulo",
+  "nombre": "Rótulo Far East Cafe (631 Grant)",
+  "x": 272.11,
+  "y": 112.09,
+  "alto_m": 7,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Vertical rojo y crema con caracteres chinos y placa Far East. Visto en 2008; diseño de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Grant al norte",
+    "url": "https://commons.wikimedia.org/wiki/File:Grant_Avenue_and_California_Street.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-031",
+  "tipo": "farola",
+  "nombre": "Farola de dragón, esquina NO",
+  "x": 281.46,
+  "y": 60.42,
+  "alto_m": 6.5,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Farola de 1925: fuste estriado turquesa #48b9a8, base roja #8d2a24 y crema #e3d3a8, dos dragones dorados #a9772f enroscados, farol hexagonal rojo #b32a33 con vidrio opalino, tejadillo de pagoda con volutas y campanillas.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Detalle de la farola de dragón",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinatown_Street_Light_2_(14971835314).jpg",
+    "ano": 2014,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Torre del Sing Chong y esquina NO (Cushman)",
+    "url": "https://commons.wikimedia.org/wiki/File:View_north_past_intersectionof_Grant_Ave._and_California_St._San_Francisco._(4158700148).jpg",
+    "ano": 1952,
+    "licencia": "CC BY 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-032",
+  "tipo": "farola",
+  "nombre": "Farola de dragón, esquina SO",
+  "x": 284.56,
+  "y": 41.68,
+  "alto_m": 6.5,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Farola de 1925: fuste estriado turquesa #48b9a8, base roja #8d2a24 y crema #e3d3a8, dos dragones dorados #a9772f enroscados, farol hexagonal rojo #b32a33 con vidrio opalino, tejadillo de pagoda con volutas y campanillas.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Detalle de la farola de dragón",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinatown_Street_Light_2_(14971835314).jpg",
+    "ano": 2014,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Sing Chong desde St. Mary's Square",
+    "url": "https://commons.wikimedia.org/wiki/File:Sing_Chong_building,_Chinatown_San_Francisco_(33847293598).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-033",
+  "tipo": "farola",
+  "nombre": "Farola de dragón, esquina NE",
+  "x": 289.16,
+  "y": 61.7,
+  "alto_m": 6.5,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Farola de 1925: fuste estriado turquesa #48b9a8, base roja #8d2a24 y crema #e3d3a8, dos dragones dorados #a9772f enroscados, farol hexagonal rojo #b32a33 con vidrio opalino, tejadillo de pagoda con volutas y campanillas.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Detalle de la farola de dragón",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinatown_Street_Light_2_(14971835314).jpg",
+    "ano": 2014,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Sing Chong desde St. Mary's Square",
+    "url": "https://commons.wikimedia.org/wiki/File:Sing_Chong_building,_Chinatown_San_Francisco_(33847293598).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-034",
+  "tipo": "farola",
+  "nombre": "Farola de dragón, esquina SE",
+  "x": 292.26,
+  "y": 42.95,
+  "alto_m": 6.5,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Farola de 1925: fuste estriado turquesa #48b9a8, base roja #8d2a24 y crema #e3d3a8, dos dragones dorados #a9772f enroscados, farol hexagonal rojo #b32a33 con vidrio opalino, tejadillo de pagoda con volutas y campanillas.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Detalle de la farola de dragón",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinatown_Street_Light_2_(14971835314).jpg",
+    "ano": 2014,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Sing Chong desde St. Mary's Square",
+    "url": "https://commons.wikimedia.org/wiki/File:Sing_Chong_building,_Chinatown_San_Francisco_(33847293598).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-035",
+  "tipo": "farola",
+  "nombre": "Farola de dragón, Grant oeste, norte",
+  "x": 277.66,
+  "y": 84.63,
+  "alto_m": 6.5,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Farola de 1925: fuste estriado turquesa #48b9a8, base roja #8d2a24 y crema #e3d3a8, dos dragones dorados #a9772f enroscados, farol hexagonal rojo #b32a33 con vidrio opalino, tejadillo de pagoda con volutas y campanillas.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Detalle de la farola de dragón",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinatown_Street_Light_2_(14971835314).jpg",
+    "ano": 2014,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Sing Chong desde St. Mary's Square",
+    "url": "https://commons.wikimedia.org/wiki/File:Sing_Chong_building,_Chinatown_San_Francisco_(33847293598).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-036",
+  "tipo": "farola",
+  "nombre": "Farola de dragón, Grant oeste, sur",
+  "x": 288.76,
+  "y": 17.54,
+  "alto_m": 6.5,
+  "ancho_m": 1.3,
+  "giro": 0,
+  "descripcion": "Farola de 1925: fuste estriado turquesa #48b9a8, base roja #8d2a24 y crema #e3d3a8, dos dragones dorados #a9772f enroscados, farol hexagonal rojo #b32a33 con vidrio opalino, tejadillo de pagoda con volutas y campanillas.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Detalle de la farola de dragón",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinatown_Street_Light_2_(14971835314).jpg",
+    "ano": 2014,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "Sing Chong desde St. Mary's Square",
+    "url": "https://commons.wikimedia.org/wiki/File:Sing_Chong_building,_Chinatown_San_Francisco_(33847293598).jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-037",
+  "tipo": "farola",
+  "nombre": "Farola de brazo (cobra) de la acera sur",
+  "x": 219.69,
+  "y": 31.87,
+  "alto_m": 8.5,
+  "ancho_m": 0.3,
+  "giro": 0,
+  "descripcion": "Poste gris #8a8d8c con brazo y luminaria de cabeza de cobra; lleva una señal pequeña.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-038",
+  "tipo": "semaforo",
+  "nombre": "Semáforo y poste de la esquina NO",
+  "x": 282.2,
+  "y": 59.63,
+  "alto_m": 6,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Poste negro #1c1d1c alto, cabeza de tres luces negra y semáforo peatonal en caja negra.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-039",
+  "tipo": "semaforo",
+  "nombre": "Semáforo, esquina SO",
+  "x": 285.01,
+  "y": 42.66,
+  "alto_m": 4.5,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Como el de la esquina NO.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-040",
+  "tipo": "semaforo",
+  "nombre": "Semáforo, esquina NE",
+  "x": 288.71,
+  "y": 60.71,
+  "alto_m": 4.5,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Como el de la esquina NO.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-041",
+  "tipo": "semaforo",
+  "nombre": "Semáforo, esquina SE",
+  "x": 291.52,
+  "y": 43.74,
+  "alto_m": 4.5,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Como el de la esquina NO.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-042",
+  "tipo": "senal",
+  "nombre": "Placa de calle GRANT / 都板街",
+  "x": 282.19,
+  "y": 59.73,
+  "alto_m": 0.5,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Placa blanca #ecebe4 con GRANT en negro y debajo placa menor con los tres caracteres chinos, a unos 4 m en el poste del semáforo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-043",
+  "tipo": "senal",
+  "nombre": "Placa de calle CALIFORNIA",
+  "x": 282.22,
+  "y": 59.54,
+  "alto_m": 0.3,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Placa blanca con letras negras en el mismo cruce; no se ve en la foto de 1982.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-044",
+  "tipo": "senal",
+  "nombre": "Señal de estacionamiento de la acera norte",
+  "x": 277.09,
+  "y": 58.69,
+  "alto_m": 2.6,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Poste fino gris con placa rectangular.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-045",
+  "tipo": "otro",
+  "nombre": "Expendedores de periódicos de la esquina NO",
+  "x": 281.74,
+  "y": 61.18,
+  "alto_m": 1.2,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Dos o tres cajas blancas #e4e2dc sobre patas.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-046",
+  "tipo": "hidrante",
+  "nombre": "Hidrante de la cuesta",
+  "x": 276.07,
+  "y": 58.72,
+  "alto_m": 0.8,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Hidrante blanco roto con caperuza oscura; visto en 1989 sin ubicación segura.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada con hidrante",
+    "url": "https://commons.wikimedia.org/wiki/File:San_Francisco,_varios_1989_01.jpg",
+    "ano": 1989,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-047",
+  "tipo": "tapa",
+  "nombre": "Rejilla de desagüe junto al paso de Grant",
+  "x": 283.47,
+  "y": 58.73,
+  "alto_m": 0,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Rejilla rectangular de fundición en la calzada, junto al bordillo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-048",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño 1 ante el Sing Fat",
+  "x": 267.35,
+  "y": 37.92,
+  "alto_m": 4.5,
+  "ancho_m": 2.8,
+  "giro": 0,
+  "descripcion": "Copa irregular verde claro #6f8a3c, tronco fino.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-049",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño 2 ante el Sing Fat",
+  "x": 261.43,
+  "y": 36.94,
+  "alto_m": 3.5,
+  "ancho_m": 1.8,
+  "giro": 0,
+  "descripcion": "Copa recortada redondeada verde #557a35.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-050",
+  "tipo": "arbusto",
+  "nombre": "Arbusto en tiesto junto al portal de garaje",
+  "x": 253.14,
+  "y": 34.96,
+  "alto_m": 1.2,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Verde oscuro #3f6330 en maceta.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-051",
+  "tipo": "arbol",
+  "nombre": "Plátano de sombra junto a 770",
+  "x": 178.08,
+  "y": 43.84,
+  "alto_m": 9,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Platanus x hispanica (dbh 25 en datos actuales). No probado que estuviera en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-052",
+  "tipo": "arbol",
+  "nombre": "Ginkgo 1",
+  "x": 158.96,
+  "y": 41.18,
+  "alto_m": 4,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Ginkgo biloba del inventario actual. No probado que estuviera en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-053",
+  "tipo": "arbol",
+  "nombre": "Ginkgo 2",
+  "x": 171.21,
+  "y": 42.5,
+  "alto_m": 4,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Ginkgo biloba del inventario actual. No probado que estuviera en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-054",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07470",
+  "x": 162.47,
+  "y": 21.94,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-055",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07400",
+  "x": 175.72,
+  "y": 41.88,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-056",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07080",
+  "x": 255.46,
+  "y": 54.82,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-057",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07120",
+  "x": 248.66,
+  "y": 53.71,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-058",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07190",
+  "x": 232.16,
+  "y": 33.26,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-059",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07180",
+  "x": 230.34,
+  "y": 50.74,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-060",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07140",
+  "x": 242.79,
+  "y": 52.77,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-061",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07040",
+  "x": 270.78,
+  "y": 57.3,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-062",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07340",
+  "x": 189.5,
+  "y": 44.11,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-063",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07330",
+  "x": 200.67,
+  "y": 28.15,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-064",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07290",
+  "x": 206.12,
+  "y": 29.03,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-065",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07320",
+  "x": 195.77,
+  "y": 45.13,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-066",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07160",
+  "x": 236.51,
+  "y": 51.74,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-067",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07090",
+  "x": 257.86,
+  "y": 37.44,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-068",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07060",
+  "x": 263.73,
+  "y": 56.16,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-069",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07170",
+  "x": 238.77,
+  "y": 34.33,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-070",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07350",
+  "x": 193.9,
+  "y": 27.05,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-071",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07480",
+  "x": 155.44,
+  "y": 38.57,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-072",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07070",
+  "x": 263.37,
+  "y": 38.33,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-073",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07370",
+  "x": 186.47,
+  "y": 25.85,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-074",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07390",
+  "x": 180.34,
+  "y": 24.85,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-075",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07420",
+  "x": 168.86,
+  "y": 40.76,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-076",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07280",
+  "x": 209.42,
+  "y": 47.35,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-077",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07430",
+  "x": 174.22,
+  "y": 23.86,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-078",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07440",
+  "x": 163.85,
+  "y": 39.95,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-079",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07450",
+  "x": 168.43,
+  "y": 22.91,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-080",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07210",
+  "x": 224.97,
+  "y": 32.09,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-081",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07220",
+  "x": 223.89,
+  "y": 49.69,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-082",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07250",
+  "x": 218.48,
+  "y": 31.04,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-083",
+  "tipo": "parquimetro",
+  "nombre": "Parquímetro 350-07270",
+  "x": 211.88,
+  "y": 29.97,
+  "alto_m": 1.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Poste gris de una cabeza. Posición del inventario actual; modelo de 1980 sin probar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-084",
+  "tipo": "pavimento",
+  "nombre": "Paso de peatones de Grant, lado oeste",
+  "linea": [
+   [
+    285.3,
+    43.32
+   ],
+   [
+    282.69,
+    59.11
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Dos líneas blancas continuas, sin cebra.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-085",
+  "tipo": "pavimento",
+  "nombre": "Paso de peatones de Grant, lado este",
+  "linea": [
+   [
+    291.03,
+    44.27
+   ],
+   [
+    288.42,
+    60.05
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Dos líneas blancas continuas, sin cebra.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-086",
+  "tipo": "pavimento",
+  "nombre": "Paso de peatones de California, lado oeste",
+  "linea": [
+   [
+    284.75,
+    43.03
+   ],
+   [
+    291.65,
+    44.17
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Dos líneas blancas continuas, sin cebra.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-087",
+  "tipo": "pavimento",
+  "nombre": "Paso de peatones de California, norte",
+  "linea": [
+   [
+    282.07,
+    59.21
+   ],
+   [
+    288.98,
+    60.35
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Dos líneas blancas continuas, sin cebra.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-088",
+  "tipo": "pavimento",
+  "nombre": "Acera norte",
+  "linea": [
+   [
+    153.47,
+    40.07
+   ],
+   [
+    279.75,
+    60.95
+   ]
+  ],
+  "alto_m": 0.15,
+  "ancho_m": 4.2,
+  "giro": 0,
+  "descripcion": "Hormigón gris claro #b9b7b0 en losas; bordillo con tramo rojo en la esquina.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-089",
+  "tipo": "pavimento",
+  "nombre": "Acera sur",
+  "linea": [
+   [
+    156.83,
+    19.75
+   ],
+   [
+    283.12,
+    40.63
+   ]
+  ],
+  "alto_m": 0.15,
+  "ancho_m": 4.2,
+  "giro": 0,
+  "descripcion": "Hormigón gris claro #b9b7b0. En 1982 no tiene árboles ante 600 Stockton.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Esquina California/Grant mirando al oeste, junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Catastro y huellas municipales (datos/base)",
+    "url": "datos/base",
+    "ano": 2007,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "SG-090",
+  "tipo": "via_tranvia",
+  "nombre": "Vía del cable car de California (sur)",
+  "linea": [
+   [
+    147.55,
+    26.83
+   ],
+   [
+    295.54,
+    51.3
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 1.07,
+  "giro": 0,
+  "descripcion": "Dos carriles y ranura del cable (línea en servicio en 1980; obras 1982-1984). Puede duplicar el tramo de calle general.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "California desde Stockton hacia el este",
+    "url": "https://commons.wikimedia.org/wiki/File:2013,_View_E,_California_St._and_Stockton_St._-_panoramio.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-091",
+  "tipo": "via_tranvia",
+  "nombre": "Vía del cable car de California (norte)",
+  "linea": [
+   [
+    146.96,
+    30.38
+   ],
+   [
+    294.95,
+    54.85
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 1.07,
+  "giro": 0,
+  "descripcion": "Dos carriles y ranura del cable (línea en servicio en 1980; obras 1982-1984). Puede duplicar el tramo de calle general.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "California desde Stockton hacia el este",
+    "url": "https://commons.wikimedia.org/wiki/File:2013,_View_E,_California_St._and_Stockton_St._-_panoramio.jpg",
+    "ano": 2013,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-092",
+  "tipo": "otro",
+  "nombre": "Pórtico jónico y frontón de Patigian (frente de Stockton)",
+  "x": 168.05,
+  "y": -38.91,
+  "alto_m": 26,
+  "ancho_m": 22,
+  "giro": 0,
+  "descripcion": "Seis columnas jónicas estriadas de terracota blanca, friso con medallones verdes #7fa890 y frontón con nueve figuras; antepecho calado y paso cubierto de coches debajo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Frontón y columnata de Stockton",
+    "url": "https://commons.wikimedia.org/wiki/File:Metropolitan_Life_Insurance_Building.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Expediente del Landmark 167 (informe de 1983)",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM167.pdf",
+    "ano": 1983,
+    "licencia": "documento municipal"
+   }
+  ]
+ },
+ {
+  "id": "SG-093",
+  "tipo": "muro",
+  "nombre": "Antepecho calado del jardín delantero (Stockton)",
+  "linea": [
+   [
+    156.28,
+    16.92
+   ],
+   [
+    163.95,
+    -29.45
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.3,
+  "giro": 0,
+  "descripcion": "Muro bajo de terracota blanca con paños de flores. Visto en 2019; en 1980 sin comprobar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Frontón y columnata de Stockton",
+    "url": "https://commons.wikimedia.org/wiki/File:Metropolitan_Life_Insurance_Building.jpg",
+    "ano": 2019,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "SG-094",
+  "tipo": "cesped",
+  "nombre": "Jardín interior de Thomas Church (1954)",
+  "poligono": [
+   [
+    202.79,
+    -0.73
+   ],
+   [
+    239.29,
+    5.31
+   ],
+   [
+    244.51,
+    -26.27
+   ],
+   [
+    208.01,
+    -32.3
+   ]
+  ],
+  "alto_m": null,
+  "ancho_m": null,
+  "giro": 0,
+  "descripcion": "Patio ajardinado dentro de la U; apenas se ve desde la calle. Trazado desconocido.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Expediente del Landmark 167 (informe de 1983)",
+    "url": "https://sfplanninggis.org/docs/landmarks_and_districts/LM167.pdf",
+    "ano": 1983,
+    "licencia": "documento municipal"
+   }
+  ]
+ }
+]

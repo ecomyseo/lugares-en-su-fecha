@@ -1,0 +1,41 @@
+{
+ "id": "stanford_court",
+ "buscado": [
+  "patio y plantas del Stanford Court, historia, fotos 1972-1991"
+ ],
+ "hallado": [
+  {
+   "dato": "El hotel actual se construyó en 1972 a partir del edificio de apartamentos de 1912 y abrió en marzo de 1972",
+   "fecha": "1972-03",
+   "fuente_url": "https://en.wikipedia.com/wiki/Stanford_Court_Hotel",
+   "seguridad": "probable"
+  }
+ ],
+ "falta": [
+  "Patio y plantas de 1972-1991: sin fuente leída",
+  "Paisajista o arquitecto del patio",
+  "Foto de época"
+ ],
+ "fachadas_2026_12_25": {
+  "buscado": [
+   "captura actual del usuario de la entrada",
+   "HAER CA-12-4 (c. 1981): no enseña la puerta cochera"
+  ],
+  "encontrado": [
+   {
+    "que": "pórtico blanco de arco, balcones y pilares (solo forma)",
+    "enlace": "captura propia del usuario",
+    "fecha": "actual",
+    "autor": "usuario"
+   }
+  ],
+  "cambiado": [
+   "puerta cochera rehecha"
+  ],
+  "sin_prueba": [
+   "medidas estimadas sobre la captura en perspectiva",
+   "que el pórtico fuera blanco y así en 1980",
+   "ventanas de ancho desigual de los pares: no medidas, sin cambiar"
+  ]
+ }
+}

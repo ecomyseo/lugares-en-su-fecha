@@ -1,0 +1,18 @@
+{
+ "id": "945_sacramento",
+ "buscado": [
+  "catastro y aérea de 1981"
+ ],
+ "encontrado": [
+  {
+   "que": "Año de obra del edificio actual",
+   "enlace": "datos/base/catastro.json",
+   "fecha": "1982",
+   "autor": "Ciudad de San Francisco"
+  }
+ ],
+ "cambiado": "Nada: el edificio actual no se levanta.",
+ "sin_prueba": [
+  "Qué había en la parcela en septiembre de 1980."
+ ]
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "que": "Color de las tejas y de los sofitos de las dos pagodas",
+  "por_que": "Las fotos de 1979 y 1983 dan los aleros rojos y las tejas claras (Sing Chong) o rojas (Sing Fat); los sofitos del Sing Fat no se ven y se han dejado oscuros.",
+  "que_haria_falta": "Una foto en color de 1980 tomada desde abajo."
+ },
+ {
+  "que": "Frente a Grant del Sing Chong",
+  "por_que": "Solo se ve en escorzo en la foto de 1979-1981: vanos, balcones y escaparates son aproximados.",
+  "que_haria_falta": "Foto frontal desde Grant."
+ },
+ {
+  "que": "Escaparates y portadas de los bajos (Sing Chong, Sing Fat y casas de Grant)",
+  "por_que": "Comercios de 1980 no hallados.",
+  "que_haria_falta": "Guía Polk de 1980 y fotos de Grant."
+ },
+ {
+  "que": "Sing Fat: reparto de ventanas, imposta, pilastras de azulejo, cornisa de arquillos y puerta de Yamato",
+  "por_que": "Se copian de fotos de 2017 y 2019 (obra de 1908); las de 1983 solo confirman la torre, la escalera y el bulto.",
+  "que_haria_falta": "Foto de época de las dos fachadas."
+ },
+ {
+  "que": "Entrada del museo de cera del Sing Chong: puertas, vitrinas y toldillos",
+  "por_que": "Las fotos de 1979 y 1982 solo dejan ver el zócalo rojo, el panel vertical y huecos estrechos; el reparto y el fondo de la faja de la tienda de novias son aproximados.",
+  "que_haria_falta": "Foto frontal de la esquina desde Grant, 1979-1981."
+ },
+ {
+  "que": "Fachadas de 615-625, 627-629 y 631-645 Grant",
+  "por_que": "Sin ninguna foto útil: ladrillo y estuco sobrios con balcones de hierro.",
+  "que_haria_falta": "Fotos de Grant hacia el norte de 1975-1982."
+ },
+ {
+  "que": "Fachada de 531-545 Grant",
+  "por_que": "Tomada de una foto de 2017 en la que se ve de refilón.",
+  "que_haria_falta": "Foto de época."
+ },
+ {
+  "que": "790 California: caras a Stockton y este, y número de vanos",
+  "por_que": "La foto de 1983 solo enseña una esquina en sombra.",
+  "que_haria_falta": "Foto desde el cruce de Stockton."
+ },
+ {
+  "que": "770 California: dibujo de la talla de la portada y del friso",
+  "por_que": "En la foto de 1983 están en sombra; se reproducen las formas generales.",
+  "que_haria_falta": "Foto de cerca."
+ },
+ {
+  "que": "Vanos exactos de 720 California (12 a California, 11 al oeste)",
+  "por_que": "Las fotos las ven en escorzo y se han repartido cada 3,02 m.",
+  "que_haria_falta": "Alzado o foto frontal."
+ },
+ {
+  "que": "Pórtico de 600 Stockton en t = -52,5 y no en t = -70 (objeto SG-092)",
+  "por_que": "La huella oficial y el láser tienen el cuerpo saliente entre t -43 y -62.",
+  "que_haria_falta": "Corregir el punto en el inventario."
+ },
+ {
+  "que": "Frontón, friso y columnata de Stockton; vanos del ala de 1954; testeros sur y patio de 600 Stockton",
+  "por_que": "Las figuras son siluetas, no la escultura de Patigian; el detalle sale de una foto de 2019 y de la de 1982.",
+  "que_haria_falta": "Fotos frontales."
+ },
+ {
+  "que": "Antepecho del jardín delantero sobre Stockton (SG-093) y césped del patio (SG-094)",
+  "por_que": "No probados en 1980.",
+  "que_haria_falta": "Foto de época."
+ },
+ {
+  "que": "Solar de 750 California (SG-003)",
+  "por_que": "Es pavimento: no se construye aquí.",
+  "que_haria_falta": "Que lo haga «suelo»."
+ },
+ {
+  "que": "Toldo de Cathay House de «carteles» (RO-074)",
+  "por_que": "Está a unas cotas unos 2,5 m por encima del de las fotos (debe ir de unos 36,3 a 37,4 m) y tapa las ventanas de la segunda planta.",
+  "que_haria_falta": "Que «carteles» lo baje."
+ },
+ {
+  "que": "Tercer escudo del Sing Chong, al extremo norte del frente de Grant",
+  "por_que": "Se ve en la foto de 1979; hay recuadro y alero, pero «carteles» solo pone dos escudos.",
+  "que_haria_falta": "Que «carteles» lo añada en t = 29,5, centro a 45,7 m."
+ },
+ {
+  "que": "Sing Fat: vanos, escaparates y portadas en 1980",
+  "por_que": "No hay foto de 1976-1991 de sus fachadas; las de 2019 solo valen para la forma.",
+  "que_haria_falta": "Foto de la esquina de Grant y California, lado sur, 1976-1991."
+ },
+ {
+  "que": "Casas 615-645 y 531-545 de Grant: número de huecos y carpintería",
+  "por_que": "La foto de 1979 solo las enseña en escorzo (balcones de hierro).",
+  "que_haria_falta": "Foto frontal de la acera oeste de Grant."
+ }
+]

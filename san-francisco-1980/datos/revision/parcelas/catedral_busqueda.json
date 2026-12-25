@@ -1,0 +1,18 @@
+{
+  "id": "catedral_busqueda",
+  "buscado": [
+    "Halprin y el paisajismo de Grace Cathedral, jardines del flanco de California, fotos 1976-1991"
+  ],
+  "hallado": [
+    {
+      "dato": "Lawrence Halprin colaboró en el diseño de Grace Cathedral con Weihe, Frick and Kruse y el escultor Bruce Moore, entre 1957 y 1972",
+      "fecha": "1957-1972",
+      "fuente_url": "https://pcad.lib.washington.edu/building/16585",
+      "seguridad": "probable"
+    }
+  ],
+  "falta": [
+    "Jardines y arbolado del flanco de California en 1976-1991: sin fuente leída",
+    "Fotos a pie del costado de California de 1980"
+  ]
+}

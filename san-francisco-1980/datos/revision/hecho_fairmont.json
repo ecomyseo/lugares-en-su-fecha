@@ -1,0 +1,12 @@
+{
+ "z2-001": "cerrada: dos jardineras en rampa con albardilla, s 199,8-208 y 216,4-222,4, cara en t 12,0 (s corregidas con la cámara recalibrada). En la v4: albardilla continua, tierra por encima del terreno y entrada acristalada entre las dos. Las matas las planta vegetacion con salida/fairmont/jardineras.json.",
+ "z2-003": "cerrada: pabellón en s 267,6-281,4, t 15-31,8, con el vuelo del arco de 266,5 a 282,5.",
+ "z2-004": "cerrada: ladrillo hasta z 88,2 y peto de arquillos hasta 89,34; también en la cara de Powell.",
+ "z2-009": "cerrada: un paño de unos 0,9 x 0,8 m en cada una de las 51 astas; países sin probar.",
+ "z2-011": "cerrada: paño blanco en rampa con pasamanos, peldaños y toldo blanco festoneado, s 228-240.",
+ "z2-016": "cerrada: franja estriada cada 0,3 m y vierteaguas oscuro inclinado justo bajo el granito (z 87,0 a 88,0, medida con la cámara recalibrada).",
+ "z2-017": "cerrada: machón de granito jaspeado de 0,8 x 4,3 m en s 196,2-197; la hiedra, en jardineras.json (fm-J5) para vegetacion.",
+ "z2-032": "cerrada: césped, plazoleta, estanque, tres claraboyas redondas y cubierta cónica.",
+ "z5-007": "cerrada: césped, paseo y arriate triangular en salida/fairmont/jardines.py; fuera el arriate rectangular fm-J3",
+ "z5-008": "parcial: paños rojo teja en salida/fairmont/historico.py; cúpula y cuadrado blancos, en dudas"
+}

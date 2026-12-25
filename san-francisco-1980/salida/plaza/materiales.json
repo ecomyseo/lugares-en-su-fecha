@@ -1,0 +1,76 @@
+{
+ "plaza_arido": {
+  "tipo": "opaco",
+  "color": "tex/arido.png",
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "media": [
+   0.5061,
+   0.5022,
+   0.4966
+  ],
+  "rugosidad": 0.88,
+  "variacion": 0.3
+ },
+ "plaza_cesped": {
+  "tipo": "suelo",
+  "a": "cesped_a",
+  "b": "cesped_b",
+  "ea": 0.57,
+  "eb": 0.45,
+  "me": 0.34,
+  "hojas": 0.2,
+  "macro": 0.6,
+  "Brillo": 0.15,
+  "color_vertice": true,
+  "lado_m": 1.7,
+  "media": [
+   0.1355,
+   0.1161,
+   0.0322
+  ]
+ },
+ "plaza_medallon": {
+  "tipo": "opaco",
+  "color": "tex/medallon.png",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.4234,
+   0.4342,
+   0.4233
+  ],
+  "rugosidad": 0.28,
+  "metal": 0.85
+ },
+ "plaza_placa": {
+  "tipo": "opaco",
+  "color": "tex/placa.png",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.1891,
+   0.1385,
+   0.0877
+  ],
+  "rugosidad": 0.45,
+  "metal": 0.55
+ },
+ "plaza_inox": {
+  "tipo": "opaco",
+  "color": [
+   0.84,
+   0.77,
+   0.7
+  ],
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.4,
+  "metal": 0.45
+ }
+}

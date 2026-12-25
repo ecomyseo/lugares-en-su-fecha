@@ -1,0 +1,180 @@
+[
+ {
+  "id": "cat-J1",
+  "nombre": "seto recortado al pie del muro de California",
+  "contenido": "seto",
+  "alto_m": 1.15,
+  "st": {
+   "s0": -38.0,
+   "s1": -20.0,
+   "t0": 15.0,
+   "t1": 16.2
+  },
+  "poligono": [
+   [
+    -326.79,
+    -34.57
+   ],
+   [
+    -309.03,
+    -31.63
+   ],
+   [
+    -309.22,
+    -30.45
+   ],
+   [
+    -326.98,
+    -33.39
+   ]
+  ],
+  "ya_modelado": true
+ },
+ {
+  "id": "cat-J2",
+  "nombre": "matas tras la verja de Taylor, tramo norte",
+  "contenido": "matas y hiedra",
+  "alto_m": 0.85,
+  "st": {
+   "s0": -12.9,
+   "s1": -12.0,
+   "t0": 52.0,
+   "t1": 80.0
+  },
+  "poligono": [
+   [
+    -308.06,
+    6.03
+   ],
+   [
+    -307.17,
+    6.18
+   ],
+   [
+    -311.74,
+    33.8
+   ],
+   [
+    -312.63,
+    33.65
+   ]
+  ],
+  "ya_modelado": true
+ },
+ {
+  "id": "cat-J3",
+  "nombre": "matas tras la verja de Taylor, tramo sur",
+  "contenido": "matas y hiedra",
+  "alto_m": 0.7,
+  "st": {
+   "s0": -12.8,
+   "s1": -12.0,
+   "t0": 36.0,
+   "t1": 46.0
+  },
+  "poligono": [
+   [
+    -305.35,
+    -9.74
+   ],
+   [
+    -304.56,
+    -9.61
+   ],
+   [
+    -306.19,
+    0.26
+   ],
+   [
+    -306.98,
+    0.13
+   ]
+  ],
+  "ya_modelado": true
+ },
+ {
+  "id": "cat-J4",
+  "nombre": "talud de hiedra junto a la verja de Sacramento",
+  "contenido": "hiedra",
+  "alto_m": 0.35,
+  "st": {
+   "s0": -90.0,
+   "s1": -56.0,
+   "t0": 91.2,
+   "t1": 95.6
+  },
+  "poligono": [
+   [
+    -390.52,
+    32.13
+   ],
+   [
+    -356.98,
+    37.67
+   ],
+   [
+    -357.69,
+    42.01
+   ],
+   [
+    -391.24,
+    36.47
+   ]
+  ],
+  "ya_modelado": true
+ },
+ {
+  "id": "cat-C1",
+  "nombre": "cuba redonda con olivo en la terraza",
+  "contenido": "olivo",
+  "alto_m": 0.8,
+  "diametro_m": 1.2,
+  "st": {
+   "s": -28.0,
+   "t": 43.0
+  },
+  "poligono": [
+   [
+    -321.49,
+    -5.31
+   ]
+  ],
+  "ya_modelado": true
+ },
+ {
+  "id": "cat-C2",
+  "nombre": "cuba redonda con olivo en la terraza",
+  "contenido": "olivo",
+  "alto_m": 0.8,
+  "diametro_m": 1.2,
+  "st": {
+   "s": -28.0,
+   "t": 49.5
+  },
+  "poligono": [
+   [
+    -322.55,
+    1.1
+   ]
+  ],
+  "ya_modelado": true
+ },
+ {
+  "id": "cat-C3",
+  "nombre": "cuba redonda con olivo en la terraza",
+  "contenido": "olivo",
+  "alto_m": 0.8,
+  "diametro_m": 1.2,
+  "st": {
+   "s": -28.0,
+   "t": 56.0
+  },
+  "poligono": [
+   [
+    -323.61,
+    7.51
+   ]
+  ],
+  "ya_modelado": true
+ }
+]

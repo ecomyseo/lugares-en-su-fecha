@@ -1,0 +1,12 @@
+{
+ "1_catedral_arboles": "hecho por continuidad (1970 y 1993); árbol alto ya estaba (AT-01). Falta ejecutar vegetacion/colocar.py y mirar la planta",
+ "2_PZ-135": "abierto: mover las rayas de salida/plaza/suelo.py a s0 = 674,65, 681,25 y 693,65 (filas 677, 683,6 y 696)",
+ "3_sing_chong": "hecho y mirado en render",
+ "4_flood_persianas": "hecho y mirado en render",
+ "5_masonic": "mármol hecho y mirado en render; ventanas a dudas",
+ "6_grant_tiestos": "hecho y mirado en planta: quitados los vacíos",
+ "7_gente_mancha": "hecho: el tinte del pelo alcanzaba ojos, narinas y boca; mirada la textura",
+ "8_suelo_rail": "hecho en materiales (rugosidad 0,62, metal 0,45); sin render",
+ "9_z5-009_RO-007_IG-CH022": "los tres a dudas",
+ "10_huellas": "a dudas"
+}

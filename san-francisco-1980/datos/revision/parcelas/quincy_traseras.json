@@ -1,0 +1,18 @@
+{
+ "id": "quincy_traseras",
+ "buscado": ["Fotos de las traseras de Grant a Quincy, detrás de la estatua de Sun Yat-sen (s 603,6; t -65 a -34)"],
+ "encontrado": [
+  {"que": "Ladrillo pintado crema, arcos con reja, conducto metálico, «PRIV…», alero y casa oscura al norte", "enlace": "https://sfmemory.org/Display/sfm005-01302", "fecha": "1974-10", "autor": "SF Memory"},
+  {"que": "Mismas casas: escalera de incendios, puerta en arco, conducto curvo", "enlace": "https://sfinfilm.com/2017/06/18/old-st-marys-cathedral/", "fecha": "1959", "autor": "Fred W. Clayton"},
+  {"que": "Traseras oscuras con escaleras de incendios", "enlace": "https://sfmemory.org/Display/sfm012-00501", "fecha": "h. 1956", "autor": "SF Memory"}
+ ],
+ "cambiado": "stockton_grant/quincy.py hace la fachada este de RE-40003 (crema), RE-112168 (oscura), RE-139940 y RE-144024; fondo/cercanos.py ya no pinta esa cara.",
+ "sin_prueba": [
+  "RE-139940 y RE-144024 (t -47 a -34): ninguna foto de cerca; se les da el orden de la casa oscura.",
+  "Extremo sur de la casa crema (t -65 a -59), que no se ve.",
+  "RE-117739 (t -71 a -65) queda como estaba.",
+  "Alturas y anchos estimados con la estatua como escala (±0,5 m); plantas bajas en parte tapadas por el muro de la plaza.",
+  "Del rótulo solo se leen las letras PRIV.",
+  "No hay foto de 1976-1991; la más cercana es de 1974."
+ ]
+}

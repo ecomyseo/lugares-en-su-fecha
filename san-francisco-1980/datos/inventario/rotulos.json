@@ -1,0 +1,5004 @@
+[
+ {
+  "id": "RO-001",
+  "tipo": "rotulo",
+  "nombre": "PARKING (con flecha): Rótulo del aparcamiento del auditorio",
+  "x": -324.44,
+  "y": -61.04,
+  "alto_m": 0.7,
+  "ancho_m": 3.0,
+  "giro": 99.4,
+  "descripcion": "Rótulo del aparcamiento del auditorio. Masonic Memorial Temple, 1111 California. fondo blanco, letras verdes #1f6b45. palo seco estrecha, mayúsculas, con flecha a la izquierda. Luz: no se sabe.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1961: fachada con relieve, muro blanco y entrada del garaje",
+    "url": "https://sfmemory.org/Display/sfm005-00692",
+    "ano": 1961,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "texto": "PARKING (con flecha)",
+  "colores": "fondo blanco, letras verdes #1f6b45",
+  "letra": "palo seco estrecha, mayúsculas, con flecha a la izquierda",
+  "luz": "no se sabe",
+  "altura_m": 4.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "edificio": "Masonic Memorial Temple, 1111 California",
+  "fachada": "Taylor",
+  "s": -40.0,
+  "t": -11.5,
+  "repite_a": "IG-MA080",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Debajo, en el vano, un cartel de tarifas «PARKING» y texto rojo ilegible. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Comprobación: Foto de octubre de 1961: «PARKING» con flecha, letras verdes. La cuesta, el sentido único y la falta de vías indican que es la fachada de Taylor.",
+  "ids_origen": [
+   "RC-008"
+  ]
+ },
+ {
+  "id": "RO-002",
+  "tipo": "otro",
+  "nombre": "(sin rótulo): Frente a California: pilares de mármol blanco, muro cortina de vidrio, puertas metálicas y escal",
+  "x": -319.44,
+  "y": -60.54,
+  "alto_m": 14.0,
+  "ancho_m": 30.0,
+  "giro": 9.4,
+  "descripcion": "Frente a California: pilares de mármol blanco, muro cortina de vidrio, puertas metálicas y escalinata de granito oscuro. Masonic Memorial Temple, 1111 California. mármol blanco #dfe3e6, escalinata #1e2430. sin letras. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1961 (borrosa)",
+    "url": "https://sfmemory.org/Display/sfm005-00693",
+    "ano": 1961,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "texto": "(sin rótulo)",
+  "colores": "mármol blanco #dfe3e6, escalinata #1e2430",
+  "letra": "sin letras",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "edificio": "Masonic Memorial Temple, 1111 California",
+  "fachada": "California",
+  "s": -35.0,
+  "t": -11.8,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 6.2,
+  "sin_verificar": false,
+  "nota": "A los lados, dos pequeñas vitrinas enmarcadas; no se ve cartelera grande. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Comprobación: Frente de columnas de mármol de 1961 sin rótulo grande; hay dos pequeños marcos en las pilastras.",
+  "ids_origen": [
+   "RC-010"
+  ]
+ },
+ {
+  "id": "RO-003",
+  "tipo": "placa",
+  "nombre": "Gran relieve del auditorio: cuatro figuras y filas de figuras alrededor de un globo, con inscripción",
+  "x": -317.52,
+  "y": -60.2,
+  "alto_m": 4.0,
+  "ancho_m": 12.0,
+  "giro": 99.4,
+  "descripcion": "Gran relieve del auditorio: cuatro figuras y filas de figuras alrededor de un globo, con inscripción. Masonic Memorial Temple, 1111 California. mármol gris claro #c9cace; figuras blancas sobre mosaico rojizo y dorado #a8704a; fila de figuras sobre gris #9a9a9c. relieve escultórico. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1961",
+    "url": "https://sfmemory.org/Display/sfm005-00692",
+    "ano": 1961,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "que": "referencia/iglesias/Masonic_Temple.jpg (foto moderna; año aproximado): mismo relieve, se lee la inscripción",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "ver referencia/iglesias/indice.json"
+   }
+  ],
+  "texto": "DEDICATED TO OUR MASONIC BRETHREN WHO DIED IN THE CAUSE OF FREEDOM",
+  "colores": "mármol gris claro #c9cace; figuras blancas sobre mosaico rojizo y dorado #a8704a; fila de figuras sobre gris #9a9a9c",
+  "letra": "relieve escultórico",
+  "luz": "sin luz",
+  "altura_m": 14.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "edificio": "Masonic Memorial Temple, 1111 California",
+  "fachada": "Taylor",
+  "s": -33.0,
+  "t": -11.8,
+  "repite_a": "IG-MA071",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 5.9,
+  "sin_verificar": false,
+  "nota": "La inscripción se lee en la foto moderna; el relieve es el mismo que en 1961. Comprobación: El texto es literal (foto de 2012 ampliada) y el relieve ya está en 1961; es de obra, así que estaba en 1980. Por la foto de 1961 da a Taylor.",
+  "ids_origen": [
+   "RC-009"
+  ]
+ },
+ {
+  "id": "RO-004",
+  "tipo": "rotulo",
+  "nombre": "ONE WAY: Señales de tráfico junto al garaje del Masonic",
+  "x": -292.33,
+  "y": -89.69,
+  "alto_m": 1.0,
+  "ancho_m": 0.6,
+  "giro": 99.4,
+  "descripcion": "Señales de tráfico junto al garaje del Masonic. Masonic Auditorium, 1111 California. negro #111111 con letras blancas #ffffff. señalización palo seco. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto de octubre de 1961",
+    "url": "https://sfmemory.org/Display/sfm005-00692",
+    "ano": 1961,
+    "licencia": "con derechos, solo se cita"
+   }
+  ],
+  "texto": "ONE WAY / DO NOT ENTER",
+  "colores": "negro #111111 con letras blancas #ffffff",
+  "letra": "señalización palo seco",
+  "luz": "sin luz",
+  "altura_m": 2.8,
+  "colocacion": "poste",
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "edificio": "Masonic Auditorium, 1111 California",
+  "fachada": "Taylor",
+  "s": -13.0,
+  "t": -45.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "",
+  "ids_origen": [
+   "RV1-005"
+  ]
+ },
+ {
+  "id": "RO-005",
+  "tipo": "rotulo",
+  "nombre": "?ON (final de un rótulo de azotea; posiblemente HUNTINGTON): Letras sueltas sobre estructura en una azotea, co",
+  "x": -252.4,
+  "y": -67.9,
+  "alto_m": 3.0,
+  "ancho_m": 14.0,
+  "giro": 9.4,
+  "descripcion": "Letras sueltas sobre estructura en una azotea, con bandera de EE. UU. al lado. Hotel Huntington, 1075 California (identificación deducida). letras rojizas con armazón oscuro. mayúsculas de palo seco sobre celosía. Luz: no se sabe (la fuente de hoy habla de neón rojo).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de 1960 desde el Mark Hopkins hacia el noroeste: asoman las dos últimas letras en el borde izquierdo",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "texto": "?ON (final de un rótulo de azotea; posiblemente HUNTINGTON)",
+  "colores": "letras rojizas con armazón oscuro",
+  "letra": "mayúsculas de palo seco sobre celosía",
+  "luz": "no se sabe (la fuente de hoy habla de neón rojo)",
+  "altura_m": 62.0,
+  "colocacion": "azotea",
+  "primer_ano": 1960,
+  "ultimo_ano": 1960,
+  "edificio": "Hotel Huntington, 1075 California (identificación deducida)",
+  "fachada": "azotea",
+  "s": 30.0,
+  "t": -30.0,
+  "repite_a": "SA-008",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Solo se ven dos letras. Prensa de 2026 dice que el neón rojo del Huntington está desde 1949, pero no hay foto de 1979-82 abierta. Comprobación: En la vista aérea de hacia 1960 se ven las letras finales «...ON» sobre un tejado junto al edificio rojo del Huntington.",
+  "ids_origen": [
+   "RC-007"
+  ]
+ },
+ {
+  "id": "RO-006",
+  "tipo": "vehiculo",
+  "nombre": "...S Shuttle Service: Pancarta del servicio de los Elks en un tranvía sobre ruedas",
+  "x": -247.1,
+  "y": -38.6,
+  "alto_m": 0.6,
+  "ancho_m": 2.4,
+  "giro": 9.4,
+  "descripcion": "Pancarta del servicio de los Elks en un tranvía sobre ruedas. Tranvía / calzada. blanco con letras azules. palo seco. Luz: sin luz.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de 1970, California cerca de Taylor",
+    "url": "https://sfmemory.org/Display/sfm005-00274",
+    "ano": 1970,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "texto": "...S Shuttle Service / ...ONAL CONVENTION",
+  "colores": "blanco con letras azules",
+  "letra": "palo seco",
+  "luz": "sin luz",
+  "altura_m": 1.3,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1970,
+  "ultimo_ano": 1970,
+  "edificio": "Tranvía / calzada",
+  "fachada": "California",
+  "s": 40.0,
+  "t": -2.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Móvil: la posición es solo orientativa. Comprobación: La pancarta dice «...S Shuttle Service / ...ONAL CONVENTION»; temporal.",
+  "ids_origen": [
+   "RC-024"
+  ]
+ },
+ {
+  "id": "RO-007",
+  "tipo": "marquesina",
+  "nombre": "Marquesina de entrada de tres arcos",
+  "x": -113.83,
+  "y": -41.72,
+  "alto_m": 1.6,
+  "ancho_m": 14.0,
+  "giro": 9.4,
+  "descripcion": "Marquesina de entrada de tres arcos. Hotel Mark Hopkins, 999 California. blanco #eeece6 con ribete y remate negros #1a1a1a. tres arcos rebajados con pináculo negro sobre cada uno. Luz: no se sabe.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1974, entrada del Mark Hopkins vista de frente",
+    "url": "https://sfmemory.org/Display/sfm005-01292",
+    "ano": 1974,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "que": "Diapositiva de octubre de 1974, entrada vista desde Mason con las banderas",
+    "url": "https://sfmemory.org/Display/sfm005-01294",
+    "ano": 1974,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "que": "Commons, fachada del Mark Hopkins: tímpanos acristalados sin rótulo y otra marquesina",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "texto": "(escudo en el arco central y cartelas en los laterales, sin letras legibles)",
+  "colores": "blanco #eeece6 con ribete y remate negros #1a1a1a",
+  "letra": "tres arcos rebajados con pináculo negro sobre cada uno",
+  "luz": "no se sabe",
+  "altura_m": 4.2,
+  "colocacion": "toldo",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada (California con Mason)",
+  "s": 170.9,
+  "t": -26.8,
+  "repite_a": "SA-050",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.6,
+  "sin_verificar": false,
+  "nota": "Debajo: tres puertas doradas, alfombras rojo oscuro en los peldaños y dos arbolitos en maceteros con escudo. Patio de ladrillo rojo #8e4038. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Visto en 1974 y ya cambiado en 2009: falta foto de 1979-82. Comprobación: Foto de octubre de 1974 abierta: marquesina blanca de tres arcos con ribete negro.",
+  "ids_origen": [
+   "RC-003"
+  ]
+ },
+ {
+  "id": "RO-008",
+  "tipo": "bandera",
+  "nombre": "CALIFORNIA (bandera del estado) y bandera de EE. UU.: Banderas en mástiles sobre la balaustrada",
+  "x": -114.13,
+  "y": -27.28,
+  "alto_m": 1.5,
+  "ancho_m": 2.4,
+  "giro": 9.4,
+  "descripcion": "Banderas en mástiles sobre la balaustrada. Hotel Mark Hopkins, 999 California. blanco, franja roja #b3242b, oso pardo #7a5230, estrella roja. la del estado de California; la de EE. UU. más al oeste. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1974, entrada vista desde Mason con las banderas",
+    "url": "https://sfmemory.org/Display/sfm005-01294",
+    "ano": 1974,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "texto": "CALIFORNIA (bandera del estado) y bandera de EE. UU.",
+  "colores": "blanco, franja roja #b3242b, oso pardo #7a5230, estrella roja",
+  "letra": "la del estado de California; la de EE. UU. más al oeste",
+  "luz": "sin luz",
+  "altura_m": 8.0,
+  "colocacion": "poste",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada, junto a Mason",
+  "s": 173.0,
+  "t": -12.5,
+  "repite_a": "SA-040",
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Comprobación: La bandera de California y la de EE. UU. se ven en 1974; no se ha abierto foto de 1979-1982.",
+  "ids_origen": [
+   "RC-006"
+  ]
+ },
+ {
+  "id": "RO-009",
+  "tipo": "rotulo",
+  "nombre": "HOTEL: Nombre del hotel en el tímpano del arco central de la entrada",
+  "x": -106.78,
+  "y": -38.2,
+  "alto_m": 2.2,
+  "ancho_m": 2.4,
+  "giro": 9.4,
+  "descripcion": "Nombre del hotel en el tímpano del arco central de la entrada. Hotel Mark Hopkins, 999 California. fondo crema #e8e4d8, letras gris oscuro #3a3a38. romana con serifas, mayúsculas, tres líneas centradas. Luz: no se sabe.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1974, entrada del Mark Hopkins vista de frente",
+    "url": "https://sfmemory.org/Display/sfm005-01292",
+    "ano": 1974,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "que": "Diapositiva de octubre de 1974, entrada vista desde Mason con las banderas",
+    "url": "https://sfmemory.org/Display/sfm005-01294",
+    "ano": 1974,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "que": "Commons, fachada del Mark Hopkins: tímpanos acristalados sin rótulo y otra marquesina",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "texto": "HOTEL / MARK / HOPKINS",
+  "colores": "fondo crema #e8e4d8, letras gris oscuro #3a3a38",
+  "letra": "romana con serifas, mayúsculas, tres líneas centradas",
+  "luz": "no se sabe",
+  "altura_m": 7.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada (California con Mason)",
+  "s": 178.5,
+  "t": -24.5,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 7.7,
+  "sin_verificar": false,
+  "nota": "Parte de la fachada; el hotel conserva la composición. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Visto en 1974 y ya cambiado en 2009: falta foto de 1979-82. Comprobación: Foto de octubre de 1974 abierta: «HOTEL / MARK / HOPKINS» literal en el arco central.",
+  "ids_origen": [
+   "RC-001"
+  ]
+ },
+ {
+  "id": "RO-010",
+  "tipo": "placa",
+  "nombre": "(sin letras: escudo con monograma): Dos escudos ornamentales en los tímpanos laterales",
+  "x": -106.78,
+  "y": -38.2,
+  "alto_m": 1.6,
+  "ancho_m": 1.8,
+  "giro": 9.4,
+  "descripcion": "Dos escudos ornamentales en los tímpanos laterales. Hotel Mark Hopkins, 999 California. fondo crema #e8e4d8, escudo gris #55544e. escudo barroco con corona y monograma. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1974, entrada del Mark Hopkins vista de frente",
+    "url": "https://sfmemory.org/Display/sfm005-01292",
+    "ano": 1974,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "que": "Commons, fachada del Mark Hopkins: tímpanos acristalados sin rótulo y otra marquesina",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "texto": "(sin letras: escudo con monograma)",
+  "colores": "fondo crema #e8e4d8, escudo gris #55544e",
+  "letra": "escudo barroco con corona y monograma",
+  "luz": "sin luz",
+  "altura_m": 7.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada (California con Mason)",
+  "s": 178.5,
+  "t": -24.5,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 7.7,
+  "sin_verificar": false,
+  "nota": "Uno a cada lado del rótulo central. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Visto en 1974 y ya cambiado en 2009: falta foto de 1979-82. Comprobación: Foto de octubre de 1974 abierta: dos escudos en los arcos laterales.",
+  "ids_origen": [
+   "RC-002"
+  ]
+ },
+ {
+  "id": "RO-011",
+  "tipo": "placa",
+  "nombre": "Dos placas en las pilastras entre las puertas",
+  "x": -106.78,
+  "y": -38.2,
+  "alto_m": 0.8,
+  "ancho_m": 0.6,
+  "giro": 9.4,
+  "descripcion": "Dos placas en las pilastras entre las puertas. Hotel Mark Hopkins, 999 California. placa blanca #e6e3da, letras oscuras #2e2e2c. romana pequeña centrada. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1974, entrada del Mark Hopkins vista de frente",
+    "url": "https://sfmemory.org/Display/sfm005-01292",
+    "ano": 1974,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   },
+   {
+    "que": "Commons, fachada del Mark Hopkins: tímpanos acristalados sin rótulo y otra marquesina",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0722-MarkHopkinsHotel_(upright).jpg",
+    "ano": 2009,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "texto": "HOTEL / MARK / HOPKINS / (dos o tres líneas pequeñas ilegibles)",
+  "colores": "placa blanca #e6e3da, letras oscuras #2e2e2c",
+  "letra": "romana pequeña centrada",
+  "luz": "sin luz",
+  "altura_m": 1.8,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Hotel Mark Hopkins, 999 California",
+  "fachada": "patio de entrada (California con Mason)",
+  "s": 178.5,
+  "t": -24.5,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 7.5,
+  "sin_verificar": false,
+  "nota": "Las líneas de abajo no se leen. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Visto en 1974 y ya cambiado en 2009: falta foto de 1979-82. Comprobación: Foto de octubre de 1974 abierta: placas en las pilastras; el texto pequeño no se lee con seguridad.",
+  "ids_origen": [
+   "RC-004"
+  ]
+ },
+ {
+  "id": "RO-012",
+  "tipo": "placa",
+  "nombre": "Señal municipal de aparcamiento en cuesta, en poste junto al hotel",
+  "x": -79.3,
+  "y": 1.3,
+  "alto_m": 0.6,
+  "ancho_m": 0.6,
+  "giro": 9.4,
+  "descripcion": "Señal municipal de aparcamiento en cuesta, en poste junto al hotel. Acera del Fairmont en California. fondo blanco #e8e8e0, letras verde oscuro #2f4a35. palo seco en mayúsculas. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "Dominio público"
+   }
+  ],
+  "texto": "PREVENT / RUNAWAYS / CURB WHEELS / PARK IN GEAR / SET BRAKES",
+  "colores": "fondo blanco #e8e8e0, letras verde oscuro #2f4a35",
+  "letra": "palo seco en mayúsculas",
+  "luz": "sin luz",
+  "altura_m": 2.4,
+  "colocacion": "poste",
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "edificio": "Acera del Fairmont en California",
+  "fachada": "California",
+  "s": 212.0,
+  "t": 10.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Las líneas pequeñas se leen a medias. Posición, altura y medidas estimadas sobre la foto (no medidas). Comprobación: Literal en la foto de 1967; no se ve en 1981.",
+  "ids_origen": [
+   "RF-008"
+  ]
+ },
+ {
+  "id": "RO-013",
+  "tipo": "otro",
+  "nombre": "Asta inclinada sin bandera sobre la marquesina de Canlis",
+  "x": -73.65,
+  "y": 3.74,
+  "alto_m": 0.1,
+  "ancho_m": 2.5,
+  "giro": 99.4,
+  "descripcion": "Asta inclinada sin bandera sobre la marquesina de Canlis. Fairmont Hotel, 950 Mason / California St. metal claro #c9c9c4. sin texto. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "Dominio público"
+   }
+  ],
+  "texto": "",
+  "colores": "metal claro #c9c9c4",
+  "letra": "sin texto",
+  "luz": "sin luz",
+  "altura_m": 5.5,
+  "colocacion": "perpendicular",
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "edificio": "Fairmont Hotel, 950 Mason / California St",
+  "fachada": "California",
+  "s": 218.0,
+  "t": 11.5,
+  "repite_a": "CA-MAS-001",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición, altura y medidas estimadas sobre la foto (no medidas). Comprobación: En la foto de 1981 solo se ve un asta inclinada con remate, sin ninguna tela.",
+  "ids_origen": [
+   "RF-003"
+  ]
+ },
+ {
+  "id": "RO-014",
+  "tipo": "marquesina",
+  "nombre": "Canlis': Restaurante Canlis del Fairmont: marquesina de lona hasta la acera con el nombre en el costado",
+  "x": -71.67,
+  "y": 4.06,
+  "alto_m": 1.3,
+  "ancho_m": 4.0,
+  "giro": 9.4,
+  "descripcion": "Restaurante Canlis del Fairmont: marquesina de lona hasta la acera con el nombre en el costado. Fairmont Hotel, 950 Mason / California St. lona blanca #e8e6df; letras claras perfiladas en oscuro; faldón con borde oscuro (foto en blanco y negro, color sin saber). cursiva de pincel inclinada, C grande con bucle y apóstrofo final. Luz: no se sabe.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "Dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "texto": "Canlis'",
+  "colores": "lona blanca #e8e6df; letras claras perfiladas en oscuro; faldón con borde oscuro (foto en blanco y negro, color sin saber)",
+  "letra": "cursiva de pincel inclinada, C grande con bucle y apóstrofo final",
+  "luz": "no se sabe",
+  "altura_m": 3.6,
+  "colocacion": "toldo",
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "edificio": "Fairmont Hotel, 950 Mason / California St",
+  "fachada": "California",
+  "s": 220.0,
+  "t": 11.5,
+  "repite_a": "CA-TOL-001",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Las fechas 1965-1985 del restaurante salen solo de un resumen de buscador, sin abrir la fuente. Posición, altura y medidas estimadas sobre la foto (no medidas). Comprobación: HAER CA-12-4 (1981): «Canlis'» en letra cursiva sobre marquesina de lona, literal.",
+  "ids_origen": [
+   "RF-001",
+   "RP-001"
+  ]
+ },
+ {
+  "id": "RO-015",
+  "tipo": "vehiculo",
+  "nombre": "Letreros propios de los tranvías de California",
+  "x": -69.5,
+  "y": -9.3,
+  "alto_m": 0.6,
+  "ancho_m": 2.4,
+  "giro": 9.4,
+  "descripcion": "Letreros propios de los tranvías de California. Tranvía / calzada. rojo #8b1e22 con letras doradas #d9b25a; faldón crema. mayúsculas con serifa doradas. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1974",
+    "url": "https://sfmemory.org/Display/sfm005-01298",
+    "ano": 1974,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "texto": "MARKET ST. CHINATOWN, NOB HILL & VAN NESS AVE. VIA CALIFORNIA ST. / 60 / SAN FRANCISCO MUNICIPAL RY",
+  "colores": "rojo #8b1e22 con letras doradas #d9b25a; faldón crema",
+  "letra": "mayúsculas con serifa doradas",
+  "luz": "sin luz",
+  "altura_m": 1.3,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Tranvía / calzada",
+  "fachada": "California",
+  "s": 220.0,
+  "t": -2.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Móvil: la posición es solo orientativa. Comprobación: Letrero de techo literal en el coche 60 (1974); es la leyenda fija de los coches de California.",
+  "ids_origen": [
+   "RC-021"
+  ]
+ },
+ {
+  "id": "RO-016",
+  "tipo": "rotulo",
+  "nombre": "(letrero redondo, texto ilegible): Disco oscuro en el extremo de la marquesina de Canlis, visto de canto",
+  "x": -67.28,
+  "y": 5.09,
+  "alto_m": 1.4,
+  "ancho_m": 1.2,
+  "giro": 99.4,
+  "descripcion": "Disco oscuro en el extremo de la marquesina de Canlis, visto de canto. Fairmont Hotel, 950 Mason / California St. fondo negro #15130f con letras o aro claro. no legible: se ve de canto. Luz: no se sabe.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "Dominio público"
+   }
+  ],
+  "texto": "(letrero redondo, texto ilegible)",
+  "colores": "fondo negro #15130f con letras o aro claro",
+  "letra": "no legible: se ve de canto",
+  "luz": "no se sabe",
+  "altura_m": 3.6,
+  "colocacion": "perpendicular",
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "edificio": "Fairmont Hotel, 950 Mason / California St",
+  "fachada": "California",
+  "s": 224.5,
+  "t": 11.8,
+  "repite_a": "FM-164",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Probablemente repite el nombre, pero no se lee. Posición, altura y medidas estimadas sobre la foto (no medidas). Comprobación: El disco en el extremo de la marquesina se ve en 1981; las letras no se leen.",
+  "ids_origen": [
+   "RF-002"
+  ]
+ },
+ {
+  "id": "RO-017",
+  "tipo": "otro",
+  "nombre": "Anexo de estudios: terracota o piedra clara, cinco o más huecos altos con frontón y ménsulas, cornisa con bala",
+  "x": -66.01,
+  "y": 6.79,
+  "alto_m": 11.0,
+  "ancho_m": 20.0,
+  "giro": 9.4,
+  "descripcion": "Anexo de estudios: terracota o piedra clara, cinco o más huecos altos con frontón y ménsulas, cornisa con balaustrada y dos arbolitos delante. Anexo este del Fairmont (estudios de KSFO), 950 California St. crema grisáceo #d9d8cc, carpintería oscura #2c2a28. sin texto. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "Dominio público"
+   },
+   {
+    "que": "Postal en color del Fairmont y la torre con las letras KSFO; fecha probable finales de los 50 o principios de los 60",
+    "url": "https://bayarearadio.org/ksfo-2/ksfo_fairmont-hotel-pc",
+    "ano": 1960,
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   },
+   {
+    "que": "Foto del Bay Area Radio Museum desde California; fecha aproximada (hacia 1956-1962)",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "ano": 1960,
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "texto": "",
+  "colores": "crema grisáceo #d9d8cc, carpintería oscura #2c2a28",
+  "letra": "sin texto",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1960,
+  "ultimo_ano": 1967,
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 226.0,
+  "t": 13.3,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.5,
+  "sin_verificar": false,
+  "nota": "No se ve ventanal de estudio a la calle en ninguna de las fotos abiertas. Posición, altura y medidas estimadas sobre la foto (no medidas). Comprobación: El anexo se ve igual en 1967 y en la diapositiva de los años 70, y sigue hoy según la ficha del museo (gimnasio).",
+  "ids_origen": [
+   "RF-011"
+  ]
+ },
+ {
+  "id": "RO-018",
+  "tipo": "placa",
+  "nombre": "TOW AWAY: Señal de retirada con grúa delante del anexo",
+  "x": -65.5,
+  "y": 3.6,
+  "alto_m": 0.4,
+  "ancho_m": 0.5,
+  "giro": 9.4,
+  "descripcion": "Señal de retirada con grúa delante del anexo. Anexo este del Fairmont (estudios de KSFO), 950 California St. fondo blanco, letras rojas #b3282d. palo seco en mayúsculas. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "Dominio público"
+   }
+  ],
+  "texto": "TOW AWAY / ZONE",
+  "colores": "fondo blanco, letras rojas #b3282d",
+  "letra": "palo seco en mayúsculas",
+  "luz": "sin luz",
+  "altura_m": 2.4,
+  "colocacion": "poste",
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 226.0,
+  "t": 10.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición, altura y medidas estimadas sobre la foto (no medidas). Comprobación: «TOW AWAY / ZONE» se lee en 1967; sin foto de 1980.",
+  "ids_origen": [
+   "RF-009"
+  ]
+ },
+ {
+  "id": "RO-019",
+  "tipo": "placa",
+  "nombre": "(señal de aparcamiento) ...: Señal de horario de aparcamiento en la acera del hotel",
+  "x": -60.61,
+  "y": 4.58,
+  "alto_m": 0.8,
+  "ancho_m": 0.4,
+  "giro": 9.4,
+  "descripcion": "Señal de horario de aparcamiento en la acera del hotel. Acera del Fairmont en California. fondo blanco, letras oscuras. palo seco en mayúsculas. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "Dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, acera izquierda bajo los árboles",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ],
+  "texto": "(señal de aparcamiento) ... / P.M.",
+  "colores": "fondo blanco, letras oscuras",
+  "letra": "palo seco en mayúsculas",
+  "luz": "sin luz",
+  "altura_m": 2.3,
+  "colocacion": "poste",
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "edificio": "Acera del Fairmont en California",
+  "fachada": "California",
+  "s": 231.0,
+  "t": 10.2,
+  "repite_a": "FM-166",
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Solo se leen «P.M.» y trozos sueltos. Posición, altura y medidas estimadas sobre la foto (no medidas). Comprobación: Señal con «P.M.» visible en 1981; el resto no se lee.",
+  "ids_origen": [
+   "RF-010",
+   "RV2-003"
+  ]
+ },
+ {
+  "id": "RO-020",
+  "tipo": "marquesina",
+  "nombre": "FOLLOW THE: Tablero de anuncios de letras cambiables bajo la banderola de KSFO",
+  "x": -56.5,
+  "y": 7.6,
+  "alto_m": 1.2,
+  "ancho_m": 2.2,
+  "giro": 99.4,
+  "descripcion": "Tablero de anuncios de letras cambiables bajo la banderola de KSFO. Anexo este del Fairmont (estudios de KSFO), 950 California St. fondo blanco #efede6, letras negras. mayúsculas de palo seco de tablero. Luz: no se sabe.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto del Bay Area Radio Museum desde California; fecha aproximada (hacia 1956-1962)",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "ano": 1960,
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "texto": "FOLLOW THE / RED LINE / AND KSFO",
+  "colores": "fondo blanco #efede6, letras negras",
+  "letra": "mayúsculas de palo seco de tablero",
+  "luz": "no se sabe",
+  "altura_m": 4.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1960,
+  "ultimo_ano": 1960,
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 235.5,
+  "t": 12.5,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Mensaje de campaña de esos años; en 1967 ya no se ve el tablero. Posición, altura y medidas estimadas sobre la foto (no medidas). Comprobación: El tablero «FOLLOW THE / RED • LINE / AND KSFO» se lee en la foto de hacia 1960 y no está en 1967 ni en la de los años 70.",
+  "ids_origen": [
+   "RF-007",
+   "RC-026",
+   "RT-014"
+  ]
+ },
+ {
+  "id": "RO-021",
+  "tipo": "vehiculo",
+  "nombre": "The expensive beer.: Anuncio de cerveza en el costado del tranvía de cable 49 de California Street",
+  "x": -50.6,
+  "y": -1.1,
+  "alto_m": 0.6,
+  "ancho_m": 1.8,
+  "giro": 9.4,
+  "descripcion": "Anuncio de cerveza en el costado del tranvía de cable 49 de California Street. Tranvía de cable 49 (línea de California). fondo negro, letras blancas. serifa apretada. Luz: sin luz.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "Dominio público"
+   }
+  ],
+  "texto": "The expensive beer. / CARLSBERG",
+  "colores": "fondo negro, letras blancas",
+  "letra": "serifa apretada",
+  "luz": "sin luz",
+  "altura_m": 1.2,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "edificio": "Tranvía de cable 49 (línea de California)",
+  "fachada": "vehículo",
+  "s": 239.9,
+  "t": 3.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Publicidad de 1967. El testero del coche dice «Van Ness Ave., California & Market Streets». Comprobación: «The expensive beer. CARLSBERG» en el coche 49 de California, 1967.",
+  "ids_origen": [
+   "RF-015",
+   "RC-022",
+   "RM-028"
+  ]
+ },
+ {
+  "id": "RO-022",
+  "tipo": "otro",
+  "nombre": "Pabellón de la azotea con cubierta curva y terraza con balaustrada sobre el anexo y el cuerpo de la esquina",
+  "x": -53.0,
+  "y": 13.7,
+  "alto_m": 6.0,
+  "ancho_m": 10.0,
+  "giro": 9.4,
+  "descripcion": "Pabellón de la azotea con cubierta curva y terraza con balaustrada sobre el anexo y el cuerpo de la esquina. Anexo este del Fairmont (estudios de KSFO), 950 California St. cubierta oscura #55504a, muro claro #cfccc2. sin texto. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "Dominio público"
+   },
+   {
+    "que": "Postal en color del Fairmont y la torre con las letras KSFO; fecha probable finales de los 50 o principios de los 60",
+    "url": "https://bayarearadio.org/ksfo-2/ksfo_fairmont-hotel-pc",
+    "ano": 1960,
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "texto": "",
+  "colores": "cubierta oscura #55504a, muro claro #cfccc2",
+  "letra": "sin texto",
+  "luz": "sin luz",
+  "altura_m": 13.0,
+  "colocacion": "azotea",
+  "primer_ano": 1960,
+  "ultimo_ano": 1981,
+  "edificio": "Anexo este del Fairmont (estudios de KSFO), 950 California St",
+  "fachada": "California",
+  "s": 240.0,
+  "t": 18.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición, altura y medidas estimadas sobre la foto (no medidas). Comprobación: Pabellón de cubierta curva claramente visible en 1981.",
+  "ids_origen": [
+   "RF-012"
+  ]
+ },
+ {
+  "id": "RO-023",
+  "tipo": "rotulo",
+  "nombre": "Fairmont: Rótulo en bandera de la Tonga Room, el bar y restaurante polinesio del hotel",
+  "x": -47.62,
+  "y": 11.75,
+  "alto_m": 1.6,
+  "ancho_m": 2.4,
+  "giro": 99.4,
+  "descripcion": "Rótulo en bandera de la Tonga Room, el bar y restaurante polinesio del hotel. Fairmont Hotel, 950 Mason / California St. fondo negro #141414, filete claro; «Fairmont» blanco #f2efe6; «Tonga Room» rojo anaranjado #c8432f; visera dorada #c9a23c arriba. «Fairmont» en cursiva blanca con raya en la t; debajo «Tonga» en letras grandes irregulares de estilo tiki (foto de 1981); fondo negro con filete blanco y remate superior de lamas. Luz: bombillas o focos bajo la visera (no se sabe si encendidos).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "Dominio público"
+   },
+   {
+    "que": "HAER, California hacia el este junto al Fairmont (septiembre de 1981)",
+    "url": "https://commons.wikimedia.org/wiki/File:VIEW_EAST_ON_CALIFORNIA_STREET._-_San_Francisco_Cable_Railway,_Washington_and_Mason_Streets,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,137-4.tif",
+    "ano": 1981,
+    "licencia": "Dominio público"
+   },
+   {
+    "que": "Foto del Bay Area Radio Museum desde California; fecha aproximada (hacia 1956-1962)",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "ano": 1960,
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   },
+   {
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Fotograma de la serie Ironside (1968), California hacia el este desde cerca de Mason",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestironsideuse.jpg",
+    "ano": 1968,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "Fairmont / Tonga Room",
+  "colores": "fondo negro #141414, filete claro; «Fairmont» blanco #f2efe6; «Tonga Room» rojo anaranjado #c8432f; visera dorada #c9a23c arriba",
+  "letra": "«Fairmont» en cursiva blanca con raya en la t; debajo «Tonga» en letras grandes irregulares de estilo tiki (foto de 1981); fondo negro con filete blanco y remate superior de lamas",
+  "luz": "bombillas o focos bajo la visera (no se sabe si encendidos)",
+  "altura_m": 6.5,
+  "colocacion": "perpendicular",
+  "primer_ano": 1960,
+  "ultimo_ano": 1981,
+  "edificio": "Fairmont Hotel, 950 Mason / California St",
+  "fachada": "California",
+  "s": 245.0,
+  "t": 15.2,
+  "repite_a": "CA-ROT-001",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 4.2,
+  "sin_verificar": false,
+  "nota": "El «TONGA ROOM» rojo y fino es el de 1967, no el de 1981. Comprobación: En 1967 pone «Fairmont / TONGA ROOM» con letras rojas finas; en 1981 «Tonga» está en letras grandes irregulares de estilo polinesio, claras («Room» lo tapa el árbol). Para 1980 vale el diseño de 1981. La banderola está al oeste del anexo de KSFO.",
+  "ids_origen": [
+   "RF-004",
+   "RC-027",
+   "RP-002"
+  ]
+ },
+ {
+  "id": "RO-024",
+  "tipo": "bandera",
+  "nombre": "(bandera de EE. UU. y otras en mástiles inclinados): Banderas en la fachada del hotel sobre California, cerca ",
+  "x": -41.4,
+  "y": -13.53,
+  "alto_m": 1.4,
+  "ancho_m": 2.2,
+  "giro": 9.4,
+  "descripcion": "Banderas en la fachada del hotel sobre California, cerca de Powell. Hotel Stanford Court, 905 California. barras y estrellas; mástiles claros con bola. sin letras. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ],
+  "texto": "(bandera de EE. UU. y otras en mástiles inclinados)",
+  "colores": "barras y estrellas; mástiles claros con bola",
+  "letra": "sin letras",
+  "luz": "sin luz",
+  "altura_m": 8.0,
+  "colocacion": "poste",
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "edificio": "Hotel Stanford Court, 905 California",
+  "fachada": "California",
+  "s": 247.0,
+  "t": -10.8,
+  "repite_a": "SA-070",
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Al menos tres mástiles; la segunda bandera apenas asoma. Muro almohadillado claro con enredadera. Posición y medidas estimadas sobre la foto y la huella del edificio; comprobar en el plano. Comprobación: HAER 1981: bandera de EE. UU. y parte de otra en mástiles inclinados, lado sur.",
+  "ids_origen": [
+   "RC-011"
+  ]
+ },
+ {
+  "id": "RO-025",
+  "tipo": "otro",
+  "nombre": "Cuerpo bajo de la esquina de Powell: muro casi ciego de ladrillo o placa gris con una fila de huecos pequeños ",
+  "x": -34.6,
+  "y": 12.9,
+  "alto_m": 14.0,
+  "ancho_m": 45.0,
+  "giro": 9.4,
+  "descripcion": "Cuerpo bajo de la esquina de Powell: muro casi ciego de ladrillo o placa gris con una fila de huecos pequeños arriba. Fairmont, podio de la torre, California con Powell. gris #8d8b86 a la sombra (en la postal, gris claro). sin texto. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "Dominio público"
+   },
+   {
+    "que": "Postal en color del Fairmont y la torre con las letras KSFO; fecha probable finales de los 50 o principios de los 60",
+    "url": "https://bayarearadio.org/ksfo-2/ksfo_fairmont-hotel-pc",
+    "ano": 1960,
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   }
+  ],
+  "texto": "",
+  "colores": "gris #8d8b86 a la sombra (en la postal, gris claro)",
+  "letra": "sin texto",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1960,
+  "ultimo_ano": 1967,
+  "edificio": "Fairmont, podio de la torre, California con Powell",
+  "fachada": "California",
+  "s": 258.0,
+  "t": 14.2,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Las fotos modernas lo muestran igual de ciego, pero no hay foto abierta de 1979-1982 que lo enseñe. Comprobación: Muro gris ciego visto en 1967 y en los años 70; lleva además un gran escudo de piedra con una «F» que no estaba apuntado.",
+  "ids_origen": [
+   "RF-013"
+  ]
+ },
+ {
+  "id": "RO-026",
+  "tipo": "otro",
+  "nombre": "«F» (monograma): Gran escudo de piedra labrada con una F en el muro gris del Fairmont",
+  "x": -30.56,
+  "y": 12.89,
+  "alto_m": 4.5,
+  "ancho_m": 2.5,
+  "giro": 9.4,
+  "descripcion": "Gran escudo de piedra labrada con una F en el muro gris del Fairmont. Fairmont, 950 California. piedra gris #9a9a96 sobre ladrillo gris #77787a. F caligráfica dentro de cartela barroca rematada por un farol. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de Roger Puta; repetido en la diapositiva KSFO de los años 70",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "foto en color sin fecha impresa (con un Ford Pinto: 1971 o posterior; el año es estimado)",
+    "url": "https://theradiohistorian.com/ksfo_fairmont3.jpg",
+    "ano": 1975,
+    "licencia": "con derechos, solo mirada"
+   },
+   {
+    "que": "fotograma de Good Neighbor Sam",
+    "url": "https://sfinfilm.com/wp-content/uploads/2015/11/nobgoodsamuseblog1.jpg",
+    "ano": 1964,
+    "licencia": "con derechos, solo mirada"
+   }
+  ],
+  "texto": "«F» (monograma)",
+  "colores": "piedra gris #9a9a96 sobre ladrillo gris #77787a",
+  "letra": "F caligráfica dentro de cartela barroca rematada por un farol",
+  "luz": "sin luz",
+  "altura_m": 9.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1964,
+  "ultimo_ano": 1975,
+  "edificio": "Fairmont, 950 California",
+  "fachada": "California",
+  "s": 262.0,
+  "t": 13.5,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas.",
+  "ids_origen": [
+   "RV1-001",
+   "RV2-002"
+  ]
+ },
+ {
+  "id": "RO-027",
+  "tipo": "vehiculo",
+  "nombre": "Macy's: Cartel de Macy's en el techo del tranvía 57 de California, adornado con flores amarillas",
+  "x": -25.4,
+  "y": 0.1,
+  "alto_m": 0.4,
+  "ancho_m": 2.5,
+  "giro": 9.4,
+  "descripcion": "Cartel de Macy's en el techo del tranvía 57 de California, adornado con flores amarillas. Tranvía de cable de California 57. fondo crema #efe6c8, letras verdes oscuras. «Macy's» con la tipografía de la casa; texto pequeño ilegible a los lados. Luz: no se sabe.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "foto en color sin fecha impresa (con un Ford Pinto: 1971 o posterior; el año es estimado)",
+    "url": "https://theradiohistorian.com/ksfo_fairmont3.jpg",
+    "ano": 1975,
+    "licencia": "con derechos, solo mirada"
+   },
+   {
+    "que": "Diapositiva sin fecha, 1971 o posterior",
+    "url": "https://theradiohistorian.com/ksfo_fairmont3.jpg",
+    "ano": 1971,
+    "licencia": "con derechos, solo se cita"
+   }
+  ],
+  "texto": "Macy's",
+  "colores": "fondo crema #efe6c8, letras verdes oscuras",
+  "letra": "«Macy's» con la tipografía de la casa; texto pequeño ilegible a los lados",
+  "luz": "no se sabe",
+  "altura_m": 3.2,
+  "colocacion": "azotea",
+  "primer_ano": 1971,
+  "ultimo_ano": 1975,
+  "edificio": "Tranvía de cable de California 57",
+  "fachada": "California",
+  "s": 265.0,
+  "t": 0.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Adorno de temporada (flores); puede no ser el de todo el año.",
+  "ids_origen": [
+   "RV2-001",
+   "RV1-004"
+  ]
+ },
+ {
+  "id": "RO-028",
+  "tipo": "rotulo",
+  "nombre": "K: LA RADIO DEL FAIRMONT: emisora KSFO, estudios en el hotel de 1955 a 1983",
+  "x": -20.61,
+  "y": 14.03,
+  "alto_m": 5.0,
+  "ancho_m": 1.1,
+  "giro": 99.4,
+  "descripcion": "LA RADIO DEL FAIRMONT: emisora KSFO, estudios en el hotel de 1955 a 1983. Anexo del hotel Fairmont, 950 California. letras negras sobre cinco cajas blancas apiladas; debajo placa azul #1f2f8f con «dial 560» en blanco. cuatro cajones cuadrados apilados, letra de palo seco muy gruesa. Luz: no se sabe.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto del anexo del Fairmont, c. 1960, Bay Area Radio Museum",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "ano": 1960,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Good Neighbor Sam, color",
+    "url": "https://sfinfilm.com/2015/11/02/nob-hill-3/",
+    "ano": 1963,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Ironside: se ve bajo el rótulo de la Tonga Room",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1967,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "Dominio público"
+   },
+   {
+    "que": "Postal en color del Fairmont y la torre con las letras KSFO; fecha probable finales de los 50 o principios de los 60",
+    "url": "https://bayarearadio.org/ksfo-2/ksfo_fairmont-hotel-pc",
+    "ano": 1960,
+    "licencia": "Con derechos o sin declarar: solo mirada"
+   },
+   {
+    "que": "Diapositiva en color sin fecha (por el Ford Pinto, 1971 o después): K/S/F/O y «dial 560» siguen puestos",
+    "url": "https://theradiohistorian.com/ksfo_fairmont3.jpg",
+    "ano": 1971,
+    "licencia": "con derechos, solo se cita"
+   }
+  ],
+  "texto": "K / S / F / O (vertical) / dial 560",
+  "colores": "letras negras sobre cinco cajas blancas apiladas; debajo placa azul #1f2f8f con «dial 560» en blanco",
+  "letra": "cuatro cajones cuadrados apilados, letra de palo seco muy gruesa",
+  "luz": "no se sabe",
+  "altura_m": 6.5,
+  "colocacion": "perpendicular",
+  "primer_ano": 1960,
+  "ultimo_ano": 1971,
+  "edificio": "Anexo del hotel Fairmont, 950 California",
+  "fachada": "California",
+  "s": 272.0,
+  "t": 13.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "La foto en color de la década de 1970 es la mejor para dibujarlo. Repetido en RC-025, RF-005 y RF-006. Comprobación: Existe y el texto es literal (K/S/F/O y placa azul «dial 560»; fotos de c. 1960, fotograma de 1964 y foto en color de theradiohistorian.com/ksfo_fairmont3.jpg, sin fecha pero con un Ford Pinto, o sea de 1971 o posterior). En la HAER de 1981 no se distingue (árboles y toldo delante), así que 1980 sigue sin probar.",
+  "ids_origen": [
+   "RT-013",
+   "RF-005",
+   "RF-006",
+   "RC-025"
+  ]
+ },
+ {
+  "id": "RO-029",
+  "tipo": "vehiculo",
+  "nombre": "DEWAR'S: Anuncio lateral de whisky en el tranvía 60 de California",
+  "x": -10.3,
+  "y": 0.5,
+  "alto_m": 0.6,
+  "ancho_m": 2.4,
+  "giro": 9.4,
+  "descripcion": "Anuncio lateral de whisky en el tranvía 60 de California. Tranvía / calzada. crema con letras oscuras y un gaitero escocés. serif mayúsculas; marca entre comillas en cursiva. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de octubre de 1974, tranvía 60 entre Powell y Stockton",
+    "url": "https://sfmemory.org/Display/sfm005-01298",
+    "ano": 1974,
+    "licencia": "con derechos (SF Memory): solo mirada y citada"
+   }
+  ],
+  "texto": "DEWAR'S / \"White Label\"",
+  "colores": "crema con letras oscuras y un gaitero escocés",
+  "letra": "serif mayúsculas; marca entre comillas en cursiva",
+  "luz": "sin luz",
+  "altura_m": 1.3,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Tranvía / calzada",
+  "fachada": "California",
+  "s": 280.0,
+  "t": -2.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Móvil: la posición es solo orientativa. Comprobación: Foto de octubre de 1974: «DEWAR'S / White Label» en el coche 60.",
+  "ids_origen": [
+   "RC-020"
+  ]
+ },
+ {
+  "id": "RO-030",
+  "tipo": "quiosco",
+  "nombre": "Máquinas de prensa y buzón en la esquina del University Club",
+  "x": -10.36,
+  "y": 13.29,
+  "alto_m": 1.3,
+  "ancho_m": 1.0,
+  "giro": 9.4,
+  "descripcion": "Máquinas de prensa y buzón en la esquina del University Club. University Club, 800 Powell. rojo #c8321e; buzón azul #24406e. no se lee. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Fotograma de The Streets of San Francisco (serie de 1972 a 1977; año exacto del episodio sin comprobar)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/08/streetspowellcalifuse.jpg",
+    "ano": 1975,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "máquinas de periódicos rojas y buzón azul (cabeceras ilegibles)",
+  "colores": "rojo #c8321e; buzón azul #24406e",
+  "letra": "no se lee",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "poste",
+  "primer_ano": 1975,
+  "ultimo_ano": 1975,
+  "edificio": "University Club, 800 Powell",
+  "fachada": "California",
+  "s": 282.0,
+  "t": 10.6,
+  "repite_a": "CA-PER-001",
+  "sin_edificio": "mobiliario de acera",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "En el mismo plano: hidrante blanco y placa CALIFORNIA en poste. Comprobación: Expendedores rojos y buzón azul en la esquina del University Club en el fotograma de Streets of San Francisco.",
+  "ids_origen": [
+   "RP-019"
+  ]
+ },
+ {
+  "id": "RO-031",
+  "tipo": "vehiculo",
+  "nombre": "Van Ness Ave., California: Cintas pintadas en el testero de los tranvías de California",
+  "x": -8.37,
+  "y": 1.3,
+  "alto_m": 0.9,
+  "ancho_m": 2.2,
+  "giro": 9.4,
+  "descripcion": "Cintas pintadas en el testero de los tranvías de California. Tranvías de la línea de California. cintas crema #d8d2b0 sobre granate oscuro #3a1f22, letras negras o doradas. romana con remates sobre filacteria ondulada. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Roger Puta, tranvías de California junto al Fairmont (año según el inventario del proyecto)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "SFMTA M1876_18, 26 de julio de 1974: California hacia el oeste con el Sing Chong",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_18.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   },
+   {
+    "que": "SFMTA M1876_17, 26 de julio de 1974: cruce de Powell mirando al este",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_17.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   },
+   {
+    "que": "cornisa del coche 49 (sfmemory sfm008-00292)",
+    "url": "https://sfmemory.org/Display/sfm008-00292",
+    "ano": 1964,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "Van Ness Ave., California / & Market Streets",
+  "colores": "cintas crema #d8d2b0 sobre granate oscuro #3a1f22, letras negras o doradas",
+  "letra": "romana con remates sobre filacteria ondulada",
+  "luz": "sin luz",
+  "altura_m": 1.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1964,
+  "ultimo_ano": 1974,
+  "edificio": "Tranvías de la línea de California",
+  "fachada": "California",
+  "s": 282.0,
+  "t": -1.6,
+  "repite_a": "CA-VEH-001",
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Arriba en el costado: SAN FRANCISCO MUNICIPAL RAILWAY (1967). Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: Literal en 1974 y en la foto en color del tranvía 57.",
+  "ids_origen": [
+   "RM-027",
+   "RV1-002",
+   "RG-030"
+  ]
+ },
+ {
+  "id": "RO-032",
+  "tipo": "rotulo",
+  "nombre": "LIQUOR (vertical): Licorería donde hoy está el garaje del Fairmont, esquina noroeste con Powell",
+  "x": -9.76,
+  "y": 15.82,
+  "alto_m": 3.0,
+  "ancho_m": 0.6,
+  "giro": 99.4,
+  "descripcion": "Licorería donde hoy está el garaje del Fairmont, esquina noroeste con Powell. Licorería, esquina noroeste de California con Powell. no se sabe (blanco y negro). mayúsculas apiladas. Luz: neón probable.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto c. 1960 del Bay Area Radio Museum",
+    "url": "https://bayarearadio.org/history/ksfofrmt",
+    "ano": 1960,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "LIQUOR (vertical)",
+  "colores": "no se sabe (blanco y negro)",
+  "letra": "mayúsculas apiladas",
+  "luz": "neón probable",
+  "altura_m": 4.5,
+  "colocacion": "perpendicular",
+  "primer_ano": 1960,
+  "ultimo_ano": 1960,
+  "edificio": "Licorería, esquina noroeste de California con Powell",
+  "fachada": "California",
+  "s": 283.0,
+  "t": 13.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": true,
+  "nota": "En 1963 ya estaba el muro de ladrillo gris del edificio actual.",
+  "ids_origen": [
+   "RT-015"
+  ]
+ },
+ {
+  "id": "RO-033",
+  "tipo": "placa",
+  "nombre": "CALIFORNIA: Placa de calle en poste junto al University Club",
+  "x": -7.3,
+  "y": 13.2,
+  "alto_m": 0.2,
+  "ancho_m": 0.9,
+  "giro": 99.4,
+  "descripcion": "Placa de calle en poste junto al University Club. Esquina noroeste de California con Powell. fondo blanco, letras negras. mayúsculas de palo seco. Luz: no se sabe.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "fotograma de The Streets of San Francisco (año de la serie, aproximado)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/08/streetspowellcalifuse.jpg",
+    "ano": 1975,
+    "licencia": "con derechos, solo mirada"
+   }
+  ],
+  "texto": "CALIFORNIA",
+  "colores": "fondo blanco, letras negras",
+  "letra": "mayúsculas de palo seco",
+  "luz": "no se sabe",
+  "altura_m": 3.2,
+  "colocacion": "poste",
+  "primer_ano": 1975,
+  "ultimo_ano": 1975,
+  "edificio": "Esquina noroeste de California con Powell",
+  "fachada": "Powell",
+  "s": 285.0,
+  "t": 10.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "",
+  "ids_origen": [
+   "RV2-004"
+  ]
+ },
+ {
+  "id": "RO-034",
+  "tipo": "vehiculo",
+  "nombre": "Anuncio de la emisora KGO en el costado de un tranvía de cable",
+  "x": -6.2,
+  "y": 6.3,
+  "alto_m": 1.0,
+  "ancho_m": 1.0,
+  "giro": 99.4,
+  "descripcion": "Anuncio de la emisora KGO en el costado de un tranvía de cable. Tranvía de cable (línea de Powell). fondo negro, letras blancas con las letras «o» de colores. palo seco negrita, tipo Helvetica. Luz: sin luz.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de Roger Puta, 25-08-1967, California con Powell",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "Dominio público"
+   }
+  ],
+  "texto": "You have to stay in touch, / when you listen to / People- / to-People / Radio / KGO RADIO 81",
+  "colores": "fondo negro, letras blancas con las letras «o» de colores",
+  "letra": "palo seco negrita, tipo Helvetica",
+  "luz": "sin luz",
+  "altura_m": 1.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "edificio": "Tranvía de cable (línea de Powell)",
+  "fachada": "Powell (vehículo cruzando California)",
+  "s": 285.0,
+  "t": 3.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Publicidad de temporada de 1967: no usar en 1980 tal cual. Comprobación: El anuncio es literal, pero el coche 508 es de la línea de Powell (lo dice su tablilla «Powell and Market»), no de California.",
+  "ids_origen": [
+   "RF-014",
+   "RC-023",
+   "RM-029"
+  ]
+ },
+ {
+  "id": "RO-035",
+  "tipo": "vehiculo",
+  "nombre": "EXAMINER: Furgón de reparto del San Francisco Examiner",
+  "x": -5.01,
+  "y": -0.63,
+  "alto_m": 2.0,
+  "ancho_m": 4.5,
+  "giro": 9.4,
+  "descripcion": "Furgón de reparto del San Francisco Examiner. Calzada, cruce de Powell. caja clara y oscura, letras blancas, rombo en el costado. mayúsculas palo seco anchas. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "SFMTA M1876_17, 26 de julio de 1974: cruce de Powell mirando al este",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_17.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   },
+   {
+    "que": "SFMTA, carrete del 26 de julio de 1974 (foto m1876_17), California con Powell hacia el este",
+    "url": "https://www.sfmta.com/blog/today-history-trip-down-california-street-july-26-1974",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA): solo mirada y citada"
+   }
+  ],
+  "texto": "EXAMINER / TODAY'S NEWS TODAY!",
+  "colores": "caja clara y oscura, letras blancas, rombo en el costado",
+  "letra": "mayúsculas palo seco anchas",
+  "luz": "sin luz",
+  "altura_m": 1.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Calzada, cruce de Powell",
+  "fachada": "California",
+  "s": 285.0,
+  "t": -4.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: «EXAMINER / TODAY'S NEWS TODAY!» leído en SFMTA M1876_17 (1974). Es un furgón de paso.",
+  "ids_origen": [
+   "RM-026",
+   "RC-019"
+  ]
+ },
+ {
+  "id": "RO-036",
+  "tipo": "quiosco",
+  "nombre": "(expendedores de periódicos): Fila de máquinas de periódicos en la esquina de Powell",
+  "x": -1.08,
+  "y": -6.06,
+  "alto_m": 1.2,
+  "ancho_m": 2.0,
+  "giro": 99.4,
+  "descripcion": "Fila de máquinas de periódicos en la esquina de Powell. Cruce de Powell. claros. ilegible. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "SFMTA M1876_17, 26 de julio de 1974: cruce de Powell mirando al este",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_17.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   }
+  ],
+  "texto": "(expendedores de periódicos)",
+  "colores": "claros",
+  "letra": "ilegible",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "poste",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Cruce de Powell",
+  "fachada": "Powell",
+  "s": 288.0,
+  "t": -10.0,
+  "repite_a": null,
+  "sin_edificio": "mobiliario de acera",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "El lado exacto de la calle está sin comprobar. Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: Expendedores en la esquina suroeste/noroeste en 1974.",
+  "ids_origen": [
+   "RM-025"
+  ]
+ },
+ {
+  "id": "RO-037",
+  "tipo": "placa",
+  "nombre": "Aviso de raíles resbaladizos",
+  "x": 2.9,
+  "y": -5.4,
+  "alto_m": 1.0,
+  "ancho_m": 0.8,
+  "giro": 9.4,
+  "descripcion": "Aviso de raíles resbaladizos. Acera sur junto a Powell. amarillo #d9b028 con letras negras. palo seco. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "California desde Powell, 1961",
+    "url": "https://sfinfilm.com/wp-content/uploads/2020/07/crestuse.jpg",
+    "ano": 1961,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Diapositiva de 1961 bajando California desde Powell (montaje antes/después)",
+    "url": "https://sfinfilm.com/2020/07/23/from-the-ferry-to-van-ness/",
+    "ano": 1961,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "(señal amarilla) SLIPP[ERY] / WHEN [WET] / KEEP [OFF] / CAR TR[ACKS]",
+  "colores": "amarillo #d9b028 con letras negras",
+  "letra": "palo seco",
+  "luz": "sin luz",
+  "altura_m": 3.0,
+  "colocacion": "poste",
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "edificio": "Acera sur junto a Powell",
+  "fachada": "California",
+  "s": 292.0,
+  "t": -10.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "La foto corta la señal; lo que va entre corchetes se completa. Comprobación: Literal en 1961; no se ve en 1974 ni 1981. Repetido con RT-017.",
+  "ids_origen": [
+   "RP-027",
+   "RT-017"
+  ]
+ },
+ {
+  "id": "RO-038",
+  "tipo": "vehiculo",
+  "nombre": "Authentic ...: Anuncio de costado de un whisky escocés (lectura interpretada) en el tranvía 11",
+  "x": 2.1,
+  "y": 5.6,
+  "alto_m": 0.55,
+  "ancho_m": 1.6,
+  "giro": 99.4,
+  "descripcion": "Anuncio de costado de un whisky escocés (lectura interpretada) en el tranvía 11. Tranvía de cable Powell-Mason. fondo crema, D en negro, W en rojo, botella ámbar y gaitero escocés con gorro de piel. cursiva para Authentic, mayúsculas con remates para la marca. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Postal Minerva de los setenta: tranvía 11 de Powell-Mason en el cruce",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalif2use.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "Authentic ... / D[ewar's] / W[hite Label]",
+  "colores": "fondo crema, D en negro, W en rojo, botella ámbar y gaitero escocés con gorro de piel",
+  "letra": "cursiva para Authentic, mayúsculas con remates para la marca",
+  "luz": "sin luz",
+  "altura_m": 1.2,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "edificio": "Tranvía de cable Powell-Mason",
+  "fachada": "Powell",
+  "s": 293.0,
+  "t": 1.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Solo se leen «Authentic», «D» y «W»; la marca se deduce. Comprobación: Se ve el anuncio en el tranvía 11 («Authentic... D... W...»); la marca es deducción.",
+  "ids_origen": [
+   "RP-016"
+  ]
+ },
+ {
+  "id": "RO-039",
+  "tipo": "vehiculo",
+  "nombre": "POWELL & MASON Sts.: Tranvía de cable de Powell: librea verde de los años setenta",
+  "x": 2.2,
+  "y": 4.6,
+  "alto_m": 3.0,
+  "ancho_m": 8.3,
+  "giro": 99.4,
+  "descripcion": "Tranvía de cable de Powell: librea verde de los años setenta. Tranvías de Powell que cruzan California. costado verde #2f5a33, marcos amarillo ocre #c99a2e, techo pardo, tabla de ruta crema con letras negras. mayúsculas con remates. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Postal Minerva de los setenta: tranvía 11 de Powell-Mason en el cruce",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalif2use.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "POWELL & MASON Sts. / SAN FRANCISCO MUNICIPAL RAILWAY / 11",
+  "colores": "costado verde #2f5a33, marcos amarillo ocre #c99a2e, techo pardo, tabla de ruta crema con letras negras",
+  "letra": "mayúsculas con remates",
+  "luz": "sin luz",
+  "altura_m": 1.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "edificio": "Tranvías de Powell que cruzan California",
+  "fachada": "Powell",
+  "s": 293.0,
+  "t": -0.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Pintado verde y crema desde 1973 según una búsqueda (sin abrir la fuente). Los Powell están en blanco y negro en la HAER de 1981. Comprobación: Literal: tranvía 11 de Powell con «POWELL & MASON Sts.». La foto no tiene año en la entrada citada (solo «años setenta»; se ve la Transamerica, de 1972).",
+  "ids_origen": [
+   "RP-015"
+  ]
+ },
+ {
+  "id": "RO-040",
+  "tipo": "vehiculo",
+  "nombre": "Tablilla delantera de los tranvías de Powell que cruzan California",
+  "x": 2.23,
+  "y": 4.63,
+  "alto_m": 1.4,
+  "ancho_m": 0.6,
+  "giro": 99.4,
+  "descripcion": "Tablilla delantera de los tranvías de Powell que cruzan California. tranvía de Powell. amarillo #e8b923 y blanco #eeeeee, letras negras #111111. palo seco condensada. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Coche 508",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26931362616).jpg",
+    "ano": 1967,
+    "licencia": "dominio público"
+   }
+  ],
+  "texto": "POWELL / AND / MARKET / FISHERMAN'S WHARF / 3 BLOCKS / FROM TERMINAL / BAY / AND / TAYLOR",
+  "colores": "amarillo #e8b923 y blanco #eeeeee, letras negras #111111",
+  "letra": "palo seco condensada",
+  "luz": "sin luz",
+  "altura_m": 1.2,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1967,
+  "ultimo_ano": 1967,
+  "edificio": "tranvía de Powell",
+  "fachada": "Powell (cruce con California)",
+  "s": 293.0,
+  "t": 0.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "",
+  "ids_origen": [
+   "RV1-003"
+  ]
+ },
+ {
+  "id": "RO-041",
+  "tipo": "vehiculo",
+  "nombre": "JIM BEAM: Anuncio de costado en el tranvía 524 de Powell-Mason, con botella y lista de barrios",
+  "x": 2.4,
+  "y": 3.6,
+  "alto_m": 0.5,
+  "ancho_m": 1.9,
+  "giro": 99.4,
+  "descripcion": "Anuncio de costado en el tranvía 524 de Powell-Mason, con botella y lista de barrios. Tranvía de cable Powell-Mason. panel blanco, JIM BEAM en rojo #b0242b, lema en negro; costado del coche verde muy oscuro con filetes dorados. egipcia de remates gruesos en mayúsculas. Luz: sin luz.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Vista desde Powell hacia el este publicada por Minerva en 1977 (la toma parece anterior a 1967)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalifoneuse.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "JIM BEAM / San Francisco's favorite Bourbon",
+  "colores": "panel blanco, JIM BEAM en rojo #b0242b, lema en negro; costado del coche verde muy oscuro con filetes dorados",
+  "letra": "egipcia de remates gruesos en mayúsculas",
+  "luz": "sin luz",
+  "altura_m": 1.2,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1965,
+  "ultimo_ano": 1967,
+  "edificio": "Tranvía de cable Powell-Mason",
+  "fachada": "Powell",
+  "s": 293.0,
+  "t": -1.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Toma anterior a 1967; un texto de 2018 dice que ya no se anuncia en los tranvías. Comprobación: JIM BEAM literal, tranvía 524; foto de los sesenta.",
+  "ids_origen": [
+   "RP-017"
+  ]
+ },
+ {
+  "id": "RO-042",
+  "tipo": "vehiculo",
+  "nombre": "ACME: Anuncio de cerveza Acme en el costado del tranvía 507 de Powell-Mason",
+  "x": 2.52,
+  "y": 4.67,
+  "alto_m": 0.8,
+  "ancho_m": 1.9,
+  "giro": 99.4,
+  "descripcion": "Anuncio de cerveza Acme en el costado del tranvía 507 de Powell-Mason. Cruce de Powell con California. fondo blanco, ACME en negro. ACME en capitales góticas. Luz: sin luz.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto de los años 40, tranvía de Market Street Railway (año aproximado)",
+    "url": "https://sfinfilm.com/2023/05/01/nob-hill-revisited-2023/",
+    "ano": 1943,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "ACME / the beer with the / high I.Q. (Quencher)",
+  "colores": "fondo blanco, ACME en negro",
+  "letra": "ACME en capitales góticas",
+  "luz": "sin luz",
+  "altura_m": 1.3,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1943,
+  "ultimo_ano": 1943,
+  "edificio": "Cruce de Powell con California",
+  "fachada": "Powell",
+  "s": 293.3,
+  "t": -0.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": true,
+  "nota": "Muy anterior a 1980: no ponerlo.",
+  "ids_origen": [
+   "RT-018"
+  ]
+ },
+ {
+  "id": "RO-043",
+  "tipo": "placa",
+  "nombre": "SIGNALS: Placa pequeña amarilla en la garita",
+  "x": 5.8,
+  "y": -4.9,
+  "alto_m": 0.55,
+  "ancho_m": 0.25,
+  "giro": 9.4,
+  "descripcion": "Placa pequeña amarilla en la garita. Garita de señales, esquina sureste de California con Powell. amarillo #d9a514 con letras negras. mayúsculas pequeñas. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "SIGNALS / GOVERN / CABLE CARS / ONLY",
+  "colores": "amarillo #d9a514 con letras negras",
+  "letra": "mayúsculas pequeñas",
+  "luz": "sin luz",
+  "altura_m": 2.9,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "edificio": "Garita de señales, esquina sureste de California con Powell",
+  "fachada": "California",
+  "s": 295.0,
+  "t": -10.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Comprobación: «SIGNALS / GOVERN / CABLE CARS / ONLY» literal en la foto en color; en 1981 no se distingue.",
+  "ids_origen": [
+   "RP-011"
+  ]
+ },
+ {
+  "id": "RO-044",
+  "tipo": "placa",
+  "nombre": "DON'T: Semáforo de peatones con rótulo en letras",
+  "x": 7.6,
+  "y": -3.6,
+  "alto_m": 0.45,
+  "ancho_m": 0.45,
+  "giro": 99.4,
+  "descripcion": "Semáforo de peatones con rótulo en letras. Cruce de California con Powell. caja negra, letras blancas. mayúsculas de palo seco, dos líneas. Luz: luminoso.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "DON'T / WALK",
+  "colores": "caja negra, letras blancas",
+  "letra": "mayúsculas de palo seco, dos líneas",
+  "luz": "luminoso",
+  "altura_m": 2.8,
+  "colocacion": "poste",
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "edificio": "Cruce de California con Powell",
+  "fachada": "Powell",
+  "s": 297.0,
+  "t": -9.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Comprobación: Semáforo peatonal «DON'T / WALK» visible en la foto en color de los setenta.",
+  "ids_origen": [
+   "RP-014"
+  ]
+ },
+ {
+  "id": "RO-045",
+  "tipo": "rotulo",
+  "nombre": "POWELL: Placa de calle con número pequeño encima",
+  "x": 10.94,
+  "y": -3.36,
+  "alto_m": 0.25,
+  "ancho_m": 0.9,
+  "giro": 99.4,
+  "descripcion": "Placa de calle con número pequeño encima. Garita de señales, esquina sureste de California y Powell. blanco con letras negras. palo seco mayúsculas espaciadas. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este (copia en referencia/powell_stockton)",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "POWELL",
+  "colores": "blanco con letras negras",
+  "letra": "palo seco mayúsculas espaciadas",
+  "luz": "sin luz",
+  "altura_m": 3.6,
+  "colocacion": "poste",
+  "primer_ano": 1977,
+  "ultimo_ano": 1981,
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 300.3,
+  "t": -9.3,
+  "repite_a": "PS-023",
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Comprobación: «POWELL» con el número de manzana encima, 1981.",
+  "ids_origen": [
+   "RC-015",
+   "RM-022",
+   "RP-012"
+  ]
+ },
+ {
+  "id": "RO-046",
+  "tipo": "rotulo",
+  "nombre": "NO LEFT TURN (y símbolo de giro prohibido): Señal de tráfico de la esquina",
+  "x": 10.94,
+  "y": -3.36,
+  "alto_m": 0.9,
+  "ancho_m": 0.6,
+  "giro": 99.4,
+  "descripcion": "Señal de tráfico de la esquina. Garita de señales, esquina sureste de California y Powell. blanco, letras negras, círculo y barra. letra de señal estadounidense. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Roger Puta, garita de Powell y California, sin fecha de toma en el índice (subida en 2016)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26359375264).jpg",
+    "ano": 0,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este (copia en referencia/powell_stockton)",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Roger Puta, garita y señales de Powell y California",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26359375264).jpg",
+    "ano": 1967,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Postal Minerva de los setenta: tranvía 11 de Powell-Mason en el cruce",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalif2use.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "NO LEFT TURN (y símbolo de giro prohibido)",
+  "colores": "blanco, letras negras, círculo y barra",
+  "letra": "letra de señal estadounidense",
+  "luz": "sin luz",
+  "altura_m": 2.2,
+  "colocacion": "poste",
+  "primer_ano": 1967,
+  "ultimo_ano": 1981,
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 300.3,
+  "t": -9.3,
+  "repite_a": "PS-024",
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "La foto de Puta muestra además STOP y «CABLE CARS EXCEPTED» en el mismo poste; en 1981 ya hay semáforos. Comprobación: «NO LEFT TURN» y símbolo, 1981.",
+  "ids_origen": [
+   "RC-016",
+   "RM-020",
+   "RP-013"
+  ]
+ },
+ {
+  "id": "RO-047",
+  "tipo": "placa",
+  "nombre": "emblema enroscado (parece una letra omega o una cinta): Emblema pintado en un paño de la garita",
+  "x": 11.1,
+  "y": -3.8,
+  "alto_m": 0.3,
+  "ancho_m": 0.5,
+  "giro": 99.4,
+  "descripcion": "Emblema pintado en un paño de la garita. Garita de señales, esquina sureste de California y Powell. fondo granate #5a1a22, emblema plata #c9c9b8. cinta retorcida. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Roger Puta, garita de Powell y California, sin fecha de toma en el índice (subida en 2016)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26359375264).jpg",
+    "ano": 0,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Roger Puta, garita y señales de Powell y California",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26359375264).jpg",
+    "ano": 1967,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este (copia en referencia/powell_stockton)",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ],
+  "texto": "emblema enroscado (parece una letra omega o una cinta)",
+  "colores": "fondo granate #5a1a22, emblema plata #c9c9b8",
+  "letra": "cinta retorcida",
+  "luz": "sin luz",
+  "altura_m": 1.6,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1967,
+  "ultimo_ano": 1981,
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 300.4,
+  "t": -9.8,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Comprobación: Emblema visible en 1981 y en la diapositiva de Puta.",
+  "ids_origen": [
+   "RC-013",
+   "RM-018"
+  ]
+ },
+ {
+  "id": "RO-048",
+  "tipo": "rotulo",
+  "nombre": "CABLE CAR: Letrero de la garita",
+  "x": 11.2,
+  "y": -4.4,
+  "alto_m": 0.7,
+  "ancho_m": 0.8,
+  "giro": 99.4,
+  "descripcion": "Letrero de la garita. Garita de señales, esquina sureste de California y Powell. fondo negro #141414, letras crema #e6dfc4. palo seco pintada, tres líneas, la última subrayada. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este (copia en referencia/powell_stockton)",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "SFMTA M1876_17, 26 de julio de 1974: cruce de Powell mirando al este",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_17.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   }
+  ],
+  "texto": "CABLE CAR / SIGNAL / ONLY",
+  "colores": "fondo negro #141414, letras crema #e6dfc4",
+  "letra": "palo seco pintada, tres líneas, la última subrayada",
+  "luz": "sin luz",
+  "altura_m": 1.7,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1981,
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 300.4,
+  "t": -10.4,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Comprobación: HAER 1981: «CABLE CAR / SIGNAL / ONLY» literal.",
+  "ids_origen": [
+   "RC-012",
+   "RP-010",
+   "RM-017"
+  ]
+ },
+ {
+  "id": "RO-049",
+  "tipo": "rotulo",
+  "nombre": "(cartel con dibujo en la ventana central, ilegible): Lámina o aviso en el paño central de ventanas",
+  "x": 11.2,
+  "y": -4.4,
+  "alto_m": 0.5,
+  "ancho_m": 0.8,
+  "giro": 99.4,
+  "descripcion": "Lámina o aviso en el paño central de ventanas. Garita de señales, esquina sureste de California y Powell. claro con figuras oscuras. no se distingue. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este (copia en referencia/powell_stockton)",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ],
+  "texto": "(cartel con dibujo en la ventana central, ilegible)",
+  "colores": "claro con figuras oscuras",
+  "letra": "no se distingue",
+  "luz": "sin luz",
+  "altura_m": 2.4,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 300.4,
+  "t": -10.4,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Se ve que hay un cartel, no lo que dice. Comprobación: Cartel con dibujo en la ventana de la garita, 1981; ilegible.",
+  "ids_origen": [
+   "RC-014",
+   "RM-019"
+  ]
+ },
+ {
+  "id": "RO-050",
+  "tipo": "rotulo",
+  "nombre": "STOP: Stop con placa de excepción para los tranvías",
+  "x": 14.0,
+  "y": -3.0,
+  "alto_m": 1.1,
+  "ancho_m": 0.75,
+  "giro": 99.4,
+  "descripcion": "Stop con placa de excepción para los tranvías. Garita de señales, esquina sureste de California y Powell. stop rojo #9b1c31; placa blanca con letras negras. letra de señal estadounidense. Luz: sin luz.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Roger Puta, garita de Powell y California, sin fecha de toma en el índice (subida en 2016)",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26359375264).jpg",
+    "ano": 0,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "SFMTA, carrete del 26 de julio de 1974 (foto m1876_17), California con Powell hacia el este",
+    "url": "https://www.sfmta.com/blog/today-history-trip-down-california-street-july-26-1974",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA): solo mirada y citada"
+   },
+   {
+    "que": "Roger Puta, garita y señales de Powell y California",
+    "url": "https://commons.wikimedia.org/wiki/File:3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_(26359375264).jpg",
+    "ano": 1967,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "SFMTA M1876_17, 26 de julio de 1974: cruce de Powell mirando al este",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_17.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   }
+  ],
+  "texto": "STOP / CABLE CARS EXCEPTED",
+  "colores": "stop rojo #9b1c31; placa blanca con letras negras",
+  "letra": "letra de señal estadounidense",
+  "luz": "sin luz",
+  "altura_m": 1.9,
+  "colocacion": "poste",
+  "primer_ano": 1967,
+  "ultimo_ano": 1974,
+  "edificio": "Garita de señales, esquina sureste de California y Powell",
+  "fachada": "Powell y California",
+  "s": 303.4,
+  "t": -9.4,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "STOP visible en julio de 1974; en la foto de 1981 hay semáforos. Comprobación: «STOP / CABLE CARS EXCEPTED» está en la foto de Puta, sin fecha; en 1981 no se ve el STOP en ese poste.",
+  "ids_origen": [
+   "RC-017",
+   "RM-021"
+  ]
+ },
+ {
+  "id": "RO-051",
+  "tipo": "rotulo",
+  "nombre": "PARK HERE!: Cartel de aparcamiento junto a la garita de Powell, solar de 770 Powell / garaje",
+  "x": 27.43,
+  "y": -4.38,
+  "alto_m": 2.2,
+  "ancho_m": 2.0,
+  "giro": 99.4,
+  "descripcion": "Cartel de aparcamiento junto a la garita de Powell, solar de 770 Powell / garaje. Solar de 770 Powell, esquina sureste. blanco con franja superior oscura (foto en blanco y negro). mayúsculas gruesas en la franja, texto pequeño debajo. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, septiembre de 1981, detrás de la torre de señales",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HAER CA-12-4 (Jet Lowe, septiembre de 1981), vista de California hacia el este",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ],
+  "texto": "PARK HERE! / (debajo, renglones que no se leen)",
+  "colores": "blanco con franja superior oscura (foto en blanco y negro)",
+  "letra": "mayúsculas gruesas en la franja, texto pequeño debajo",
+  "luz": "sin luz",
+  "altura_m": 4.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "edificio": "Solar de 770 Powell, esquina sureste",
+  "fachada": "Powell",
+  "s": 316.4,
+  "t": -13.0,
+  "repite_a": "PS-009",
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Mismo objeto que PS-009 y CA-SEN-003 del inventario. Solo «…RK HERE!» se lee con claridad; el color no se conoce. Comprobación: En la HAER de 1981 se ve el cartelón «...RK HERE!» tras la garita. Repetido con RP-008 y RM-015.",
+  "ids_origen": [
+   "RT-012",
+   "RC-018",
+   "RM-015",
+   "RP-008"
+  ]
+ },
+ {
+  "id": "RO-052",
+  "tipo": "rotulo",
+  "nombre": "PARKING: Placa sobre la puerta de coches del Crest Garage",
+  "x": 29.29,
+  "y": -2.76,
+  "alto_m": 0.4,
+  "ancho_m": 1.8,
+  "giro": 9.4,
+  "descripcion": "Placa sobre la puerta de coches del Crest Garage. Garaje de dos plantas, 875 California. fondo oscuro, letras claras. mayúsculas. Luz: sin luz.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto en blanco y negro de los años 40 (año aproximado) del garaje desde Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1945,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "PARKING",
+  "colores": "fondo oscuro, letras claras",
+  "letra": "mayúsculas",
+  "luz": "sin luz",
+  "altura_m": 5.4,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1945,
+  "ultimo_ano": 1945,
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 318.5,
+  "t": -11.7,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": true,
+  "nota": "",
+  "ids_origen": [
+   "RT-009"
+  ]
+ },
+ {
+  "id": "RO-053",
+  "tipo": "rotulo",
+  "nombre": "CREST: Primer rótulo del garaje, años 20",
+  "x": 30.87,
+  "y": -3.11,
+  "alto_m": 5.0,
+  "ancho_m": 0.9,
+  "giro": 99.4,
+  "descripcion": "Primer rótulo del garaje, años 20. Garaje de dos plantas, 875 California. fondo oscuro, letras claras. banderola vertical con coronilla; CREST horizontal arriba. Luz: no se sabe.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto de los años 20 (año aproximado) con un coche subiendo California",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1927,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "CREST / GARAGE (GARAGE en vertical)",
+  "colores": "fondo oscuro, letras claras",
+  "letra": "banderola vertical con coronilla; CREST horizontal arriba",
+  "luz": "no se sabe",
+  "altura_m": 7.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1927,
+  "ultimo_ano": 1927,
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 320.0,
+  "t": -12.3,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": true,
+  "nota": "",
+  "ids_origen": [
+   "RT-010"
+  ]
+ },
+ {
+  "id": "RO-054",
+  "tipo": "rotulo",
+  "nombre": "LA A CON ALAS: gasolina Flying A (Associated/Tidewater) del garaje de 875 California",
+  "x": 32.78,
+  "y": -2.38,
+  "alto_m": 1.6,
+  "ancho_m": 1.8,
+  "giro": 99.4,
+  "descripcion": "LA A CON ALAS: gasolina Flying A (Associated/Tidewater) del garaje de 875 California. Garaje de dos plantas, 875 California. disco rojo anaranjado #c4461f, estrella y alas #f2efe6, borde blanco. disco con una estrella blanca de cinco puntas cuya figura recuerda una A, con dos alas horizontales que sobresalen del disco; FLYING arriba en arco. Luz: no se sabe.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fotograma de Good Neighbor Sam (rodada en 1963, estrenada en 1964): el Thunderbird gira en Powell ante el garaje",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1963,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Fotograma de la serie Ironside (episodio de 1967-68): California abajo desde delante del Fairmont",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1967,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Fotograma de Good Neighbor Sam (1964)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestflyingause.jpg",
+    "ano": 1964,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "FLYING A / (estrella blanca con alas) / SERVICE (letra pequeña, lectura dudosa)",
+  "colores": "disco rojo anaranjado #c4461f, estrella y alas #f2efe6, borde blanco",
+  "letra": "disco con una estrella blanca de cinco puntas cuya figura recuerda una A, con dos alas horizontales que sobresalen del disco; FLYING arriba en arco",
+  "luz": "no se sabe",
+  "altura_m": 5.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1964,
+  "ultimo_ano": 1967,
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 322.0,
+  "t": -11.9,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Misma señal que RP-005. Comprobación: Fotograma de Good Neighbor Sam (1964): disco rojo con estrella y alas blancas en el 875 de California. El año es 1964, no 1963. La palabra de abajo del disco no se lee con seguridad.",
+  "ids_origen": [
+   "RT-001",
+   "RP-005"
+  ]
+ },
+ {
+  "id": "RO-055",
+  "tipo": "rotulo",
+  "nombre": "ATLAS TIRES & BATTERIES: Neumáticos y baterías Atlas (marca de las gasolineras Chevron)",
+  "x": 33.73,
+  "y": -2.02,
+  "alto_m": 0.4,
+  "ancho_m": 4.5,
+  "giro": 9.4,
+  "descripcion": "Neumáticos y baterías Atlas (marca de las gasolineras Chevron). Garaje de dos plantas, 875 California. fondo oscuro, letras claras (foto en blanco y negro). mayúsculas de palo seco. Luz: sin luz.",
+  "en_1980": "no",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto en blanco y negro de los años 40 (año aproximado) del garaje desde Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1945,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "ATLAS TIRES & BATTERIES",
+  "colores": "fondo oscuro, letras claras (foto en blanco y negro)",
+  "letra": "mayúsculas de palo seco",
+  "luz": "sin luz",
+  "altura_m": 6.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1945,
+  "ultimo_ano": 1945,
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 323.0,
+  "t": -11.7,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": true,
+  "nota": "",
+  "ids_origen": [
+   "RT-008"
+  ]
+ },
+ {
+  "id": "RO-056",
+  "tipo": "otro",
+  "nombre": "Muro blanco liso y bajo del solar de aparcamiento, detrás de la garita",
+  "x": 35.7,
+  "y": -1.69,
+  "alto_m": 5.0,
+  "ancho_m": 22.0,
+  "giro": 9.4,
+  "descripcion": "Muro blanco liso y bajo del solar de aparcamiento, detrás de la garita. 875 California (el edificio de hoy es de 2021). enlucido blanco #dcdad4, remate oscuro. sin letras. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este (copia en referencia/powell_stockton)",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "SFMTA M1876_17, 26 de julio de 1974: cruce de Powell mirando al este",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_17.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   }
+  ],
+  "texto": "",
+  "colores": "enlucido blanco #dcdad4, remate oscuro",
+  "letra": "sin letras",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1981,
+  "edificio": "875 California (el edificio de hoy es de 2021)",
+  "fachada": "California",
+  "s": 325.0,
+  "t": -11.7,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.3,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: Muro blanco visible en 1974 y 1981.",
+  "ids_origen": [
+   "RM-016"
+  ]
+ },
+ {
+  "id": "RO-057",
+  "tipo": "rotulo",
+  "nombre": "CHEVRON: Nombre y gasolina anteriores del mismo garaje",
+  "x": 35.8,
+  "y": -2.0,
+  "alto_m": 2.0,
+  "ancho_m": 2.2,
+  "giro": 99.4,
+  "descripcion": "Nombre y gasolina anteriores del mismo garaje. Garaje del 875 California (antes Crest Garage, luego Rolls Garage). letrero oscuro #2b2b2b con letras claras. mayúsculas. Luz: neón probable, no comprobado.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Foto de principios de los cincuenta, cruce de Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crest1950suse.jpg",
+    "ano": 1952,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Foto en color de c. 1950 (coches de la época; año aproximado) mirando al este en Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1950,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Foto en blanco y negro de los años 40 (año aproximado) del garaje desde Powell",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1945,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "CHEVRON / GAS STATION // CREST GARAGE",
+  "colores": "letrero oscuro #2b2b2b con letras claras",
+  "letra": "mayúsculas",
+  "luz": "neón probable, no comprobado",
+  "altura_m": 7.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1945,
+  "ultimo_ano": 1952,
+  "edificio": "Garaje del 875 California (antes Crest Garage, luego Rolls Garage)",
+  "fachada": "California",
+  "s": 325.0,
+  "t": -12.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Comprobación: Texto literal en la diapositiva. El año 1952 es aproximado (el pie dice «comienzos de los cincuenta»). Repetido con RT-005 y RT-007.",
+  "ids_origen": [
+   "RP-007",
+   "RT-005",
+   "RT-007"
+  ]
+ },
+ {
+  "id": "RO-058",
+  "tipo": "rotulo",
+  "nombre": "MOHAWK: El «indio»: gasolina Mohawk vendida en el garaje",
+  "x": 35.8,
+  "y": -2.0,
+  "alto_m": 1.6,
+  "ancho_m": 1.6,
+  "giro": 99.4,
+  "descripcion": "El «indio»: gasolina Mohawk vendida en el garaje. Garaje del 875 California (antes Crest Garage, luego Rolls Garage). aro exterior blanco, corona roja #b3242b con letras blancas, centro blanco con cabeza de indio roja y negra mirando a la izquierda. palo seco en arco: MOHAWK arriba, GASOLINE abajo. Luz: no se sabe.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Vista desde Powell hacia el este publicada por Minerva en 1977 (la toma parece anterior a 1967)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalifoneuse.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "MOHAWK / GASOLINE",
+  "colores": "aro exterior blanco, corona roja #b3242b con letras blancas, centro blanco con cabeza de indio roja y negra mirando a la izquierda",
+  "letra": "palo seco en arco: MOHAWK arriba, GASOLINE abajo",
+  "luz": "no se sabe",
+  "altura_m": 4.5,
+  "colocacion": "perpendicular",
+  "primer_ano": 1965,
+  "ultimo_ano": 1967,
+  "edificio": "Garaje del 875 California (antes Crest Garage, luego Rolls Garage)",
+  "fachada": "California",
+  "s": 325.0,
+  "t": -12.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Año de la foto aproximado (c. 1965). talleres.json decía que el indio no se había encontrado: está aquí. Comprobación: Disco «MOHAWK / GASOLINE» con cabeza de indio de perfil, leído al máximo tamaño: es «el indio» que pidió el usuario, en el mismo garaje del 875. El año 1977 no es el de la foto: es el de la edición (Minerva S.A.); el tranvía de Jim Beam, la falta del 555 California y una foto de OpenSFHistory de 1965 (vista solo en el resumen de una búsqueda) apuntan a mediados de los sesenta.",
+  "ids_origen": [
+   "RP-006"
+  ]
+ },
+ {
+  "id": "RO-059",
+  "tipo": "otro",
+  "nombre": "Planta baja del garaje en 1963: muro blanco con cornisa y plaquetas naranjas, cuatro ventanas altas de lamas y",
+  "x": 37.68,
+  "y": -1.36,
+  "alto_m": 8.0,
+  "ancho_m": 21.9,
+  "giro": 9.4,
+  "descripcion": "Planta baja del garaje en 1963: muro blanco con cornisa y plaquetas naranjas, cuatro ventanas altas de lamas y puerta de coches al oeste. Garaje de dos plantas, 875 California. muro #e8e8ea, remate #c4612f, huecos #3a3a3a. sin letras legibles. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fotograma de Good Neighbor Sam (rodada en 1963, estrenada en 1964): el Thunderbird gira en Powell ante el garaje",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1963,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "",
+  "colores": "muro #e8e8ea, remate #c4612f, huecos #3a3a3a",
+  "letra": "sin letras legibles",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1963,
+  "ultimo_ano": 1963,
+  "edificio": "Garaje de dos plantas, 875 California",
+  "fachada": "California",
+  "s": 327.0,
+  "t": -11.7,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": true,
+  "nota": "En 2016 seguía el volumen, pintado ocre. Cómo estaba pintado en 1980 no se ha visto de cerca.",
+  "ids_origen": [
+   "RT-011"
+  ]
+ },
+ {
+  "id": "RO-060",
+  "tipo": "rotulo",
+  "nombre": "PARKING: Flecha de aparcamiento del Rolls Garage",
+  "x": 37.9,
+  "y": -2.7,
+  "alto_m": 1.0,
+  "ancho_m": 3.4,
+  "giro": 99.4,
+  "descripcion": "Flecha de aparcamiento del Rolls Garage. Garaje del 875 California (antes Crest Garage, luego Rolls Garage). fondo crema #efe6cc, letras y borde rojos #b5332a. mayúsculas gruesas de palo seco dentro de una flecha inclinada que apunta abajo a la derecha. Luz: tubos o bombillas, no comprobado.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "California desde Powell, 1961",
+    "url": "https://sfinfilm.com/wp-content/uploads/2020/07/crestuse.jpg",
+    "ano": 1961,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Fotograma de Good Neighbor Sam (1964)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestflyingause.jpg",
+    "ano": 1964,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Vista desde Powell hacia el este publicada por Minerva en 1977 (la toma parece anterior a 1967)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalifoneuse.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Fotograma de la serie Ironside (1968), California hacia el este desde cerca de Mason",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestironsideuse.jpg",
+    "ano": 1968,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Diapositiva de 1961 bajando California desde Powell (montaje antes/después)",
+    "url": "https://sfinfilm.com/2020/07/23/from-the-ferry-to-van-ness/",
+    "ano": 1961,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Fotograma de Good Neighbor Sam (rodada en 1963, estrenada en 1964): el Thunderbird gira en Powell ante el garaje",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1963,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Fotograma de la serie Ironside (episodio de 1967-68): California abajo desde delante del Fairmont",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1967,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "PARKING",
+  "colores": "fondo crema #efe6cc, letras y borde rojos #b5332a",
+  "letra": "mayúsculas gruesas de palo seco dentro de una flecha inclinada que apunta abajo a la derecha",
+  "luz": "tubos o bombillas, no comprobado",
+  "altura_m": 8.3,
+  "colocacion": "perpendicular",
+  "primer_ano": 1961,
+  "ultimo_ano": 1968,
+  "edificio": "Garaje del 875 California (antes Crest Garage, luego Rolls Garage)",
+  "fachada": "California",
+  "s": 327.0,
+  "t": -13.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Ya no está en la HAER de 1981. Comprobación: Flecha crema con PARKING en rojo. Misma corrección de fecha que RP-003. Repetido con RT-003.",
+  "ids_origen": [
+   "RP-004",
+   "RT-003"
+  ]
+ },
+ {
+  "id": "RO-061",
+  "tipo": "rotulo",
+  "nombre": "ROLLS: Letrero amarillo en la azotea del garaje",
+  "x": 38.1,
+  "y": -3.6,
+  "alto_m": 1.3,
+  "ancho_m": 2.6,
+  "giro": 9.4,
+  "descripcion": "Letrero amarillo en la azotea del garaje. Garaje del 875 California (antes Crest Garage, luego Rolls Garage). fondo amarillo #e9d21f, letras negras #141414. mayúsculas de palo seco muy gruesas, dos líneas. Luz: no se sabe.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "California desde Powell, 1961",
+    "url": "https://sfinfilm.com/wp-content/uploads/2020/07/crestuse.jpg",
+    "ano": 1961,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Fotograma de Good Neighbor Sam (1964)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestflyingause.jpg",
+    "ano": 1964,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Vista desde Powell hacia el este publicada por Minerva en 1977 (la toma parece anterior a 1967)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalifoneuse.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Fotograma de la serie Ironside (1968), California hacia el este desde cerca de Mason",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestironsideuse.jpg",
+    "ano": 1968,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Diapositiva de 1961 bajando California desde Powell (montaje antes/después)",
+    "url": "https://sfinfilm.com/2020/07/23/from-the-ferry-to-van-ness/",
+    "ano": 1961,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Fotograma de Good Neighbor Sam (rodada en 1963, estrenada en 1964): el Thunderbird gira en Powell ante el garaje",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1963,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   },
+   {
+    "que": "Fotograma de la serie Ironside (episodio de 1967-68): California abajo desde delante del Fairmont",
+    "url": "https://sfinfilm.com/2018/02/01/the-old-crest-garage/",
+    "ano": 1967,
+    "licencia": "con derechos (solo mirada, no copiada)"
+   }
+  ],
+  "texto": "ROLLS / GARAGE",
+  "colores": "fondo amarillo #e9d21f, letras negras #141414",
+  "letra": "mayúsculas de palo seco muy gruesas, dos líneas",
+  "luz": "no se sabe",
+  "altura_m": 9.5,
+  "colocacion": "azotea",
+  "primer_ano": 1961,
+  "ultimo_ano": 1968,
+  "edificio": "Garaje del 875 California (antes Crest Garage, luego Rolls Garage)",
+  "fachada": "California",
+  "s": 327.1,
+  "t": -14.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "En la HAER de 1981 la azotea ya está limpia. Debajo, un segundo letrero rojo pequeño «ROLLS GARAGE» (letras blancas). Comprobación: ROLLS GARAGE literal, amarillo con letras negras, y debajo otra placa roja pequeña «ROLLS GARAGE». La foto fechada «1977» es en realidad de los sesenta: no vale como prueba de 1977. Repetido con RT-002 y RT-004.",
+  "ids_origen": [
+   "RP-003",
+   "RT-002",
+   "RT-004"
+  ]
+ },
+ {
+  "id": "RO-062",
+  "tipo": "marquesina",
+  "nombre": "OPEN: Pancarta de la residencia San Francisco Residence Club colgada de una escalera de incendios",
+  "x": 71.32,
+  "y": 2.85,
+  "alto_m": 1.4,
+  "ancho_m": 2.2,
+  "giro": 9.4,
+  "descripcion": "Pancarta de la residencia San Francisco Residence Club colgada de una escalera de incendios. 851 California (San Francisco Residence Club). fondo blanco, OPEN y teléfono en rojo #c0392b, resto en negro. palo seco; OPEN grande arriba. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "ano": 1977,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "OPEN / SAN FRANCISCO / RESIDENCE CLUB / ... / Ph. 999-0000",
+  "colores": "fondo blanco, OPEN y teléfono en rojo #c0392b, resto en negro",
+  "letra": "palo seco; OPEN grande arriba",
+  "luz": "sin luz",
+  "altura_m": 9.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "edificio": "851 California (San Francisco Residence Club)",
+  "fachada": "California",
+  "s": 360.9,
+  "t": -13.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.9,
+  "sin_verificar": false,
+  "nota": "No reproducir el número de teléfono real en el juego: poner uno del rango 999. Comprobación: Se lee «OPEN / SAN FRANCISCO / RESIDENCE CLUB / ... / Ph. 999-0000» en la escalera de incendios al este de la garita, que corresponde al 851 de California. El año de la foto no está confirmado. El teléfono real del cartel se ha cambiado por uno de relleno (999).",
+  "ids_origen": [
+   "RP-009"
+  ]
+ },
+ {
+  "id": "RO-063",
+  "tipo": "rotulo",
+  "nombre": "Rótulo de un negocio en la planta baja de una casa de miradores, acera norte entre Powell y Stockton, junto a ",
+  "x": 76.24,
+  "y": 29.03,
+  "alto_m": 1.4,
+  "ancho_m": 0.8,
+  "giro": 9.4,
+  "descripcion": "Rótulo de un negocio en la planta baja de una casa de miradores, acera norte entre Powell y Stockton, junto a Joice. casa junto a Joice Street. tablero negro #111111 con óvalo blanco #f2f2ee. no se lee. Luz: no se sabe.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "California con Joice, octubre de 1974",
+    "url": "https://sfmemory.org/Display/sfm005-01298",
+    "ano": 1974,
+    "licencia": "con derechos, solo se cita"
+   }
+  ],
+  "texto": "(óvalo blanco con letras pequeñas ilegibles y un adorno negro)",
+  "colores": "tablero negro #111111 con óvalo blanco #f2f2ee",
+  "letra": "no se lee",
+  "luz": "no se sabe",
+  "altura_m": 2.5,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "casa junto a Joice Street",
+  "fachada": "California",
+  "s": 370.0,
+  "t": 12.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Puede estar ya apuntado en la zona «medio».",
+  "ids_origen": [
+   "RV1-007"
+  ]
+ },
+ {
+  "id": "RO-064",
+  "tipo": "rotulo",
+  "nombre": "COGSWELL: Cogswell College: letras en vertical en el chaflán oeste del edificio",
+  "x": 166.61,
+  "y": 19.19,
+  "alto_m": 13.0,
+  "ancho_m": 1.5,
+  "giro": 99.4,
+  "descripcion": "Cogswell College: letras en vertical en el chaflán oeste del edificio. 600 Stockton (antes Metropolitan Life; en 1980 Cogswell College). letras oscuras #3b3a38 sobre piedra crema #e4ddcc. romana de imprenta (con remates), una letra por renglón; COLLEGE y Est 1887 en horizontal debajo, más pequeñas. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HAER CA-12-4, California hacia el este (copia en referencia/powell_stockton)",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "texto": "COGSWELL / COLLEGE / Est 1887",
+  "colores": "letras oscuras #3b3a38 sobre piedra crema #e4ddcc",
+  "letra": "romana de imprenta (con remates), una letra por renglón; COLLEGE y Est 1887 en horizontal debajo, más pequeñas",
+  "luz": "sin luz",
+  "altura_m": 7.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "edificio": "600 Stockton (antes Metropolitan Life; en 1980 Cogswell College)",
+  "fachada": "testero oeste de 600 Stockton (mira a Stockton)",
+  "s": 457.6,
+  "t": -12.4,
+  "repite_a": "CA-ROT-002",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 8.6,
+  "sin_verificar": false,
+  "nota": "Según una búsqueda, el colegio se instaló aquí en 1974. Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: «COGSWELL / COLLEGE / Est.1887» literal en la HAER de 1981, en el testero oeste de 600 Stockton (la huella va de s=449 a 540). Repetido con RP-026.",
+  "ids_origen": [
+   "RM-013",
+   "RP-026"
+  ]
+ },
+ {
+  "id": "RO-065",
+  "tipo": "rotulo",
+  "nombre": "(emblema) BLUE SHIELD: Blue Shield of California: banderola vertical con su emblema en lo alto",
+  "x": 220.97,
+  "y": 54.78,
+  "alto_m": 10.0,
+  "ancho_m": 0.9,
+  "giro": 99.4,
+  "descripcion": "Blue Shield of California: banderola vertical con su emblema en lo alto. 720-726 California. en blanco y negro: fondo claro, letras oscuras. mayúsculas palo seco apiladas; emblema en V arriba. Luz: no se sabe.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "SFMTA M1876_18, 26 de julio de 1974: California hacia el oeste con el Sing Chong",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_18.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   }
+  ],
+  "texto": "(emblema) BLUE SHIELD",
+  "colores": "en blanco y negro: fondo claro, letras oscuras",
+  "letra": "mayúsculas palo seco apiladas; emblema en V arriba",
+  "luz": "no se sabe",
+  "altura_m": 14.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "720-726 California",
+  "fachada": "California",
+  "s": 517.0,
+  "t": 13.8,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "La atribución al número 720 sale de la altura y de un resumen de búsqueda sobre OpenSFHistory wnp25.11376 (no abierta). Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: «BLUE SHIELD» vertical con emblema leído en SFMTA 1974.",
+  "ids_origen": [
+   "RM-014"
+  ]
+ },
+ {
+  "id": "RO-066",
+  "tipo": "rotulo",
+  "nombre": "TOW AWAY: Señal de prohibido parar en la acera norte, cerca de Grant",
+  "x": 234.42,
+  "y": 53.15,
+  "alto_m": 0.9,
+  "ancho_m": 0.6,
+  "giro": 9.4,
+  "descripcion": "Señal de prohibido parar en la acera norte, cerca de Grant. acera norte de California junto al Sing Chong. blanco #eeeeee con letras oscuras. señalización palo seco. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "California hacia el este, hacia 1960",
+    "url": "https://sfmemory.org/Display/sfm003-00408",
+    "ano": 1960,
+    "licencia": "con derechos, solo se cita"
+   }
+  ],
+  "texto": "TOW AWAY / ZONE / NO STOPPING / (horario en letra pequeña)",
+  "colores": "blanco #eeeeee con letras oscuras",
+  "letra": "señalización palo seco",
+  "luz": "sin luz",
+  "altura_m": 3.0,
+  "colocacion": "poste",
+  "primer_ano": 1960,
+  "ultimo_ano": 1960,
+  "edificio": "acera norte de California junto al Sing Chong",
+  "fachada": "California",
+  "s": 530.0,
+  "t": 10.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición estimada.",
+  "ids_origen": [
+   "RV1-006"
+  ]
+ },
+ {
+  "id": "RO-067",
+  "tipo": "rotulo",
+  "nombre": "(cara en blanco, ilegible): Cartel cuadrado saliente junto a la boca de garaje",
+  "x": 238.83,
+  "y": 32.6,
+  "alto_m": 1.0,
+  "ancho_m": 1.0,
+  "giro": 99.4,
+  "descripcion": "Cartel cuadrado saliente junto a la boca de garaje. 600 Stockton (antes Metropolitan Life; en 1980 Cogswell College), cuerpo bajo del garaje. blanco #e9e7e2, marco gris. ilegible. Luz: no se sabe.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Yolanl, esquina de Grant con California mirando al oeste, 26 de junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Foto de Rie Dannenburg, California con Grant, 26/06/1982 (referencia/stockton_grant)",
+    "url": "referencia/stockton_grant/indice.json",
+    "ano": 1982,
+    "licencia": "la del indice.json"
+   },
+   {
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "ano": 1983,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "(cara en blanco, ilegible)",
+  "colores": "blanco #e9e7e2, marco gris",
+  "letra": "ilegible",
+  "luz": "no se sabe",
+  "altura_m": 4.5,
+  "colocacion": "perpendicular",
+  "primer_ano": 1982,
+  "ultimo_ano": 1983,
+  "edificio": "600 Stockton (antes Metropolitan Life; en 1980 Cogswell College), cuerpo bajo del garaje",
+  "fachada": "California",
+  "s": 531.0,
+  "t": -11.0,
+  "repite_a": "SG-019",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: Cartel cuadrado sin texto legible; repetido con RP-023.",
+  "ids_origen": [
+   "RM-011",
+   "RP-023"
+  ]
+ },
+ {
+  "id": "RO-068",
+  "tipo": "otro",
+  "nombre": "Boca de garaje alta en muro blanco de bandas horizontales, con balaustrada encima y un letrero pequeño dentro",
+  "x": 245.56,
+  "y": 28.83,
+  "alto_m": 5.0,
+  "ancho_m": 7.0,
+  "giro": 9.4,
+  "descripcion": "Boca de garaje alta en muro blanco de bandas horizontales, con balaustrada encima y un letrero pequeño dentro. 600 Stockton (antes Metropolitan Life; en 1980 Cogswell College). blanco roto #e6e1d6, hueco casi negro. sin letras legibles. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Yolanl, esquina de Grant con California mirando al oeste, 26 de junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ],
+  "texto": "",
+  "colores": "blanco roto #e6e1d6, hueco casi negro",
+  "letra": "sin letras legibles",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1982,
+  "ultimo_ano": 1982,
+  "edificio": "600 Stockton (antes Metropolitan Life; en 1980 Cogswell College)",
+  "fachada": "California",
+  "s": 537.0,
+  "t": -15.8,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 4.6,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: Boca de garaje visible en 1982.",
+  "ids_origen": [
+   "RM-012"
+  ]
+ },
+ {
+  "id": "RO-069",
+  "tipo": "rotulo",
+  "nombre": "(placa blanca cuadrada, sin texto legible): Cartel en la esquina del portal del garaje junto al Sing Fat",
+  "x": 251.4,
+  "y": 34.6,
+  "alto_m": 1.0,
+  "ancho_m": 1.0,
+  "giro": 99.4,
+  "descripcion": "Cartel en la esquina del portal del garaje junto al Sing Fat. garaje de 600 Stockton. blanco #e8e4dc. no se lee. Luz: no se sabe.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Julio de 1982, desde la esquina de Grant",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ],
+  "texto": "(placa blanca cuadrada, sin texto legible)",
+  "colores": "blanco #e8e4dc",
+  "letra": "no se lee",
+  "luz": "no se sabe",
+  "altura_m": 4.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1982,
+  "ultimo_ano": 1982,
+  "edificio": "garaje de 600 Stockton",
+  "fachada": "California",
+  "s": 543.7,
+  "t": -11.1,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 3.7,
+  "sin_verificar": false,
+  "nota": "Posición estimada.",
+  "ids_origen": [
+   "RV1-008"
+  ]
+ },
+ {
+  "id": "RO-070",
+  "tipo": "rotulo",
+  "nombre": "Anuncio pintado en la medianera oeste del Sing Fat (la casa Sing Fat y su sucursal de Los Ángeles)",
+  "x": 253.29,
+  "y": 25.85,
+  "alto_m": 4.0,
+  "ancho_m": 9.0,
+  "giro": 99.4,
+  "descripcion": "Anuncio pintado en la medianera oeste del Sing Fat (la casa Sing Fat y su sucursal de Los Ángeles). Sing Fat, 717-719 California / 555-597 Grant (esquina suroeste). ladrillo con fondo oscuro, letras blancas gastadas, placa clara. mayúsculas enormes de palo; placa con contorno ondulado. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "anuncio entonces nítido (sfmemory sfm003-00408)",
+    "url": "https://sfmemory.org/Display/sfm003-00408",
+    "ano": 1960,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "se sigue leyendo 'SING' muy gastado (5778_Sing_Fat_Reverse)",
+    "url": "https://commons.wikimedia.org/w/index.php?search=Sing+Fat+Reverse",
+    "ano": 2019,
+    "licencia": "CC BY-SA 2.0"
+   }
+  ],
+  "texto": "SING [FAT CO.] / THE FA[...] ; placa: BRANCH / 550 / South Broadway",
+  "colores": "ladrillo con fondo oscuro, letras blancas gastadas, placa clara",
+  "letra": "mayúsculas enormes de palo; placa con contorno ondulado",
+  "luz": "sin luz",
+  "altura_m": 12.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1960,
+  "ultimo_ano": 2019,
+  "edificio": "Sing Fat, 717-719 California / 555-597 Grant (esquina suroeste)",
+  "fachada": "medianera oeste, sobre el garaje de 600 Stockton",
+  "s": 544.2,
+  "t": -20.0,
+  "repite_a": "SG-022",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.8,
+  "sin_verificar": false,
+  "nota": "Estaba antes y después de 1980. Puede coincidir con la zona stockton_grant. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Anuncio y placa «BRANCH / 550 / South Broadway» legibles hacia 1960; «SING» aún se ve en la foto moderna.",
+  "ids_origen": [
+   "RG-014"
+  ]
+ },
+ {
+  "id": "RO-071",
+  "tipo": "rotulo",
+  "nombre": "yamato: Restaurante japonés Yamato",
+  "x": 258.5,
+  "y": 36.25,
+  "alto_m": 1.4,
+  "ancho_m": 1.2,
+  "giro": 99.4,
+  "descripcion": "Restaurante japonés Yamato. Edificio junto a Grant, acera sur (subiendo hacia Stockton). fondo rojo anaranjado #d8361c, letras negras, travesaños oscuros arriba como un torii. minúsculas gruesas redondeadas para el nombre, subtítulos en mayúsculas pequeñas. Luz: no se sabe.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Foto de Rie Dannenburg, California con Grant, 26/06/1982 (referencia/stockton_grant)",
+    "url": "referencia/stockton_grant/indice.json",
+    "ano": 1982,
+    "licencia": "la del indice.json"
+   },
+   {
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "ano": 1983,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Yolanl, esquina de Grant con California mirando al oeste, 26 de junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ],
+  "texto": "yamato / JAPANESE RESTAURANT / & sushi bar",
+  "colores": "fondo rojo anaranjado #d8361c, letras negras, travesaños oscuros arriba como un torii",
+  "letra": "minúsculas gruesas redondeadas para el nombre, subtítulos en mayúsculas pequeñas",
+  "luz": "no se sabe",
+  "altura_m": 4.5,
+  "colocacion": "perpendicular",
+  "primer_ano": 1982,
+  "ultimo_ano": 1983,
+  "edificio": "Edificio junto a Grant, acera sur (subiendo hacia Stockton)",
+  "fachada": "California",
+  "s": 551.0,
+  "t": -10.6,
+  "repite_a": "SG-021",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "La última línea se lee a medias. Comprobación: Literal en 1983 (minúsculas) y misma banderola en 1982. Repetido con RM-009.",
+  "ids_origen": [
+   "RP-022",
+   "RM-009"
+  ]
+ },
+ {
+  "id": "RO-072",
+  "tipo": "rotulo",
+  "nombre": "Trade Mark (con medallón): Emblema de la Sing Chong en los frentes altos",
+  "x": 261.7,
+  "y": 59.7,
+  "alto_m": 2.6,
+  "ancho_m": 2.6,
+  "giro": 9.4,
+  "descripcion": "Emblema de la Sing Chong en los frentes altos. Sing Chong, 601-615 Grant / 718 California (esquina noroeste). medallón dorado #c9a23c, letras oscuras. gótica inglesa; medallón redondo calado. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "dos frentes con 'Trade Mark' y medallón (sfmemory sfm003-00405)",
+    "url": "https://sfmemory.org/Display/sfm003-00405",
+    "ano": 1972,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "frente de la torre (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "SFMTA M1876_18, 26 de julio de 1974: California hacia el oeste con el Sing Chong",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_18.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   },
+   {
+    "que": "Charles Cushman, Grant hacia el norte desde California (la ficha dice 1952)",
+    "url": "https://commons.wikimedia.org/wiki/File:View_north_past_intersectionof_Grant_Ave._and_California_St._San_Francisco._(4158700148).jpg",
+    "ano": 1952,
+    "licencia": "CC BY 2.0"
+   }
+  ],
+  "texto": "Trade Mark (con medallón)",
+  "colores": "medallón dorado #c9a23c, letras oscuras",
+  "letra": "gótica inglesa; medallón redondo calado",
+  "luz": "sin luz",
+  "altura_m": 15.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1952,
+  "ultimo_ano": 1974,
+  "edificio": "Sing Chong, 601-615 Grant / 718 California (esquina noroeste)",
+  "fachada": "California y Grant",
+  "s": 558.0,
+  "t": 12.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Sigue hoy (medallones), así que estaba en 1980. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: «Trade Mark» con medallón en 1966 y 1972, y hoy.",
+  "ids_origen": [
+   "RG-006",
+   "RM-005"
+  ]
+ },
+ {
+  "id": "RO-073",
+  "tipo": "marquesina",
+  "nombre": "Toldo o visera clara sobre la puerta",
+  "x": 265.18,
+  "y": 38.78,
+  "alto_m": 0.9,
+  "ancho_m": 4.0,
+  "giro": 9.4,
+  "descripcion": "Toldo o visera clara sobre la puerta. 717-719 California (acera sur, junto a Grant). crema #eee6d2. sin texto visible. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Yolanl, esquina de Grant con California mirando al oeste, 26 de junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   }
+  ],
+  "texto": "",
+  "colores": "crema #eee6d2",
+  "letra": "sin texto visible",
+  "luz": "sin luz",
+  "altura_m": 3.0,
+  "colocacion": "toldo",
+  "primer_ano": 1982,
+  "ultimo_ano": 1982,
+  "edificio": "717-719 California (acera sur, junto a Grant)",
+  "fachada": "California",
+  "s": 558.0,
+  "t": -9.2,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": true,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella del edificio.",
+  "ids_origen": [
+   "RM-010"
+  ]
+ },
+ {
+  "id": "RO-074",
+  "tipo": "marquesina",
+  "nombre": "Toldo largo del comedor",
+  "x": 267.6,
+  "y": 60.7,
+  "alto_m": 1.4,
+  "ancho_m": 9.0,
+  "giro": 9.4,
+  "descripcion": "Toldo largo del comedor. Sing Chong, 601-615 Grant / 718 California (esquina noroeste). lona roja, letras blancas, borde festoneado. mayúsculas; sello cuadrado con sinogramas. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "toldo sobre el ventanal corrido (sfmemory sfm003-00405)",
+    "url": "https://sfmemory.org/Display/sfm003-00405",
+    "ano": 1972,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "toldillo rojo 'CATHAY HOUSE' junto a la esquina (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "CATHAY HOUSE / RESTAURANT · COCKTAILS (con sinogramas a la izquierda)",
+  "colores": "lona roja, letras blancas, borde festoneado",
+  "letra": "mayúsculas; sello cuadrado con sinogramas",
+  "luz": "sin luz",
+  "altura_m": 4.6,
+  "colocacion": "toldo",
+  "primer_ano": 1966,
+  "ultimo_ano": 1972,
+  "edificio": "Sing Chong, 601-615 Grant / 718 California (esquina noroeste)",
+  "fachada": "California",
+  "s": 564.0,
+  "t": 12.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Toldo con «CATHAY HOUSE» legible hacia 1972; la línea pequeña no.",
+  "ids_origen": [
+   "RG-003"
+  ]
+ },
+ {
+  "id": "RO-075",
+  "tipo": "rotulo",
+  "nombre": "ORIENTAL CURIOS.: Bazar de la planta baja de la esquina",
+  "x": 274.5,
+  "y": 61.8,
+  "alto_m": 0.7,
+  "ancho_m": 4.0,
+  "giro": 9.4,
+  "descripcion": "Bazar de la planta baja de la esquina. Sing Chong, 601-615 Grant / 718 California (esquina noroeste). banda verde oscuro #2f3d35, letras doradas. mayúsculas sencillas. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "banda sobre los escaparates (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "ORIENTAL CURIOS.",
+  "colores": "banda verde oscuro #2f3d35, letras doradas",
+  "letra": "mayúsculas sencillas",
+  "luz": "sin luz",
+  "altura_m": 3.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1966,
+  "ultimo_ano": 1966,
+  "edificio": "Sing Chong, 601-615 Grant / 718 California (esquina noroeste)",
+  "fachada": "California, junto a Grant",
+  "s": 571.0,
+  "t": 12.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: «ORIENTAL CURIOS.» literal, 1966.",
+  "ids_origen": [
+   "RG-005"
+  ]
+ },
+ {
+  "id": "RO-076",
+  "tipo": "marquesina",
+  "nombre": "CATHAY HOUSE: Restaurante Cathay House",
+  "x": 275.5,
+  "y": 62.0,
+  "alto_m": 1.8,
+  "ancho_m": 2.2,
+  "giro": 9.4,
+  "descripcion": "Restaurante Cathay House. Sing Chong Building, esquina noroeste de Grant. rojo #9e3428, letras crema, emblema redondo arriba. mayúsculas. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "ano": 1983,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "toldo de capota sobre la puerta (sfmemory sfm003-00405)",
+    "url": "https://sfmemory.org/Display/sfm003-00405",
+    "ano": 1972,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "CATHAY HOUSE / (segunda línea ilegible)",
+  "colores": "rojo #9e3428, letras crema, emblema redondo arriba",
+  "letra": "mayúsculas",
+  "luz": "sin luz",
+  "altura_m": 3.5,
+  "colocacion": "toldo",
+  "primer_ano": 1972,
+  "ultimo_ano": 1983,
+  "edificio": "Sing Chong Building, esquina noroeste de Grant",
+  "fachada": "California",
+  "s": 572.0,
+  "t": 12.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Seguro el rótulo en 1983; su presencia en 1980 es deducción por continuidad. Comprobación: En la foto de 1983 se lee «CATHAY HOUSE» en un faldón rojo con emblema sobre la entrada de California; el restaurante existía desde antes de 1952. Sin foto de 1979-1981 que enseñe el faldón.",
+  "ids_origen": [
+   "RP-025",
+   "RG-002"
+  ]
+ },
+ {
+  "id": "RO-077",
+  "tipo": "rotulo",
+  "nombre": "COCKTAILS: Letrero del bar del Cathay House",
+  "x": 277.5,
+  "y": 62.3,
+  "alto_m": 0.6,
+  "ancho_m": 2.0,
+  "giro": 9.4,
+  "descripcion": "Letrero del bar del Cathay House. Sing Chong, 601-615 Grant / 718 California (esquina noroeste). blanco y rojo. letras de fantasía. Luz: neón probable.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "sobre el toldillo rojo (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "COCKTAILS",
+  "colores": "blanco y rojo",
+  "letra": "letras de fantasía",
+  "luz": "neón probable",
+  "altura_m": 5.2,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1966,
+  "ultimo_ano": 1966,
+  "edificio": "Sing Chong, 601-615 Grant / 718 California (esquina noroeste)",
+  "fachada": "esquina",
+  "s": 574.0,
+  "t": 12.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: «COCKTAILS» literal, 1966.",
+  "ids_origen": [
+   "RG-004"
+  ]
+ },
+ {
+  "id": "RO-078",
+  "tipo": "rotulo",
+  "nombre": "wax museum: Banderola vertical del museo de cera en la esquina (sustituye a la de Cathay House)",
+  "x": 279.1,
+  "y": 64.12,
+  "alto_m": 6.5,
+  "ancho_m": 0.8,
+  "giro": 99.4,
+  "descripcion": "Banderola vertical del museo de cera en la esquina (sustituye a la de Cathay House). Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California). en blanco y negro: fondo oscuro, letras claras. minúsculas blancas en vertical sobre fondo rojo. Luz: no se sabe (probable neón).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "SFMTA M1876_18, 26 de julio de 1974: California hacia el oeste con el Sing Chong",
+    "url": "https://www.sfmta.com/sites/default/files/imce-images/2018/m1876_18.jpg",
+    "ano": 1974,
+    "licencia": "con derechos (SFMTA), solo mirada"
+   },
+   {
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "ano": 1983,
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "que": "Yolanl, esquina de Grant con California mirando al oeste, 26 de junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "banderola grande en la fachada de Grant (sfmemory sfm003-00405)",
+    "url": "https://sfmemory.org/Display/sfm003-00405",
+    "ano": 1972,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "wax museum",
+  "colores": "en blanco y negro: fondo oscuro, letras claras",
+  "letra": "minúsculas blancas en vertical sobre fondo rojo",
+  "luz": "no se sabe (probable neón)",
+  "altura_m": 9.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1972,
+  "ultimo_ano": 1983,
+  "edificio": "Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California)",
+  "fachada": "California",
+  "s": 575.9,
+  "t": 13.5,
+  "repite_a": "SG-025",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 3.2,
+  "sin_verificar": false,
+  "nota": "En 1977 el museo seguía; falta ver la banderola en una foto de 1979 a 1982. Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: Banderola vertical leída en SFMTA 1974 y en una foto de 1983; en la de junio de 1982 asoma su extremo inferior (la «m» blanca sobre rojo de RM-008). Está de antes y de después de 1980.",
+  "ids_origen": [
+   "RM-004",
+   "RP-024",
+   "RM-008",
+   "RG-012",
+   "RG-007"
+  ]
+ },
+ {
+  "id": "RO-079",
+  "tipo": "rotulo",
+  "nombre": "IMPERIAL: Joyería y bazar Imperial",
+  "x": 275.9,
+  "y": 84.3,
+  "alto_m": 1.2,
+  "ancho_m": 2.5,
+  "giro": 9.4,
+  "descripcion": "Joyería y bazar Imperial. Grant, acera oeste junto al Sing Chong. fondo oscuro, neón rojo y blanco. mayúsculas de neón. Luz: neón rojo.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "letrero bajo la banderola (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "IMPERIAL / JEWELRY / ART GOODS",
+  "colores": "fondo oscuro, neón rojo y blanco",
+  "letra": "mayúsculas de neón",
+  "luz": "neón rojo",
+  "altura_m": 3.2,
+  "colocacion": "perpendicular",
+  "primer_ano": 1966,
+  "ultimo_ano": 1966,
+  "edificio": "Grant, acera oeste junto al Sing Chong",
+  "fachada": "Grant",
+  "s": 576.0,
+  "t": 34.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: En la foto de 1966 reducida no se lee «IMPERIAL» con seguridad.",
+  "ids_origen": [
+   "RG-016"
+  ]
+ },
+ {
+  "id": "RO-080",
+  "tipo": "quiosco",
+  "nombre": "máquinas expendedoras de periódicos (amarillas y una roja): Expendedores de prensa",
+  "x": 279.64,
+  "y": 61.64,
+  "alto_m": 1.2,
+  "ancho_m": 1.6,
+  "giro": 9.4,
+  "descripcion": "Expendedores de prensa. acera de la iglesia, esquina Grant. amarillo #e0b21c y rojo. cabeceras ilegibles. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "grupo en la esquina (sfmemory sfm005-01301)",
+    "url": "https://sfmemory.org/Display/sfm005-01301",
+    "ano": 1974,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "máquinas expendedoras de periódicos (amarillas y una roja)",
+  "colores": "amarillo #e0b21c y rojo",
+  "letra": "cabeceras ilegibles",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "poste",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "acera de la iglesia, esquina Grant",
+  "fachada": "California",
+  "s": 576.0,
+  "t": 11.0,
+  "repite_a": "CA-PER-004",
+  "sin_edificio": "mobiliario de acera",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Solo visto antes de 1979. No se leen las cabeceras. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Expendedoras amarillas y roja, 1974.",
+  "ids_origen": [
+   "RG-027"
+  ]
+ },
+ {
+  "id": "RO-081",
+  "tipo": "rotulo",
+  "nombre": "chinatown wax museum: Museo de cera de Chinatown: gran marquesina horizontal en minúsculas",
+  "x": 278.13,
+  "y": 71.53,
+  "alto_m": 1.1,
+  "ancho_m": 14.0,
+  "giro": 99.4,
+  "descripcion": "Museo de cera de Chinatown: gran marquesina horizontal en minúsculas. Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California). fondo rojo #b01c22, letras oscuras #3a1512 perfiladas de bombillas amarillas #f4c860, borde dorado. minúsculas redondas gruesas; hilera de bombillas siguiendo cada letra. Luz: bombillas.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fotograma de la película Chinatown Kid (1977): fachada a Grant del Sing Chong",
+    "url": "https://inthemoodforgwailo.blogspot.com/2010/06/chinatown-kid-1977-sf-film-locations.html",
+    "ano": 1977,
+    "licencia": "con derechos, solo mirada"
+   },
+   {
+    "que": "sobre la puerta, al pie de la banderola (sfmemory sfm003-00405)",
+    "url": "https://sfmemory.org/Display/sfm003-00405",
+    "ano": 1972,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "chinatown wax museum",
+  "colores": "fondo rojo #b01c22, letras oscuras #3a1512 perfiladas de bombillas amarillas #f4c860, borde dorado",
+  "letra": "minúsculas redondas gruesas; hilera de bombillas siguiendo cada letra",
+  "luz": "bombillas",
+  "altura_m": 4.2,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1972,
+  "ultimo_ano": 1977,
+  "edificio": "Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California)",
+  "fachada": "Grant",
+  "s": 576.1,
+  "t": 21.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Debajo: fila de cuadros enmarcados, puertas y escaparates con marcos de bombillas y pilares de azulejo rojo. Cierre en 1983 según una búsqueda, sin abrir la fuente. Posición y medidas estimadas sobre la foto y la huella del edificio.",
+  "ids_origen": [
+   "RM-001",
+   "RG-008"
+  ]
+ },
+ {
+  "id": "RO-082",
+  "tipo": "rotulo",
+  "nombre": "Cartel chino en la pilastra de la esquina",
+  "x": 279.54,
+  "y": 63.45,
+  "alto_m": 2.6,
+  "ancho_m": 0.5,
+  "giro": 99.4,
+  "descripcion": "Cartel chino en la pilastra de la esquina. Sing Chong, 601-615 Grant / 718 California (esquina noroeste). rojo #c8231e, caracteres dorados #d9a63a. sinogramas en columna. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "tira roja junto a la farola de dragón",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Fotograma de la película Chinatown Kid (1977): fachada a Grant del Sing Chong",
+    "url": "https://inthemoodforgwailo.blogspot.com/2010/06/chinatown-kid-1977-sf-film-locations.html",
+    "ano": 1977,
+    "licencia": "con derechos, solo mirada"
+   }
+  ],
+  "texto": "tira roja vertical con sinogramas dorados (empieza por 華際人文...)",
+  "colores": "rojo #c8231e, caracteres dorados #d9a63a",
+  "letra": "sinogramas en columna",
+  "luz": "sin luz",
+  "altura_m": 2.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1977,
+  "ultimo_ano": 1982,
+  "edificio": "Sing Chong, 601-615 Grant / 718 California (esquina noroeste)",
+  "fachada": "Grant, esquina",
+  "s": 576.2,
+  "t": 12.8,
+  "repite_a": "SG-027",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "La lectura de los caracteres no es segura. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Tira roja con caracteres dorados en la foto de julio de 1982.",
+  "ids_origen": [
+   "RG-010",
+   "RM-003"
+  ]
+ },
+ {
+  "id": "RO-083",
+  "tipo": "rotulo",
+  "nombre": "panel con una langosta roja: Panel figurativo de un restaurante de la esquina (nombre desconocido)",
+  "x": 279.45,
+  "y": 64.65,
+  "alto_m": 1.3,
+  "ancho_m": 1.1,
+  "giro": 9.4,
+  "descripcion": "Panel figurativo de un restaurante de la esquina (nombre desconocido). Sing Chong, 601-615 Grant / 718 California (esquina noroeste). fondo azul muy oscuro #14223a, langosta roja anaranjada #d9481f. dibujo, sin texto. Luz: no se sabe (podría ser neón).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "panel sobre la tira roja",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Fotograma de la película Chinatown Kid (1977): fachada a Grant del Sing Chong",
+    "url": "https://inthemoodforgwailo.blogspot.com/2010/06/chinatown-kid-1977-sf-film-locations.html",
+    "ano": 1977,
+    "licencia": "con derechos, solo mirada"
+   }
+  ],
+  "texto": "panel con una langosta roja",
+  "colores": "fondo azul muy oscuro #14223a, langosta roja anaranjada #d9481f",
+  "letra": "dibujo, sin texto",
+  "luz": "no se sabe (podría ser neón)",
+  "altura_m": 4.2,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1977,
+  "ultimo_ano": 1982,
+  "edificio": "Sing Chong, 601-615 Grant / 718 California (esquina noroeste)",
+  "fachada": "esquina California-Grant",
+  "s": 576.3,
+  "t": 14.0,
+  "repite_a": "SG-026",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Panel con langosta roja, julio de 1982.",
+  "ids_origen": [
+   "RG-011",
+   "RM-002"
+  ]
+ },
+ {
+  "id": "RO-084",
+  "tipo": "rotulo",
+  "nombre": "SING CHONG: Banderola vertical de la Sing Chong Co. en la fachada de Grant",
+  "x": 278.34,
+  "y": 72.58,
+  "alto_m": 6.0,
+  "ancho_m": 0.8,
+  "giro": 9.4,
+  "descripcion": "Banderola vertical de la Sing Chong Co. en la fachada de Grant. Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California). fondo claro, letras oscuras. mayúsculas apiladas. Luz: neón.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Charles Cushman, Grant hacia el norte desde California (la ficha dice 1952)",
+    "url": "https://commons.wikimedia.org/wiki/File:View_north_past_intersectionof_Grant_Ave._and_California_St._San_Francisco._(4158700148).jpg",
+    "ano": 1952,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "banderola roja tras la del Cathay House (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "SING CHONG",
+  "colores": "fondo claro, letras oscuras",
+  "letra": "mayúsculas apiladas",
+  "luz": "neón",
+  "altura_m": 8.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1952,
+  "ultimo_ano": 1966,
+  "edificio": "Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California)",
+  "fachada": "Grant",
+  "s": 576.5,
+  "t": 22.0,
+  "repite_a": "SG-029",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: Banderola «SING CHONG» vertical en Cushman.",
+  "ids_origen": [
+   "RM-007",
+   "RG-009"
+  ]
+ },
+ {
+  "id": "RO-085",
+  "tipo": "rotulo",
+  "nombre": "CATHAY HOUSE: Restaurante Cathay House (abierto desde 1939): gran banderola vertical de neón en la esquina",
+  "x": 279.97,
+  "y": 62.71,
+  "alto_m": 7.5,
+  "ancho_m": 1.0,
+  "giro": 99.4,
+  "descripcion": "Restaurante Cathay House (abierto desde 1939): gran banderola vertical de neón en la esquina. Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California). fondo crema #e8dfc4, letras rojas #c0261c. mayúsculas apiladas, palo seco estrecho. Luz: neón rojo.",
+  "en_1980": "no",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Charles Cushman, Grant hacia el norte desde California (la ficha dice 1952)",
+    "url": "https://commons.wikimedia.org/wiki/File:View_north_past_intersectionof_Grant_Ave._and_California_St._San_Francisco._(4158700148).jpg",
+    "ano": 1952,
+    "licencia": "CC BY 2.0"
+   },
+   {
+    "que": "banderola vertical completa en la esquina (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "la misma banderola, con el edificio andamiado (sfmemory sfm012-00356)",
+    "url": "https://sfmemory.org/Display/sfm012-00356",
+    "ano": 1956,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "CATHAY HOUSE",
+  "colores": "fondo crema #e8dfc4, letras rojas #c0261c",
+  "letra": "mayúsculas apiladas, palo seco estrecho",
+  "luz": "neón rojo",
+  "altura_m": 8.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1952,
+  "ultimo_ano": 1966,
+  "edificio": "Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California)",
+  "fachada": "California",
+  "s": 576.5,
+  "t": 12.0,
+  "repite_a": "SG-028",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "En 1974 en ese sitio se lee WAX MUSEUM. Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: Banderola vertical de neón «CATHAY HOUSE» literal en Cushman. La banderola no está en 1974, pero el restaurante seguía: ver RP-025.",
+  "ids_origen": [
+   "RM-006",
+   "RG-001"
+  ]
+ },
+ {
+  "id": "RO-086",
+  "tipo": "rotulo",
+  "nombre": "FAR EAST CAFE (se lee EAST: Banderola del Far East Cafe",
+  "x": 272.11,
+  "y": 112.09,
+  "alto_m": 5.0,
+  "ancho_m": 0.9,
+  "giro": 9.4,
+  "descripcion": "Banderola del Far East Cafe. 631 Grant Avenue. fondo crema, letras rojas. mayúsculas apiladas. Luz: neón probable.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "banderola blanca tras la de Sing Chong (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "Far East Cafe en el centro, según su pie (sfmemory sfm009-00049)",
+    "url": "https://sfmemory.org/Display/sfm009-00049",
+    "ano": 1946,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "FAR EAST CAFE (se lee EAST / CUISINE)",
+  "colores": "fondo crema, letras rojas",
+  "letra": "mayúsculas apiladas",
+  "luz": "neón probable",
+  "altura_m": 4.5,
+  "colocacion": "perpendicular",
+  "primer_ano": 1946,
+  "ultimo_ano": 1966,
+  "edificio": "631 Grant Avenue",
+  "fachada": "Grant, acera oeste",
+  "s": 576.8,
+  "t": 62.0,
+  "repite_a": "SG-030",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "El café seguía abierto en los 2000; el rótulo concreto no está comprobado en 1980. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: En 1966 solo se lee «EAST / CUIS...»; la atribución a Far East Cafe no sale de la foto.",
+  "ids_origen": [
+   "RG-015"
+  ]
+ },
+ {
+  "id": "RO-087",
+  "tipo": "rotulo",
+  "nombre": "NO: Cartel municipal en la farola de dragón",
+  "x": 280.5,
+  "y": 62.8,
+  "alto_m": 0.8,
+  "ancho_m": 0.6,
+  "giro": 99.4,
+  "descripcion": "Cartel municipal en la farola de dragón. farola de Grant con California. blanco, octógono azul #2b56a8. palo grueso. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "en la farola de la esquina (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "NO / LITTERING / PLEASE...",
+  "colores": "blanco, octógono azul #2b56a8",
+  "letra": "palo grueso",
+  "luz": "sin luz",
+  "altura_m": 2.6,
+  "colocacion": "poste",
+  "primer_ano": 1966,
+  "ultimo_ano": 1966,
+  "edificio": "farola de Grant con California",
+  "fachada": "Grant",
+  "s": 577.0,
+  "t": 12.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: El octógono azul de 1966 dice «NO LITTERING».",
+  "ids_origen": [
+   "RG-028"
+  ]
+ },
+ {
+  "id": "RO-088",
+  "tipo": "quiosco",
+  "nombre": "(tableros y cajas blancas sin texto legible): Caballete y expositores en la acera de la esquina",
+  "x": 281.37,
+  "y": 63.45,
+  "alto_m": 1.3,
+  "ancho_m": 1.2,
+  "giro": 99.4,
+  "descripcion": "Caballete y expositores en la acera de la esquina. Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California). blanco sucio. ilegible. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Yolanl, esquina de Grant con California mirando al oeste, 26 de junio de 1982",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Foto de Rie Dannenburg, California con Grant, 26/06/1982 (referencia/stockton_grant)",
+    "url": "referencia/stockton_grant/indice.json",
+    "ano": 1982,
+    "licencia": "la del indice.json"
+   }
+  ],
+  "texto": "(tableros y cajas blancas sin texto legible)",
+  "colores": "blanco sucio",
+  "letra": "ilegible",
+  "luz": "sin luz",
+  "altura_m": 0.0,
+  "colocacion": "poste",
+  "primer_ano": 1982,
+  "ultimo_ano": 1982,
+  "edificio": "Sing Chong Building, 601-615 Grant Ave (esquina noroeste con California)",
+  "fachada": "Grant",
+  "s": 578.0,
+  "t": 12.5,
+  "repite_a": null,
+  "sin_edificio": "mobiliario de acera",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella del edificio. Comprobación: Caballete blanco en la acera en 1982; es mobiliario de paso. Repetido con RP-020.",
+  "ids_origen": [
+   "RM-024",
+   "RP-020"
+  ]
+ },
+ {
+  "id": "RO-089",
+  "tipo": "rotulo",
+  "nombre": "GRANT: Placa de calle bilingüe",
+  "x": 282.19,
+  "y": 59.73,
+  "alto_m": 0.45,
+  "ancho_m": 1.0,
+  "giro": 99.4,
+  "descripcion": "Placa de calle bilingüe. esquina California-Grant. blanco, letras negras. mayúsculas; sinogramas debajo. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "placa legible en el poste del semáforo",
+    "url": "https://commons.wikimedia.org/wiki/File:1982-07_Californie,_USA_-_Rie_Dannenburg_Streets_of_San_Francisco.jpg",
+    "ano": 1982,
+    "licencia": "CC BY 4.0"
+   },
+   {
+    "que": "Foto de Rie Dannenburg, California con Grant, 26/06/1982 (referencia/stockton_grant)",
+    "url": "referencia/stockton_grant/indice.json",
+    "ano": 1982,
+    "licencia": "la del indice.json"
+   }
+  ],
+  "texto": "GRANT / 都板街",
+  "colores": "blanco, letras negras",
+  "letra": "mayúsculas; sinogramas debajo",
+  "luz": "sin luz",
+  "altura_m": 4.0,
+  "colocacion": "poste",
+  "primer_ano": 1982,
+  "ultimo_ano": 1982,
+  "edificio": "esquina California-Grant",
+  "fachada": "Grant",
+  "s": 578.2,
+  "t": 8.7,
+  "repite_a": "SG-042",
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Placa «GRANT» con la china debajo, julio de 1982.",
+  "ids_origen": [
+   "RG-025",
+   "RM-023",
+   "RP-021"
+  ]
+ },
+ {
+  "id": "RO-090",
+  "tipo": "rotulo",
+  "nombre": "CALIFORNIA (y número de manzana debajo): Placa de calle en el poste del semáforo",
+  "x": 282.22,
+  "y": 59.54,
+  "alto_m": 0.3,
+  "ancho_m": 0.9,
+  "giro": 9.4,
+  "descripcion": "Placa de calle en el poste del semáforo. esquina California-Grant noreste. blanco, letras negras. mayúsculas de señalización. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "placa en el poste frente a la iglesia (sfmemory sfm005-01301)",
+    "url": "https://sfmemory.org/Display/sfm005-01301",
+    "ano": 1974,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "CALIFORNIA (y número de manzana debajo)",
+  "colores": "blanco, letras negras",
+  "letra": "mayúsculas de señalización",
+  "luz": "sin luz",
+  "altura_m": 3.2,
+  "colocacion": "poste",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "esquina California-Grant noreste",
+  "fachada": "California",
+  "s": 578.2,
+  "t": 8.5,
+  "repite_a": "SG-043",
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Solo visto antes de 1979. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Placa «CALIFORNIA» en el poste, 1974.",
+  "ids_origen": [
+   "RG-024"
+  ]
+ },
+ {
+  "id": "RO-091",
+  "tipo": "rotulo",
+  "nombre": "sinogramas en vertical (rojo): Banderola china de Grant",
+  "x": 278.3,
+  "y": 131.4,
+  "alto_m": 4.0,
+  "ancho_m": 0.8,
+  "giro": 9.4,
+  "descripcion": "Banderola china de Grant. Grant Avenue, hacia Sacramento. rojo, caracteres blancos. sinogramas en columna. Luz: neón probable.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "banderola roja en el centro de la vista (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "sinogramas en vertical (rojo)",
+  "colores": "rojo, caracteres blancos",
+  "letra": "sinogramas en columna",
+  "luz": "neón probable",
+  "altura_m": 5.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1966,
+  "ultimo_ano": 1966,
+  "edificio": "Grant Avenue, hacia Sacramento",
+  "fachada": "Grant",
+  "s": 586.1,
+  "t": 80.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Caracteres rojos verticales al fondo, 1966, ilegibles.",
+  "ids_origen": [
+   "RG-017"
+  ]
+ },
+ {
+  "id": "RO-092",
+  "tipo": "rotulo",
+  "nombre": "ART GOODS: Bazar de la acera este de Grant",
+  "x": 280.9,
+  "y": 121.6,
+  "alto_m": 1.0,
+  "ancho_m": 2.5,
+  "giro": 9.4,
+  "descripcion": "Bazar de la acera este de Grant. Grant Avenue, detrás de Old St. Mary's. blanco con letras oscuras. mayúsculas. Luz: no se sabe.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "cartel blanco pasada la iglesia (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "ART GOODS",
+  "colores": "blanco con letras oscuras",
+  "letra": "mayúsculas",
+  "luz": "no se sabe",
+  "altura_m": 3.5,
+  "colocacion": "perpendicular",
+  "primer_ano": 1966,
+  "ultimo_ano": 1966,
+  "edificio": "Grant Avenue, detrás de Old St. Mary's",
+  "fachada": "Grant, acera este",
+  "s": 587.0,
+  "t": 69.9,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: «ART GOODS» al fondo, apenas legible.",
+  "ids_origen": [
+   "RG-018"
+  ]
+ },
+ {
+  "id": "RO-093",
+  "tipo": "rotulo",
+  "nombre": "PAULIST LIBRARY: Rótulo de la biblioteca paulista",
+  "x": 283.98,
+  "y": 108.98,
+  "alto_m": 0.8,
+  "ancho_m": 1.6,
+  "giro": 9.4,
+  "descripcion": "Rótulo de la biblioteca paulista. Old St. Mary's, 660 California. negro, letras blancas. mayúsculas condensadas. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "junto a la puerta lateral de Grant (sfmemory sfm008-00293)",
+    "url": "https://sfmemory.org/Display/sfm008-00293",
+    "ano": 1966,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "Charles Cushman, Grant hacia el norte desde California",
+    "url": "https://commons.wikimedia.org/wiki/File:North_on_Grant_Ave._from_California._San_Francisco._Chinatown._(4157858849).jpg",
+    "ano": 1952,
+    "licencia": "CC BY 2.0"
+   }
+  ],
+  "texto": "PAULIST LIBRARY / CATHOLIC INFORMATION",
+  "colores": "negro, letras blancas",
+  "letra": "mayúsculas condensadas",
+  "luz": "sin luz",
+  "altura_m": 3.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1952,
+  "ultimo_ano": 1966,
+  "edificio": "Old St. Mary's, 660 California",
+  "fachada": "Grant",
+  "s": 588.0,
+  "t": 57.0,
+  "repite_a": "IG-SM111",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Ya figura como IG-SM111. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: «PAULIST LIBRARY» legible en 1966; la segunda línea no.",
+  "ids_origen": [
+   "RG-019",
+   "RM-030"
+  ]
+ },
+ {
+  "id": "RO-094",
+  "tipo": "rotulo",
+  "nombre": "St. Mary's: Cartel de madera colgante del Old St. Mary's Center, con un medallón amarillo encima",
+  "x": 289.0,
+  "y": 78.4,
+  "alto_m": 0.8,
+  "ancho_m": 1.2,
+  "giro": 9.4,
+  "descripcion": "Cartel de madera colgante del Old St. Mary's Center, con un medallón amarillo encima. Old St. Mary's, 660 California. marrón #6b3f22, letras doradas; medallón amarillo. letra romana antigua. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "'St. Mary's CENTER' (sfmemory sfm008-00292)",
+    "url": "https://sfmemory.org/Display/sfm008-00292",
+    "ano": 1964,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "'Old St...' junto a la farola (sfmemory sfm005-01301)",
+    "url": "https://sfmemory.org/Display/sfm005-01301",
+    "ano": 1974,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "St. Mary's / CENTER",
+  "colores": "marrón #6b3f22, letras doradas; medallón amarillo",
+  "letra": "letra romana antigua",
+  "luz": "sin luz",
+  "altura_m": 3.0,
+  "colocacion": "perpendicular",
+  "primer_ano": 1964,
+  "ultimo_ano": 1974,
+  "edificio": "Old St. Mary's, 660 California",
+  "fachada": "Grant",
+  "s": 588.0,
+  "t": 26.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Solo visto antes de 1979. Visto en 1964 y 1974, antes; después no lo he comprobado. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: En 1964 se lee «...t. Mary's / ...ENTER»; en 1974 hay un tablero ilegible. «Old» no se ve en ninguna.",
+  "ids_origen": [
+   "RG-020"
+  ]
+ },
+ {
+  "id": "RO-095",
+  "tipo": "rotulo",
+  "nombre": "DON'T: Semáforo de peatones con letras",
+  "x": 291.9,
+  "y": 64.2,
+  "alto_m": 0.45,
+  "ancho_m": 0.45,
+  "giro": 99.4,
+  "descripcion": "Semáforo de peatones con letras. esquina California-Grant noreste. caja verde oscura, letras rojas-naranja. letras de rejilla. Luz: luz roja.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "encendido junto a la farola (sfmemory sfm005-01301)",
+    "url": "https://sfmemory.org/Display/sfm005-01301",
+    "ano": 1974,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "DON'T / WALK",
+  "colores": "caja verde oscura, letras rojas-naranja",
+  "letra": "letras de rejilla",
+  "luz": "luz roja",
+  "altura_m": 2.8,
+  "colocacion": "poste",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "esquina California-Grant noreste",
+  "fachada": "Grant",
+  "s": 588.5,
+  "t": 11.5,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Solo visto antes de 1979. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Señal peatonal luminosa roja en 1974.",
+  "ids_origen": [
+   "RG-026"
+  ]
+ },
+ {
+  "id": "RO-096",
+  "tipo": "rotulo",
+  "nombre": "tablón de horarios en marco oscuro con cruz: Tablón parroquial junto a la puerta",
+  "x": 294.4,
+  "y": 70.7,
+  "alto_m": 1.6,
+  "ancho_m": 1.0,
+  "giro": 9.4,
+  "descripcion": "Tablón parroquial junto a la puerta. Old St. Mary's, 660 California. negro y dorado, letras blancas. mayúsculas pequeñas. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "tablón a la izquierda del arco (sfmemory sfm005-01301)",
+    "url": "https://sfmemory.org/Display/sfm005-01301",
+    "ano": 1974,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "tablón de horarios en marco oscuro con cruz",
+  "colores": "negro y dorado, letras blancas",
+  "letra": "mayúsculas pequeñas",
+  "luz": "sin luz",
+  "altura_m": 1.5,
+  "colocacion": "poste",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "Old St. Mary's, 660 California",
+  "fachada": "California, junto a Grant",
+  "s": 592.0,
+  "t": 17.5,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Solo visto antes de 1979. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Tablón oscuro junto a la puerta, 1974.",
+  "ids_origen": [
+   "RG-023"
+  ]
+ },
+ {
+  "id": "RO-097",
+  "tipo": "vehiculo",
+  "nombre": "Yellow Cab: Taxi amarillo",
+  "x": 299.5,
+  "y": 57.8,
+  "alto_m": 1.4,
+  "ancho_m": 4.8,
+  "giro": 9.4,
+  "descripcion": "Taxi amarillo. calzada de California. amarillo #e3a81a, letras oscuras. cursiva en la puerta, piloto en el techo. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "taxi en primer plano (sfmemory sfm008-00292)",
+    "url": "https://sfmemory.org/Display/sfm008-00292",
+    "ano": 1964,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "taxi con piloto en el techo en la cresta de Powell-Stockton (HAER CA-12-4, referencia/powell_stockton)",
+    "url": "https://commons.wikimedia.org/w/index.php?search=HAER+CA-12-4",
+    "ano": 1981,
+    "licencia": "dominio público"
+   }
+  ],
+  "texto": "Yellow Cab",
+  "colores": "amarillo #e3a81a, letras oscuras",
+  "letra": "cursiva en la puerta, piloto en el techo",
+  "luz": "sin luz",
+  "altura_m": 1.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1964,
+  "ultimo_ano": 1981,
+  "edificio": "calzada de California",
+  "fachada": "California",
+  "s": 595.0,
+  "t": 4.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Solo visto antes de 1979. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Taxi «Yellow Cab» en 1964. En la HAER de 1981 hay taxis, pero no se lee la marca: esa cita no sirve.",
+  "ids_origen": [
+   "RG-031"
+  ]
+ },
+ {
+  "id": "RO-098",
+  "tipo": "vehiculo",
+  "nombre": "JACK DANIEL'S: Publicidad en el costado de los cable cars",
+  "x": 305.1,
+  "y": 54.7,
+  "alto_m": 0.6,
+  "ancho_m": 2.2,
+  "giro": 9.4,
+  "descripcion": "Publicidad en el costado de los cable cars. cable car n.º 49 en California. negro, letras blancas. 'JACK DANIEL'S' en serifa; lema en negrita. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "faldón del coche 49 ante la iglesia (sfmemory sfm008-00292)",
+    "url": "https://sfmemory.org/Display/sfm008-00292",
+    "ano": 1964,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "JACK DANIEL'S / long prized for its / sippin' smoothness",
+  "colores": "negro, letras blancas",
+  "letra": "'JACK DANIEL'S' en serifa; lema en negrita",
+  "luz": "sin luz",
+  "altura_m": 1.2,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1964,
+  "ultimo_ano": 1964,
+  "edificio": "cable car n.º 49 en California",
+  "fachada": "California",
+  "s": 600.0,
+  "t": -0.0,
+  "repite_a": null,
+  "sin_edificio": "vehículo en la calzada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Anuncio de temporada: es de 1964, no vale como el de 1980. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Literal en el coche 49, diciembre de 1964.",
+  "ids_origen": [
+   "RG-029"
+  ]
+ },
+ {
+  "id": "RO-099",
+  "tipo": "placa",
+  "nombre": "SON OBSERVE THE TIME: Inscripción bajo el reloj",
+  "x": 303.5,
+  "y": 72.43,
+  "alto_m": 1.1,
+  "ancho_m": 3.4,
+  "giro": 9.4,
+  "descripcion": "Inscripción bajo el reloj. Old St. Mary's, 660 California (torre). fondo negro, letras doradas. mayúsculas romanas. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "legible bajo el reloj (sfmemory sfm008-00292)",
+    "url": "https://sfmemory.org/Display/sfm008-00292",
+    "ano": 1964,
+    "licencia": "con derechos; solo mirada"
+   },
+   {
+    "que": "misma placa (sfmemory sfm005-01301)",
+    "url": "https://sfmemory.org/Display/sfm005-01301",
+    "ano": 1974,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "SON OBSERVE THE TIME / AND FLY FROM EVIL",
+  "colores": "fondo negro, letras doradas",
+  "letra": "mayúsculas romanas",
+  "luz": "sin luz",
+  "altura_m": 14.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1964,
+  "ultimo_ano": 1974,
+  "edificio": "Old St. Mary's, 660 California (torre)",
+  "fachada": "California",
+  "s": 601.3,
+  "t": 17.8,
+  "repite_a": "IG-SM093",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Ya figura como IG-SM093. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Placa de la torre en 1964 y 1974, y sigue hoy.",
+  "ids_origen": [
+   "RG-021"
+  ]
+ },
+ {
+  "id": "RO-100",
+  "tipo": "placa",
+  "nombre": "HAIL, FULL OF GRACE,: Inscripción sobre la puerta",
+  "x": 303.5,
+  "y": 72.43,
+  "alto_m": 1.2,
+  "ancho_m": 3.6,
+  "giro": 9.4,
+  "descripcion": "Inscripción sobre la puerta. Old St. Mary's, 660 California. piedra crema, letras oscuras. mayúsculas romanas. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "sobre el arco de entrada (sfmemory sfm008-00292)",
+    "url": "https://sfmemory.org/Display/sfm008-00292",
+    "ano": 1964,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "HAIL, FULL OF GRACE, / THE LORD IS WITH THEE (LUKE 1:28)",
+  "colores": "piedra crema, letras oscuras",
+  "letra": "mayúsculas romanas",
+  "luz": "sin luz",
+  "altura_m": 6.5,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1964,
+  "ultimo_ano": 1964,
+  "edificio": "Old St. Mary's, 660 California",
+  "fachada": "California",
+  "s": 601.3,
+  "t": 17.8,
+  "repite_a": "IG-SM095",
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Ya figura como IG-SM095. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Inscripción de la portada en 1964, de obra.",
+  "ids_origen": [
+   "RG-022"
+  ]
+ },
+ {
+  "id": "RO-101",
+  "tipo": "rotulo",
+  "nombre": "PRIV[ATE...] (cortado por los árboles): Letrero pintado en la trasera de un edificio que da a la plaza o a Qui",
+  "x": 322.79,
+  "y": 17.07,
+  "alto_m": 1.0,
+  "ancho_m": 1.5,
+  "giro": 99.4,
+  "descripcion": "Letrero pintado en la trasera de un edificio que da a la plaza o a Quincy. trasera detrás de la estatua. rojo oscuro, letras claras. mayúsculas. Luz: sin luz.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "tras el árbol, arriba a la izquierda (sfmemory sfm005-01302)",
+    "url": "https://sfmemory.org/Display/sfm005-01302",
+    "ano": 1974,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "PRIV[ATE...] (cortado por los árboles)",
+  "colores": "rojo oscuro, letras claras",
+  "letra": "mayúsculas",
+  "luz": "sin luz",
+  "altura_m": 9.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "trasera detrás de la estatua",
+  "fachada": "la que mira a la plaza",
+  "s": 611.3,
+  "t": -40.0,
+  "repite_a": null,
+  "sin_edificio": null,
+  "ajuste_a_huella_m": 3.3,
+  "sin_verificar": false,
+  "nota": "Solo visto antes de 1979. Edificio y posición sin confirmar. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: «PRIV...» en el ladrillo detrás de la estatua, 1974.",
+  "ids_origen": [
+   "RG-033"
+  ]
+ },
+ {
+  "id": "RO-102",
+  "tipo": "placa",
+  "nombre": "Placa del pedestal de Sun Yat-sen",
+  "x": 332.5,
+  "y": 23.8,
+  "alto_m": 0.9,
+  "ancho_m": 0.9,
+  "giro": 99.4,
+  "descripcion": "Placa del pedestal de Sun Yat-sen. St. Mary's Square. aro de acero sobre granito rosa #b98a82. texto grabado en círculo. Luz: sin luz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "estatua y medallón de frente (sfmemory sfm005-01302)",
+    "url": "https://sfmemory.org/Display/sfm005-01302",
+    "ano": 1974,
+    "licencia": "con derechos; solo mirada"
+   }
+  ],
+  "texto": "medallón circular metálico (texto de la dedicatoria, ilegible)",
+  "colores": "aro de acero sobre granito rosa #b98a82",
+  "letra": "texto grabado en círculo",
+  "luz": "sin luz",
+  "altura_m": 1.2,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1974,
+  "ultimo_ano": 1974,
+  "edificio": "St. Mary's Square",
+  "fachada": "plaza",
+  "s": 622.0,
+  "t": -35.0,
+  "repite_a": null,
+  "sin_edificio": "poste, garita, mástil o monumento, no es parte de una fachada",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: Medallón de la estatua, 1974; la obra sigue.",
+  "ids_origen": [
+   "RG-032"
+  ]
+ },
+ {
+  "id": "RO-103",
+  "tipo": "rotulo",
+  "nombre": "GW (logotipo): Great Western Savings",
+  "x": 794.3,
+  "y": 160.9,
+  "alto_m": 5.0,
+  "ancho_m": 9.0,
+  "giro": 99.4,
+  "descripcion": "Great Western Savings. torre oscura lejana al este. blanco sobre muro cortina oscuro. monograma GW de trazo grueso y redondeado. Luz: no se sabe.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "logotipo en lo alto de la torre (HAER CA-12-4, referencia/powell_stockton)",
+    "url": "https://commons.wikimedia.org/w/index.php?search=HAER+CA-12-4",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, California hacia el este (copia en referencia/powell_stockton)",
+    "url": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público (HAER)"
+   },
+   {
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "ano": 1983,
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "texto": "GW (logotipo)",
+  "colores": "blanco sobre muro cortina oscuro",
+  "letra": "monograma GW de trazo grueso y redondeado",
+  "luz": "no se sabe",
+  "altura_m": 85.0,
+  "colocacion": "plano a la fachada",
+  "primer_ano": 1981,
+  "ultimo_ano": 1983,
+  "edificio": "torre oscura lejana al este",
+  "fachada": "oeste",
+  "s": 1100.0,
+  "t": 25.0,
+  "repite_a": null,
+  "sin_edificio": "torre lejana, fuera de la zona de juego",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "Edificio y distancia sin identificar. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: HAER 1981: logotipo «GW» legible.",
+  "ids_origen": [
+   "RG-035",
+   "RM-031",
+   "RP-028"
+  ]
+ },
+ {
+  "id": "RO-104",
+  "tipo": "rotulo",
+  "nombre": "MUTUAL BENEFIT LIFE: Letras de coronación del rascacielos One California",
+  "x": 1188.2,
+  "y": 231.1,
+  "alto_m": 3.0,
+  "ancho_m": 25.0,
+  "giro": 99.4,
+  "descripcion": "Letras de coronación del rascacielos One California. One California Street (lejos, al este). letras oscuras sobre remate claro. romana con remates, espaciada. Luz: no se sabe.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "se lee 'MUTUAL BE...' desde Nob Hill (HAER CA-12-4, referencia/powell_stockton)",
+    "url": "https://commons.wikimedia.org/w/index.php?search=HAER+CA-12-4",
+    "ano": 1981,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "ano": 1981,
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "texto": "MUTUAL BENEFIT LIFE",
+  "colores": "letras oscuras sobre remate claro",
+  "letra": "romana con remates, espaciada",
+  "luz": "no se sabe",
+  "altura_m": 110.0,
+  "colocacion": "azotea",
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "edificio": "One California Street (lejos, al este)",
+  "fachada": "oeste",
+  "s": 1500.0,
+  "t": 30.0,
+  "repite_a": null,
+  "sin_edificio": "torre lejana, fuera de la zona de juego",
+  "ajuste_a_huella_m": 0.0,
+  "sin_verificar": false,
+  "nota": "La atribución a One California sale de una búsqueda web (su rótulo original decía Mutual Benefit Life). Distancia estimada: solo vale como silueta. Posición y medidas estimadas sobre la foto y la huella catastral. Comprobación: HAER 1981: «MUTUAL BE...» en el remate de una torre muy lejana, fuera de la zona de juego.",
+  "ids_origen": [
+   "RG-034",
+   "RP-029"
+  ]
+ }
+]

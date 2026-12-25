@@ -1,0 +1,4016 @@
+[
+ {
+  "id": "IG-GC001",
+  "tipo": "edificio",
+  "nombre": "Grace Cathedral (cuerpo: naves, crucero y ábside)",
+  "poligono": [
+   [
+    -381.2,
+    22.32
+   ],
+   [
+    -376.64,
+    -3.99
+   ],
+   [
+    -337.23,
+    4.04
+   ],
+   [
+    -330.84,
+    -5.14
+   ],
+   [
+    -328.97,
+    -16.48
+   ],
+   [
+    -332.22,
+    -26.85
+   ],
+   [
+    -383.49,
+    -33.71
+   ],
+   [
+    -383.37,
+    -43.62
+   ],
+   [
+    -395.86,
+    -44.67
+   ],
+   [
+    -400.42,
+    -44.72
+   ],
+   [
+    -424.46,
+    -45.85
+   ],
+   [
+    -428.34,
+    -22.98
+   ],
+   [
+    -412.3,
+    -15.77
+   ],
+   [
+    -429.7,
+    -11.04
+   ],
+   [
+    -431.13,
+    2.5
+   ],
+   [
+    -422.35,
+    3.96
+   ],
+   [
+    -419.96,
+    -4.37
+   ],
+   [
+    -388.55,
+    1.84
+   ],
+   [
+    -382.67,
+    12.24
+   ],
+   [
+    -381.2,
+    22.32
+   ]
+  ],
+  "alto_m": 30.4,
+  "ancho_m": 58,
+  "giro": 0,
+  "descripcion": "Neogótico francés en hormigón armado gris cálido (#a8a596), contrafuertes, ventanas ojivales con vidrieras, cubierta a dos aguas gris plomo (#5b6066). Fachada principal al este.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Wikipedia, Grace Cathedral (medidas y fechas)",
+    "url": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-GC002",
+  "tipo": "edificio",
+  "nombre": "Torre norte (del carillón)",
+  "poligono": [
+   [
+    -341.79,
+    -5.12
+   ],
+   [
+    -331.93,
+    -3.49
+   ],
+   [
+    -333.56,
+    6.37
+   ],
+   [
+    -343.42,
+    4.74
+   ]
+  ],
+  "alto_m": 53,
+  "ancho_m": 10,
+  "giro": 0,
+  "descripcion": "Torre cuadrada sin aguja, 53 m sobre la calle; remate calado con pináculos, dos vanos ojivales altos y estrechos por cara; campanas visibles tras las lamas.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Wikipedia, Grace Cathedral (medidas y fechas)",
+    "url": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-GC003",
+  "tipo": "edificio",
+  "nombre": "Torre sur",
+  "poligono": [
+   [
+    -337.8,
+    -29.3
+   ],
+   [
+    -327.93,
+    -27.66
+   ],
+   [
+    -329.56,
+    -17.8
+   ],
+   [
+    -339.43,
+    -19.43
+   ]
+  ],
+  "alto_m": 53,
+  "ancho_m": 10,
+  "giro": 0,
+  "descripcion": "Gemela de la norte; balcón calado a media altura y capillas/puertas laterales en la base.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Wikipedia, Grace Cathedral (medidas y fechas)",
+    "url": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-GC004",
+  "tipo": "otro",
+  "nombre": "Aguja (flèche) sobre el crucero con cruz dorada",
+  "x": -396.81,
+  "y": -21.82,
+  "alto_m": 75,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Aguja calada oscura (#3d4146) con cruz; punta a 75 m sobre la calle.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Wikipedia, Grace Cathedral (medidas y fechas)",
+    "url": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-GC005",
+  "tipo": "otro",
+  "nombre": "Rosetón de la fachada este",
+  "x": -334.65,
+  "y": -11.54,
+  "alto_m": 7.5,
+  "ancho_m": 7.5,
+  "giro": 0,
+  "descripcion": "Rosetón circular de tracería de piedra bajo arco apuntado; diámetro estimado a ojo sobre foto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-GC006",
+  "tipo": "otro",
+  "nombre": "Puertas del Paraíso (copia de Ghiberti)",
+  "x": -330.01,
+  "y": -10.78,
+  "alto_m": 5,
+  "ancho_m": 3.2,
+  "giro": 0,
+  "descripcion": "Dos hojas con diez paneles de bronce dorado (#b8943f sobre #2d3440) con escenas del Antiguo Testamento, en portada abocinada con gablete. Instaladas para la consagración de 1964.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Wikipedia, Grace Cathedral (medidas y fechas)",
+    "url": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Puertas del Paraíso",
+    "url": "https://commons.wikimedia.org/wiki/File:Grace_Cathedral_doors_03.JPG",
+    "ano": 2010,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-GC007",
+  "tipo": "verja",
+  "nombre": "Verja delante de las Puertas del Paraíso",
+  "linea": [
+   [
+    -328.95,
+    -14.15
+   ],
+   [
+    -330.09,
+    -7.24
+   ]
+  ],
+  "alto_m": 1.8,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Barrotes finos negros con puntas doradas. Vista solo en 2010.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Puertas del Paraíso",
+    "url": "https://commons.wikimedia.org/wiki/File:Grace_Cathedral_doors_03.JPG",
+    "ano": 2010,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-GC008",
+  "tipo": "otro",
+  "nombre": "Puerta lateral sur de la fachada este",
+  "x": -328.75,
+  "y": -22.73,
+  "alto_m": 4,
+  "ancho_m": 2.2,
+  "giro": 0,
+  "descripcion": "Puerta de madera oscura bajo doselete gótico labrado, en la base de la torre.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-GC009",
+  "tipo": "otro",
+  "nombre": "Puerta lateral norte de la fachada este",
+  "x": -332.66,
+  "y": 0.95,
+  "alto_m": 4,
+  "ancho_m": 2.2,
+  "giro": 0,
+  "descripcion": "Puerta de madera oscura bajo doselete gótico labrado, en la base de la torre.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-GC010",
+  "tipo": "edificio",
+  "nombre": "Capilla de Gracia (costado de California)",
+  "poligono": [
+   [
+    -381.21,
+    -42.56
+   ],
+   [
+    -340.76,
+    -35.87
+   ],
+   [
+    -342.23,
+    -26.99
+   ],
+   [
+    -382.68,
+    -33.68
+   ]
+  ],
+  "alto_m": 12,
+  "ancho_m": 41,
+  "giro": 0,
+  "descripcion": "Capilla lateral neogótica inspirada en la Sainte-Chapelle, ventanales altos con vidrieras y pináculos en los ángulos; misma piedra artificial gris.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Wikipedia, Grace Cathedral (medidas y fechas)",
+    "url": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH011",
+  "tipo": "edificio",
+  "nombre": "Cathedral House (George William Gibbs Memorial Hall), 1051 Taylor",
+  "poligono": [
+   [
+    -316.9,
+    -14.08
+   ],
+   [
+    -305.16,
+    -12.14
+   ],
+   [
+    -310.16,
+    18.15
+   ],
+   [
+    -321.91,
+    16.21
+   ]
+  ],
+  "alto_m": 16.3,
+  "ancho_m": 30.7,
+  "giro": 0,
+  "descripcion": "Lewis P. Hobart, 1911-1912, gótico académico. Sillería de caliza clara (#d9d6cc) sobre zócalo de granito, imposta, cornisa con ménsulas, mansarda de pizarra (#4a4d52) con 8 buhardillas, hastiales de ladrillo (#8a5a48), torrecilla poligonal de mirador hacia el sur del frente. Demolida en 1993.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "NoeHill, Cathedral House",
+    "url": "https://noehill.com/architects/hobart/cathedral_house.asp",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-CH012",
+  "tipo": "escalera",
+  "nombre": "Escalinata de entrada a Cathedral House (1051 Taylor)",
+  "poligono": [
+   [
+    -307.41,
+    1.47
+   ],
+   [
+    -305.93,
+    1.72
+   ],
+   [
+    -306.38,
+    4.48
+   ],
+   [
+    -307.86,
+    4.24
+   ]
+  ],
+  "alto_m": 1.1,
+  "ancho_m": 2.8,
+  "giro": 0,
+  "descripcion": "7 peldaños de granito entre muretes, puerta de madera con arco carpanel y luz sobre la puerta, rótulo 1051 en el montante; encima escudo labrado y leyenda «William Gibbs Memorial Hall».",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH013",
+  "tipo": "rotulo",
+  "nombre": "Escudo e inscripción de Gibbs Memorial Hall",
+  "x": -309.61,
+  "y": 2.53,
+  "alto_m": 1.6,
+  "ancho_m": 1.8,
+  "giro": 0,
+  "descripcion": "Relieve en caliza sobre la puerta, a la altura de la primera planta.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH014",
+  "tipo": "edificio",
+  "nombre": "Diocesan House, 1055 Taylor",
+  "poligono": [
+   [
+    -325.73,
+    47.3
+   ],
+   [
+    -315.67,
+    48.96
+   ],
+   [
+    -312.79,
+    31.6
+   ],
+   [
+    -313.58,
+    31.47
+   ],
+   [
+    -312.62,
+    25.65
+   ],
+   [
+    -319.92,
+    24.44
+   ],
+   [
+    -320.88,
+    30.26
+   ],
+   [
+    -322.86,
+    29.93
+   ]
+  ],
+  "alto_m": 12,
+  "ancho_m": 23.5,
+  "giro": 0,
+  "descripcion": "Casa diocesana neogótica: dos plantas de sillería clara, cubierta muy inclinada de pizarra, hastiales, chimenea; ventanas geminadas. Sigue en pie (foto de 2009).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH015",
+  "tipo": "edificio",
+  "nombre": "Cathedral School for Boys (edificio de 1965)",
+  "poligono": [
+   [
+    -432.85,
+    6.78
+   ],
+   [
+    -388.36,
+    14.14
+   ],
+   [
+    -392.26,
+    37.72
+   ],
+   [
+    -436.75,
+    30.36
+   ]
+  ],
+  "alto_m": 12,
+  "ancho_m": 45,
+  "giro": 0,
+  "descripcion": "Edificio de la escuela inaugurado en junio de 1965 en el ángulo noroeste; no se ve desde California. Fachada sin documentar.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Wikipedia, Grace Cathedral (medidas y fechas)",
+    "url": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-CH016",
+  "tipo": "pavimento",
+  "nombre": "Terraza de hormigón entre la fachada este y Cathedral House",
+  "poligono": [
+   [
+    -327.27,
+    -25.53
+   ],
+   [
+    -315.33,
+    -23.55
+   ],
+   [
+    -322.18,
+    17.88
+   ],
+   [
+    -334.12,
+    15.91
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 42,
+  "giro": 0,
+  "descripcion": "Losas grandes de hormigón claro (#b9b5ab), elevada unos 4 m sobre California. Las puertas traseras de Cathedral House dan a ella.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH017",
+  "tipo": "arbol",
+  "nombre": "Olivo 1 en macetón redondo de la terraza",
+  "x": -321.0,
+  "y": -5.23,
+  "alto_m": 3.5,
+  "ancho_m": 2.8,
+  "giro": 0,
+  "descripcion": "Olivo pequeño en macetón troncocónico de hormigón claro de 1,6 m.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH018",
+  "tipo": "arbol",
+  "nombre": "Olivo 2 en macetón redondo de la terraza",
+  "x": -322.06,
+  "y": 1.18,
+  "alto_m": 3.5,
+  "ancho_m": 2.8,
+  "giro": 0,
+  "descripcion": "Olivo pequeño en macetón troncocónico de hormigón claro de 1,6 m.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH019",
+  "tipo": "arbol",
+  "nombre": "Olivo 3 en macetón redondo de la terraza",
+  "x": -323.12,
+  "y": 7.59,
+  "alto_m": 3.5,
+  "ancho_m": 2.8,
+  "giro": 0,
+  "descripcion": "Olivo pequeño en macetón troncocónico de hormigón claro de 1,6 m.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH020",
+  "tipo": "barandilla",
+  "nombre": "Antepecho calado de arquillos al sur de la terraza",
+  "linea": [
+   [
+    -321.83,
+    -15.51
+   ],
+   [
+    -316.8,
+    -14.67
+   ]
+  ],
+  "alto_m": 1.0,
+  "ancho_m": 5,
+  "giro": 0,
+  "descripcion": "Antepecho de hormigón con arquillos apuntados calados.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH021",
+  "tipo": "muro",
+  "nombre": "Muro de California con antepecho calado y rótulo",
+  "linea": [
+   [
+    -326.13,
+    -32.43
+   ],
+   [
+    -310.34,
+    -29.82
+   ]
+  ],
+  "alto_m": 3.5,
+  "ancho_m": 16,
+  "giro": 0,
+  "descripcion": "Muro de hormigón gris (#a09c92) rematado por antepecho de arquillos, con pilastra al este; detrás, escalones a la terraza.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH022",
+  "tipo": "rotulo",
+  "nombre": "Rótulo «Grace Cathedral» del muro",
+  "x": -318.2,
+  "y": -31.33,
+  "alto_m": 0.55,
+  "ancho_m": 3.6,
+  "giro": 0,
+  "descripcion": "Placa horizontal oscura con letras blancas con serifa. Visto en 1993; no probado en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH023",
+  "tipo": "rotulo",
+  "nombre": "Tablero de horarios «Grace Cathedral Church»",
+  "x": -312.25,
+  "y": -30.55,
+  "alto_m": 1.5,
+  "ancho_m": 1.0,
+  "giro": 0,
+  "descripcion": "Panel oscuro enmarcado en la pilastra del muro.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH024",
+  "tipo": "escalera",
+  "nombre": "Escalones de la terraza hacia California",
+  "poligono": [
+   [
+    -324.32,
+    -31.12
+   ],
+   [
+    -314.45,
+    -29.49
+   ],
+   [
+    -315.27,
+    -24.56
+   ],
+   [
+    -325.13,
+    -26.19
+   ]
+  ],
+  "alto_m": 1.6,
+  "ancho_m": 10,
+  "giro": 0,
+  "descripcion": "Unos 9 peldaños anchos con dos pasamanos metálicos.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH025",
+  "tipo": "seto",
+  "nombre": "Seto recortado al pie del muro de California",
+  "linea": [
+   [
+    -326.87,
+    -34.08
+   ],
+   [
+    -309.11,
+    -31.14
+   ]
+  ],
+  "alto_m": 0.9,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Seto denso verde oscuro.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH026",
+  "tipo": "arbol",
+  "nombre": "Árbol joven delante del muro del rótulo",
+  "x": -315.77,
+  "y": -33.76,
+  "alto_m": 4.5,
+  "ancho_m": 3,
+  "giro": 0,
+  "descripcion": "Árbol de copa abierta y tronco recto.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH027",
+  "tipo": "escalera",
+  "nombre": "Escalinata de Taylor al sur de Cathedral House",
+  "poligono": [
+   [
+    -319.22,
+    -31.29
+   ],
+   [
+    -300.97,
+    -28.27
+   ],
+   [
+    -302.93,
+    -16.44
+   ],
+   [
+    -321.18,
+    -19.45
+   ]
+  ],
+  "alto_m": 4.5,
+  "ancho_m": 10,
+  "giro": 0,
+  "descripcion": "Escalera de hormigón ancha, unos 25 peldaños con descansillo y pasamanos central, muretes laterales escalonados; sube de Taylor al nivel de la catedral. Anterior a la gran escalinata de 1993-95.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH028",
+  "tipo": "arbol",
+  "nombre": "Árbol grande al sur de Cathedral House",
+  "x": -308.76,
+  "y": -14.87,
+  "alto_m": 13,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Caducifolio de copa estrecha y alta, casi hasta la cornisa.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH029",
+  "tipo": "arbusto",
+  "nombre": "Arbusto junto a la torrecilla",
+  "x": -306.3,
+  "y": -2.8,
+  "alto_m": 3.0,
+  "ancho_m": 2.6,
+  "giro": 0,
+  "descripcion": "Arbusto de hoja fina (vista en 1993).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH030",
+  "tipo": "arbusto",
+  "nombre": "Arbusto redondo recortado",
+  "x": -307.76,
+  "y": 6.08,
+  "alto_m": 2.2,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "Mata redonda densa junto a la escalinata (vista en 1993).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH031",
+  "tipo": "arbol",
+  "nombre": "Conífera joven del jardín de Taylor",
+  "x": -308.94,
+  "y": 11.96,
+  "alto_m": 4.5,
+  "ancho_m": 2.5,
+  "giro": 0,
+  "descripcion": "Conífera cónica pequeña (vista en 1993).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH032",
+  "tipo": "arbol",
+  "nombre": "Cedro deodara al norte de Cathedral House",
+  "x": -310.69,
+  "y": 21.3,
+  "alto_m": 11,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Cedro de ramas colgantes verde azulado (vista en 1993).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH033",
+  "tipo": "arbol",
+  "nombre": "Árbol caducifolio entre Cathedral House y Diocesan House",
+  "x": -315.86,
+  "y": 21.97,
+  "alto_m": 9,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Copa redonda (vista en 1993).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-CH034",
+  "tipo": "seto",
+  "nombre": "Hiedra y matas tras la verja de Taylor",
+  "linea": [
+   [
+    -307.37,
+    6.14
+   ],
+   [
+    -311.94,
+    33.77
+   ]
+  ],
+  "alto_m": 0.8,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Hiedra que asoma entre los barrotes.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC035",
+  "tipo": "verja",
+  "nombre": "Verja Crocker de Taylor, tramo sur",
+  "linea": [
+   [
+    -303.68,
+    -11.9
+   ],
+   [
+    -305.93,
+    1.72
+   ]
+  ],
+  "alto_m": 1.8,
+  "ancho_m": 13.8,
+  "giro": 0,
+  "descripcion": "Muro de sillería oscura (#55504c) de 0,6 m con albardilla de granito y reja de forja negra de 1,2 m con lanzas en flor y friso de roleos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC036",
+  "tipo": "verja",
+  "nombre": "Verja Crocker de Taylor, tramo centro",
+  "linea": [
+   [
+    -306.38,
+    4.48
+   ],
+   [
+    -311.41,
+    34.87
+   ]
+  ],
+  "alto_m": 1.8,
+  "ancho_m": 30.8,
+  "giro": 0,
+  "descripcion": "Muro de sillería oscura (#55504c) de 0,6 m con albardilla de granito y reja de forja negra de 1,2 m con lanzas en flor y friso de roleos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC037",
+  "tipo": "verja",
+  "nombre": "Verja Crocker de Taylor, tramo norte",
+  "linea": [
+   [
+    -312.06,
+    38.81
+   ],
+   [
+    -314.1,
+    51.15
+   ]
+  ],
+  "alto_m": 1.8,
+  "ancho_m": 12.5,
+  "giro": 0,
+  "descripcion": "Muro de sillería oscura (#55504c) de 0,6 m con albardilla de granito y reja de forja negra de 1,2 m con lanzas en flor y friso de roleos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC038",
+  "tipo": "verja",
+  "nombre": "Pilar de granito tipo 1, Taylor 1",
+  "x": -304.79,
+  "y": -5.19,
+  "alto_m": 1.9,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Pilar de granito liso con capitel piramidal bajo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC039",
+  "tipo": "verja",
+  "nombre": "Pilar de granito tipo 1, Taylor 2",
+  "x": -307.44,
+  "y": 10.89,
+  "alto_m": 1.9,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Pilar de granito liso con capitel piramidal bajo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC040",
+  "tipo": "verja",
+  "nombre": "Pilar de granito tipo 1, Taylor 3",
+  "x": -308.67,
+  "y": 18.29,
+  "alto_m": 1.9,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Pilar de granito liso con capitel piramidal bajo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC041",
+  "tipo": "verja",
+  "nombre": "Pilar de granito tipo 1, Taylor 4",
+  "x": -309.94,
+  "y": 25.99,
+  "alto_m": 1.9,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Pilar de granito liso con capitel piramidal bajo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC042",
+  "tipo": "verja",
+  "nombre": "Pilar de granito tipo 1, Taylor 5",
+  "x": -311.2,
+  "y": 33.59,
+  "alto_m": 1.9,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Pilar de granito liso con capitel piramidal bajo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC043",
+  "tipo": "verja",
+  "nombre": "Pilar de granito tipo 4, esquina Taylor y Sacramento",
+  "x": -314.07,
+  "y": 50.95,
+  "alto_m": 2.8,
+  "ancho_m": 1.1,
+  "giro": 0,
+  "descripcion": "Pilar cilíndrico anillado con remate abultado.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC044",
+  "tipo": "verja",
+  "nombre": "Verja Crocker de Sacramento, lado este",
+  "linea": [
+   [
+    -314.2,
+    51.13
+   ],
+   [
+    -347.74,
+    45.58
+   ]
+  ],
+  "alto_m": 1.8,
+  "ancho_m": 34,
+  "giro": 0,
+  "descripcion": "Igual que la de Taylor, escalonada con la cuesta.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC045",
+  "tipo": "verja",
+  "nombre": "Verja Crocker de Sacramento, lado oeste",
+  "linea": [
+   [
+    -355.74,
+    44.26
+   ],
+   [
+    -394.8,
+    37.8
+   ]
+  ],
+  "alto_m": 1.8,
+  "ancho_m": 40,
+  "giro": 0,
+  "descripcion": "Igual que la de Taylor, escalonada con la cuesta.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-VC046",
+  "tipo": "verja",
+  "nombre": "Puerta Crocker (Sacramento)",
+  "linea": [
+   [
+    -355.74,
+    44.26
+   ],
+   [
+    -347.74,
+    45.58
+   ]
+  ],
+  "alto_m": 3.0,
+  "ancho_m": 8,
+  "giro": 0,
+  "descripcion": "Dos pilares grandes anillados, dos pilarillos con jarrón y farol, hojas de forja con volutas.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-AP047",
+  "tipo": "pavimento",
+  "nombre": "Aparcamiento de la catedral (entrada por la puerta Crocker)",
+  "poligono": [
+   [
+    -384.44,
+    7.59
+   ],
+   [
+    -325.24,
+    17.38
+   ],
+   [
+    -329.48,
+    43.03
+   ],
+   [
+    -388.68,
+    33.24
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 60,
+  "giro": 0,
+  "descripcion": "Asfalto remendado con plazas numeradas pintadas de blanco y flecha de sentido.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-AP048",
+  "tipo": "garita",
+  "nombre": "Garita del aparcamiento",
+  "x": -345.6,
+  "y": 39.35,
+  "alto_m": 2.6,
+  "ancho_m": 1.6,
+  "giro": 0,
+  "descripcion": "Caseta blanca con tejadillo plano junto a la puerta, con barrera corta.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-AP049",
+  "tipo": "arbol",
+  "nombre": "Palmera canaria este de la puerta 1",
+  "x": -341.48,
+  "y": 42.06,
+  "alto_m": 11,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Phoenix canariensis.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-AP050",
+  "tipo": "arbol",
+  "nombre": "Palmera canaria este de la puerta 2",
+  "x": -333.59,
+  "y": 43.36,
+  "alto_m": 9,
+  "ancho_m": 5,
+  "giro": 0,
+  "descripcion": "Phoenix canariensis.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-AP051",
+  "tipo": "arbusto",
+  "nombre": "Mata redonda al oeste de la puerta",
+  "x": -357.27,
+  "y": 39.45,
+  "alto_m": 2.5,
+  "ancho_m": 3.5,
+  "giro": 0,
+  "descripcion": "Arbusto denso.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-AP052",
+  "tipo": "parterre",
+  "nombre": "Talud de hiedra junto a la verja de Sacramento",
+  "poligono": [
+   [
+    -390.33,
+    30.94
+   ],
+   [
+    -356.78,
+    36.49
+   ],
+   [
+    -357.92,
+    43.39
+   ],
+   [
+    -391.47,
+    37.85
+   ]
+  ],
+  "alto_m": 0.5,
+  "ancho_m": 34,
+  "giro": 0,
+  "descripcion": "Hiedra tapizante con un cartel.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-AP053",
+  "tipo": "arbol",
+  "nombre": "Pino del aparcamiento",
+  "x": -327.54,
+  "y": 19.02,
+  "alto_m": 14,
+  "ancho_m": 8,
+  "giro": 0,
+  "descripcion": "Pino de copa irregular junto al hastial norte de Cathedral House.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-AP054",
+  "tipo": "senal",
+  "nombre": "Cartel «Staff parking only»",
+  "x": -331.16,
+  "y": 16.4,
+  "alto_m": 2.4,
+  "ancho_m": 0.5,
+  "giro": 0,
+  "descripcion": "Señal blanca en poste.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-AP055",
+  "tipo": "farola",
+  "nombre": "Farola doble del aparcamiento",
+  "x": -369.63,
+  "y": 16.12,
+  "alto_m": 6,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Poste metálico con dos luminarias.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY056",
+  "tipo": "farola",
+  "nombre": "Farola de brazo (cabeza de cobra) frente a Cathedral House",
+  "x": -305.98,
+  "y": 15.5,
+  "alto_m": 9,
+  "ancho_m": 2.5,
+  "giro": 0,
+  "descripcion": "Columna gris con brazo curvo sobre la calzada de Taylor.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY057",
+  "tipo": "arbol",
+  "nombre": "Plátano joven de la acera de Taylor (tramo norte)",
+  "x": -310.9,
+  "y": 44.07,
+  "alto_m": 5,
+  "ancho_m": 4,
+  "giro": 0,
+  "descripcion": "Plátano de sombra en alcorque con rejilla metálica.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-B (verja Crocker): lámina y fotos",
+    "url": "https://www.loc.gov/item/ca1807",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY058",
+  "tipo": "senal",
+  "nombre": "Señal de aparcamiento «2 hour parking»",
+  "x": -306.79,
+  "y": 20.43,
+  "alto_m": 2.6,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Placa blanca: 2 hour parking, 8 AM a 9 PM, lunes a sábado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "HABS CA-2352-A (Cathedral House): láminas y fotos",
+    "url": "https://www.loc.gov/item/ca1806",
+    "ano": 1993,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY059",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 1",
+  "x": -310.01,
+  "y": -36.76,
+  "alto_m": 6,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Plátano de sombra podado. Sale del censo municipal actual; en 1980 no está comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "DataSF, censo de árboles de calle",
+    "url": "https://data.sfgov.org",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY060",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 2",
+  "x": -318.79,
+  "y": -38.21,
+  "alto_m": 6,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Plátano de sombra podado. Sale del censo municipal actual; en 1980 no está comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "DataSF, censo de árboles de calle",
+    "url": "https://data.sfgov.org",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY061",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 3",
+  "x": -326.58,
+  "y": -39.5,
+  "alto_m": 6,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Plátano de sombra podado. Sale del censo municipal actual; en 1980 no está comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "DataSF, censo de árboles de calle",
+    "url": "https://data.sfgov.org",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY062",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 4",
+  "x": -335.26,
+  "y": -40.94,
+  "alto_m": 6,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Plátano de sombra podado. Sale del censo municipal actual; en 1980 no está comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "DataSF, censo de árboles de calle",
+    "url": "https://data.sfgov.org",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY063",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 5",
+  "x": -350.36,
+  "y": -43.43,
+  "alto_m": 6,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Plátano de sombra podado. Sale del censo municipal actual; en 1980 no está comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "DataSF, censo de árboles de calle",
+    "url": "https://data.sfgov.org",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY064",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 6",
+  "x": -364.47,
+  "y": -45.77,
+  "alto_m": 6,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Plátano de sombra podado. Sale del censo municipal actual; en 1980 no está comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "DataSF, censo de árboles de calle",
+    "url": "https://data.sfgov.org",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY065",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 7",
+  "x": -372.06,
+  "y": -47.02,
+  "alto_m": 6,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Plátano de sombra podado. Sale del censo municipal actual; en 1980 no está comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "DataSF, censo de árboles de calle",
+    "url": "https://data.sfgov.org",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY066",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 8",
+  "x": -401.96,
+  "y": -51.97,
+  "alto_m": 6,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Plátano de sombra podado. Sale del censo municipal actual; en 1980 no está comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "DataSF, censo de árboles de calle",
+    "url": "https://data.sfgov.org",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-TY067",
+  "tipo": "arbol",
+  "nombre": "Plátano de California, acera de la catedral 9",
+  "x": -415.77,
+  "y": -54.25,
+  "alto_m": 6,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Plátano de sombra podado. Sale del censo municipal actual; en 1980 no está comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "DataSF, censo de árboles de calle",
+    "url": "https://data.sfgov.org",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Foto aérea oblicua de Grace Cathedral",
+    "url": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral.jpg",
+    "ano": 2009,
+    "licencia": "CC BY 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA068",
+  "tipo": "edificio",
+  "nombre": "California Masonic Memorial Temple, 1111 California (Albert Roller, 1958)",
+  "poligono": [
+   [
+    -296.98,
+    -56.7
+   ],
+   [
+    -294.77,
+    -62.72
+   ],
+   [
+    -285.88,
+    -116.49
+   ],
+   [
+    -327.89,
+    -123.54
+   ],
+   [
+    -327.17,
+    -127.88
+   ],
+   [
+    -333.68,
+    -128.96
+   ],
+   [
+    -337.91,
+    -105.84
+   ],
+   [
+    -371.46,
+    -111.39
+   ],
+   [
+    -375.31,
+    -89.32
+   ],
+   [
+    -370.57,
+    -88.54
+   ],
+   [
+    -372.69,
+    -75.71
+   ],
+   [
+    -340.25,
+    -70.24
+   ],
+   [
+    -341.13,
+    -64.31
+   ]
+  ],
+  "alto_m": 16,
+  "ancho_m": 84,
+  "giro": 0,
+  "descripcion": "Volumen ciego de mármol blanco veteado (#cfd0d0) en placas grandes, ángulo del auditorio redondeado; altura media LiDAR 31 m desde la base baja de Pine.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "Art and Architecture SF, Masonic Memorial Temple",
+    "url": "https://artandarchitecture-sf.com/california-masonic-memorial-temple.html",
+    "ano": 2015,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-MA069",
+  "tipo": "estatua",
+  "nombre": "Relieve de los cuatro combatientes (Emile Norman)",
+  "x": -305.65,
+  "y": -64.32,
+  "alto_m": 3.7,
+  "ancho_m": 8,
+  "giro": 0,
+  "descripcion": "Cuatro figuras de mármol blanco de 3,7 m (una por arma) sobre paneles de mosaico ocre y rojizo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "Art and Architecture SF, Masonic Memorial Temple",
+    "url": "https://artandarchitecture-sf.com/california-masonic-memorial-temple.html",
+    "ano": 2015,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-MA070",
+  "tipo": "estatua",
+  "nombre": "Friso del tira y afloja",
+  "x": -316.5,
+  "y": -66.12,
+  "alto_m": 2.2,
+  "ancho_m": 11,
+  "giro": 0,
+  "descripcion": "14 figuras en dos grupos tirando de una cuerda a los lados de un globo central, fondo gris con estrellas.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "Art and Architecture SF, Masonic Memorial Temple",
+    "url": "https://artandarchitecture-sf.com/california-masonic-memorial-temple.html",
+    "ano": 2015,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-MA071",
+  "tipo": "rotulo",
+  "nombre": "Inscripción conmemorativa",
+  "x": -316.52,
+  "y": -66.02,
+  "alto_m": 0.7,
+  "ancho_m": 11,
+  "giro": 0,
+  "descripcion": "«DEDICATED TO OUR MASONIC BRETHREN WHO DIED IN THE CAUSE OF FREEDOM» en banda de piedra bajo el friso.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "Art and Architecture SF, Masonic Memorial Temple",
+    "url": "https://artandarchitecture-sf.com/california-masonic-memorial-temple.html",
+    "ano": 2015,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-MA072",
+  "tipo": "muro",
+  "nombre": "Pilar-aleta de la entrada 1",
+  "x": -297.59,
+  "y": -57.92,
+  "alto_m": 12,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Lámina vertical de piedra gris clara (#bcbdbb) que sobresale de la fachada; focos en lo alto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA073",
+  "tipo": "muro",
+  "nombre": "Pilar-aleta de la entrada 2",
+  "x": -301.53,
+  "y": -58.57,
+  "alto_m": 12,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Lámina vertical de piedra gris clara (#bcbdbb) que sobresale de la fachada; focos en lo alto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA074",
+  "tipo": "muro",
+  "nombre": "Pilar-aleta de la entrada 3",
+  "x": -305.48,
+  "y": -59.22,
+  "alto_m": 12,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Lámina vertical de piedra gris clara (#bcbdbb) que sobresale de la fachada; focos en lo alto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA075",
+  "tipo": "muro",
+  "nombre": "Pilar-aleta de la entrada 4",
+  "x": -309.43,
+  "y": -59.88,
+  "alto_m": 12,
+  "ancho_m": 1.2,
+  "giro": 0,
+  "descripcion": "Lámina vertical de piedra gris clara (#bcbdbb) que sobresale de la fachada; focos en lo alto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA076",
+  "tipo": "otro",
+  "nombre": "Vidriera endomosaico del vestíbulo",
+  "poligono": [
+   [
+    -310.12,
+    -61.82
+   ],
+   [
+    -296.31,
+    -59.53
+   ],
+   [
+    -296.37,
+    -59.14
+   ],
+   [
+    -310.19,
+    -61.42
+   ]
+  ],
+  "alto_m": 11.6,
+  "ancho_m": 14.6,
+  "giro": 0,
+  "descripcion": "Ventanal de unos 14,6 x 11,6 m de vidrio triturado y materiales entre láminas plásticas, visto entre los pilares; de día oscuro, de noche encendido. Representa la historia de California y los masones.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Art and Architecture SF, Masonic Memorial Temple",
+    "url": "https://artandarchitecture-sf.com/california-masonic-memorial-temple.html",
+    "ano": 2015,
+    "licencia": ""
+   },
+   {
+    "que": "California Freemason, Endomosaic",
+    "url": "https://freemason.org/endomosaic/",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-MA077",
+  "tipo": "escalera",
+  "nombre": "Entrada principal de California",
+  "poligono": [
+   [
+    -309.48,
+    -59.58
+   ],
+   [
+    -297.64,
+    -57.62
+   ],
+   [
+    -297.77,
+    -56.83
+   ],
+   [
+    -309.61,
+    -58.79
+   ]
+  ],
+  "alto_m": 0.5,
+  "ancho_m": 10,
+  "giro": 0,
+  "descripcion": "Puertas de vidrio con marco metálico a ras de acera o con pocos peldaños; sin foto de época.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA078",
+  "tipo": "pavimento",
+  "nombre": "Terraza sobre el garaje",
+  "poligono": [
+   [
+    -340.15,
+    -70.23
+   ],
+   [
+    -309.57,
+    -65.17
+   ],
+   [
+    -310.59,
+    -58.96
+   ],
+   [
+    -341.18,
+    -64.01
+   ]
+  ],
+  "alto_m": 4,
+  "ancho_m": 31,
+  "giro": 0,
+  "descripcion": "Losa a unos 4 m con antepecho; el vidrio y los letreros rojos PARK de la foto de 2012 son modernos.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA079",
+  "tipo": "rampa",
+  "nombre": "Entrada y salida del aparcamiento",
+  "poligono": [
+   [
+    -335.22,
+    -69.41
+   ],
+   [
+    -311.54,
+    -65.5
+   ],
+   [
+    -312.57,
+    -59.28
+   ],
+   [
+    -336.24,
+    -63.2
+   ]
+  ],
+  "alto_m": 3,
+  "ancho_m": 12,
+  "giro": 0,
+  "descripcion": "Huecos bajo la terraza, con pilares de piedra. Garaje de 500 plazas desde 1958.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "California Freemason",
+    "url": "https://freemason.org/cmmt/",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-MA080",
+  "tipo": "rotulo",
+  "nombre": "Rótulo de aparcamiento público",
+  "x": -324.44,
+  "y": -61.04,
+  "alto_m": 2.2,
+  "ancho_m": 0.8,
+  "giro": 0,
+  "descripcion": "Cartel de entrada y salida; el texto de 1980 no se conoce (el azul y blanco de la foto es moderno).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA081",
+  "tipo": "arbol",
+  "nombre": "Olivo de la terraza del Masonic 1",
+  "x": -317.04,
+  "y": -62.86,
+  "alto_m": 4,
+  "ancho_m": 3.2,
+  "giro": 0,
+  "descripcion": "Olivo en la terraza, delante del muro de mármol.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA082",
+  "tipo": "arbol",
+  "nombre": "Olivo de la terraza del Masonic 2",
+  "x": -325.92,
+  "y": -64.33,
+  "alto_m": 4,
+  "ancho_m": 3.2,
+  "giro": 0,
+  "descripcion": "Olivo en la terraza, delante del muro de mármol.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA083",
+  "tipo": "arbol",
+  "nombre": "Olivo de la terraza del Masonic 3",
+  "x": -334.8,
+  "y": -65.8,
+  "alto_m": 4,
+  "ancho_m": 3.2,
+  "giro": 0,
+  "descripcion": "Olivo en la terraza, delante del muro de mármol.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA084",
+  "tipo": "mastil",
+  "nombre": "Mástil del Masonic 1",
+  "x": -295.51,
+  "y": -56.97,
+  "alto_m": 9,
+  "ancho_m": 0.15,
+  "giro": 0,
+  "descripcion": "Mástil metálico delgado con bola; banderas de 1980 sin confirmar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA085",
+  "tipo": "mastil",
+  "nombre": "Mástil del Masonic 2",
+  "x": -296.7,
+  "y": -57.16,
+  "alto_m": 9,
+  "ancho_m": 0.15,
+  "giro": 0,
+  "descripcion": "Mástil metálico delgado con bola; banderas de 1980 sin confirmar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-MA086",
+  "tipo": "mastil",
+  "nombre": "Mástil del Masonic 3",
+  "x": -340.11,
+  "y": -64.34,
+  "alto_m": 9,
+  "ancho_m": 0.15,
+  "giro": 0,
+  "descripcion": "Mástil metálico delgado con bola; banderas de 1980 sin confirmar.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada norte del Masonic",
+    "url": "https://commons.wikimedia.org/wiki/File:Masonic_Temple.jpg",
+    "ano": 2012,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM087",
+  "tipo": "edificio",
+  "nombre": "Old St. Mary's Church, 660 California (nave y transepto)",
+  "poligono": [
+   [
+    292.5,
+    74.61
+   ],
+   [
+    313.31,
+    78.06
+   ],
+   [
+    308.63,
+    106.37
+   ],
+   [
+    318.24,
+    107.76
+   ],
+   [
+    319.78,
+    98.38
+   ],
+   [
+    328.17,
+    99.77
+   ],
+   [
+    325.48,
+    116.05
+   ],
+   [
+    317.65,
+    114.96
+   ],
+   [
+    316.64,
+    121.68
+   ],
+   [
+    285.56,
+    116.54
+   ],
+   [
+    283.55,
+    113.37
+   ],
+   [
+    285.41,
+    102.13
+   ],
+   [
+    287.9,
+    102.44
+   ]
+  ],
+  "alto_m": 17,
+  "ancho_m": 23.5,
+  "giro": 0,
+  "descripcion": "Ladrillo rojo (#8e4a3c), zócalo de granito (#9a8f86), contrafuertes, hastial escalonado con moldura negra, costado de Grant con almenas y remates blancos. Cubierta oscura. 1854, reconstruida en 1909, ampliada en 1929. Sin refuerzo sísmico en 1980.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Fachada de Old St. Mary desde Grant y California",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Old_St._Mary%27s_Cathedral_660_California_Street.jpg",
+    "ano": 2017,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Costado de Grant",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_side_2.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "NoeHill, Landmark 2",
+    "url": "https://noehill.com/SF/LANDMARKS/sf002.asp",
+    "ano": 2026,
+    "licencia": ""
+   },
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM088",
+  "tipo": "edificio",
+  "nombre": "Torre del reloj",
+  "poligono": [
+   [
+    300.12,
+    72.02
+   ],
+   [
+    306.83,
+    73.13
+   ],
+   [
+    305.67,
+    80.14
+   ],
+   [
+    298.96,
+    79.03
+   ]
+  ],
+  "alto_m": 27.4,
+  "ancho_m": 6.8,
+  "giro": 0,
+  "descripcion": "Torre cuadrada de ladrillo de 90 pies con contrafuertes en ángulo, campanario de dos lancetas con lamas por cara y cuatro torrecillas con capuchón de metal oscuro.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Fachada de Old St. Mary desde Grant y California",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Old_St._Mary%27s_Cathedral_660_California_Street.jpg",
+    "ano": 2017,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "NoeHill, Landmark 2",
+    "url": "https://noehill.com/SF/LANDMARKS/sf002.asp",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM089",
+  "tipo": "otro",
+  "nombre": "Esfera de reloj sur",
+  "x": 303.49,
+  "y": 72.48,
+  "alto_m": 2.4,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "A unos 16.5 m: aro negro, esfera opalina con números romanos dorado viejo y centro crema.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Reloj e inscripción",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_bell_tower_clock.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "NoeHill, Landmark 2",
+    "url": "https://noehill.com/SF/LANDMARKS/sf002.asp",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM090",
+  "tipo": "otro",
+  "nombre": "Esfera de reloj oeste",
+  "x": 299.45,
+  "y": 75.46,
+  "alto_m": 2.4,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "A unos 16.5 m: aro negro, esfera opalina con números romanos dorado viejo y centro crema.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Reloj e inscripción",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_bell_tower_clock.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "NoeHill, Landmark 2",
+    "url": "https://noehill.com/SF/LANDMARKS/sf002.asp",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM091",
+  "tipo": "otro",
+  "nombre": "Esfera de reloj este",
+  "x": 306.36,
+  "y": 76.6,
+  "alto_m": 2.4,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "A unos 16.5 m: aro negro, esfera opalina con números romanos dorado viejo y centro crema.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Reloj e inscripción",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_bell_tower_clock.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "NoeHill, Landmark 2",
+    "url": "https://noehill.com/SF/LANDMARKS/sf002.asp",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM092",
+  "tipo": "otro",
+  "nombre": "Esfera de reloj norte",
+  "x": 302.3,
+  "y": 79.68,
+  "alto_m": 2.4,
+  "ancho_m": 2.4,
+  "giro": 0,
+  "descripcion": "A unos 16.5 m: aro negro, esfera opalina con números romanos dorado viejo y centro crema.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Reloj e inscripción",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_bell_tower_clock.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "NoeHill, Landmark 2",
+    "url": "https://noehill.com/SF/LANDMARKS/sf002.asp",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM093",
+  "tipo": "rotulo",
+  "nombre": "Placa «Son, observe the time»",
+  "x": 303.5,
+  "y": 72.43,
+  "alto_m": 0.9,
+  "ancho_m": 3.2,
+  "giro": 0,
+  "descripcion": "Tablero negro moldurado con letras doradas: «SON, OBSERVE THE TIME / AND FLY FROM EVIL. Ecc. IV. 23.», bajo el reloj sur.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Reloj e inscripción",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_bell_tower_clock.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Old_St._Mary%27s_Cathedral",
+    "ano": 2026,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM094",
+  "tipo": "estatua",
+  "nombre": "Virgen en hornacina de la torre",
+  "x": 303.51,
+  "y": 72.38,
+  "alto_m": 1.4,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Imagen blanca sobre ménsula, con doselete en cúpula verde oscura y crucecita.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM095",
+  "tipo": "rotulo",
+  "nombre": "Inscripción «Hail, full of grace»",
+  "x": 303.5,
+  "y": 72.43,
+  "alto_m": 0.8,
+  "ancho_m": 3.4,
+  "giro": 0,
+  "descripcion": "«HAIL, FULL OF GRACE - THE LORD IS WITH THEE. LUKE 1.28.» sobre la portada de piedra crema (#d8d3c4).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Portada de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_main_entrance.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM096",
+  "tipo": "otro",
+  "nombre": "Portada y puerta central",
+  "x": 303.48,
+  "y": 72.58,
+  "alto_m": 6.5,
+  "ancho_m": 3.6,
+  "giro": 0,
+  "descripcion": "Arco apuntado abocinado de piedra, tímpano de madera con vidriera emplomada y escudo, dos hojas de madera oscura, enjutas con hojarasca.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Portada de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_main_entrance.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM097",
+  "tipo": "otro",
+  "nombre": "Puerta lateral oeste",
+  "x": 295.97,
+  "y": 75.09,
+  "alto_m": 4.2,
+  "ancho_m": 2.2,
+  "giro": 0,
+  "descripcion": "Arco apuntado de ladrillo con moldura negra, montante de madera con vidriera y escudo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM098",
+  "tipo": "escalera",
+  "nombre": "Escalones de la puerta lateral oeste",
+  "poligono": [
+   [
+    295.34,
+    70.32
+   ],
+   [
+    298.1,
+    70.78
+   ],
+   [
+    297.36,
+    75.22
+   ],
+   [
+    294.6,
+    74.76
+   ]
+  ],
+  "alto_m": 1.0,
+  "ancho_m": 2.8,
+  "giro": 0,
+  "descripcion": "Peldaños de granito con pasamanos negro.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM099",
+  "tipo": "otro",
+  "nombre": "Vidrieras gemelas del lado oeste",
+  "x": 295.97,
+  "y": 75.09,
+  "alto_m": 3.6,
+  "ancho_m": 2.6,
+  "giro": 0,
+  "descripcion": "Dos ventanas ojivales estrechas emplomadas con guardapolvo negro, sobre la puerta lateral.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Old St. Mary desde Grant y California",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Old_St._Mary%27s_Cathedral_660_California_Street.jpg",
+    "ano": 2017,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM100",
+  "tipo": "otro",
+  "nombre": "Puerta lateral este",
+  "x": 309.78,
+  "y": 77.37,
+  "alto_m": 4.2,
+  "ancho_m": 2.2,
+  "giro": 0,
+  "descripcion": "Arco apuntado de ladrillo con moldura negra, montante de madera con vidriera y escudo.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM101",
+  "tipo": "escalera",
+  "nombre": "Escalones de la puerta lateral este",
+  "poligono": [
+   [
+    309.15,
+    72.6
+   ],
+   [
+    311.91,
+    73.06
+   ],
+   [
+    311.18,
+    77.5
+   ],
+   [
+    308.41,
+    77.04
+   ]
+  ],
+  "alto_m": 1.0,
+  "ancho_m": 2.8,
+  "giro": 0,
+  "descripcion": "Peldaños de granito con pasamanos negro.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM102",
+  "tipo": "otro",
+  "nombre": "Vidrieras gemelas del lado este",
+  "x": 309.78,
+  "y": 77.37,
+  "alto_m": 3.6,
+  "ancho_m": 2.6,
+  "giro": 0,
+  "descripcion": "Dos ventanas ojivales estrechas emplomadas con guardapolvo negro, sobre la puerta lateral.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Old St. Mary desde Grant y California",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Old_St._Mary%27s_Cathedral_660_California_Street.jpg",
+    "ano": 2017,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM103",
+  "tipo": "escalera",
+  "nombre": "Escalinata de la puerta central",
+  "poligono": [
+   [
+    301.53,
+    67.8
+   ],
+   [
+    306.86,
+    68.68
+   ],
+   [
+    306.14,
+    73.02
+   ],
+   [
+    300.81,
+    72.14
+   ]
+  ],
+  "alto_m": 1.6,
+  "ancho_m": 5.4,
+  "giro": 0,
+  "descripcion": "Unos 10 peldaños de granito gris con dos pasamanos negros.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM104",
+  "tipo": "farola",
+  "nombre": "Farol de forja de la portada (oeste)",
+  "x": 301.45,
+  "y": 71.94,
+  "alto_m": 0.9,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farol hexagonal negro con vidrio ámbar sobre ménsula.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Portada de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_main_entrance.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM105",
+  "tipo": "farola",
+  "nombre": "Farol de forja de la portada (este)",
+  "x": 305.6,
+  "y": 72.62,
+  "alto_m": 0.9,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farol hexagonal negro con vidrio ámbar sobre ménsula.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Portada de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_main_entrance.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM106",
+  "tipo": "otro",
+  "nombre": "Torrecilla suroeste de la torre",
+  "x": 300.12,
+  "y": 72.02,
+  "alto_m": 2.5,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Pináculo de ladrillo con capuchón oscuro y florón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Fachada de Old St. Mary desde Grant y California",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Old_St._Mary%27s_Cathedral_660_California_Street.jpg",
+    "ano": 2017,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM107",
+  "tipo": "otro",
+  "nombre": "Torrecilla sureste de la torre",
+  "x": 306.83,
+  "y": 73.13,
+  "alto_m": 2.5,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Pináculo de ladrillo con capuchón oscuro y florón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Fachada de Old St. Mary desde Grant y California",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Old_St._Mary%27s_Cathedral_660_California_Street.jpg",
+    "ano": 2017,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM108",
+  "tipo": "otro",
+  "nombre": "Torrecilla noroeste de la torre",
+  "x": 298.96,
+  "y": 79.03,
+  "alto_m": 2.5,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Pináculo de ladrillo con capuchón oscuro y florón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Fachada de Old St. Mary desde Grant y California",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Old_St._Mary%27s_Cathedral_660_California_Street.jpg",
+    "ano": 2017,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM109",
+  "tipo": "otro",
+  "nombre": "Torrecilla noreste de la torre",
+  "x": 305.67,
+  "y": 80.14,
+  "alto_m": 2.5,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Pináculo de ladrillo con capuchón oscuro y florón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Fachada de Old St. Mary desde Grant y California",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Old_St._Mary%27s_Cathedral_660_California_Street.jpg",
+    "ano": 2017,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM110",
+  "tipo": "otro",
+  "nombre": "Ventanal del transepto sobre Grant",
+  "x": 286.64,
+  "y": 109.43,
+  "alto_m": 9,
+  "ancho_m": 4.2,
+  "giro": 0,
+  "descripcion": "Gran ventana ojival de tracería de piedra clara en hastial de ladrillo con rosetita y cruz.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Costado de Grant",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_side_2.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM111",
+  "tipo": "rotulo",
+  "nombre": "Rótulo «Paulist Library / Catholic Information» (Grant)",
+  "x": 283.98,
+  "y": 108.98,
+  "alto_m": 1.0,
+  "ancho_m": 1.6,
+  "giro": 0,
+  "descripcion": "Letrero rojo oscuro con letras blancas en 1952; en 1980 no comprobado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Grant Ave. al norte desde California (rótulo Paulist Library)",
+    "url": "https://commons.wikimedia.org/wiki/File:North_on_Grant_Ave._from_California._San_Francisco._Chinatown._(4157858849).jpg",
+    "ano": 1952,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM112",
+  "tipo": "otro",
+  "nombre": "Escaparates del local parroquial en Grant",
+  "poligono": [
+   [
+    285.15,
+    103.1
+   ],
+   [
+    285.35,
+    103.13
+   ],
+   [
+    283.55,
+    113.98
+   ],
+   [
+    283.36,
+    113.95
+   ]
+  ],
+  "alto_m": 3.2,
+  "ancho_m": 11,
+  "giro": 0,
+  "descripcion": "Huecos con jambas de piedra clara y carpintería de rejilla en planta baja.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Costado de Grant",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_side_2.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM113",
+  "tipo": "edificio",
+  "nombre": "Sacristía (1929), detrás en Kearny-Quincy",
+  "poligono": [
+   [
+    319.78,
+    98.38
+   ],
+   [
+    328.07,
+    99.75
+   ],
+   [
+    325.38,
+    116.03
+   ],
+   [
+    317.09,
+    114.66
+   ]
+  ],
+  "alto_m": 13,
+  "ancho_m": 16.5,
+  "giro": 0,
+  "descripcion": "Anexo de ladrillo al noreste, comunicado con la casa parroquial.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE114",
+  "tipo": "edificio",
+  "nombre": "Casa parroquial de 1966, 660 California (SOM, Charles Bassett)",
+  "poligono": [
+   [
+    318.35,
+    71.49
+   ],
+   [
+    332.36,
+    73.81
+   ],
+   [
+    329.44,
+    91.47
+   ],
+   [
+    315.43,
+    89.15
+   ]
+  ],
+  "alto_m": 17,
+  "ancho_m": 14.2,
+  "giro": 0,
+  "descripcion": "Hormigón armado forrado de ladrillo rojo (#8c4b3e), 4-5 plantas. Planta baja: 7 pilares de hormigón y antepecho corrido; ventanales de vidrio texturado. Plantas altas: paño ciego a la izquierda (oeste) y tres ventanas por planta a la derecha, abatibles metálicas con dintel y guardapolvo de hormigón, balconcillos de hierro en 3.ª y 4.ª; cornisa de hormigón y doble faldón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE115",
+  "tipo": "otro",
+  "nombre": "Pilar de hormigón 1 de la casa parroquial",
+  "x": 319.5,
+  "y": 71.88,
+  "alto_m": 3.2,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Pilar de hormigón visto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE116",
+  "tipo": "otro",
+  "nombre": "Pilar de hormigón 2 de la casa parroquial",
+  "x": 321.48,
+  "y": 72.21,
+  "alto_m": 3.2,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Pilar de hormigón visto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE117",
+  "tipo": "otro",
+  "nombre": "Pilar de hormigón 3 de la casa parroquial",
+  "x": 323.45,
+  "y": 72.54,
+  "alto_m": 3.2,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Pilar de hormigón visto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE118",
+  "tipo": "otro",
+  "nombre": "Pilar de hormigón 4 de la casa parroquial",
+  "x": 325.42,
+  "y": 72.86,
+  "alto_m": 3.2,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Pilar de hormigón visto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE119",
+  "tipo": "otro",
+  "nombre": "Pilar de hormigón 5 de la casa parroquial",
+  "x": 327.4,
+  "y": 73.19,
+  "alto_m": 3.2,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Pilar de hormigón visto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE120",
+  "tipo": "otro",
+  "nombre": "Pilar de hormigón 6 de la casa parroquial",
+  "x": 329.37,
+  "y": 73.51,
+  "alto_m": 3.2,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Pilar de hormigón visto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE121",
+  "tipo": "otro",
+  "nombre": "Pilar de hormigón 7 de la casa parroquial",
+  "x": 331.34,
+  "y": 73.84,
+  "alto_m": 3.2,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Pilar de hormigón visto.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE122",
+  "tipo": "barandilla",
+  "nombre": "Antepecho de hormigón de la planta baja",
+  "linea": [
+   [
+    319.54,
+    71.69
+   ],
+   [
+    332.36,
+    73.81
+   ]
+  ],
+  "alto_m": 1.0,
+  "ancho_m": 13,
+  "giro": 0,
+  "descripcion": "Balaustrada corrida de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE123",
+  "tipo": "escalera",
+  "nombre": "Entrada con porche de ladrillo (suroeste)",
+  "poligono": [
+   [
+    318.35,
+    71.49
+   ],
+   [
+    320.52,
+    71.85
+   ],
+   [
+    320.18,
+    73.92
+   ],
+   [
+    318.01,
+    73.56
+   ]
+  ],
+  "alto_m": 0.4,
+  "ancho_m": 2,
+  "giro": 0,
+  "descripcion": "Puerta de madera semiacristalada con reja, farol cuadrado encima.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE124",
+  "tipo": "placa",
+  "nombre": "Interfono de bronce «Old St. Mary's Parish House»",
+  "x": 318.45,
+  "y": 71.51,
+  "alto_m": 0.3,
+  "ancho_m": 0.25,
+  "giro": 0,
+  "descripcion": "Caja de llamada de bronce a la izquierda de la puerta.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE125",
+  "tipo": "placa",
+  "nombre": "Placa «Erected in 1966 on the site of the original rectory built in 1854»",
+  "x": 331.69,
+  "y": 73.59,
+  "alto_m": 1.6,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Placa con globo terráqueo, ornamento, «Going therefore to teach ye all nations» y libro «There shall be one fold one shepherd John 10:16».",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE126",
+  "tipo": "muro",
+  "nombre": "Puente de ladrillo entre iglesia y casa parroquial",
+  "poligono": [
+   [
+    313.3,
+    78.15
+   ],
+   [
+    317.15,
+    78.79
+   ],
+   [
+    316.18,
+    84.61
+   ],
+   [
+    312.34,
+    83.98
+   ]
+  ],
+  "alto_m": 10,
+  "ancho_m": 3.9,
+  "giro": 0,
+  "descripcion": "Tres plantas; arco gótico abajo con reja para coches y dos vidrieras encima. De hacia 1929.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE127",
+  "tipo": "verja",
+  "nombre": "Reja del paso de coches bajo el puente",
+  "linea": [
+   [
+    313.3,
+    78.15
+   ],
+   [
+    317.15,
+    78.79
+   ]
+  ],
+  "alto_m": 2.8,
+  "ancho_m": 3.9,
+  "giro": 0,
+  "descripcion": "Reja metálica.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-RE128",
+  "tipo": "otro",
+  "nombre": "Puente cubierto de madera a la sacristía",
+  "poligono": [
+   [
+    324.81,
+    90.7
+   ],
+   [
+    325.89,
+    90.88
+   ],
+   [
+    324.52,
+    99.17
+   ],
+   [
+    323.44,
+    98.99
+   ]
+  ],
+  "alto_m": 2.6,
+  "ancho_m": 1.5,
+  "giro": 0,
+  "descripcion": "Pasarela con tejadillo, pies derechos con tornapuntas y barandilla de madera calada, pintada gris rosado (#8d7a72). De 1929.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Page & Turnbull, informe de la casa parroquial (660 California)",
+    "url": "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/hpcpackets/2013.1337U.pdf",
+    "ano": 2013,
+    "licencia": ""
+   },
+   {
+    "que": "Puente cubierto de madera",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_parish_house_bridge.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM129",
+  "tipo": "farola",
+  "nombre": "Farola china de dragones, esquina Grant y California",
+  "x": 291.02,
+  "y": 66.36,
+  "alto_m": 6,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Modelo de 1925 de Chinatown: fuste verde azulado (#4f9a8c) con dragones dorados y farol rojo con tejadillo de pagoda.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada de Old St. Mary desde Grant y California",
+    "url": "https://commons.wikimedia.org/wiki/File:2017_Old_St._Mary%27s_Cathedral_660_California_Street.jpg",
+    "ano": 2017,
+    "licencia": "CC BY-SA 4.0"
+   },
+   {
+    "que": "Costado de Grant",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_side_2.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "Grant Ave. al norte desde California (rótulo Paulist Library)",
+    "url": "https://commons.wikimedia.org/wiki/File:North_on_Grant_Ave._from_California._San_Francisco._Chinatown._(4157858849).jpg",
+    "ano": 1952,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM130",
+  "tipo": "farola",
+  "nombre": "Farola china de dragones en Grant, junto al transepto",
+  "x": 284.75,
+  "y": 96.95,
+  "alto_m": 6,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Igual a la anterior.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Costado de Grant",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_side_2.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 3.0"
+   },
+   {
+    "que": "Grant Ave. al norte desde California (rótulo Paulist Library)",
+    "url": "https://commons.wikimedia.org/wiki/File:North_on_Grant_Ave._from_California._San_Francisco._Chinatown._(4157858849).jpg",
+    "ano": 1952,
+    "licencia": ""
+   }
+  ]
+ },
+ {
+  "id": "IG-SM131",
+  "tipo": "seto",
+  "nombre": "Seto bajo del parterre oeste",
+  "linea": [
+   [
+    291.57,
+    66.15
+   ],
+   [
+    300.94,
+    67.7
+   ]
+  ],
+  "alto_m": 0.6,
+  "ancho_m": 1.0,
+  "giro": 0,
+  "descripcion": "Seto recortado que sigue la cuesta. Visto en 2008.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM132",
+  "tipo": "parterre",
+  "nombre": "Parterre delante de la puerta oeste",
+  "poligono": [
+   [
+    291.98,
+    66.72
+   ],
+   [
+    300.86,
+    68.19
+   ],
+   [
+    299.88,
+    74.11
+   ],
+   [
+    291.0,
+    72.64
+   ]
+  ],
+  "alto_m": 0.2,
+  "ancho_m": 9,
+  "giro": 0,
+  "descripcion": "Césped o plantas bajas.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM133",
+  "tipo": "arbol",
+  "nombre": "Magnolia junto a la puerta este",
+  "x": 311.13,
+  "y": 70.4,
+  "alto_m": 7,
+  "ancho_m": 5,
+  "giro": 0,
+  "descripcion": "Árbol de hoja grande y brillante visto en 2008; su tamaño en 1980 no se conoce.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Fachada baja de Old St. Mary",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_lower_front.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM134",
+  "tipo": "arbol",
+  "nombre": "Árbol denso del costado de Grant 1",
+  "x": 289.46,
+  "y": 79.48,
+  "alto_m": 7,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Árbol de hoja pequeña pegado al muro (2008).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Costado de Grant",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_side_2.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "id": "IG-SM135",
+  "tipo": "arbol",
+  "nombre": "Árbol denso del costado de Grant 2",
+  "x": 287.99,
+  "y": 88.36,
+  "alto_m": 7,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Árbol de hoja pequeña pegado al muro (2008).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Costado de Grant",
+    "url": "https://commons.wikimedia.org/wiki/File:Old_Saint_Mary%27s_Cathedral_side_2.JPG",
+    "ano": 2008,
+    "licencia": "CC BY-SA 3.0"
+   }
+  ]
+ }
+]

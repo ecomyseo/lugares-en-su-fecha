@@ -1,0 +1,62 @@
+[
+ {
+  "que": "Número y ritmo de ejes de las alas del Mark Hopkins (cuatro ventanales por fachada larga)",
+  "por_que": "las fotos las ven en escorzo",
+  "que_haria_falta": "foto de frente de la fachada de California o de Mason"
+ },
+ {
+  "que": "Espaldas del Mark Hopkins, cuerpo de salones y franja de Pine",
+  "por_que": "ninguna foto mirada las enseña",
+  "que_haria_falta": "foto desde Pine o aérea oblicua"
+ },
+ {
+  "que": "Coronación del Mark Hopkins (Top of the Mark, escudos, lucarnas, pináculos) en 1980",
+  "por_que": "se copia de fotos de 2009-2010; las de 1974 no la enseñan entera",
+  "que_haria_falta": "foto de 1979-82 de la torre"
+ },
+ {
+  "que": "Terraza de Mason: cota del muro y dónde escalona al sur",
+  "por_que": "la diapositiva de 1974 solo enseña el tramo alto",
+  "que_haria_falta": "foto de Mason mirando al norte"
+ },
+ {
+  "que": "Puerta cochera del Stanford Court, cúpula de vidrieras y paso",
+  "por_que": "no hay ninguna foto; la cúpula sale de una guía y sus colores son inventados",
+  "que_haria_falta": "foto de la entrada"
+ },
+ {
+  "que": "Balcón de piedra sobre la puerta cochera y arcos de una planta en Powell",
+  "por_que": "foto de 2013",
+  "que_haria_falta": "foto de 1979-82 del frente de California"
+ },
+ {
+  "que": "Trasera, costado de poniente y patio interior del Stanford Court",
+  "por_que": "sin foto; ventanas sencillas",
+  "que_haria_falta": "cualquier foto de época"
+ },
+ {
+  "que": "Posición de la torrecilla y de las saeteras del muro de Pine",
+  "por_que": "foto de 2016 en perspectiva",
+  "que_haria_falta": "medida sobre aérea oblicua"
+ },
+ {
+  "que": "Enredadera del Stanford Court (plantas.json)",
+  "por_que": "solo citada en datos/rotulos/cumbre.md; no se ha visto su contorno",
+  "que_haria_falta": "HAER CA-12-4 a tamaño completo de ese paño"
+ },
+ {
+  "que": "Puerta cochera del Stanford Court en 1980 (color, arco y balcones)",
+  "por_que": "se copia de una captura actual",
+  "que_haria_falta": "foto de 1976-1991 de la entrada"
+ },
+ {
+  "que": "Anchos desiguales de las ventanas emparejadas del Stanford junto a la entrada",
+  "por_que": "solo se ven en la captura actual, en escorzo",
+  "que_haria_falta": "foto de frente de California"
+ },
+ {
+  "que": "Alas, espaldas y coronación del Mark Hopkins en 1976-1991",
+  "por_que": "ninguna foto de la época de las reunidas las enseña",
+  "que_haria_falta": "foto de 1976-1991 de la torre y de Mason"
+ }
+]

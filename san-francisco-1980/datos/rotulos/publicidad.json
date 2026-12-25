@@ -1,0 +1,1014 @@
+[
+ {
+  "id": "RP-001",
+  "tipo": "toldo",
+  "texto": "Canlis'",
+  "que_es": "Restaurante Canlis' del hotel Fairmont",
+  "edificio": "Hotel Fairmont, 950 Mason",
+  "fachada": "California",
+  "s": 180,
+  "t": 13,
+  "x": -111.4,
+  "y": -1.0,
+  "altura_m": 3.5,
+  "ancho_m": 6,
+  "alto_m": 1.8,
+  "colocacion": "toldo",
+  "colores": "toldo claro #e8e6e0, letras con relieve y borde oscuro #2a2a2a (foto en blanco y negro: color sin saber)",
+  "letra": "cursiva de pincel muy inclinada, C grande con bucle, apóstrofo al final",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Posición a lo largo de la calle estimada por perspectiva. En el extremo este del toldo hay un rótulo redondo oscuro ilegible y encima un mástil inclinado."
+ },
+ {
+  "id": "RP-002",
+  "tipo": "neon",
+  "texto": "Fairmont / TONGA ROOM",
+  "que_es": "Bandera del bar polinesio Tonga Room del Fairmont",
+  "edificio": "Hotel Fairmont, 950 Mason",
+  "fachada": "California",
+  "s": 205,
+  "t": 13,
+  "x": -86.7,
+  "y": 3.1,
+  "altura_m": 6.0,
+  "ancho_m": 2.6,
+  "alto_m": 1.5,
+  "colocacion": "perpendicular",
+  "colores": "fondo negro #14100e, Fairmont en blanco #f2efe6, TONGA ROOM en naranja rojizo #e0662a, marco y cresta dorados #b98a34",
+  "letra": "Fairmont en la cursiva caligráfica del hotel; TONGA ROOM en mayúsculas rústicas tipo bambú; caja apaisada con cenefa dorada arriba",
+  "luz": "neón o caja iluminada naranja",
+  "visto_en": [
+   {
+    "ano": 1968,
+    "que": "Fotograma de la serie Ironside (1968), California hacia el este desde cerca de Mason",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestironsideuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "primer_ano": 1968,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "El mismo rótulo en 1968 (color) y 1981 (blanco y negro). Posición estimada."
+ },
+ {
+  "id": "RP-003",
+  "tipo": "rotulo",
+  "texto": "ROLLS / GARAGE",
+  "que_es": "Letrero amarillo en la azotea del garaje",
+  "edificio": "Garaje del 875 California (antes Crest Garage, luego Rolls Garage)",
+  "fachada": "California",
+  "s": 327,
+  "t": -14,
+  "x": 38.1,
+  "y": -3.6,
+  "altura_m": 9.5,
+  "ancho_m": 2.6,
+  "alto_m": 1.3,
+  "colocacion": "azotea",
+  "colores": "fondo amarillo #e9d21f, letras negras #141414",
+  "letra": "mayúsculas de palo seco muy gruesas, dos líneas",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "California desde Powell, 1961",
+    "url": "https://sfinfilm.com/wp-content/uploads/2020/07/crestuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1964,
+    "que": "Fotograma de Good Neighbor Sam (1964)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestflyingause.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1977,
+    "que": "Vista desde Powell hacia el este publicada por Minerva en 1977 (la toma parece anterior a 1967)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalifoneuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1968,
+    "que": "Fotograma de la serie Ironside (1968), California hacia el este desde cerca de Mason",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestironsideuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1977,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "En la HAER de 1981 la azotea ya está limpia. Debajo, un segundo letrero rojo pequeño «ROLLS GARAGE» (letras blancas)."
+ },
+ {
+  "id": "RP-004",
+  "tipo": "neon",
+  "texto": "PARKING",
+  "que_es": "Flecha de aparcamiento del Rolls Garage",
+  "edificio": "Garaje del 875 California (antes Crest Garage, luego Rolls Garage)",
+  "fachada": "California",
+  "s": 327,
+  "t": -13,
+  "x": 37.9,
+  "y": -2.7,
+  "altura_m": 8.3,
+  "ancho_m": 3.4,
+  "alto_m": 1.0,
+  "colocacion": "perpendicular",
+  "colores": "fondo crema #efe6cc, letras y borde rojos #b5332a",
+  "letra": "mayúsculas gruesas de palo seco dentro de una flecha inclinada que apunta abajo a la derecha",
+  "luz": "tubos o bombillas, no comprobado",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "California desde Powell, 1961",
+    "url": "https://sfinfilm.com/wp-content/uploads/2020/07/crestuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1964,
+    "que": "Fotograma de Good Neighbor Sam (1964)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestflyingause.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1977,
+    "que": "Vista desde Powell hacia el este publicada por Minerva en 1977 (la toma parece anterior a 1967)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalifoneuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1968,
+    "que": "Fotograma de la serie Ironside (1968), California hacia el este desde cerca de Mason",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestironsideuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1977,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Ya no está en la HAER de 1981."
+ },
+ {
+  "id": "RP-005",
+  "tipo": "rotulo",
+  "texto": "FLYING A / SERVICE (texto del aro ilegible)",
+  "que_es": "La «A con alas»: estación de servicio Flying A (Tidewater/Associated) en el garaje",
+  "edificio": "Garaje del 875 California (antes Crest Garage, luego Rolls Garage)",
+  "fachada": "California",
+  "s": 325,
+  "t": -12,
+  "x": 35.8,
+  "y": -2.0,
+  "altura_m": 5.0,
+  "ancho_m": 1.8,
+  "alto_m": 1.8,
+  "colocacion": "perpendicular",
+  "colores": "disco rojo anaranjado #c2461f, alas y estrella blancas, A roja",
+  "letra": "disco con estrella de cinco puntas y dos alas extendidas que sobresalen del círculo; A en el centro",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1964,
+    "que": "Fotograma de Good Neighbor Sam (1964)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crestflyingause.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1964,
+  "ultimo_ano": 1964,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Fachada del garaje en 1964: blanca, con remate y placas naranja y ventanas apaisadas. Flying A pasó a Phillips 66 en 1966."
+ },
+ {
+  "id": "RP-006",
+  "tipo": "rotulo",
+  "texto": "MOHAWK / GASOLINE",
+  "que_es": "El «indio»: gasolina Mohawk vendida en el garaje",
+  "edificio": "Garaje del 875 California (antes Crest Garage, luego Rolls Garage)",
+  "fachada": "California",
+  "s": 325,
+  "t": -12,
+  "x": 35.8,
+  "y": -2.0,
+  "altura_m": 5.0,
+  "ancho_m": 1.6,
+  "alto_m": 1.6,
+  "colocacion": "perpendicular",
+  "colores": "aro rojo #a8202a con borde blanco, centro blanco, cabeza de indio de perfil en rojo y negro, letras blancas",
+  "letra": "disco: MOHAWK arqueado arriba, GASOLINE abajo, perfil mirando a la izquierda con pluma",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Vista desde Powell hacia el este publicada por Minerva en 1977 (la toma parece anterior a 1967)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalifoneuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Publicado en 1977, pero la garita amarilla de la foto es la anterior a 1967."
+ },
+ {
+  "id": "RP-007",
+  "tipo": "rotulo",
+  "texto": "CHEVRON / GAS STATION // CREST GARAGE",
+  "que_es": "Nombre y gasolina anteriores del mismo garaje",
+  "edificio": "Garaje del 875 California (antes Crest Garage, luego Rolls Garage)",
+  "fachada": "California",
+  "s": 325,
+  "t": -12,
+  "x": 35.8,
+  "y": -2.0,
+  "altura_m": 7.0,
+  "ancho_m": 2.2,
+  "alto_m": 2.0,
+  "colocacion": "perpendicular",
+  "colores": "letrero oscuro #2b2b2b con letras claras",
+  "letra": "mayúsculas",
+  "luz": "neón probable, no comprobado",
+  "visto_en": [
+   {
+    "ano": 1952,
+    "que": "Foto de principios de los cincuenta, cruce de Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/02/crest1950suse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1952,
+  "ultimo_ano": 1952,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-008",
+  "tipo": "valla",
+  "texto": "letrero de aparcamiento con tarifas (ilegible; se adivina «...HERE»)",
+  "que_es": "Aparcamiento en la esquina sureste (solar del 770 Powell)",
+  "edificio": "770 Powell, solar de aparcamiento",
+  "fachada": "Powell",
+  "s": 310,
+  "t": -12,
+  "x": 21.0,
+  "y": -4.4,
+  "altura_m": 4.0,
+  "ancho_m": 1.8,
+  "alto_m": 2.2,
+  "colocacion": "poste",
+  "colores": "fondo blanco, cabecera oscura (foto en blanco y negro)",
+  "letra": "mayúsculas de palo seco, cabecera en negativo y varias líneas de precios",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-009",
+  "tipo": "toldo",
+  "texto": "OPEN / SAN FRANCISCO / RESIDENCE CLUB / ... / Ph. 421-2220",
+  "que_es": "Pancarta de la residencia San Francisco Residence Club colgada de una escalera de incendios",
+  "edificio": "Edificio con escaleras de incendios al este del cruce de Powell (probablemente el 851 California)",
+  "fachada": "California",
+  "s": 360,
+  "t": -13,
+  "x": 70.4,
+  "y": 2.7,
+  "altura_m": 9.0,
+  "ancho_m": 2.2,
+  "alto_m": 1.4,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo blanco, OPEN y teléfono en rojo #c0392b, resto en negro",
+  "letra": "palo seco; OPEN grande arriba",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "El edificio es deducido por la posición."
+ },
+ {
+  "id": "RP-010",
+  "tipo": "placa",
+  "texto": "CABLE CAR / SIGNAL / ONLY",
+  "que_es": "Letrero de la garita",
+  "edificio": "Garita de señales, esquina sureste de California con Powell",
+  "fachada": "California",
+  "s": 295,
+  "t": -10,
+  "x": 5.8,
+  "y": -4.9,
+  "altura_m": 2.0,
+  "ancho_m": 0.9,
+  "alto_m": 0.7,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo negro, letras blancas",
+  "letra": "mayúsculas con remates, tres líneas y raya inferior",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-011",
+  "tipo": "placa",
+  "texto": "SIGNALS / GOVERN / CABLE CARS / ONLY",
+  "que_es": "Placa pequeña amarilla en la garita",
+  "edificio": "Garita de señales, esquina sureste de California con Powell",
+  "fachada": "California",
+  "s": 295,
+  "t": -10,
+  "x": 5.8,
+  "y": -4.9,
+  "altura_m": 2.9,
+  "ancho_m": 0.25,
+  "alto_m": 0.55,
+  "colocacion": "plano a la fachada",
+  "colores": "amarillo #d9a514 con letras negras",
+  "letra": "mayúsculas pequeñas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-012",
+  "tipo": "placa",
+  "texto": "← 800 / POWELL",
+  "que_es": "Placa de calle",
+  "edificio": "Poste del cruce de California con Powell",
+  "fachada": "Powell",
+  "s": 294,
+  "t": -9,
+  "x": 4.7,
+  "y": -4.1,
+  "altura_m": 4.6,
+  "ancho_m": 0.9,
+  "alto_m": 0.3,
+  "colocacion": "poste",
+  "colores": "blanca con letras negras",
+  "letra": "mayúsculas de palo seco; placa superior pequeña con el número de manzana",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-013",
+  "tipo": "placa",
+  "texto": "(símbolo de giro a la izquierda prohibido) // NO LEFT / TURN",
+  "que_es": "Señales de tráfico",
+  "edificio": "Poste del cruce de Powell",
+  "fachada": "California",
+  "s": 294,
+  "t": -9,
+  "x": 4.7,
+  "y": -4.1,
+  "altura_m": 3.6,
+  "ancho_m": 0.6,
+  "alto_m": 1.1,
+  "colocacion": "poste",
+  "colores": "blanco, círculo y barra rojos, letras negras",
+  "letra": "palo seco",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1977,
+    "que": "Postal Minerva de los setenta: tranvía 11 de Powell-Mason en el cruce",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalif2use.jpg",
+    "licencia": "con derechos: solo se cita"
+   },
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-014",
+  "tipo": "placa",
+  "texto": "DON'T / WALK",
+  "que_es": "Semáforo de peatones con rótulo en letras",
+  "edificio": "Cruce de California con Powell",
+  "fachada": "Powell",
+  "s": 297,
+  "t": -9,
+  "x": 7.6,
+  "y": -3.6,
+  "altura_m": 2.8,
+  "ancho_m": 0.45,
+  "alto_m": 0.45,
+  "colocacion": "poste",
+  "colores": "caja negra, letras blancas",
+  "letra": "mayúsculas de palo seco, dos líneas",
+  "luz": "luminoso",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Postal Minerva de los setenta: garita granate en California con Powell",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarsignalus.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-015",
+  "tipo": "vehiculo",
+  "texto": "POWELL & MASON Sts. / SAN FRANCISCO MUNICIPAL RAILWAY / 11",
+  "que_es": "Tranvía de cable de Powell: librea verde de los años setenta",
+  "edificio": "Tranvías de Powell que cruzan California",
+  "fachada": "Powell",
+  "s": 293,
+  "t": 0,
+  "x": 2.2,
+  "y": 4.6,
+  "altura_m": 1.0,
+  "ancho_m": 8.3,
+  "alto_m": 3.0,
+  "colocacion": "plano a la fachada",
+  "colores": "costado verde #2f5a33, marcos amarillo ocre #c99a2e, techo pardo, tabla de ruta crema con letras negras",
+  "letra": "mayúsculas con remates",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Postal Minerva de los setenta: tranvía 11 de Powell-Mason en el cruce",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalif2use.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Pintado verde y crema desde 1973 según una búsqueda (sin abrir la fuente). Los Powell están en blanco y negro en la HAER de 1981."
+ },
+ {
+  "id": "RP-016",
+  "tipo": "vehiculo",
+  "texto": "Authentic ... / D[ewar's] / W[hite Label]",
+  "que_es": "Anuncio de costado de un whisky escocés (lectura interpretada) en el tranvía 11",
+  "edificio": "Tranvía de cable Powell-Mason",
+  "fachada": "Powell",
+  "s": 293,
+  "t": 1,
+  "x": 2.1,
+  "y": 5.6,
+  "altura_m": 1.2,
+  "ancho_m": 1.6,
+  "alto_m": 0.55,
+  "colocacion": "plano a la fachada",
+  "colores": "fondo crema, D en negro, W en rojo, botella ámbar y gaitero escocés con gorro de piel",
+  "letra": "cursiva para Authentic, mayúsculas con remates para la marca",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Postal Minerva de los setenta: tranvía 11 de Powell-Mason en el cruce",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalif2use.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": "Solo se leen «Authentic», «D» y «W»; la marca se deduce."
+ },
+ {
+  "id": "RP-017",
+  "tipo": "vehiculo",
+  "texto": "JIM BEAM / San Francisco's favorite Bourbon",
+  "que_es": "Anuncio de costado en el tranvía 524 de Powell-Mason, con botella y lista de barrios",
+  "edificio": "Tranvía de cable Powell-Mason",
+  "fachada": "Powell",
+  "s": 293,
+  "t": -1,
+  "x": 2.4,
+  "y": 3.6,
+  "altura_m": 1.2,
+  "ancho_m": 1.9,
+  "alto_m": 0.5,
+  "colocacion": "plano a la fachada",
+  "colores": "panel blanco, JIM BEAM en rojo #b0242b, lema en negro; costado del coche verde muy oscuro con filetes dorados",
+  "letra": "egipcia de remates gruesos en mayúsculas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1977,
+    "que": "Vista desde Powell hacia el este publicada por Minerva en 1977 (la toma parece anterior a 1967)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/05/70scalifoneuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1977,
+  "ultimo_ano": 1977,
+  "en_1980": "no",
+  "seguro": true,
+  "nota": "Toma anterior a 1967; un texto de 2018 dice que ya no se anuncia en los tranvías."
+ },
+ {
+  "id": "RP-018",
+  "tipo": "vehiculo",
+  "texto": "dos paneles en el testero (amarillo con dos franjas y blanco con letras azules), texto ilegible",
+  "que_es": "Publicidad en el frontal de un tranvía de cable de California",
+  "edificio": "Tranvía de cable de California",
+  "fachada": "California",
+  "s": 146,
+  "t": -2,
+  "x": -142.5,
+  "y": -21.3,
+  "altura_m": 1.3,
+  "ancho_m": 1.8,
+  "alto_m": 0.6,
+  "colocacion": "plano a la fachada",
+  "colores": "panel amarillo y naranja a la izquierda, panel blanco con letras azules a la derecha, coche crema",
+  "letra": "palo seco",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1975,
+    "que": "Fotograma de The Streets of San Francisco (serie de 1972 a 1977; año exacto del episodio sin comprobar)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/08/streetspowellcalifuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1975,
+  "ultimo_ano": 1975,
+  "en_1980": "dudoso",
+  "seguro": false,
+  "nota": ""
+ },
+ {
+  "id": "RP-019",
+  "tipo": "quiosco",
+  "texto": "máquinas de periódicos rojas y buzón azul (cabeceras ilegibles)",
+  "que_es": "Máquinas de prensa y buzón en la esquina del University Club",
+  "edificio": "University Club, 800 Powell",
+  "fachada": "California",
+  "s": 290,
+  "t": 10,
+  "x": -2.4,
+  "y": 14.0,
+  "altura_m": 0.0,
+  "ancho_m": 1.0,
+  "alto_m": 1.3,
+  "colocacion": "poste",
+  "colores": "rojo #c8321e; buzón azul #24406e",
+  "letra": "no se lee",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1975,
+    "que": "Fotograma de The Streets of San Francisco (serie de 1972 a 1977; año exacto del episodio sin comprobar)",
+    "url": "https://sfinfilm.com/wp-content/uploads/2018/08/streetspowellcalifuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1975,
+  "ultimo_ano": 1975,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "En el mismo plano: hidrante blanco y placa CALIFORNIA en poste."
+ },
+ {
+  "id": "RP-020",
+  "tipo": "quiosco",
+  "texto": "máquinas de periódicos o caballetes blancos (sin texto legible)",
+  "que_es": "Prensa en la acera de Grant",
+  "edificio": "Esquina de California con Grant",
+  "fachada": "Grant",
+  "s": 590,
+  "t": 10,
+  "x": 293.6,
+  "y": 62.9,
+  "altura_m": 0.0,
+  "ancho_m": 0.9,
+  "alto_m": 1.1,
+  "colocacion": "poste",
+  "colores": "blanco #d8d8d4",
+  "letra": "no se lee",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1982,
+    "que": "Foto de Rie Dannenburg, California con Grant, 26/06/1982 (referencia/stockton_grant)",
+    "url": "referencia/stockton_grant/indice.json",
+    "licencia": "la del indice.json"
+   }
+  ],
+  "primer_ano": 1982,
+  "ultimo_ano": 1982,
+  "en_1980": "si",
+  "seguro": false,
+  "nota": ""
+ },
+ {
+  "id": "RP-021",
+  "tipo": "placa",
+  "texto": "GRANT / (caracteres chinos)",
+  "que_es": "Placa de calle bilingüe",
+  "edificio": "Poste del semáforo de California con Grant",
+  "fachada": "Grant",
+  "s": 589,
+  "t": -9,
+  "x": 295.7,
+  "y": 44.0,
+  "altura_m": 4.2,
+  "ancho_m": 0.9,
+  "alto_m": 0.5,
+  "colocacion": "poste",
+  "colores": "blanca con letras negras",
+  "letra": "mayúsculas de palo seco y placa china debajo",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1982,
+    "que": "Foto de Rie Dannenburg, California con Grant, 26/06/1982 (referencia/stockton_grant)",
+    "url": "referencia/stockton_grant/indice.json",
+    "licencia": "la del indice.json"
+   }
+  ],
+  "primer_ano": 1982,
+  "ultimo_ano": 1982,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-022",
+  "tipo": "rotulo",
+  "texto": "Yamato / JAPANESE RESTAURANT / & sushi bar",
+  "que_es": "Restaurante japonés Yamato",
+  "edificio": "Edificio junto a Grant, acera sur (subiendo hacia Stockton)",
+  "fachada": "California",
+  "s": 555,
+  "t": -12,
+  "x": 262.7,
+  "y": 35.5,
+  "altura_m": 4.5,
+  "ancho_m": 1.2,
+  "alto_m": 1.4,
+  "colocacion": "perpendicular",
+  "colores": "fondo rojo anaranjado #d8361c, letras negras, travesaños oscuros arriba como un torii",
+  "letra": "minúsculas gruesas redondeadas para el nombre, subtítulos en mayúsculas pequeñas",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1982,
+    "que": "Foto de Rie Dannenburg, California con Grant, 26/06/1982 (referencia/stockton_grant)",
+    "url": "referencia/stockton_grant/indice.json",
+    "licencia": "la del indice.json"
+   },
+   {
+    "ano": 1983,
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1982,
+  "ultimo_ano": 1983,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "La última línea se lee a medias."
+ },
+ {
+  "id": "RP-023",
+  "tipo": "rotulo",
+  "texto": "letrero blanco cuadrado (ilegible)",
+  "que_es": "Cartel del portal de garaje de la acera sur, subiendo desde Grant",
+  "edificio": "Portal de garaje al oeste del Yamato",
+  "fachada": "California",
+  "s": 535,
+  "t": -12,
+  "x": 242.9,
+  "y": 32.3,
+  "altura_m": 4.5,
+  "ancho_m": 1.0,
+  "alto_m": 0.9,
+  "colocacion": "perpendicular",
+  "colores": "blanco con marco gris",
+  "letra": "no se lee",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1982,
+    "que": "Foto de Rie Dannenburg, California con Grant, 26/06/1982 (referencia/stockton_grant)",
+    "url": "referencia/stockton_grant/indice.json",
+    "licencia": "la del indice.json"
+   },
+   {
+    "ano": 1983,
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1982,
+  "ultimo_ano": 1983,
+  "en_1980": "si",
+  "seguro": false,
+  "nota": ""
+ },
+ {
+  "id": "RP-024",
+  "tipo": "rotulo",
+  "texto": "WAX MUSEUM (vertical)",
+  "que_es": "Museo de cera de Chinatown",
+  "edificio": "Acera norte junto a Grant, al oeste",
+  "fachada": "California",
+  "s": 560,
+  "t": 12,
+  "x": 263.7,
+  "y": 60.0,
+  "altura_m": 7.0,
+  "ancho_m": 0.7,
+  "alto_m": 4.0,
+  "colocacion": "perpendicular",
+  "colores": "fondo rojo #a3231d, letras claras",
+  "letra": "letras sueltas apiladas en vertical",
+  "luz": "probablemente neón, no comprobado",
+  "visto_en": [
+   {
+    "ano": 1983,
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1983,
+  "ultimo_ano": 1983,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "Abierta solo la foto de 1983; hay referencias de 1973 y 1977 sin abrir."
+ },
+ {
+  "id": "RP-025",
+  "tipo": "toldo",
+  "texto": "CATHAY HOUSE / (segunda línea ilegible)",
+  "que_es": "Restaurante Cathay House",
+  "edificio": "Sing Chong Building, esquina noroeste de Grant",
+  "fachada": "California",
+  "s": 572,
+  "t": 12,
+  "x": 275.5,
+  "y": 62.0,
+  "altura_m": 3.5,
+  "ancho_m": 2.2,
+  "alto_m": 1.8,
+  "colocacion": "toldo",
+  "colores": "rojo #9e3428, letras crema, emblema redondo arriba",
+  "letra": "mayúsculas",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1983,
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1983,
+  "ultimo_ano": 1983,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-026",
+  "tipo": "pintado",
+  "texto": "COGSWELL (vertical) / COLLEGE / Est. 1887",
+  "que_es": "Cogswell College, letrero en el chaflán",
+  "edificio": "600 Stockton",
+  "fachada": "California",
+  "s": 452,
+  "t": 12,
+  "x": 157.1,
+  "y": 42.4,
+  "altura_m": 8.0,
+  "ancho_m": 0.9,
+  "alto_m": 9.0,
+  "colocacion": "plano a la fachada",
+  "colores": "letras oscuras sobre piedra clara",
+  "letra": "romana de remates, en vertical",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": ""
+ },
+ {
+  "id": "RP-027",
+  "tipo": "placa",
+  "texto": "(señal amarilla) SLIPP[ERY] / WHEN [WET] / KEEP [OFF] / CAR TR[ACKS]",
+  "que_es": "Aviso de raíles resbaladizos",
+  "edificio": "Acera sur junto a Powell",
+  "fachada": "California",
+  "s": 292,
+  "t": -10,
+  "x": 2.9,
+  "y": -5.4,
+  "altura_m": 3.0,
+  "ancho_m": 0.8,
+  "alto_m": 1.0,
+  "colocacion": "poste",
+  "colores": "amarillo #d9b028 con letras negras",
+  "letra": "palo seco",
+  "luz": "sin luz",
+  "visto_en": [
+   {
+    "ano": 1961,
+    "que": "California desde Powell, 1961",
+    "url": "https://sfinfilm.com/wp-content/uploads/2020/07/crestuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1961,
+  "ultimo_ano": 1961,
+  "en_1980": "dudoso",
+  "seguro": true,
+  "nota": "La foto corta la señal; lo que va entre corchetes se completa."
+ },
+ {
+  "id": "RP-028",
+  "tipo": "rotulo",
+  "texto": "GW (logotipo)",
+  "que_es": "Great Western, letrero en lo alto de una torre del distrito financiero (se ve al fondo)",
+  "edificio": "Torre al este, fuera de la zona",
+  "fachada": "California",
+  "s": 1100,
+  "t": 30,
+  "x": 793.5,
+  "y": 165.9,
+  "altura_m": 80.0,
+  "ancho_m": 6.0,
+  "alto_m": 3.0,
+  "colocacion": "plano a la fachada",
+  "colores": "blanco sobre torre oscura",
+  "letra": "monograma geométrico de trazo grueso",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público (HAER)"
+   },
+   {
+    "ano": 1983,
+    "que": "Diapositiva de 1983, California hacia el este desde encima de Grant, con la calle en obras",
+    "url": "https://sfinfilm.com/wp-content/uploads/2019/09/ccarcalifrepairsuse.jpg",
+    "licencia": "con derechos: solo se cita"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1983,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Solo fondo lejano: posición sin medir."
+ },
+ {
+  "id": "RP-029",
+  "tipo": "rotulo",
+  "texto": "MUTUAL BENE[FIT ...]",
+  "que_es": "Mutual Benefit, letras en la coronación de una torre del fondo",
+  "edificio": "Torre al este, fuera de la zona",
+  "fachada": "California",
+  "s": 1100,
+  "t": 25,
+  "x": 794.3,
+  "y": 160.9,
+  "altura_m": 90.0,
+  "ancho_m": 12.0,
+  "alto_m": 2.0,
+  "colocacion": "azotea",
+  "colores": "letras oscuras sobre remate blanco",
+  "letra": "romana en mayúsculas",
+  "luz": "no se sabe",
+  "visto_en": [
+   {
+    "ano": 1981,
+    "que": "HAER CA-12-4, septiembre de 1981, California hacia el este (referencia/calle)",
+    "url": "https://www.loc.gov/pictures/item/ca1237/",
+    "licencia": "dominio público (HAER)"
+   }
+  ],
+  "primer_ano": 1981,
+  "ultimo_ano": 1981,
+  "en_1980": "si",
+  "seguro": true,
+  "nota": "Solo fondo lejano: posición sin medir."
+ }
+]

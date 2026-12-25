@@ -1,0 +1,68 @@
+{
+ "id": "flood",
+ "buscado": [
+  "fotos de ventanas 1976-1991"
+ ],
+ "encontrado": [
+  {
+   "que": "Fachada de California con persianas blancas bajadas",
+   "enlace": "https://sfmemory.org/Display/sfm005-01291",
+   "fecha": "1974-10",
+   "autor": "SF Memory"
+  },
+  {
+   "que": "Visillos blancos en la planta principal, lamas arriba y estores crema en los arcos",
+   "enlace": "referencia/mansion (Pacific-Union Club, .tif)",
+   "fecha": "entre 1980 y 2006",
+   "autor": "Carol Highsmith (LoC)"
+  }
+ ],
+ "cambiado": "mansion/casa.py: persiana blanca en las ventanas de las tres plantas.",
+ "sin_prueba": [
+  "Cuánto baja cada persiana (al azar). La única foto posterior a 1980 tiene fecha imprecisa y enseña visillos blancos y lamas."
+ ],
+ "revision_fachadas_2026_12_25": {
+  "buscado": "Fachadas oeste y sur desde la cámara de la foto de Highsmith; HABS 1940, diapositivas de 1971 y 1974 y aérea de 2021.",
+  "encontrado": [
+   {
+    "que": "Arenisca parda oscura, medio punto de la planta principal cubierto con estor crema",
+    "enlace": "https://commons.wikimedia.org/wiki/File:The_Pacific-Union_Club_in_the_former_James_C._Flood_mansion,_which_is_said_to_be_the_first_brownstone_constructed_west_of_the_Mississippi_River_in_San_Francisco,_California_LCCN2011633065.tif",
+    "fecha": "entre 1980 y 2006 (ficha de la Library of Congress en Commons)",
+    "autor": "Carol M. Highsmith"
+   },
+   {
+    "que": "Tono pardo oscuro y huecos claros en los arcos",
+    "enlace": "fotos-epoca/san-francisco-1980/1971/sfm005-00851_4ccbf0.jpg",
+    "fecha": "1971",
+    "autor": "SF Memory"
+   }
+  ],
+  "cambiado": [
+   "Arenisca menos rosada",
+   "Estor crema en los medios puntos"
+  ],
+  "sin_prueba": [
+   "Estor crema y tono exacto entre 1976 y 1991.",
+   "Altura y sitio de la chimenea alta del lado oeste: en la foto de Highsmith se ve mucho más que en el modelo.",
+   "Hiedra seca sobre el muro y los machones de Cushman Street (solo en la foto de 2008-2012); no se ha puesto."
+  ]
+ },
+ "revision_fachadas_2026_12_25_segunda": {
+  "buscado": "Fotos de 1976-1991 de la chimenea oeste y de 1001, 1021 y 1055 California y el garaje (carpetas de época, SFMTA julio de 1974, búsqueda web).",
+  "encontrado": [
+   {
+    "que": "Ninguna foto de época enseña esas fachadas ni la chimenea",
+    "enlace": "https://www.sfmta.com/node/17101",
+    "fecha": "1974-07-26 (fotos)",
+    "autor": "SFMTA"
+   }
+  ],
+  "cambiado": [
+   "Muros de los niveles 1 y 2: ya no salen negros (3,5 cm delante y cortes por fuera de las pilastras)"
+  ],
+  "sin_prueba": [
+   "Chimenea alta del oeste.",
+   "Fachadas de 1001, 1021 y 1055 California y del garaje."
+  ]
+ }
+}

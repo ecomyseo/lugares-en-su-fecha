@@ -1,0 +1,69 @@
+{
+ "parcela": "St. Mary's Square",
+ "fecha_revision": "2026-12-25",
+ "buscado": [
+  "TCLF",
+  "SFMemory",
+  "OpenSFHistory",
+  "sfinfilm.com",
+  "Medium (Doug Chan)",
+  "Calisphere",
+  "Google Earth 1987, 1993 y 2001 (solo mirado)",
+  "Environmental Design Archives de Berkeley (la web de la exposición no abre en el navegador del usuario)",
+  "mástil: Cathay Post 384, VFW 4618, worldwar1centennial.org"
+ ],
+ "hallado": [
+  {
+   "dato": "Muro bajo de hormigón de algo más de 1 m detrás de la estatua, con un hueco de paso, y fila cerrada de chopos lombardos entre el muro y Quincy",
+   "fecha": "h. 1956 y octubre de 1974",
+   "fuente_url": "https://sfmemory.org/Display/sfm012-00501 ; https://sfmemory.org/Display/sfm005-01302",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Dos arbustos grandes a los lados de la estatua: oscuro y alto al sur, claro al norte",
+   "fecha": "octubre de 1974",
+   "fuente_url": "https://sfmemory.org/Display/sfm005-01302",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Pavimento de Royston en cuadrícula de dos tonos de hormigón, muretes-asiento con bancos y jardineras altas para los árboles grandes; se conservó la fila de chopos",
+   "fecha": "1957",
+   "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Forma en ángulo y altura de las jardineras altas, con ala más baja; murete del césped de unos 35 cm",
+   "fecha": "fotos de 2008 de la obra de 1957",
+   "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square",
+   "seguridad": "probable"
+  },
+  {
+   "dato": "Forma, medida y altura de cada césped, arriate y cajón alto: láser aéreo de 2023 (167 puntos/m²) y de 2010. Es la misma obra de 1957: coincide pieza a pieza con la aérea de 1956",
+   "fecha": "2010 y 2023 (forma de algo que ya existía; contrastado con 1956 y con 1987)",
+   "fuente_url": "datos/base/lidar_2023.npz ; datos/base/lidar_2010.npz ; datos/revision/plaza_laser.json",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Óvalo del norte con cajón en el extremo; céspedes a escalones con esquina redondeada y bancos en los quiebros; cajones altos rectangulares que montan sobre el murete",
+   "fecha": "fotos de 2008 de la obra de 1957",
+   "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square",
+   "seguridad": "probado"
+  }
+ ],
+ "cambiado": [
+  "muro bajo y franja de tierra en Quincy en lugar de la valla",
+  "18 chopos de unos 17 m cada 2,9 m",
+  "dos arbustos junto a la estatua",
+  "damero gris de 2,9 m en dos tonos",
+  "mástil de 9,6 m con bandera de EE. UU. junto al memorial (a petición del usuario; sitio supuesto)",
+  "25/12, segunda vuelta: TODAS las jardineras rehechas con el láser (antes salían de la aérea de 1956 suavizada, con hasta 2,3 m de error): óvalo B, C y D a escalones, F en L, zigzag H, triángulos J y K, cajón I y los cinco cajones altos con su árbol",
+  "muretes a 32 cm y cajones a 98 cm, medidos"
+ ],
+ "sin_prueba": [
+  "mástil: sitio y alto",
+  "especie de los árboles grandes",
+  "caminos curvos que cruzan C y D en 2010: no salen en 1956 y no se han puesto",
+  "A, G, I2 y la cola de J ya no existen: su borde sale de 1956 con el corrimiento corregido (±1 m)",
+  "plantas de cada arriate"
+ ]
+}

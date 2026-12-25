@@ -1,0 +1,130 @@
+[
+  {
+    "pregunta": "1. Mástil con bandera: ¿había mástil en la plaza?",
+    "dato": "Sin prueba. Ninguna fuente encontrada menciona mástil ni bandera en St. Mary's Square. La ficha de Wikipedia y la de TCLF no lo citan. Las búsquedas de flagpole devolvieron otros sitios (Civic Center, Harvey Milk Plaza, Union Square), no esta plaza.",
+    "fecha": "",
+    "fuente_url": "https://en.wikipedia.org/wiki/Saint_Mary%27s_Square_(San_Francisco); https://www.tclf.org/landscapes/st-mary%E2%80%99s-square",
+    "cita_corta": "TCLF (Flagpole or flag): \"None mentioned.\"",
+    "seguridad": "sin prueba"
+  },
+  {
+    "pregunta": "1b. Memorial de veteranos chinoamericanos: ¿dónde y desde cuándo?",
+    "dato": "Placa de bronce de unos 3 x 4 pies dedicada a los veteranos de origen chino caídos en la I y II Guerra Mundial; instalada en 1951 por American Legion Cathay Post 384 y VFW Chinatown Post 4618. Sin posición exacta dentro de la plaza en las fuentes leídas.",
+    "fecha": "1951",
+    "fuente_url": "https://www.worldwar1centennial.org/index.php/component/gmapfp/1690:chinese-american-veterans-memorial.html?tmpl=component",
+    "cita_corta": "\"installed in 1951\" / \"a joint venture in the early 1950s of the American Legion, Cathay Post #384 and Veterans of Foreign Wars, Chinatown Post #4618\"",
+    "seguridad": "probable"
+  },
+  {
+    "pregunta": "1c. Ceremonias de Veterans Day / Memorial Day en la plaza",
+    "dato": "Hay una remembranza anual de Memorial Day organizada por Cathay Post 384 y VFW Chinatown Post 4618, y desfiles de veteranos hasta la plaza el Veterans Day. No hay fuente fechada de 1976-1991 ni menciona mástil o izado de bandera en la plaza.",
+    "fecha": "",
+    "fuente_url": "https://www.worldwar1centennial.org/index.php/component/gmapfp/1690:chinese-american-veterans-memorial.html?tmpl=component",
+    "cita_corta": "\"An annual Memorial Day remembrance ... Veterans also march to the square on Veterans Day.\"",
+    "seguridad": "probable"
+  },
+  {
+    "pregunta": "2. Árboles: poplar (chopos) en el trazado",
+    "dato": "Una fila existente de álamos/chopos (poplar trees) se conservó como telón de fondo del parque. No se indica la calle ni la posición exacta en la fuente.",
+    "fecha": "1957 (diseño)",
+    "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square; https://en.wikipedia.org/wiki/Saint_Mary%27s_Square_(San_Francisco)",
+    "cita_corta": "\"An existing row of poplar trees was retained as backdrop for the park.\"",
+    "seguridad": "probado"
+  },
+  {
+    "pregunta": "2b. Árboles grandes en jardineras altas de hormigón",
+    "dato": "Las fuentes indican que las jardineras elevadas sostienen árboles más grandes, arbustos y plantas perennes. No hay especie, número ni altura en lo leído; las fotos de TCLF de 2008 no se pudieron abrir con detalle.",
+    "fecha": "1957 (diseño); fotos 2008",
+    "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square",
+    "cita_corta": "\"raised planting beds support larger trees, shrubs, and perennial plantings\"",
+    "seguridad": "probado"
+  },
+  {
+    "pregunta": "2c. Especie de los árboles grandes de copa ancha y coníferas junto a la estatua",
+    "dato": "Sin prueba. Solo consta una mención a un ginkgo en un resumen de búsqueda de Wikipedia que no se confirmó al abrir la página. No hay fuente sobre coníferas junto a la estatua.",
+    "fecha": "",
+    "fuente_url": "https://en.wikipedia.org/wiki/Saint_Mary%27s_Square_(San_Francisco)",
+    "cita_corta": "",
+    "seguridad": "sin prueba"
+  },
+  {
+    "pregunta": "2d. Cuándo desaparecieron los chopos lombardos de Quincy Street",
+    "dato": "Sin prueba. Ninguna fuente encontrada menciona chopos en Quincy Street ni su retirada.",
+    "fecha": "",
+    "fuente_url": "",
+    "cita_corta": "",
+    "seguridad": "sin prueba"
+  },
+  {
+    "pregunta": "2e. Árboles en informes de 500 Pine / expansión del parque (estado previo)",
+    "dato": "No encontrados los informes de arbolado ni el estudio histórico. La página del proyecto de ampliación dice que incluye 6.127 pies cuadrados de espacio abierto con jardineras, bancos y obras de arte; el plan de Planning describe la terraza con parterres, jardineras y árboles, y asientos a lo largo de dos lados. Es propuesta moderna, no estado previo.",
+    "fecha": "",
+    "fuente_url": "https://sfrecpark.org/602/500-Pine-Street---St-Marys-Square-Extens; https://sfplanning.org/sites/default/files/za/500%20Pine%20Street.pdf",
+    "cita_corta": "\"the construction of an additional 6,127 square feet of open space, which may include planters, benches, public artwork and other site amenities\"",
+    "seguridad": "sin prueba"
+  },
+  {
+    "pregunta": "3. Jardineras altas de hormigón: número, forma, medidas, posición",
+    "dato": "Las fuentes describen camas de plantación curvas y elevadas, sin número, medidas ni posición exacta. No se encontró que sean de hormigón.",
+    "fecha": "1957 (diseño)",
+    "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square; https://en.wikipedia.org/wiki/Saint_Mary%27s_Square_(San_Francisco)",
+    "cita_corta": "\"breaking up the pedestrian spaces using curved planting beds\"",
+    "seguridad": "probado"
+  },
+  {
+    "pregunta": "3b. Muretes-asiento, bancos",
+    "dato": "Muretes bajos con bancos que delimitan zonas de césped. Sin número ni medidas.",
+    "fecha": "1957 (diseño)",
+    "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square",
+    "cita_corta": "\"Low seat walls with benches define mowed lawn areas\"",
+    "seguridad": "probado"
+  },
+  {
+    "pregunta": "3c. Pavimento en dos tonos",
+    "dato": "Pavimento con trama de cuadrícula lúdica en dos tonos de hormigón.",
+    "fecha": "1957 (diseño)",
+    "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square",
+    "cita_corta": "\"using a playful grid pattern in two tones of concrete for the pavement\"",
+    "seguridad": "probado"
+  },
+  {
+    "pregunta": "3d. Zona de juegos y quiosco de refrescos",
+    "dato": "El parque incluye una zona de juegos (playground) y un puesto de refrescos (refreshment stand). Sin posición, medidas ni fecha de construcción.",
+    "fecha": "",
+    "fuente_url": "https://en.wikipedia.org/wiki/Saint_Mary%27s_Square_(San_Francisco); https://www.tclf.org/landscapes/st-mary%E2%80%99s-square",
+    "cita_corta": "\"The park also includes a playground and refreshment stand.\"",
+    "seguridad": "probado"
+  },
+  {
+    "pregunta": "4. Año de diseño de la plaza (conflicto de fechas)",
+    "dato": "TCLF y Wikipedia dan 1957 como fecha de diseño de Robert Royston. Un resumen de búsqueda de una exposición de Berkeley da 1952 (plaza sobre el garaje municipal). Solo consta el resumen de búsqueda, la página no se abrió por ser bloqueada.",
+    "fecha": "1952 o 1957",
+    "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square; http://exhibits.ced.berkeley.edu/exhibits/show/paperrockpixels/stmarys",
+    "cita_corta": "TCLF: \"Designed in 1957, this rooftop park is situated atop a parking garage\"; Berkeley (resumen): \"designed in 1952\"",
+    "seguridad": "probable"
+  },
+  {
+    "pregunta": "4b. Estatua de Sun Yat-sen de Bufano",
+    "dato": "Una escultura de Sun Yat-sen de Benny (Benjamin) Bufano sirve de punto focal de la plaza. Sin fecha de instalación en la fuente.",
+    "fecha": "",
+    "fuente_url": "https://www.tclf.org/landscapes/st-mary%E2%80%99s-square",
+    "cita_corta": "\"a sculpture of Sun Yat-Sen by local artist Benny Bufano provides a focal point for the space\"",
+    "seguridad": "probable"
+  },
+  {
+    "pregunta": "5. Fotos fechadas 1970-1991 dentro de la plaza",
+    "dato": "Sin prueba para 1976-1991. OpenSFHistory lista fotos de St. Mary's Square de julio de 1974 y de décadas anteriores (1920s-1959); ninguna caption menciona mástil, árboles, jardineras ni estatua. Calisphere solo ofreció una de 1936.",
+    "fecha": "",
+    "fuente_url": "https://opensfhistory.org/moreNeighborhoodPhotos.php?n=Chinatown&k=park&bn=1; https://opensfhistory.org/NeighborhoodPhotos/Chinatown/plaza; https://calisphere.org/item/049728cad3197c2780c7e3e0eb69e5a6/",
+    "cita_corta": "",
+    "seguridad": "sin prueba"
+  },
+  {
+    "pregunta": "6. Noticias de Chronicle/Examiner sobre la plaza (1980s)",
+    "dato": "Sin prueba. No se encontró artículo de los años 80 sobre renovación de la plaza. Un artículo del Chronicle de la década de 2010 trata de la ampliación de 500 Pine y de quitar algunas jardineras para espacio flexible; no es prueba de 1980.",
+    "fecha": "",
+    "fuente_url": "https://www.sfchronicle.com/bayarea/article/Modest-projects-to-expand-Chinatown-s-meager-6722956.php",
+    "cita_corta": "",
+    "seguridad": "sin prueba"
+  }
+]

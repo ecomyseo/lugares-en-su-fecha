@@ -1,0 +1,41 @@
+{
+ "catedral_puertas": {
+  "tipo": "opaco",
+  "color": "tex/puertas.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.38,
+  "metal": 0.45
+ },
+ "catedral_vidriera": {
+  "tipo": "opaco",
+  "color": "tex/vidriera.png",
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.3,
+  "metal": 0.0
+ },
+ "catedral_dalle": {
+  "tipo": "opaco",
+  "color": "tex/dalle.png",
+  "color_vertice": true,
+  "lado_m": 0.6,
+  "media": [
+   0.55,
+   0.55,
+   0.55
+  ],
+  "rugosidad": 0.22,
+  "metal": 0.0
+ }
+}

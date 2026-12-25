@@ -1,0 +1,72 @@
+{
+ "id": "old_st_marys",
+ "buscado": [
+  "SF Memory: Old St. Mary's 1972 y 1974",
+  "Wikimedia Commons, categoría Old St. Mary's Cathedral (ninguna foto fechada entre 1960 y 1995)",
+  "OpenSFHistory y SF Memory, barrio de Chinatown",
+  "planos de jardín o verja"
+ ],
+ "encontrado": [
+  {
+   "que": "Desde Grant y California, en color: la esfera oeste (Grant) es NEGRA con números y agujas dorados; la sur (California) es clara con números oscuros y centro crema; rótulo negro de letras doradas bajo el reloj sur; cruz grande sobre castillete metálico; árboles altos, de hoja menuda, delante de la torre y a sus lados; arbusto cónico oscuro junto a la jamba izquierda de la portada",
+   "enlace": "https://sfmemory.org/Display/sfm005-01301",
+   "fecha": "1974-10 (anterior al intervalo de prueba)",
+   "autor": "SF Memory"
+  },
+  {
+   "que": "Desde California cuesta arriba: esfera oeste oscura; árboles sin hoja ante la iglesia, o sea caducifolios",
+   "enlace": "https://sfmemory.org/Display/sfm003-00405",
+   "fecha": "1972 (anterior al intervalo de prueba)",
+   "autor": "SF Memory"
+  },
+  {
+   "que": "Casa parroquial desde California (tres calles de huecos altos, balconcillos en las dos plantas altas, losa volada, balaustrada clara, testero de levante ciego) y esfera este negra de cifras claras",
+   "enlace": "D:/dev/fotos-epoca/san-francisco-1980/1974/m1876_18.jpg",
+   "fecha": "1974-07-26 (anterior al intervalo; vale para la forma)",
+   "autor": "SFMTA"
+  },
+  {
+   "que": "Ventanal del transepto (banda de entrepaños, ménsulas del guardapolvo) y ventana gótica del cuerpo bajo (guardapolvo recto, enjutas de piedra, tracería)",
+   "enlace": "D:/dev/fotos-epoca/san-francisco-1980/1983/Grant_y_California_Old_St_Marys_1983_Tim_Welsh.jpg",
+   "fecha": "1983-05",
+   "autor": "Tim Welsh"
+  },
+  {
+   "que": "Torre: arquillos ciegos bajo la cornisa a los lados de las campanas",
+   "enlace": "D:/dev/fotos-epoca/san-francisco-1980/1983/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+   "fecha": "1983-05",
+   "autor": "Tim Welsh"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "Falta el arbusto cónico oscuro (unos 4 m, tipo ciprés o tuya, medida estimada con las personas) junto a la portada central.",
+   "donde": "A la izquierda (oeste) de la portada, hacia s 599, t 16-17 (posición estimada)",
+   "prueba": "https://sfmemory.org/Display/sfm005-01301 (1974-10)",
+   "que_hacer": "Añadir una conífera columnar pequeña en salida/vegetacion/colocar.py; especie sin determinar."
+  },
+  {
+   "que": "El árbol a la derecha de la torre llega en la foto cerca de la altura del reloj (unos 12 m, estimado); en el juego es un plátano pl_fila_c de unos 7,5 m.",
+   "donde": "s 607,5, t 14",
+   "prueba": "https://sfmemory.org/Display/sfm005-01301 (1974-10); crecería hasta 1980",
+   "que_hacer": "Sustituir por un modelo más alto, estrecho y de hoja menuda, tras mirar la cámara de la foto en el juego."
+  },
+  {
+   "que": "En el lado de Grant hay un árbol grande, tan alto casi como la base del reloj, que no está en colocar.py (allí solo hay macetones).",
+   "donde": "Acera o frente de Grant de la iglesia, hacia s 586-590, t 18-30 (posición estimada)",
+   "prueba": "https://sfmemory.org/Display/sfm005-01301 (1974-10)",
+   "que_hacer": "Confirmar con una foto de 1979 o con la aérea de 1981 antes de ponerlo: los macetones de z4-001 salen de una fuente posterior."
+  }
+ ],
+ "cambiado": [
+  "25/12/2026: esfera este negra como la oeste; hueco sobre la vertiente en la cara este; arquillos ciegos bajo la cornisa; lamas del campanario más claras; entrepaños y ménsulas en el ventanal del transepto; enjutas, orejas y tracería en la ventana gótica de Grant.",
+  "Casa parroquial: huecos altos de 2,2 m con hoja ciega, testero de levante sin ventanas, balaustrada clara sobre zócalo de ladrillo."
+ ],
+ "sin_prueba": [
+  "Especie de los árboles altos (hoja pequeña y clara; no parecen plátanos recortados, pero no se puede determinar).",
+  "Plano original de verja, escalinata y jardín: no hallado.",
+  "Color de la esfera norte.",
+  "El hueco de la cara este se pone a la altura del de la oeste; desde casi todas partes lo tapa la nave.",
+  "Color de la balaustrada y de la carpintería de la casa parroquial (la foto de 1974 es en blanco y negro)."
+ ]
+}

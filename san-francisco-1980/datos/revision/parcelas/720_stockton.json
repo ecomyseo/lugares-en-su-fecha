@@ -1,0 +1,24 @@
+{
+ "id": "720_stockton",
+ "buscado": [
+  "catastro y aérea de 1981"
+ ],
+ "encontrado": [
+  {
+   "que": "Año de obra del edificio actual",
+   "enlace": "datos/base/catastro.json",
+   "fecha": "2001",
+   "autor": "Ciudad de San Francisco"
+  },
+  {
+   "que": "720 California: huecos altos con montante y estor, travesaño bajo y montante central",
+   "enlace": "D:/dev/fotos-epoca/san-francisco-1980/1983/California_St_Old_St_Marys_acera_sur_mayo_1983_Tim_Welsh.jpg",
+   "fecha": "1983-05",
+   "autor": "Tim Welsh"
+  }
+ ],
+ "cambiado": "Nada: el edificio actual no se levanta. 25/12/2026: travesaños bajo y alto y estor crema en las cuatro plantas altas de 720 California (salida/stockton_grant/e720.py).",
+ "sin_prueba": [
+  "Qué había en la parcela en septiembre de 1980."
+ ]
+}

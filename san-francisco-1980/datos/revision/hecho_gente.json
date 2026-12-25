@@ -1,0 +1,4 @@
+{
+ "z3-015": "cerrada: salida/gente con la gente quieta (15 en la esquina sureste de Grant, 14 en la noroeste, aceras, hoteles, plaza y parque), pasajeros en los coches (18 a 21) y 56 caminantes (módulo caminantes.js, falta engancharlo en web/index.html)",
+ "z2-007": "cerrada en lo que toca a las personas: viandantes en aceras y cruce y pasajeros en los estribos (salida/gente/pasajeros.json)"
+}

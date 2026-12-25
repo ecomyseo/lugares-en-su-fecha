@@ -1,0 +1,82 @@
+{
+ "id": "pacific_union_club",
+ "buscado": [
+  "NPS/NRHP (formulario de la mansión Flood)",
+  "HABS CA-1230 (solo la referencia en buscador)",
+  "SF Memory: diapositivas de 1971 y 1974",
+  "planos de plantación o paisajista del jardín"
+ ],
+ "encontrado": [
+  {
+   "que": "Formulario del Registro Nacional: valla de bronce que en esa fecha se conserva en tres lados; parcela de 212,5 pies (64,8 m) sobre California y Sacramento y 275 pies (83,8 m) sobre Mason y Cushman; no marca arquitectura del paisaje ni describe el jardín",
+   "enlace": "https://npgallery.nps.gov/GetAsset/dc361d44-2da0-48de-bb16-9aa0b75e4703",
+   "fecha": "1976-04-24",
+   "autor": "James Dillon, National Park Service"
+  },
+  {
+   "que": "Desde California con Mason: mástil blanco con bandera de EE. UU. en la azotea, plátanos de copa redonda en la acera de California, arbustos grandes y seto tras la verja; no se ven árboles en la acera de Mason en el tramo visible",
+   "enlace": "https://sfmemory.org/Display/sfm005-00851",
+   "fecha": "1971-09 (anterior al intervalo de prueba)",
+   "autor": "Autor desconocido, colección David Gallagher"
+  },
+  {
+   "que": "Frente de California: bandera en el mástil, árboles de acera de copa densa a los dos lados de la escalinata, conífera de ramas colgantes (tipo cedro) a la derecha del pórtico, seto recortado, flores rojas a la izquierda, farolas de globo",
+   "enlace": "https://sfmemory.org/Display/sfm005-01291",
+   "fecha": "1974-10 (anterior al intervalo de prueba)",
+   "autor": "SF Memory"
+  }
+ ],
+ "diferencias": [],
+ "cambiado": [],
+ "sin_prueba": [
+  "Plano original o de plantación del jardín: no hallado.",
+  "Especies de los arbustos y de la conífera (lo de «cedro» es por el aspecto).",
+  "Ninguna foto a pie de 1976-1991 vista; el formulario de 1976 no describe plantas.",
+  "Comparado con salida/vegetacion/colocar.py (cuatro plátanos, cedro, laureles, matas) y con lo ya revisado en z1.json: no sale diferencia nueva probada.",
+  "El censo actual da plátanos de 10 a 50 pulgadas en 1000 California sin fecha de plantación: no sirve para el tamaño de 1980."
+ ],
+ "revision_fachadas_2026_12_25": {
+  "buscado": "Fachadas oeste y sur desde la cámara de la foto de Highsmith; HABS 1940, diapositivas de 1971 y 1974 y aérea de 2021.",
+  "encontrado": [
+   {
+    "que": "Arenisca parda oscura, medio punto de la planta principal cubierto con estor crema",
+    "enlace": "https://commons.wikimedia.org/wiki/File:The_Pacific-Union_Club_in_the_former_James_C._Flood_mansion,_which_is_said_to_be_the_first_brownstone_constructed_west_of_the_Mississippi_River_in_San_Francisco,_California_LCCN2011633065.tif",
+    "fecha": "entre 1980 y 2006 (ficha de la Library of Congress en Commons)",
+    "autor": "Carol M. Highsmith"
+   },
+   {
+    "que": "Tono pardo oscuro y huecos claros en los arcos",
+    "enlace": "fotos-epoca/san-francisco-1980/1971/sfm005-00851_4ccbf0.jpg",
+    "fecha": "1971",
+    "autor": "SF Memory"
+   }
+  ],
+  "cambiado": [
+   "Arenisca menos rosada",
+   "Estor crema en los medios puntos"
+  ],
+  "sin_prueba": [
+   "Estor crema y tono exacto entre 1976 y 1991.",
+   "Altura y sitio de la chimenea alta del lado oeste: en la foto de Highsmith se ve mucho más que en el modelo.",
+   "Hiedra seca sobre el muro y los machones de Cushman Street (solo en la foto de 2008-2012); no se ha puesto."
+  ]
+ },
+ "revision_fachadas_2026_12_25_segunda": {
+  "buscado": "Fotos de 1976-1991 de la chimenea oeste y de 1001, 1021 y 1055 California y el garaje (carpetas de época, SFMTA julio de 1974, búsqueda web).",
+  "encontrado": [
+   {
+    "que": "Ninguna foto de época enseña esas fachadas ni la chimenea",
+    "enlace": "https://www.sfmta.com/node/17101",
+    "fecha": "1974-07-26 (fotos)",
+    "autor": "SFMTA"
+   }
+  ],
+  "cambiado": [
+   "Muros de los niveles 1 y 2: ya no salen negros (3,5 cm delante y cortes por fuera de las pilastras)"
+  ],
+  "sin_prueba": [
+   "Chimenea alta del oeste.",
+   "Fachadas de 1001, 1021 y 1055 California y del garaje."
+  ]
+ }
+}

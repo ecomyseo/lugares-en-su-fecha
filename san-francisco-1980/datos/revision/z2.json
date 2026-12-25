@@ -1,0 +1,635 @@
+{
+ "fotos": [
+  {
+   "f": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg",
+   "ano": "1981",
+   "fiable": "alta",
+   "camara": {
+    "s": 212.7,
+    "t": 6.9,
+    "alto": 2.1,
+    "mira": {
+     "s": 312.7,
+     "t": 7.6,
+     "alto": 2.1
+    },
+    "fov_h": 45
+   },
+   "se_ve": "Acera norte del Fairmont de s 222 a 282, Canlis', mástil, rótulo Tonga, plátanos, muros inclinados con arbustos, toldo blanco, farola, cordón de coches, cruce de Powell, garita, Stanford Court (banderas y enredadera). Cámara calculada con las líneas de carril y la garita (error de imagen ≤ 40 px en 3840); sin cabeceo y con descentrado: f = 4639 px, punto principal (1971, 2946) de 3840 x 4794. Comprobada con los troncos del censo, el paso de peatones de Powell y el pabellón de la aérea."
+  },
+  {
+   "f": "https://sfmemory.org/Display/sfm005-01292",
+   "ano": "1974",
+   "fiable": "media",
+   "camara": {
+    "s": 168,
+    "t": -13,
+    "alto": 1.6,
+    "mira": {
+     "s": 178,
+     "t": -25,
+     "alto": 6
+    },
+    "fov_h": 55
+   },
+   "se_ve": "Entrada del Mark Hopkins en color: marquesina, tímpanos, árboles de bola en macetas, seto alto a la derecha, arbustos a la izquierda, bolardos blancos, felpudos, patio de ladrillo. Cámara aproximada."
+  },
+  {
+   "f": "https://sfmemory.org/Display/sfm005-01294",
+   "ano": "1974",
+   "fiable": "media",
+   "camara": {
+    "s": 140,
+    "t": -30,
+    "alto": 1.6,
+    "mira": {
+     "s": 170,
+     "t": -28,
+     "alto": 6
+    },
+    "fov_h": 60
+   },
+   "se_ve": "Mark Hopkins desde Mason: pilar con farol, balaustrada, bandera azul con monograma, de California y de EE. UU., arbustos tras la balaustrada, mata grande en el extremo sur, farola de globo blanco. Cámara aproximada."
+  },
+  {
+   "f": "referencia/powell_stockton/3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_26931362616_.jpg",
+   "ano": "1967",
+   "fiable": "baja",
+   "camara": {
+    "s": 300,
+    "t": -4,
+    "alto": 1.7,
+    "mira": {
+     "s": 265,
+     "t": 12,
+     "alto": 5
+    },
+    "fov_h": 50
+   },
+   "se_ve": "Fuera de época: anexo KSFO, rótulo Fairmont, dos árboles redondos ante el anexo. Solo apoyo. Cámara estimada a ojo."
+  },
+  {
+   "f": "referencia/powell_stockton/3_of_Not_Your_Typical_Cable_Car_Photos_from_Roger_Puta_26359375264_.jpg",
+   "ano": "1967",
+   "fiable": "baja",
+   "camara": {
+    "s": 296,
+    "t": -8,
+    "alto": 1.7,
+    "mira": {
+     "s": 302,
+     "t": -11,
+     "alto": 3
+    },
+    "fov_h": 40
+   },
+   "se_ve": "Fuera de época: garita granate y crema, señales NO LEFT TURN y STOP. Cámara estimada a ojo."
+  }
+ ],
+ "diferencias": [
+  {
+   "id": "z2-001",
+   "que": "Faltan las jardineras inclinadas del Fairmont en California: dos muros en rampa de hormigón con albardilla clara, llenos de arbustos densos y trepadora",
+   "s": 231,
+   "t": 12.2,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte x 100-1700, y 3100-4300",
+   "ano_prueba": "1981",
+   "pieza": "fairmont",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Muro 1 de s 228 (alto 0 sobre acera) a s 234 (alto ≈ 0,9 m) y muro 2 de s 238 (0) a s 242 (0,9), en t 12,0 (entre acera y zócalo en t 13,3). Albardilla clara de ≈ 0,25 m. Detrás, masa continua de arbusto verde oscuro hasta 2,6-2,8 m sobre la acera, que tapa el zócalo.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-002",
+   "que": "Canlis' está unos 13 m al oeste de donde sale en la foto (la cámara de 1981 está en s 212,7: con el toldo en s 218-222 llenaría el encuadre)",
+   "s": 232.5,
+   "t": 11.5,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte x 0-1700, y 1900-3300",
+   "ano_prueba": "1981",
+   "pieza": "carteles",
+   "tipo": "mal",
+   "gravedad": 5,
+   "arreglo": "Centrar la marquesina en s ≈ 232 (s 230,3-233,9), de la fachada (t 13,3) al bordillo (t ≈ 9,8). La puerta del zócalo pasa de s 220 a s ≈ 233 (pieza fairmont, anexos.basamento) y se mueven con ella asta, disco y OBJ FM-161/162, RO-013/014/016.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-003",
+   "que": "El pabellón de cubierta curva está en s 240,5-255 y debe ir en la esquina de Powell; desde la calle, en la foto, el sitio actual no se vería",
+   "s": 274,
+   "t": 20,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte x 1200-1700, y 2100-2800 y datos/observado1981.json («pabellón de la esquina con Powell», aérea)",
+   "ano_prueba": "1981",
+   "pieza": "fairmont",
+   "tipo": "mal",
+   "gravedad": 5,
+   "arreglo": "Mover a s 266,4-282,6, t 13,5-33 (aérea). Alero a z ≈ 92,5-93; acristalado de z ≈ 88,8 a 92.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-004",
+   "que": "La esquina de Powell del anexo es un paño ciego de ladrillo gris hasta z 93,5; en 1981 el ladrillo acaba a z ≈ 87,8, encima hay balaustrada con arquillos (hasta ≈ 88,8) y sobre ella el pabellón",
+   "s": 274,
+   "t": 14.2,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h1 x 1250-1530, y 2300-2800",
+   "ano_prueba": "1981",
+   "pieza": "fairmont",
+   "tipo": "mal",
+   "gravedad": 5,
+   "arreglo": "Bajar el paño s 266,5-282 a z 87,8, balaustrada de 1 m encima y el pabellón detrás (ver diferencia anterior). El escudo F y KSFO quedan en el paño bajo.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-005",
+   "que": "Mark Hopkins sin nada de vegetación en la entrada: faltan los dos arbolillos de bola en macetas blancas junto a la marquesina y las jardineras con flor roja",
+   "s": 174,
+   "t": -25,
+   "prueba": "https://sfmemory.org/Display/sfm005-01292",
+   "ano_prueba": "1974",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Dos árboles de porte de ≈ 2,6 m (copa esférica de ≈ 1 m) en maceta blanca con escudo, uno a cada lado de la marquesina (junto a los extremos de RO-007, s 170,9 t -26,8 como referencia del eje; separados ≈ 13 m siguiendo la fachada diagonal), con jardinerita de flor roja al pie.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-006",
+   "que": "Falta el seto alto recortado y las matas del Mark Hopkins (seto a la derecha del pórtico, arbustos a la izquierda, tres matas en bola tras la balaustrada y una mata grande que rebosa en el extremo sur)",
+   "s": 162,
+   "t": -35,
+   "prueba": "https://sfmemory.org/Display/sfm005-01292 y https://sfmemory.org/Display/sfm005-01294",
+   "ano_prueba": "1974",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Seto verde oscuro de ≈ 4 m de alto y 5 m de largo pegado al paño a la derecha del pórtico (lado suroeste, s ≈ 160-164, t -32 a -37); matas de ≈ 1,2 m tras la balaustrada de Mason (s 158, t -24, -30, -36); mata de ≈ 3 m en el extremo sur (s 157, t -48).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-007",
+   "que": "Ninguna persona en la calle: en la foto hay viandantes en la acera y en la calzada y pasajeros colgados de los estribos del tranvía",
+   "s": 237,
+   "t": 8,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recortes x 1300-2500, y 2850-3800 y x 3100-3760, y 2900-3700",
+   "ano_prueba": "1981",
+   "pieza": "vehiculos",
+   "tipo": "falta",
+   "gravedad": 5,
+   "arreglo": "Figuras: dos hombres andando junto a los coches aparcados (s 237, t 6,5), mujer con falda estampada (s ≈ 228, t 11), pareja junto a la señal P.M. (s ≈ 238, t 11), mujer cruzando Powell por el paso oeste (s 283, t 7), y gente en estribos y plataformas de los tranvías.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-008",
+   "que": "Faltan las banderas azul (con monograma) y de California en astas blancas del patio de Mason del Mark Hopkins (SA-043 a SA-046 sin colocar)",
+   "s": 159,
+   "t": -31,
+   "prueba": "https://sfmemory.org/Display/sfm005-01294",
+   "ano_prueba": "1974",
+   "pieza": "carteles",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Dos astas blancas verticales con bola dorada de ≈ 7,5 m sobre el patio, en s 159, t -28 y -33: bandera azul claro con monograma en círculo y bandera de California, ≈ 2,4 x 1,5 m. La de EE. UU., pequeña, al otro lado del pilar (norte).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-009",
+   "que": "El pórtico de Mason del Fairmont tiene la corona de astas sin ningún paño: las banderas internacionales son fijas desde 1945",
+   "s": 165,
+   "t": 56,
+   "prueba": "https://ronhenggeler.com/Newsletters/2019/2.6/Newsletter.html (texto) y referencia/mansion/The_Fairmont_San_Francisco_CA.JPG (forma, actual)",
+   "ano_prueba": "2019 (tradición desde 1945)",
+   "pieza": "fairmont",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Un paño de ≈ 0,9 x 0,6 m en cada asta de historico.py:201, con colores de banderas de países variados. Qué países ondeaban en 1980 no consta.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-010",
+   "que": "Farola grande de la acera norte 8-12 m al oeste de donde sale (CA-FAR-001 en s 228)",
+   "s": 237,
+   "t": 10.2,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · poste x 1394, luminaria x 1933, y 2000",
+   "ano_prueba": "1981",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 4,
+   "arreglo": "Poste en s ≈ 236-240, t ≈ 10,2; brazo recto ascendente con luminaria plana que llega a t ≈ 7,0; alto de la luminaria ≈ 9,3 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-011",
+   "que": "Falta el toldo blanco de faldón ondulado sobre la entrada con escalera, y el paño blanco con barandilla que sube desde la acera, pasado el Canlis'",
+   "s": 250,
+   "t": 13,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h9 x 1100-1400, y 3420-3800",
+   "ano_prueba": "1981",
+   "pieza": "fairmont",
+   "tipo": "falta",
+   "gravedad": 4,
+   "arreglo": "Entre s ≈ 243 y 262, en t ≈ 12,5-13,3: paño pintado blanco, escalera con pasamanos oscuro que sube hacia el este, toldo de lona blanca con faldón festoneado a ≈ 2,3-3 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-012",
+   "que": "Rótulo Fairmont / Tonga demasiado al oeste y bajo (FM-163 en s 236, a 4,9 m): desde la cámara calculada, en s 236 caería sobre la calzada",
+   "s": 255,
+   "t": 12.5,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · x 1340-1630, y 2820-2980",
+   "ano_prueba": "1981",
+   "pieza": "carteles",
+   "tipo": "mal",
+   "gravedad": 4,
+   "arreglo": "Llevar a s ≈ 255 (margen 245-265), perpendicular a la fachada, t ≈ 11-13,5, borde bajo ≈ 6 m, ≈ 3 x 1,6 m, con la fila de cajitas de bombillas encima.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-013",
+   "que": "Parquímetros en la acera norte ante el Fairmont que no salen en la foto (de s 215 a 285 no hay ninguna cabeza)",
+   "s": 232,
+   "t": 9.7,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h2/h7, x 800-2000, y 3200-4200",
+   "ano_prueba": "1981",
+   "pieza": "mobiliario",
+   "tipo": "sobra",
+   "gravedad": 3,
+   "arreglo": "Quitar los parquímetros de s 225,7, 231,6, 238,3 y 243,2 (t 9,7-9,8) y revisar el de s 206,2.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-014",
+   "que": "El bolardo oscuro está 20 m al oeste (s 205)",
+   "s": 225,
+   "t": 9.4,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · poste x 1040, y 3870-4215",
+   "ano_prueba": "1981",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "Mover CA-SEN-006 a s 225, t 9,4: poste negro de 0,92 m y 12 cm, con varilla o cable fino inclinado desde la punta.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-015",
+   "que": "La señal de aparcamiento «P.M.» está 19 m al oeste (s 215) y le faltan sus dos placas",
+   "s": 234,
+   "t": 10.4,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h9 x 1100-1190, y 3500-3640",
+   "ano_prueba": "1981",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "s 234, t 10,4: dos placas blancas solapadas de ≈ 0,42 x 0,68 m, borde inferior ≈ 1,0 m, con «TOW-AWAY NO PARKING … P.M.».",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-016",
+   "que": "Falta la franja de hormigón estriado vertical y la repisa oscura inclinada entre el granito y la marquesina",
+   "s": 232,
+   "t": 13.3,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h1 x 300-1300, y 2500-2750",
+   "ano_prueba": "1981",
+   "pieza": "fairmont",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "En el zócalo de s 219 a 238: banda de encofrado con estrías verticales cada ≈ 0,3 m, de ≈ 4,9 a 5,9 m sobre la acera, rematada por vierteaguas oscuro inclinado que vuela ≈ 0,4 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-017",
+   "que": "Falta la pilastra de piedra moteada con trepadora junto a la puerta de Canlis'",
+   "s": 230,
+   "t": 13,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h8/h2 x 100-700, y 3000-4100",
+   "ano_prueba": "1981",
+   "pieza": "fairmont",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Machón de granito rústico jaspeado de ≈ 0,8 m de ancho y 4 m en s ≈ 229-230, t 13, con hiedra que sube por su cara oeste.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-018",
+   "que": "Banderas del Mark/Stanford: en el Stanford Court la foto enseña las astas inclinadas cerca del extremo este, más altas que las puestas (RO-024 en s 241-253)",
+   "s": 262,
+   "t": -11,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h5 x 3480-3740, y 2700-2950",
+   "ano_prueba": "1981",
+   "pieza": "carteles",
+   "tipo": "mal",
+   "gravedad": 3,
+   "arreglo": "Añadir o correr astas inclinadas con bola a s ≈ 258-265, t -10,5 a -12,9, extremo a ≈ 9 m: EE. UU. de ≈ 1,4 x 1,8 m colgando y otra clara al lado.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-019",
+   "que": "Faltan los bolardos blancos y los felpudos oscuros ante las puertas del Mark Hopkins",
+   "s": 172,
+   "t": -26,
+   "prueba": "https://sfmemory.org/Display/sfm005-01292",
+   "ano_prueba": "1974",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Dos postes blancos de ≈ 0,8 m a cada lado de las puertas y tres felpudos oscuros de ≈ 3 x 1 m ante los tres arcos.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-020",
+   "que": "Falta la farola de poste negro con globo blanco en la acera de Mason ante el muro del Mark Hopkins",
+   "s": 155,
+   "t": -44,
+   "prueba": "https://sfmemory.org/Display/sfm005-01294",
+   "ano_prueba": "1974",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 3,
+   "arreglo": "Poste negro de ≈ 3,5 m con globo blanco, en la acera este de Mason, junto al extremo sur de la balaustrada (s ≈ 155, t ≈ -44; sitio aproximado).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-021",
+   "que": "Alcorques pelados: el plátano más cercano de la foto tiene matas bajas al pie",
+   "s": 224.5,
+   "t": 9.8,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · base x 930, y 4237",
+   "ano_prueba": "1981",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Mata rastrera de 0,2-0,3 m en los alcorques del Fairmont (al menos en s 224,8).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-022",
+   "que": "Copas de los plátanos del Fairmont algo ralas y separadas: en 1981 forman una banda casi continua y muy oscura",
+   "s": 250,
+   "t": 10.4,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h4 x 1300-1900, y 2900-3600 frente a renders/veg_fairmont.png",
+   "ano_prueba": "1981",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Copa de 3,5-4 m de ancho desde 2,5 m hasta 5,5-6,3 m, más densa; posiciones del censo correctas (±1 m).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-023",
+   "que": "Faltan los dos tirantes oscuros de la marquesina y la cruceta bajo la bola del asta de Canlis'",
+   "s": 232,
+   "t": 12.5,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h8 x 200-800, y 2000-3200",
+   "ano_prueba": "1981",
+   "pieza": "carteles",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Asta a 45° con bola y cruceta, punta a ≈ 7 m y t ≈ 12,5; dos cables gruesos desde la fachada a la lona.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-024",
+   "que": "Falta la flecha blanca pintada en el cruce de Powell",
+   "s": 294.7,
+   "t": -9,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · x 2960, y 3510",
+   "ano_prueba": "1981",
+   "pieza": "suelo",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Flecha blanca de ≈ 3 m en s ≈ 294,7, t ≈ -7 a -10, según el sentido de Powell que marca la foto.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-025",
+   "que": "Falta el número «52» pintado en el paño derecho de la garita",
+   "s": 300.9,
+   "t": -10.4,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h3 x 2940-3000, y 3380-3400",
+   "ano_prueba": "1981",
+   "pieza": "mobiliario",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Cifras claras «52» de ≈ 0,3 m a la derecha del letrero CABLE CAR SIGNAL ONLY.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-026",
+   "que": "La enredadera del Stanford Court está unos 6 m al este de donde sale",
+   "s": 266,
+   "t": -12.9,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h5 x 3660-3730, y 2830-3350",
+   "ano_prueba": "1981",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "Paño de ≈ 1,5 m de ancho en s ≈ 266, desde la acera hasta ≈ 9 m.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-027",
+   "que": "Falta el remate con cúpula pequeña sobre tejadillo inclinado en el extremo de Powell del Stanford Court",
+   "s": 278,
+   "t": -15,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · recorte h5 x 3400-3550, y 3120-3250",
+   "ano_prueba": "1981",
+   "pieza": "mark_stanford",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Tejadillo inclinado con linterna de cúpula redonda, a ≈ 7 m sobre la acera, s ≈ 275-280, t ≈ -15 (sitio aproximado).",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-028",
+   "que": "El árbol tras la garita es más ancho (≈ 5-6 m) que el puesto (4 m)",
+   "s": 300.8,
+   "t": -16,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · x 3030-3300, y 3260-3460",
+   "ano_prueba": "1981",
+   "pieza": "vegetacion",
+   "tipo": "mal",
+   "gravedad": 2,
+   "arreglo": "PS-028: copa de 5,5 m de ancho y 4,5 m de alto, centro en t ≈ -16.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-029",
+   "que": "Cipreses a los lados del pórtico de Mason y jardineras actuales del Stanford Court: solo en fotos modernas",
+   "s": 166,
+   "t": 45,
+   "prueba": "referencia/mansion/The_Fairmont_San_Francisco_CA.JPG; referencia/sur_alto/Stanford_Court_San_Francisco_Exterior_daytime.jpg",
+   "ano_prueba": "2012-2013",
+   "pieza": "vegetacion",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "No poner hasta tener una foto de 1975-1982.",
+   "estado": "sin prueba"
+  },
+  {
+   "id": "z2-030",
+   "que": "Puerta cochera, rótulo, toldillos y plantas de la entrada del Stanford Court sin ninguna foto de época",
+   "s": 251,
+   "t": -15,
+   "prueba": "búsqueda sin resultados",
+   "ano_prueba": "-",
+   "pieza": "mark_stanford",
+   "tipo": "falta",
+   "gravedad": 2,
+   "arreglo": "Se necesita una foto o postal de 1972-1982 de la entrada.",
+   "estado": "sin prueba"
+  },
+  {
+   "id": "z2-031",
+   "que": "Farola cobra de la acera sur algo corrida (s 262)",
+   "s": 256,
+   "t": -9.8,
+   "prueba": "referencia/powell_stockton/HAER_CA-12-4_vista_este_California_c1981.jpg · luminaria x 3480-3590, y 2700",
+   "ano_prueba": "1981",
+   "pieza": "mobiliario",
+   "tipo": "mal",
+   "gravedad": 1,
+   "arreglo": "s ≈ 256, luminaria gris claro a ≈ 8,8 m sobre t ≈ -7,5.",
+   "estado": "abierta"
+  },
+  {
+   "id": "z2-032",
+   "que": "Jardín de azotea y claraboyas del Fairmont que da la aérea (estanque, césped, plazoleta) sin hacer; desde la acera no se ve",
+   "s": 271,
+   "t": 53,
+   "prueba": "datos/observado1981.json, manchas",
+   "ano_prueba": "1981",
+   "pieza": "fairmont",
+   "tipo": "falta",
+   "gravedad": 1,
+   "arreglo": "Según las manchas: césped s 259-282, t 36-74; estanque r 3,3 en (271,4; 52,8); tres claraboyas r 5,8 en s 206,8.",
+   "estado": "abierta"
+  }
+ ],
+ "tramos": [
+  {
+   "s0": 140,
+   "s1": 160,
+   "lado": "norte",
+   "repasado": "Cruce de Mason: solo inventario y fotos modernas.",
+   "sin_prueba": "Acera, semáforo, placas e imbornales de la esquina en 1975-1982."
+  },
+  {
+   "s0": 140,
+   "s1": 160,
+   "lado": "sur",
+   "repasado": "1974 desde Mason: pilar con farol, muro de granito, coches en la cuesta.",
+   "sin_prueba": "Placa, semáforo, hidrante y suelo de la esquina."
+  },
+  {
+   "s0": 160,
+   "s1": 180,
+   "lado": "norte",
+   "repasado": "Pórtico y explanada del Fairmont contra foto moderna y texto (banderas).",
+   "sin_prueba": "Parterres, faroles y marquesina de Mason; acera de California (queda detrás de la cámara de 1981)."
+  },
+  {
+   "s0": 160,
+   "s1": 180,
+   "lado": "sur",
+   "repasado": "Mark Hopkins en color de 1974: entrada, patio, balaustrada, banderas, plantas.",
+   "sin_prueba": "Que las macetas y setos siguieran igual en 1980; placas de bronce."
+  },
+  {
+   "s0": 180,
+   "s1": 200,
+   "lado": "norte",
+   "repasado": "Nada a pie.",
+   "sin_prueba": "Todo: acera, árboles (solo censo), farola, parquímetros, zócalo."
+  },
+  {
+   "s0": 180,
+   "s1": 200,
+   "lado": "sur",
+   "repasado": "Balaustrada y muro (1974, parcial).",
+   "sin_prueba": "Acera y franja ajardinada del ala de California."
+  },
+  {
+   "s0": 200,
+   "s1": 220,
+   "lado": "norte",
+   "repasado": "HAER: empieza el encuadre en s ≈ 222; nada de este tramo salvo de refilón la trepadora.",
+   "sin_prueba": "Zócalo, puerta a s 204, árboles 204 y 214, parquímetros."
+  },
+  {
+   "s0": 200,
+   "s1": 220,
+   "lado": "sur",
+   "repasado": "Inventario.",
+   "sin_prueba": "Pilares del aparcamiento, rótulo PARKING y toldo del Mark: ninguna foto."
+  },
+  {
+   "s0": 220,
+   "s1": 240,
+   "lado": "norte",
+   "repasado": "HAER a fondo: Canlis', asta, jardineras, plátanos con tutor, bolardo, señal P.M., farola, coches, viandantes.",
+   "sin_prueba": "Interior de la puerta y letreros pequeños (ilegibles)."
+  },
+  {
+   "s0": 220,
+   "s1": 240,
+   "lado": "sur",
+   "repasado": "HAER: tapado por el tranvía.",
+   "sin_prueba": "Acera y muro entre Mark Hopkins y Stanford Court."
+  },
+  {
+   "s0": 240,
+   "s1": 260,
+   "lado": "norte",
+   "repasado": "HAER: toldo blanco, escalera, rótulo Tonga, plátanos.",
+   "sin_prueba": "Bajo de la fachada: tapado por árboles y coches."
+  },
+  {
+   "s0": 240,
+   "s1": 260,
+   "lado": "sur",
+   "repasado": "HAER: farola cobra; fachada alta del Stanford Court.",
+   "sin_prueba": "Puerta cochera, rótulo, toldillos, árboles de la acera."
+  },
+  {
+   "s0": 260,
+   "s1": 280,
+   "lado": "norte",
+   "repasado": "HAER: balaustrada, pabellón, puerta con pasamanos; 1967 (anexo KSFO).",
+   "sin_prueba": "KSFO y escudo F en 1981 (tapados); acera."
+  },
+  {
+   "s0": 260,
+   "s1": 280,
+   "lado": "sur",
+   "repasado": "HAER: esquina almohadillada, banderas, enredadera, cúpula pequeña.",
+   "sin_prueba": "Planta baja y acera (tapadas por el tranvía)."
+  },
+  {
+   "s0": 280,
+   "s1": 300,
+   "lado": "norte",
+   "repasado": "HAER: placa POWELL, semáforo, NO LEFT TURN, cruce, señal blanca en la acera.",
+   "sin_prueba": "Cajas de periódicos, hidrante y buzón (tapados)."
+  },
+  {
+   "s0": 280,
+   "s1": 300,
+   "lado": "sur",
+   "repasado": "HAER: flecha, vías de Powell, señales.",
+   "sin_prueba": "Fila de periódicos de la esquina suroeste; muro de Powell del Stanford Court."
+  },
+  {
+   "s0": 300,
+   "s1": 305,
+   "lado": "norte",
+   "repasado": "HAER: esquina del University Club con dos árboles redondos (zona z3).",
+   "sin_prueba": "Base de la esquina."
+  },
+  {
+   "s0": 300,
+   "s1": 305,
+   "lado": "sur",
+   "repasado": "HAER y 1967: garita, baranda, señales, árbol, cartel PARK HERE.",
+   "sin_prueba": "Caras sur y este de la garita."
+  }
+ ]
+}

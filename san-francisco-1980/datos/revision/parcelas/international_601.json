@@ -1,0 +1,40 @@
+{
+ "id": "international_601",
+ "buscado": [
+  "terraza y jardineras de Anshen & Allen, 601 California, 1980"
+ ],
+ "hallado": [
+  {
+   "dato": "Edificio diseñado por Anshen & Allen para Natomas Company, 1960-1962; 22 plantas y una terraza alrededor del ático",
+   "fecha": "1960-1962",
+   "fuente_url": "https://en.wikipedia.org/wiki/601_California_Street",
+   "seguridad": "probable"
+  },
+  {
+   "dato": "PCAD asigna el paisajismo del International Building a Royston, Hanamoto and Mayes (solo visto en el resumen de búsqueda, no en la ficha)",
+   "fecha": "sin fecha",
+   "fuente_url": "https://pcad.lib.washington.edu/building/5984/",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Foto 1962 en blanco y negro de la fachada de California y Kearny (Digital SF, no de 1980)",
+   "fecha": "1962",
+   "fuente_url": "https://digitalsf.org/record/32725?ln=en",
+   "seguridad": "probado"
+  }
+ ],
+ "falta": [
+  "Foto de 1976-1991 de la terraza y de las jardineras",
+  "Planos de la terraza de Anshen & Allen",
+  "Lo que contenían las jardineras en 1980"
+ ],
+ "encontrado": [
+  {
+   "que": "601 California: lunas verde agua claro",
+   "enlace": "D:/dev/fotos-epoca/san-francisco-1980/1983/California_St_hacia_Grant_acera_norte_mayo_1983_Tim_Welsh.jpg",
+   "fecha": "1983-05",
+   "autor": "Tim Welsh"
+  }
+ ],
+ "cambiado": "25/12/2026: vidrio propio verde agua (kearny_vidrio_601) en los paños anchos y las esquinas."
+}

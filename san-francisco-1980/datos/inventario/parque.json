@@ -1,0 +1,4858 @@
+[
+ {
+  "id": "PQ-001",
+  "tipo": "otro",
+  "nombre": "Límite de Huntington Park",
+  "poligono": [
+   [
+    -294.2,
+    54.5
+   ],
+   [
+    -270.9,
+    58.4
+   ],
+   [
+    -266.8,
+    59.1
+   ],
+   [
+    -243.8,
+    62.8
+   ],
+   [
+    -237.4,
+    23.4
+   ],
+   [
+    -236.7,
+    20.0
+   ],
+   [
+    -230.2,
+    -19.3
+   ],
+   [
+    -253.3,
+    -23.1
+   ],
+   [
+    -257.2,
+    -23.8
+   ],
+   [
+    -280.6,
+    -27.6
+   ],
+   [
+    -287.1,
+    12.0
+   ],
+   [
+    -287.6,
+    15.5
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 50,
+  "giro": 0,
+  "descripcion": "Manzana Taylor, California, Cushman, Sacramento (unos 50 x 83 m). Terreno elevado sobre las aceras, suelo entre 88 y 91 m.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-002",
+  "tipo": "pavimento",
+  "nombre": "Plaza circular de la fuente",
+  "poligono": [
+   [
+    -252.0,
+    17.6
+   ],
+   [
+    -252.2,
+    19.3
+   ],
+   [
+    -252.6,
+    21.0
+   ],
+   [
+    -253.3,
+    22.6
+   ],
+   [
+    -254.3,
+    24.0
+   ],
+   [
+    -255.6,
+    25.3
+   ],
+   [
+    -257.0,
+    26.3
+   ],
+   [
+    -258.6,
+    27.0
+   ],
+   [
+    -260.3,
+    27.4
+   ],
+   [
+    -262.0,
+    27.6
+   ],
+   [
+    -263.7,
+    27.4
+   ],
+   [
+    -265.4,
+    27.0
+   ],
+   [
+    -267.0,
+    26.3
+   ],
+   [
+    -268.4,
+    25.3
+   ],
+   [
+    -269.7,
+    24.0
+   ],
+   [
+    -270.7,
+    22.6
+   ],
+   [
+    -271.4,
+    21.0
+   ],
+   [
+    -271.8,
+    19.3
+   ],
+   [
+    -272.0,
+    17.6
+   ],
+   [
+    -271.8,
+    15.9
+   ],
+   [
+    -271.4,
+    14.2
+   ],
+   [
+    -270.7,
+    12.6
+   ],
+   [
+    -269.7,
+    11.2
+   ],
+   [
+    -268.4,
+    9.9
+   ],
+   [
+    -267.0,
+    8.9
+   ],
+   [
+    -265.4,
+    8.2
+   ],
+   [
+    -263.7,
+    7.8
+   ],
+   [
+    -262.0,
+    7.6
+   ],
+   [
+    -260.3,
+    7.8
+   ],
+   [
+    -258.6,
+    8.2
+   ],
+   [
+    -257.0,
+    8.9
+   ],
+   [
+    -255.6,
+    9.9
+   ],
+   [
+    -254.3,
+    11.2
+   ],
+   [
+    -253.3,
+    12.6
+   ],
+   [
+    -252.6,
+    14.2
+   ],
+   [
+    -252.2,
+    15.9
+   ],
+   [
+    -252.0,
+    17.6
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 20,
+  "giro": 0,
+  "descripcion": "Círculo de unos 10 m de radio. En 1974: losetas cuadradas de unos 30 cm en damero irregular de rosa teja #a8746a, gris azulado #8a8e96, ocre claro #b5a083 y gris verdoso #878c7a. NO el ladrillo rojo actual.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-003",
+  "tipo": "pavimento",
+  "nombre": "Losetado de colores de 1974 (aspecto a aplicar a plaza y caminos)",
+  "x": -262.0,
+  "y": 10.6,
+  "alto_m": 0,
+  "ancho_m": 2,
+  "giro": 0,
+  "descripcion": "Solo se ve en la plaza en 1974. Que siguiera en 1980 y que los caminos fueran iguales no está probado; el ladrillo actual se atribuye a la reforma de los años ochenta.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-004",
+  "tipo": "camino",
+  "nombre": "Camino perimetral (rectángulo interior)",
+  "linea": [
+   [
+    -267.4,
+    51.3
+   ],
+   [
+    -286.3,
+    48.3
+   ],
+   [
+    -281.0,
+    14.7
+   ],
+   [
+    -275.5,
+    -19.2
+   ],
+   [
+    -256.4,
+    -16.1
+   ],
+   [
+    -237.8,
+    -13.1
+   ],
+   [
+    -243.3,
+    20.8
+   ],
+   [
+    -248.7,
+    54.3
+   ],
+   [
+    -267.4,
+    51.3
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Borde de bordillo de hormigón gris #9a978f. Pavimento en 1980: ver objeto del losetado (hoy ladrillo rojo en espina con franjas de hormigón). Trazado actual, coherente con la vista de 1960.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-005",
+  "tipo": "camino",
+  "nombre": "Camino de la entrada de Taylor a la plaza",
+  "linea": [
+   [
+    -283.4,
+    14.4
+   ],
+   [
+    -281.0,
+    14.7
+   ],
+   [
+    -268.4,
+    16.7
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 4.0,
+  "giro": 0,
+  "descripcion": "Borde de bordillo de hormigón gris #9a978f. Pavimento en 1980: ver objeto del losetado (hoy ladrillo rojo en espina con franjas de hormigón). Trazado actual, coherente con la vista de 1960.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-006",
+  "tipo": "camino",
+  "nombre": "Camino de la plaza a Cushman",
+  "linea": [
+   [
+    -255.5,
+    18.8
+   ],
+   [
+    -243.3,
+    20.8
+   ],
+   [
+    -234.3,
+    22.2
+   ],
+   [
+    -231.6,
+    22.6
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 3.5,
+  "giro": 0,
+  "descripcion": "Borde de bordillo de hormigón gris #9a978f. Pavimento en 1980: ver objeto del losetado (hoy ladrillo rojo en espina con franjas de hormigón). Trazado actual, coherente con la vista de 1960.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-007",
+  "tipo": "camino",
+  "nombre": "Camino norte hacia Sacramento",
+  "linea": [
+   [
+    -267.9,
+    54.5
+   ],
+   [
+    -267.4,
+    51.3
+   ],
+   [
+    -262.9,
+    23.9
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Borde de bordillo de hormigón gris #9a978f. Pavimento en 1980: ver objeto del losetado (hoy ladrillo rojo en espina con franjas de hormigón). Trazado actual, coherente con la vista de 1960.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-008",
+  "tipo": "camino",
+  "nombre": "Camino sur de la plaza a California",
+  "linea": [
+   [
+    -260.8,
+    10.9
+   ],
+   [
+    -258.8,
+    -1.1
+   ],
+   [
+    -258.1,
+    -5.8
+   ],
+   [
+    -256.4,
+    -16.1
+   ],
+   [
+    -256.1,
+    -17.8
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 3.5,
+  "giro": 0,
+  "descripcion": "Borde de bordillo de hormigón gris #9a978f. Pavimento en 1980: ver objeto del losetado (hoy ladrillo rojo en espina con franjas de hormigón). Trazado actual, coherente con la vista de 1960.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-009",
+  "tipo": "camino",
+  "nombre": "Lazo sur en torno a los parterres",
+  "linea": [
+   [
+    -268.6,
+    -2.5
+   ],
+   [
+    -249.0,
+    0.3
+   ],
+   [
+    -247.0,
+    -2.3
+   ],
+   [
+    -249.1,
+    -4.3
+   ],
+   [
+    -268.0,
+    -7.3
+   ],
+   [
+    -270.7,
+    -5.0
+   ],
+   [
+    -268.6,
+    -2.5
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 2.5,
+  "giro": 0,
+  "descripcion": "Trazado actual; no se distingue en las fotos de época.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-010",
+  "tipo": "cesped",
+  "nombre": "Césped suroeste",
+  "poligono": [
+   [
+    -272.8,
+    14.1
+   ],
+   [
+    -269.3,
+    8.2
+   ],
+   [
+    -262.5,
+    6.0
+   ],
+   [
+    -268.1,
+    -1.8
+   ],
+   [
+    -270.8,
+    -6.9
+   ],
+   [
+    -266.9,
+    -8.4
+   ],
+   [
+    -259.0,
+    -15.2
+   ],
+   [
+    -274.0,
+    -17.5
+   ],
+   [
+    -279.1,
+    13.1
+   ]
+  ],
+  "alto_m": 0.05,
+  "ancho_m": 0,
+  "giro": 0,
+  "descripcion": "Césped verde #5f7f3a con calvas; separado del camino por bordillo de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-011",
+  "tipo": "cesped",
+  "nombre": "Césped noroeste",
+  "poligono": [
+   [
+    -283.0,
+    35.3
+   ],
+   [
+    -267.7,
+    37.9
+   ],
+   [
+    -266.2,
+    28.8
+   ],
+   [
+    -270.3,
+    26.3
+   ],
+   [
+    -273.1,
+    21.8
+   ],
+   [
+    -273.8,
+    17.7
+   ],
+   [
+    -279.8,
+    16.7
+   ]
+  ],
+  "alto_m": 0.05,
+  "ancho_m": 0,
+  "giro": 0,
+  "descripcion": "Césped verde #5f7f3a con calvas; separado del camino por bordillo de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-012",
+  "tipo": "cesped",
+  "nombre": "Césped noreste",
+  "poligono": [
+   [
+    -248.3,
+    41.0
+   ],
+   [
+    -263.6,
+    38.4
+   ],
+   [
+    -262.0,
+    29.4
+   ],
+   [
+    -256.5,
+    27.9
+   ],
+   [
+    -252.2,
+    23.6
+   ],
+   [
+    -251.2,
+    21.3
+   ],
+   [
+    -245.1,
+    22.4
+   ]
+  ],
+  "alto_m": 0.05,
+  "ancho_m": 0,
+  "giro": 0,
+  "descripcion": "Césped verde #5f7f3a con calvas; separado del camino por bordillo de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-013",
+  "tipo": "cesped",
+  "nombre": "Césped sureste",
+  "poligono": [
+   [
+    -250.9,
+    17.6
+   ],
+   [
+    -251.4,
+    12.4
+   ],
+   [
+    -254.9,
+    8.4
+   ],
+   [
+    -258.1,
+    6.7
+   ],
+   [
+    -250.8,
+    1.1
+   ],
+   [
+    -246.3,
+    -1.6
+   ],
+   [
+    -249.8,
+    -5.6
+   ],
+   [
+    -254.8,
+    -14.6
+   ],
+   [
+    -244.6,
+    -13.5
+   ],
+   [
+    -244.6,
+    18.6
+   ]
+  ],
+  "alto_m": 0.05,
+  "ancho_m": 0,
+  "giro": 0,
+  "descripcion": "Césped verde #5f7f3a con calvas; separado del camino por bordillo de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-014",
+  "tipo": "cesped",
+  "nombre": "Talud de césped de California, oeste de la escalera",
+  "poligono": [
+   [
+    -258.1,
+    -18.6
+   ],
+   [
+    -257.2,
+    -23.8
+   ],
+   [
+    -280.6,
+    -27.6
+   ],
+   [
+    -287.1,
+    12.0
+   ],
+   [
+    -282.6,
+    12.8
+   ],
+   [
+    -276.9,
+    -21.7
+   ]
+  ],
+  "alto_m": 0.05,
+  "ancho_m": 0,
+  "giro": 0,
+  "descripcion": "Césped verde #5f7f3a con calvas; separado del camino por bordillo de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-015",
+  "tipo": "cesped",
+  "nombre": "Talud de césped de California y Cushman, este de la escalera",
+  "poligono": [
+   [
+    -254.2,
+    -17.9
+   ],
+   [
+    -253.3,
+    -23.1
+   ],
+   [
+    -230.2,
+    -19.3
+   ],
+   [
+    -236.7,
+    20.0
+   ],
+   [
+    -241.2,
+    19.2
+   ],
+   [
+    -235.5,
+    -14.8
+   ]
+  ],
+  "alto_m": 0.05,
+  "ancho_m": 0,
+  "giro": 0,
+  "descripcion": "Césped verde #5f7f3a con calvas; separado del camino por bordillo de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-016",
+  "tipo": "cesped",
+  "nombre": "Césped de la franja norte y oeste",
+  "poligono": [
+   [
+    -270.9,
+    58.4
+   ],
+   [
+    -294.2,
+    54.5
+   ],
+   [
+    -287.6,
+    15.5
+   ],
+   [
+    -283.7,
+    18.4
+   ],
+   [
+    -289.3,
+    51.4
+   ],
+   [
+    -271.4,
+    54.4
+   ]
+  ],
+  "alto_m": 0.05,
+  "ancho_m": 0,
+  "giro": 0,
+  "descripcion": "Césped verde #5f7f3a con calvas; separado del camino por bordillo de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-017",
+  "tipo": "cesped",
+  "nombre": "Césped de la franja noreste",
+  "poligono": [
+   [
+    -266.1,
+    55.2
+   ],
+   [
+    -266.8,
+    59.1
+   ],
+   [
+    -243.8,
+    62.8
+   ],
+   [
+    -237.4,
+    23.4
+   ],
+   [
+    -242.3,
+    22.6
+   ],
+   [
+    -248.1,
+    58.1
+   ]
+  ],
+  "alto_m": 0.05,
+  "ancho_m": 0,
+  "giro": 0,
+  "descripcion": "Césped verde #5f7f3a con calvas; separado del camino por bordillo de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-018",
+  "tipo": "seto",
+  "nombre": "Seto perimetral suroeste (California y Taylor)",
+  "linea": [
+   [
+    -260.3,
+    -18.9
+   ],
+   [
+    -276.9,
+    -21.7
+   ],
+   [
+    -282.5,
+    12.1
+   ]
+  ],
+  "alto_m": 1.2,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Seto recortado de hoja pequeña (tipo boj o evónimo), caras planas, verde #35532a. En 1974 y 1964 el seto detrás de los bancos de la plaza llega a 1,3-1,5 m.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-019",
+  "tipo": "seto",
+  "nombre": "Seto perimetral sureste (California y Cushman)",
+  "linea": [
+   [
+    -253.1,
+    -17.7
+   ],
+   [
+    -235.5,
+    -14.8
+   ],
+   [
+    -241.0,
+    17.9
+   ]
+  ],
+  "alto_m": 1.2,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Seto recortado de hoja pequeña (tipo boj o evónimo), caras planas, verde #35532a. En 1974 y 1964 el seto detrás de los bancos de la plaza llega a 1,3-1,5 m.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-020",
+  "tipo": "seto",
+  "nombre": "Seto perimetral noreste",
+  "linea": [
+   [
+    -242.3,
+    22.6
+   ],
+   [
+    -248.1,
+    58.1
+   ],
+   [
+    -266.1,
+    55.2
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Seto recortado de hoja pequeña (tipo boj o evónimo), caras planas, verde #35532a. En 1974 y 1964 el seto detrás de los bancos de la plaza llega a 1,3-1,5 m.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-021",
+  "tipo": "seto",
+  "nombre": "Seto perimetral noroeste",
+  "linea": [
+   [
+    -271.4,
+    54.4
+   ],
+   [
+    -289.3,
+    51.4
+   ],
+   [
+    -283.7,
+    18.4
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Seto recortado de hoja pequeña (tipo boj o evónimo), caras planas, verde #35532a. En 1974 y 1964 el seto detrás de los bancos de la plaza llega a 1,3-1,5 m.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-022",
+  "tipo": "seto",
+  "nombre": "Seto del anillo de la plaza, suroeste",
+  "linea": [
+   [
+    -272.2,
+    13.9
+   ],
+   [
+    -271.0,
+    11.1
+   ],
+   [
+    -268.8,
+    8.8
+   ],
+   [
+    -265.9,
+    7.3
+   ],
+   [
+    -262.6,
+    6.6
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Seto recortado de hoja pequeña (tipo boj o evónimo), caras planas, verde #35532a. En 1974 y 1964 el seto detrás de los bancos de la plaza llega a 1,3-1,5 m.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-023",
+  "tipo": "seto",
+  "nombre": "Seto del anillo de la plaza, noroeste",
+  "linea": [
+   [
+    -273.0,
+    17.9
+   ],
+   [
+    -272.7,
+    21.0
+   ],
+   [
+    -271.2,
+    23.9
+   ],
+   [
+    -268.8,
+    26.1
+   ],
+   [
+    -265.8,
+    27.6
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Seto recortado de hoja pequeña (tipo boj o evónimo), caras planas, verde #35532a. En 1974 y 1964 el seto detrás de los bancos de la plaza llega a 1,3-1,5 m.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-024",
+  "tipo": "seto",
+  "nombre": "Seto del anillo de la plaza, noreste",
+  "linea": [
+   [
+    -261.4,
+    28.5
+   ],
+   [
+    -256.9,
+    27.5
+   ],
+   [
+    -254.3,
+    25.5
+   ],
+   [
+    -252.4,
+    22.8
+   ],
+   [
+    -251.7,
+    21.2
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Seto recortado de hoja pequeña (tipo boj o evónimo), caras planas, verde #35532a. En 1974 y 1964 el seto detrás de los bancos de la plaza llega a 1,3-1,5 m.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-025",
+  "tipo": "seto",
+  "nombre": "Seto del anillo de la plaza, sureste",
+  "linea": [
+   [
+    -258.2,
+    7.4
+   ],
+   [
+    -254.2,
+    9.6
+   ],
+   [
+    -252.3,
+    12.2
+   ],
+   [
+    -251.0,
+    17.1
+   ]
+  ],
+  "alto_m": 1.3,
+  "ancho_m": 0.9,
+  "giro": 0,
+  "descripcion": "Seto recortado de hoja pequeña (tipo boj o evónimo), caras planas, verde #35532a. En 1974 y 1964 el seto detrás de los bancos de la plaza llega a 1,3-1,5 m.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-026",
+  "tipo": "parterre",
+  "nombre": "Parterre circular sur con seto en C",
+  "x": -268.4,
+  "y": -5.1,
+  "alto_m": 0.6,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Seto bajo (0,6 m) en C de unos 6 m y flores dentro. Existe hoy; no probado en 1980.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Parterre circular y arbolado hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02398.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-027",
+  "tipo": "parterre",
+  "nombre": "Parterre sur junto al camino (hoy con formio)",
+  "x": -258.8,
+  "y": -4.0,
+  "alto_m": 0.4,
+  "ancho_m": 4.5,
+  "giro": 0,
+  "descripcion": "Parterre rectangular de 4,5 x 3 m. El formio pardo-rojizo de hoy no consta en 1980: plantar flor baja o césped.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Parterre circular y arbolado hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02398.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-028",
+  "tipo": "muro",
+  "nombre": "Muro de contención de California, oeste",
+  "linea": [
+   [
+    -280.6,
+    -27.6
+   ],
+   [
+    -257.2,
+    -23.8
+   ]
+  ],
+  "alto_m": 0.8,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Hormigón o piedra gris #a39e93 con albardilla plana; sin verja (la de hierro de la mansión Colton/Huntington desapareció en 1906).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "El muro de contención es el de la mansión anterior a 1906",
+    "url": "http://ronhenggeler.com/Newsletters/2015/10.25/Newsletter.html",
+    "ano": 2015,
+    "licencia": "cita"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-029",
+  "tipo": "muro",
+  "nombre": "Muro de contención de California, este",
+  "linea": [
+   [
+    -253.3,
+    -23.1
+   ],
+   [
+    -230.2,
+    -19.3
+   ]
+  ],
+  "alto_m": 0.8,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Hormigón o piedra gris #a39e93 con albardilla plana; sin verja (la de hierro de la mansión Colton/Huntington desapareció en 1906).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "El muro de contención es el de la mansión anterior a 1906",
+    "url": "http://ronhenggeler.com/Newsletters/2015/10.25/Newsletter.html",
+    "ano": 2015,
+    "licencia": "cita"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-030",
+  "tipo": "muro",
+  "nombre": "Muro de contención de Taylor",
+  "linea": [
+   [
+    -280.6,
+    -27.6
+   ],
+   [
+    -287.1,
+    12.0
+   ],
+   [
+    -294.2,
+    54.5
+   ]
+  ],
+  "alto_m": 0.9,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Hormigón o piedra gris #a39e93 con albardilla plana; sin verja (la de hierro de la mansión Colton/Huntington desapareció en 1906).",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "El muro de contención es el de la mansión anterior a 1906",
+    "url": "http://ronhenggeler.com/Newsletters/2015/10.25/Newsletter.html",
+    "ano": 2015,
+    "licencia": "cita"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-031",
+  "tipo": "muro",
+  "nombre": "Muro de Sacramento",
+  "linea": [
+   [
+    -294.2,
+    54.5
+   ],
+   [
+    -270.9,
+    58.4
+   ],
+   [
+    -243.8,
+    62.8
+   ]
+  ],
+  "alto_m": 0.8,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Hormigón o piedra gris #a39e93 con albardilla plana; sin verja (la de hierro de la mansión Colton/Huntington desapareció en 1906).",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "El muro de contención es el de la mansión anterior a 1906",
+    "url": "http://ronhenggeler.com/Newsletters/2015/10.25/Newsletter.html",
+    "ano": 2015,
+    "licencia": "cita"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-032",
+  "tipo": "muro",
+  "nombre": "Bordillo y murete de Cushman",
+  "linea": [
+   [
+    -243.8,
+    62.8
+   ],
+   [
+    -237.4,
+    23.4
+   ],
+   [
+    -230.2,
+    -19.3
+   ]
+  ],
+  "alto_m": 0.25,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Hormigón o piedra gris #a39e93 con albardilla plana; sin verja (la de hierro de la mansión Colton/Huntington desapareció en 1906).",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "El muro de contención es el de la mansión anterior a 1906",
+    "url": "http://ronhenggeler.com/Newsletters/2015/10.25/Newsletter.html",
+    "ano": 2015,
+    "licencia": "cita"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-033",
+  "tipo": "escalera",
+  "nombre": "Escalera de California (entrada sur)",
+  "linea": [
+   [
+    -254.9,
+    -25.1
+   ],
+   [
+    -256.1,
+    -17.8
+   ]
+  ],
+  "alto_m": 1.9,
+  "ancho_m": 3.5,
+  "giro": 0,
+  "descripcion": "13 peldaños de hormigón gris #9b978e, unos 3,5 m de ancho, entre dos zancas macizas inclinadas #b3aea2.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-034",
+  "tipo": "escalera",
+  "nombre": "Escalera de Taylor (entrada oeste)",
+  "linea": [
+   [
+    -287.3,
+    13.7
+   ],
+   [
+    -283.4,
+    14.4
+   ]
+  ],
+  "alto_m": 1.4,
+  "ancho_m": 4.0,
+  "giro": 0,
+  "descripcion": "10 peldaños de hormigón.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-035",
+  "tipo": "escalera",
+  "nombre": "Escalera de Sacramento (entrada norte)",
+  "linea": [
+   [
+    -268.7,
+    59.0
+   ],
+   [
+    -267.9,
+    54.5
+   ]
+  ],
+  "alto_m": 1.4,
+  "ancho_m": 3.5,
+  "giro": 0,
+  "descripcion": "10 peldaños de hormigón.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-036",
+  "tipo": "barandilla",
+  "nombre": "Pasamanos central de la escalera de California",
+  "linea": [
+   [
+    -254.9,
+    -25.1
+   ],
+   [
+    -256.1,
+    -17.8
+   ]
+  ],
+  "alto_m": 0.9,
+  "ancho_m": 0.05,
+  "giro": 0,
+  "descripcion": "Tubo de acero negro a 0,9 m. Puede ser posterior (normas de accesibilidad).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-037",
+  "tipo": "barandilla",
+  "nombre": "Pasamanos central de la escalera de Taylor",
+  "linea": [
+   [
+    -287.3,
+    13.7
+   ],
+   [
+    -283.4,
+    14.4
+   ]
+  ],
+  "alto_m": 0.9,
+  "ancho_m": 0.05,
+  "giro": 0,
+  "descripcion": "Tubo de acero negro a 0,9 m. Puede ser posterior (normas de accesibilidad).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-038",
+  "tipo": "barandilla",
+  "nombre": "Pasamanos central de la escalera de Sacramento",
+  "linea": [
+   [
+    -268.7,
+    59.0
+   ],
+   [
+    -267.9,
+    54.5
+   ]
+  ],
+  "alto_m": 0.9,
+  "ancho_m": 0.05,
+  "giro": 0,
+  "descripcion": "Tubo de acero negro a 0,9 m. Puede ser posterior (normas de accesibilidad).",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-039",
+  "tipo": "fuente",
+  "nombre": "Fuente de las Tortugas: pila",
+  "x": -262.2,
+  "y": 17.7,
+  "alto_m": 0.5,
+  "ancho_m": 5.3,
+  "giro": 10,
+  "descripcion": "Pila baja de hormigón/piedra gris #9d978b, planta cuadrada de esquinas muy redondeadas y lados abombados, unos 5,3 m; pretil de 0,5 m de alto y 0,35 m de ancho con bocel; agua oscura.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-040",
+  "tipo": "fuente",
+  "nombre": "Fuente de las Tortugas: conjunto central SIN tortugas",
+  "x": -262.2,
+  "y": 17.7,
+  "alto_m": 2.9,
+  "ancho_m": 2.8,
+  "giro": 10,
+  "descripcion": "Pedestal de mármol blanco #d8d3c6 con cartelas; cuatro conchas grandes de mármol rosado veteado #b08a7e en cruz; sobre cada lado un delfín y un efebo de bronce oscuro #2f3430 sentado, con un brazo alzado hacia la copa; balaustre de mármol y copa superior redonda de unos 1,5 m, mármol rojizo #9a6a5e, con cuatro mascarones que echan agua. En 1980 NO había tortugas (robadas; se refundieron en 1984). Altura total estimada 2,9 m.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Restauración de 1984 con las cuatro tortugas robadas refundidas; instalada en 1955",
+    "url": "https://artandarchitecture-sf.com/nob-hill-san-francisco-march-30-2012.html",
+    "ano": 2012,
+    "licencia": "cita"
+   },
+   {
+    "que": "Detalle de efebos, delfines, copa y mascarones",
+    "url": "https://commons.wikimedia.org/wiki/File:Fontana_delle_Tartarughe_-_Huntington_Park_-_San_Francisco,_CA_-_DSC02385.JPG",
+    "ano": 2015,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "PQ-041",
+  "tipo": "fuente",
+  "nombre": "Pila de los Dancing Sprites",
+  "x": -249.4,
+  "y": -2.1,
+  "alto_m": 0.5,
+  "ancho_m": 3.5,
+  "giro": 0,
+  "descripcion": "Pila circular de hormigón con árido visto #8c877a, unos 3,5 m de diámetro y 0,5 m de alto; plinto central de 1,4 m con la inscripción en capitales «1942 MRS. JAMES ...» alrededor (solo se leen '42 MRS. JAMES' en la foto). Sitio de 1980 no probado.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Dancing Sprites y su pila de hormigón",
+    "url": "https://commons.wikimedia.org/wiki/File:Dancing_Sprites_by_Henri_Leon_Greber_-_Huntington_Park_-_San_Francisco,_CA_-_DSC02387.JPG",
+    "ano": 2015,
+    "licencia": "dominio público"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-042",
+  "tipo": "estatua",
+  "nombre": "Dancing Sprites (Henri-Léon Gréber)",
+  "x": -249.4,
+  "y": -2.1,
+  "alto_m": 1.14,
+  "ancho_m": 1.22,
+  "giro": 0,
+  "descripcion": "Bronce con pátina verde oscura #3f4a3c: tres niños desnudos bailando en corro con una cinta, sobre base redonda. 1,14 m de alto y 1,22 m de diámetro. Donada en 1942; en el parque en 1980 con seguridad razonable, el punto exacto no.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Colección municipal de arte: 1942.1 (45 pulgadas de alto, 4 pies de diámetro) y 1954.18",
+    "url": "https://data.sfgov.org/",
+    "ano": 2024,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Dancing Sprites y su pila de hormigón",
+    "url": "https://commons.wikimedia.org/wiki/File:Dancing_Sprites_by_Henri_Leon_Greber_-_Huntington_Park_-_San_Francisco,_CA_-_DSC02387.JPG",
+    "ano": 2015,
+    "licencia": "dominio público"
+   }
+  ]
+ },
+ {
+  "id": "PQ-043",
+  "tipo": "edificio",
+  "nombre": "Caseta del jardinero y aseos (1000 Taylor St)",
+  "poligono": [
+   [
+    -275.5,
+    8.1
+   ],
+   [
+    -271.1,
+    8.7
+   ],
+   [
+    -269.5,
+    7.5
+   ],
+   [
+    -269.1,
+    5.3
+   ],
+   [
+    -270.5,
+    3.8
+   ],
+   [
+    -274.9,
+    3.1
+   ],
+   [
+    -276.3,
+    4.3
+   ],
+   [
+    -276.7,
+    6.5
+   ]
+  ],
+  "alto_m": 5.3,
+  "ancho_m": 7.6,
+  "giro": 0,
+  "descripcion": "Pabellón octogonal alargado de una planta, estuco crema #cdbd96, cubierta de teja árabe roja #a4503a a cuatro aguas con faldones en las esquinas, alero con moldura, ventanas pequeñas rectangulares oscuras. Alero a 3 m, cumbrera a unos 5 m.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-044",
+  "tipo": "placa",
+  "nombre": "Placa de bronce de la caseta (cara sur)",
+  "x": -272.7,
+  "y": 3.3,
+  "alto_m": 0.4,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Placa rectangular de bronce. Fecha de colocación desconocida.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "El muro de contención es el de la mansión anterior a 1906",
+    "url": "http://ronhenggeler.com/Newsletters/2015/10.25/Newsletter.html",
+    "ano": 2015,
+    "licencia": "cita"
+   }
+  ]
+ },
+ {
+  "id": "PQ-045",
+  "tipo": "mastil",
+  "nombre": "Mástil del parque (posición de 1960)",
+  "x": -273.0,
+  "y": -0.6,
+  "alto_m": 15.0,
+  "ancho_m": 0.2,
+  "giro": 0,
+  "descripcion": "Mástil blanco de unos 15 m con bola. Posición medida sobre la foto de 1960 (ajuste de cámara); hoy está unos 13 m más al norte.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-046",
+  "tipo": "bandera",
+  "nombre": "Bandera del mástil del parque",
+  "x": -273.0,
+  "y": -0.6,
+  "alto_m": 1.2,
+  "ancho_m": 1.8,
+  "giro": 0,
+  "descripcion": "Hoy ondea la de California (blanca, oso pardo, franja roja). En las fotos de época no se ve bandera en este mástil.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-047",
+  "tipo": "otro",
+  "nombre": "Reloj de sol en memoria de Mollie y Benjamin Friend",
+  "x": -261.3,
+  "y": 27.1,
+  "alto_m": 1.1,
+  "ancho_m": 0.6,
+  "giro": 0,
+  "descripcion": "Pilar de piedra con reloj de sol; inscripción «IN LOVING MEMORY OF MOLLIE AND BENJAMIN FRIEND OF THE CHILDREN OF SAN FRANCISCO». Fecha desconocida: no construir salvo que se pruebe.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-048",
+  "tipo": "otro",
+  "nombre": "Surtidor de beber",
+  "x": -280.7,
+  "y": 4.6,
+  "alto_m": 0.9,
+  "ancho_m": 0.4,
+  "giro": 0,
+  "descripcion": "Poste cilíndrico de hormigón claro de 0,9 m. Solo visto en fotos modernas.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-049",
+  "tipo": "juego_infantil",
+  "nombre": "Zona de juegos (recinto)",
+  "poligono": [
+   [
+    -282.9,
+    46.6
+   ],
+   [
+    -250.4,
+    51.9
+   ],
+   [
+    -248.9,
+    43.3
+   ],
+   [
+    -281.5,
+    38.0
+   ]
+  ],
+  "alto_m": 0.1,
+  "ancho_m": 8,
+  "giro": 0,
+  "descripcion": "Recinto rectangular al norte, junto a Sacramento. En 1980 había probablemente juegos, pero ninguna foto de época los enseña; arena clara #c9b48c como suelo propuesto. Sin aparatos modernos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-050",
+  "tipo": "banco",
+  "nombre": "Banco del anillo oeste",
+  "x": -269.3,
+  "y": 11.0,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 42,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-051",
+  "tipo": "banco",
+  "nombre": "Banco del anillo oeste",
+  "x": -270.8,
+  "y": 12.6,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 30,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-052",
+  "tipo": "banco",
+  "nombre": "Banco del anillo oeste",
+  "x": -271.5,
+  "y": 20.4,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": -16,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-053",
+  "tipo": "banco",
+  "nombre": "Banco del anillo oeste",
+  "x": -270.8,
+  "y": 22.6,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": -30,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-054",
+  "tipo": "banco",
+  "nombre": "Banco del anillo oeste",
+  "x": -269.4,
+  "y": 24.0,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": -41,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-055",
+  "tipo": "banco",
+  "nombre": "Banco del anillo oeste",
+  "x": -267.6,
+  "y": 25.9,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": -56,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-056",
+  "tipo": "banco",
+  "nombre": "Banco del anillo oeste",
+  "x": -267.3,
+  "y": 9.4,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 57,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-057",
+  "tipo": "banco",
+  "nombre": "Banco del anillo oeste",
+  "x": -265.1,
+  "y": 8.4,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 71,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Diapositiva de la Fuente de las Tortugas de cerca, sin tortugas; seto, banco verde y caseta detrás",
+    "url": "https://sfmemory.org/Display/sfm008-00270",
+    "ano": 1964,
+    "licencia": "con derechos, solo consulta"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-058",
+  "tipo": "banco",
+  "nombre": "Banco del anillo este",
+  "x": -259.3,
+  "y": 27.2,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": -106,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-059",
+  "tipo": "banco",
+  "nombre": "Banco del anillo este",
+  "x": -257.3,
+  "y": 26.3,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": -118,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-060",
+  "tipo": "banco",
+  "nombre": "Banco del anillo este",
+  "x": -255.6,
+  "y": 25.0,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": -131,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-061",
+  "tipo": "banco",
+  "nombre": "Banco del anillo este",
+  "x": -254.0,
+  "y": 23.2,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": -145,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-062",
+  "tipo": "banco",
+  "nombre": "Banco del anillo este",
+  "x": -256.3,
+  "y": 9.8,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 126,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-063",
+  "tipo": "banco",
+  "nombre": "Banco del anillo este",
+  "x": -254.8,
+  "y": 11.3,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 139,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-064",
+  "tipo": "banco",
+  "nombre": "Banco del anillo este",
+  "x": -253.5,
+  "y": 13.1,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 152,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-065",
+  "tipo": "banco",
+  "nombre": "Banco del anillo este",
+  "x": -252.7,
+  "y": 15.3,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 166,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-066",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -283.8,
+  "y": 22.6,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-067",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -284.1,
+  "y": 24.8,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-068",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -284.7,
+  "y": 27.0,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-069",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -277.8,
+  "y": -12.3,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-070",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -277.4,
+  "y": -14.6,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-071",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -277.1,
+  "y": -16.9,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-072",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -272.7,
+  "y": -20.0,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-073",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -270.5,
+  "y": -19.6,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-074",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -268.3,
+  "y": -19.3,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-075",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -244.9,
+  "y": -15.4,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-076",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -242.5,
+  "y": -14.9,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-077",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -240.1,
+  "y": -14.6,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-078",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -237.4,
+  "y": -10.2,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-079",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -237.7,
+  "y": -8.4,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-080",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -238.2,
+  "y": -6.3,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-081",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -239.5,
+  "y": 1.0,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-082",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -239.9,
+  "y": 4.8,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-083",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -240.9,
+  "y": 12.0,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-084",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -241.5,
+  "y": 14.6,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-085",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -242.4,
+  "y": 31.0,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-086",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -242.7,
+  "y": 33.1,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-087",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -246.7,
+  "y": 47.9,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-088",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -255.3,
+  "y": 55.9,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-089",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -259.4,
+  "y": 55.3,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-090",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -274.9,
+  "y": 52.8,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-091",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -279.0,
+  "y": 52.1,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-092",
+  "tipo": "banco",
+  "nombre": "Banco del camino perimetral",
+  "x": -287.0,
+  "y": 43.0,
+  "alto_m": 0.85,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Banco largo (2 m) de listones de madera pintados de verde oscuro #2e4a3a con respaldo y patas metálicas finas. Hoy son de madera clara con extremos de hierro negro: esos son posteriores.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-093",
+  "tipo": "farola",
+  "nombre": "Farola vista en 1974, al noroeste de la fuente",
+  "x": -271.5,
+  "y": 25.5,
+  "alto_m": 4.5,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farola de parque: poste negro o verde muy oscuro #1f2b26 estriado, unos 4,5 m, fanal de vidrio crema en forma de bellota con sombrerete y remate. El modelo exacto de 1980 y su número no constan. En 1974 se ve con poste negro y fanal crema con tapa oscura.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Diapositiva de la plaza: fuente sin tortugas, pavimento de losetas de colores, bancos verdes, setos, caseta, una farola",
+    "url": "https://sfmemory.org/Display/sfm005-01290",
+    "ano": 1974,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-094",
+  "tipo": "farola",
+  "nombre": "Farola sur, junto al banco oeste",
+  "x": -278.1,
+  "y": -14.5,
+  "alto_m": 4.5,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farola de parque: poste negro o verde muy oscuro #1f2b26 estriado, unos 4,5 m, fanal de vidrio crema en forma de bellota con sombrerete y remate. El modelo exacto de 1980 y su número no constan. Posición de las farolas actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-095",
+  "tipo": "farola",
+  "nombre": "Farola sur, escalera de California oeste",
+  "x": -258.0,
+  "y": -19.0,
+  "alto_m": 4.5,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farola de parque: poste negro o verde muy oscuro #1f2b26 estriado, unos 4,5 m, fanal de vidrio crema en forma de bellota con sombrerete y remate. El modelo exacto de 1980 y su número no constan. Posición de las farolas actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-096",
+  "tipo": "farola",
+  "nombre": "Farola sur, escalera de California este",
+  "x": -251.9,
+  "y": -17.0,
+  "alto_m": 4.5,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farola de parque: poste negro o verde muy oscuro #1f2b26 estriado, unos 4,5 m, fanal de vidrio crema en forma de bellota con sombrerete y remate. El modelo exacto de 1980 y su número no constan. Posición de las farolas actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-097",
+  "tipo": "farola",
+  "nombre": "Farola este, lado Cushman",
+  "x": -236.6,
+  "y": -12.8,
+  "alto_m": 4.5,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farola de parque: poste negro o verde muy oscuro #1f2b26 estriado, unos 4,5 m, fanal de vidrio crema en forma de bellota con sombrerete y remate. El modelo exacto de 1980 y su número no constan. Posición de las farolas actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-098",
+  "tipo": "farola",
+  "nombre": "Farola plaza noreste",
+  "x": -253.0,
+  "y": 26.0,
+  "alto_m": 4.5,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farola de parque: poste negro o verde muy oscuro #1f2b26 estriado, unos 4,5 m, fanal de vidrio crema en forma de bellota con sombrerete y remate. El modelo exacto de 1980 y su número no constan. Posición de las farolas actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-099",
+  "tipo": "farola",
+  "nombre": "Farola plaza sureste",
+  "x": -254.0,
+  "y": 8.0,
+  "alto_m": 4.5,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farola de parque: poste negro o verde muy oscuro #1f2b26 estriado, unos 4,5 m, fanal de vidrio crema en forma de bellota con sombrerete y remate. El modelo exacto de 1980 y su número no constan. Posición de las farolas actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-100",
+  "tipo": "farola",
+  "nombre": "Farola norte, entrada de Sacramento",
+  "x": -266.0,
+  "y": 53.0,
+  "alto_m": 4.5,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farola de parque: poste negro o verde muy oscuro #1f2b26 estriado, unos 4,5 m, fanal de vidrio crema en forma de bellota con sombrerete y remate. El modelo exacto de 1980 y su número no constan. Posición de las farolas actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-101",
+  "tipo": "farola",
+  "nombre": "Farola oeste, entrada de Taylor",
+  "x": -282.0,
+  "y": 18.0,
+  "alto_m": 4.5,
+  "ancho_m": 0.45,
+  "giro": 0,
+  "descripcion": "Farola de parque: poste negro o verde muy oscuro #1f2b26 estriado, unos 4,5 m, fanal de vidrio crema en forma de bellota con sombrerete y remate. El modelo exacto de 1980 y su número no constan. Posición de las farolas actuales.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-102",
+  "tipo": "farola",
+  "nombre": "Farola viaria de Cushman con California (cabeza de cobra)",
+  "x": -229.0,
+  "y": -21.0,
+  "alto_m": 9.0,
+  "ancho_m": 0.3,
+  "giro": 0,
+  "descripcion": "Poste de acero gris #8d9092 de unos 9 m con brazo curvo y luminaria alargada.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Cruce junto a la mansión Flood",
+    "url": "https://sfmemory.org/Display/sfm005-00851",
+    "ano": 1971,
+    "licencia": "con derechos, solo consulta"
+   }
+  ]
+ },
+ {
+  "id": "PQ-103",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 1",
+  "x": -265.2,
+  "y": -15.0,
+  "alto_m": 6.5,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-104",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 2",
+  "x": -259.0,
+  "y": -14.5,
+  "alto_m": 6.5,
+  "ancho_m": 6.5,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-105",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 3",
+  "x": -253.2,
+  "y": -13.9,
+  "alto_m": 6.5,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-106",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 4",
+  "x": -249.3,
+  "y": -13.1,
+  "alto_m": 6.5,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-107",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 5",
+  "x": -244.8,
+  "y": -12.3,
+  "alto_m": 6.5,
+  "ancho_m": 6.5,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-108",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa sur 0, oeste",
+  "x": -268.0,
+  "y": -17.0,
+  "alto_m": 7.0,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-109",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 1",
+  "x": -236.5,
+  "y": -5.5,
+  "alto_m": 6.5,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-110",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 2",
+  "x": -235.5,
+  "y": 2.4,
+  "alto_m": 6.5,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-111",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 3",
+  "x": -240.2,
+  "y": 16.1,
+  "alto_m": 6.5,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-112",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 4",
+  "x": -242.2,
+  "y": 25.1,
+  "alto_m": 6.5,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-113",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa este 5",
+  "x": -246.1,
+  "y": 44.8,
+  "alto_m": 6.5,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-114",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa noreste interior",
+  "x": -249.0,
+  "y": 35.1,
+  "alto_m": 6.5,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-115",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa oeste 1",
+  "x": -279.3,
+  "y": -4.9,
+  "alto_m": 8.0,
+  "ancho_m": 8,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-116",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa oeste 2",
+  "x": -282.6,
+  "y": 7.0,
+  "alto_m": 7.5,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-117",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa oeste 3",
+  "x": -284.5,
+  "y": 18.1,
+  "alto_m": 7.5,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-118",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa oeste 4",
+  "x": -283.6,
+  "y": 30.4,
+  "alto_m": 7.0,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-119",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa noroeste 1",
+  "x": -287.3,
+  "y": 38.6,
+  "alto_m": 7.0,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   },
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-120",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa noroeste 2",
+  "x": -284.6,
+  "y": 40.5,
+  "alto_m": 6.5,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "deducida",
+  "fuentes": [
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-121",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa noroeste 3",
+  "x": -285.3,
+  "y": 50.3,
+  "alto_m": 6.5,
+  "ancho_m": 7,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-122",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa norte",
+  "x": -278.1,
+  "y": 51.5,
+  "alto_m": 6.5,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-123",
+  "tipo": "arbol",
+  "nombre": "Árbol de copa tras la caseta",
+  "x": -275.8,
+  "y": 0.9,
+  "alto_m": 6.5,
+  "ancho_m": 6,
+  "giro": 0,
+  "descripcion": "Árbol de copa redondeada y densa, recortada, verde oscuro #3c5a2c, tronco corto gris pardo ramificado en varios brazos desde unos 2 m. Especie sin determinar (hoja pequeña y estrecha). En 1980 ya eran adultos.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "foto a pie",
+  "fuentes": [
+   {
+    "que": "Vista alta del parque desde California St",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02445.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-124",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño interior suroeste (OSM)",
+  "x": -280.1,
+  "y": -10.2,
+  "alto_m": 4.0,
+  "ancho_m": 4.0,
+  "giro": 0,
+  "descripcion": "Árbol bajo de hoy (hoja larga aserrada, tipo cerezo de flor, copa abierta). Probablemente plantado después de 1980: construir solo si se decide.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-125",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño interior sur",
+  "x": -263.0,
+  "y": -4.1,
+  "alto_m": 4.0,
+  "ancho_m": 4.0,
+  "giro": 0,
+  "descripcion": "Árbol bajo de hoy (hoja larga aserrada, tipo cerezo de flor, copa abierta). Probablemente plantado después de 1980: construir solo si se decide.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-126",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño interior sureste",
+  "x": -254.3,
+  "y": -2.8,
+  "alto_m": 4.0,
+  "ancho_m": 4.0,
+  "giro": 0,
+  "descripcion": "Árbol bajo de hoy (hoja larga aserrada, tipo cerezo de flor, copa abierta). Probablemente plantado después de 1980: construir solo si se decide.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-127",
+  "tipo": "arbol",
+  "nombre": "Árbol pequeño interior este",
+  "x": -245.2,
+  "y": 15.0,
+  "alto_m": 4.0,
+  "ancho_m": 4.0,
+  "giro": 0,
+  "descripcion": "Árbol bajo de hoy (hoja larga aserrada, tipo cerezo de flor, copa abierta). Probablemente plantado después de 1980: construir solo si se decide.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Plaza de la fuente hoy",
+    "url": "https://commons.wikimedia.org/wiki/File:Huntington_Park_-_San_Francisco,_CA_-_DSC02379.JPG",
+    "ano": 2015,
+    "licencia": "CC0"
+   }
+  ]
+ },
+ {
+  "id": "PQ-128",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 1",
+  "x": -276.6,
+  "y": -30.8,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-129",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 2",
+  "x": -267.7,
+  "y": -29.4,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-130",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 3",
+  "x": -257.9,
+  "y": -28.4,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-131",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 4",
+  "x": -247.4,
+  "y": -26.2,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-132",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de California 5",
+  "x": -237.8,
+  "y": -24.6,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-133",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 1",
+  "x": -282.4,
+  "y": -28.6,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-134",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 2",
+  "x": -283.7,
+  "y": -19.7,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-135",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 3",
+  "x": -285.2,
+  "y": -11.2,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-136",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 4",
+  "x": -287.0,
+  "y": -0.9,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-137",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 5",
+  "x": -288.2,
+  "y": 7.5,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-138",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 6",
+  "x": -289.8,
+  "y": 16.6,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-139",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 7",
+  "x": -291.5,
+  "y": 25.1,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-140",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 8",
+  "x": -293.0,
+  "y": 34.3,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-141",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 9",
+  "x": -294.5,
+  "y": 43.3,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-142",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Taylor 10",
+  "x": -295.8,
+  "y": 51.3,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-143",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 1",
+  "x": -281.9,
+  "y": 58.4,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-144",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 2",
+  "x": -272.6,
+  "y": 59.9,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-145",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 3",
+  "x": -263.2,
+  "y": 61.6,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-146",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 4",
+  "x": -252.6,
+  "y": 63.0,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-147",
+  "tipo": "arbol",
+  "nombre": "Plátano de la acera de Sacramento 5",
+  "x": -243.9,
+  "y": 64.8,
+  "alto_m": 4.0,
+  "ancho_m": 3.0,
+  "giro": 0,
+  "descripcion": "Plátano de sombra (Platanus x hispanica) en alcorque, podado en cabeza redonda compacta #567a38, tronco claro moteado. En 1980 más delgado que hoy.",
+  "en_1980": "dudoso",
+  "seguro": false,
+  "posicion_de": "catastro",
+  "fuentes": [
+   {
+    "que": "Inventario municipal de arbolado viario",
+    "url": "https://data.sfgov.org/",
+    "ano": 2026,
+    "licencia": "datos abiertos"
+   }
+  ]
+ },
+ {
+  "id": "PQ-148",
+  "tipo": "pavimento",
+  "nombre": "Calzada de Cushman Street",
+  "linea": [
+   [
+    -224.6,
+    -20.4
+   ],
+   [
+    -231.6,
+    22.6
+   ],
+   [
+    -236.7,
+    53.9
+   ],
+   [
+    -238.7,
+    65.1
+   ]
+  ],
+  "alto_m": 0,
+  "ancho_m": 7.0,
+  "giro": 0,
+  "descripcion": "Calle corta de California a Sacramento, asfalto gris oscuro #55565a, en pendiente suave, unos 7 m entre bordillos (ancho estimado). Sentido y aparcamiento de 1980 sin probar.",
+  "en_1980": "si",
+  "seguro": true,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-149",
+  "tipo": "pavimento",
+  "nombre": "Acera oeste de Cushman",
+  "linea": [
+   [
+    -227.2,
+    -20.8
+   ],
+   [
+    -234.3,
+    22.2
+   ],
+   [
+    -241.4,
+    64.6
+   ]
+  ],
+  "alto_m": 0.15,
+  "ancho_m": 2.5,
+  "giro": 0,
+  "descripcion": "Hormigón en losas #a9a69e.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ },
+ {
+  "id": "PQ-150",
+  "tipo": "pavimento",
+  "nombre": "Acera este de Cushman (lado mansión Flood)",
+  "linea": [
+   [
+    -219.7,
+    -19.6
+   ],
+   [
+    -231.7,
+    54.8
+   ],
+   [
+    -233.5,
+    65.9
+   ]
+  ],
+  "alto_m": 0.15,
+  "ancho_m": 2.0,
+  "giro": 0,
+  "descripcion": "Hormigón en losas. El muro de arenisca parda y la cancela de ese lado pertenecen al tramo de la mansión.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   },
+   {
+    "que": "Vista aérea oblicua desde el Mark Hopkins: setos, plaza, fuente, caseta, mástil, grupos de árboles",
+    "url": "https://sfmemory.org/Display/sfm005-00038",
+    "ano": 1960,
+    "licencia": "con derechos, solo consulta (fecha aproximada)"
+   }
+  ]
+ },
+ {
+  "id": "PQ-151",
+  "tipo": "pavimento",
+  "nombre": "Aceras de California, Taylor y Sacramento junto al parque",
+  "linea": [
+   [
+    -227.2,
+    -20.8
+   ],
+   [
+    -280.7,
+    -29.1
+   ],
+   [
+    -295.8,
+    54.7
+   ],
+   [
+    -268.8,
+    59.9
+   ],
+   [
+    -241.4,
+    64.6
+   ]
+  ],
+  "alto_m": 0.15,
+  "ancho_m": 4.0,
+  "giro": 0,
+  "descripcion": "Hormigón en losas grandes #aaa79f. El damero de dos grises actual no está probado para 1980.",
+  "en_1980": "si",
+  "seguro": false,
+  "posicion_de": "osm",
+  "fuentes": [
+   {
+    "que": "Geometría actual",
+    "url": "https://www.openstreetmap.org/way/32946958",
+    "ano": 2026,
+    "licencia": "ODbL"
+   }
+  ]
+ }
+]
