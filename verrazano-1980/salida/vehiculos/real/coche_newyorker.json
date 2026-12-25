@@ -1,0 +1,67 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\3a19f19092614c8cb36d1420288abe21.glb",
+ "lado": 2048,
+ "materiales": {
+  "UNWRAPPED": {
+   "clase": "P",
+   "lado": 1024,
+   "u": 0.00146484375,
+   "v": 0.00146484375,
+   "s": 0.4970703125,
+   "repite": null
+  },
+  "Inside": {
+   "clase": "i",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Material_351": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.75,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Material_352": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.765625,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Glass": {
+   "clase": "v"
+  },
+  "Inside_Fabric": {
+   "clase": "i",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Material_376": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Wheel": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  }
+ }
+}

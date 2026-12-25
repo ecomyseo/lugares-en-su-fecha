@@ -1,0 +1,19 @@
+{
+ "_nota": "pos en metros locales (geo.py). base: terreno (sobre el suelo), mar (sobre z=0) o superficie (sobre lo más alto que haya, p. ej. el tablero). mira: [x, y, altura sobre mira_base].",
+ "camaras": [
+  {"nombre": "01_cenital_1980", "titulo": "Vista de la captura de 1980 desde arriba", "pos": [0, -40], "base": "mar", "altura": 330, "mira": [0, -39.7, 0], "mira_base": "mar", "fov": 58},
+  {"nombre": "02_parque", "titulo": "Parque John Paul Jones", "pos": [55, 45], "base": "terreno", "altura": 1.65, "mira": [-20, 0, 6], "fov": 75},
+  {"nombre": "03_canon", "titulo": "Cañón Rodman", "pos": [-30, 58], "base": "terreno", "altura": 1.65, "mira": [-42, 69, 1.5], "fov": 70},
+  {"nombre": "04_obelisco", "titulo": "Obelisco de la Dover Patrol", "pos": [2, 34], "base": "terreno", "altura": 1.65, "mira": [-16, 52, 4], "fov": 70},
+  {"nombre": "05_cuarta_con_101", "titulo": "4.ª Avenida con la calle 101", "pos": [-22, 137], "base": "terreno", "altura": 1.7, "mira": [65, 272, 4], "fov": 75},
+  {"nombre": "06_shore_road", "titulo": "Shore Road", "pos": [-170, 160], "base": "terreno", "altura": 1.7, "mira": [-76, 45, 4], "fov": 75},
+  {"nombre": "07_fort_hamilton_pkwy", "titulo": "Fort Hamilton Parkway bajo el viaducto", "pos": [135, 48], "base": "terreno", "altura": 1.7, "mira": [72, -45, 8], "fov": 80},
+  {"nombre": "08_paseo_bajo_puente", "titulo": "Paseo de la orilla bajo el puente", "pos": [-175, -130], "base": "terreno", "altura": 1.8, "mira": [-300, -250, 35], "fov": 80},
+  {"nombre": "09_tablero", "titulo": "Tablero del puente", "pos": [-90, -145], "base": "superficie", "altura": 2.2, "mira": [-366, -269, 90], "mira_base": "mar", "fov": 80},
+  {"nombre": "10_base_torre", "titulo": "Base de la torre de Brooklyn", "pos": [-300, -170], "base": "mar", "altura": 8, "mira": [-366, -269, 40], "mira_base": "mar", "fov": 80},
+  {"nombre": "11_calle_casas", "titulo": "Calle de casas (calle 97)", "pos": [-16, 533], "base": "terreno", "altura": 1.65, "mira": [53, 488, 3], "fov": 75},
+  {"nombre": "12_fuerte", "titulo": "Fuerte Hamilton", "pos": [120, -185], "base": "terreno", "altura": 2, "mira": [175, -240, 5], "fov": 75},
+  {"nombre": "13_panorama", "titulo": "Panorámica desde el agua", "pos": [-620, -620], "base": "mar", "altura": 110, "mira": [-100, -60, 40], "mira_base": "mar", "fov": 75},
+  {"nombre": "14_cenital_zona", "titulo": "Toda la zona, para comparar con la aérea de 1996", "pos": [0, 0], "base": "mar", "altura": 1300, "mira": [0, 0.5, 0], "mira_base": "mar", "fov": 58}
+ ]
+}

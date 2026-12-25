@@ -1,0 +1,95 @@
+{
+ "edificios": 1455,
+ "mallas": 41,
+ "triangulos": [
+  1573929,
+  58587,
+  23934
+ ],
+ "por_tipo": {
+  "casa": {
+   "n": 720,
+   "media_lod0": 768,
+   "media_lod1": 20,
+   "media_lod2": 11
+  },
+  "bloque": {
+   "n": 85,
+   "media_lod0": 3779,
+   "media_lod1": 128,
+   "media_lod2": 13
+  },
+  "garaje": {
+   "n": 304,
+   "media_lod0": 103,
+   "media_lod1": 11,
+   "media_lod2": 12
+  },
+  "comercio": {
+   "n": 94,
+   "media_lod0": 891,
+   "media_lod1": 26,
+   "media_lod2": 10
+  },
+  "madera": {
+   "n": 152,
+   "media_lod0": 1233,
+   "media_lod1": 45,
+   "media_lod2": 31
+  },
+  "torre": {
+   "n": 22,
+   "media_lod0": 7207,
+   "media_lod1": 323,
+   "media_lod2": 34
+  },
+  "cuartel": {
+   "n": 70,
+   "media_lod0": 2334,
+   "media_lod1": 91,
+   "media_lod2": 39
+  },
+  "colegio": {
+   "n": 1,
+   "media_lod0": 1030,
+   "media_lod1": 18,
+   "media_lod2": 10
+  },
+  "hilera_militar": {
+   "n": 7,
+   "media_lod0": 1947,
+   "media_lod1": 46,
+   "media_lod2": 38
+  }
+ },
+ "singulares": {
+  "iglesia_san_patricio": [
+   1328,
+   282,
+   282
+  ],
+  "iglesia_san_juan": [
+   1174,
+   180,
+   180
+  ],
+  "fuerte": [
+   10806,
+   843,
+   257
+  ],
+  "hospital_va": [
+   33619,
+   3604,
+   271
+  ],
+  "poly_prep": [
+   12716,
+   838,
+   94
+  ]
+ },
+ "puertas_principales": 1054,
+ "puertas_que_llegan_a_la_acera": 796,
+ "mayor_celda_lod0": 114647
+}

@@ -1,0 +1,867 @@
+{
+ "mallas": {
+  "edif_4_7": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_5_7": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_3_7": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_3_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_4_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_7_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_6_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_5_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_7_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_5_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_7_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_6_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_2_7": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_2_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_1_7": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_1_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_6_7": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_6_6": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_2_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_3_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_3_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_4_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_4_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_6_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_5_2": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_7_2": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_7_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_5_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_6_2": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_7_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_5_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_6_0": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_7_7": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_4_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_4_2": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "edif_6_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "iglesia_san_patricio": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "iglesia_san_juan": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "fuerte": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "hospital_va": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  },
+  "poly_prep": {
+   "lods": 3,
+   "colision": "compleja",
+   "colision_lod": 1,
+   "sombra": true,
+   "distancia_max": 0,
+   "distancias_lod": [
+    0,
+    120,
+    400
+   ]
+  }
+ },
+ "instancias": {
+  "edif_4_7": [
+   [
+    100.0,
+    700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_5_7": [
+   [
+    300.0,
+    700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_3_7": [
+   [
+    -100.0,
+    700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_3_6": [
+   [
+    -100.0,
+    500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_4_6": [
+   [
+    100.0,
+    500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_7_5": [
+   [
+    700.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_6_5": [
+   [
+    500.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_5_6": [
+   [
+    300.0,
+    500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_7_4": [
+   [
+    700.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_5_5": [
+   [
+    300.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_7_6": [
+   [
+    700.0,
+    500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_6_4": [
+   [
+    500.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_2_7": [
+   [
+    -300.0,
+    700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_2_6": [
+   [
+    -300.0,
+    500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_1_7": [
+   [
+    -500.0,
+    700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_1_6": [
+   [
+    -500.0,
+    500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_6_7": [
+   [
+    500.0,
+    700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_6_6": [
+   [
+    500.0,
+    500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_2_5": [
+   [
+    -300.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_3_5": [
+   [
+    -100.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_3_4": [
+   [
+    -100.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_4_4": [
+   [
+    100.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_4_5": [
+   [
+    100.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_6_3": [
+   [
+    500.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_5_2": [
+   [
+    300.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_7_2": [
+   [
+    700.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_7_3": [
+   [
+    700.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_5_1": [
+   [
+    300.0,
+    -500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_6_2": [
+   [
+    500.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_7_1": [
+   [
+    700.0,
+    -500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_5_3": [
+   [
+    300.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_6_0": [
+   [
+    500.0,
+    -700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_7_7": [
+   [
+    700.0,
+    700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_4_3": [
+   [
+    100.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_4_2": [
+   [
+    100.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "edif_6_1": [
+   [
+    500.0,
+    -500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "iglesia_san_patricio": [
+   [
+    249.5,
+    490.5,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "iglesia_san_juan": [
+   [
+    195.8,
+    211.6,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "fuerte": [
+   [
+    120.1,
+    -247.4,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "hospital_va": [
+   [
+    878.7,
+    -351.8,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "poly_prep": [
+   [
+    743.2,
+    178.8,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

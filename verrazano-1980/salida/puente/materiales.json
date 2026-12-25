@@ -1,0 +1,232 @@
+{
+ "acero": {
+  "tipo": "opaco",
+  "color": "tex/acero.png",
+  "normal": "tex/acero_n.png",
+  "rugosidad": "tex/acero_r.png",
+  "metal": 0.0,
+  "variacion": 0.45,
+  "detalle": "tex/det_acero.png",
+  "detalle_normal": "tex/det_acero_n.png",
+  "detalle_m": 1.8
+ },
+ "cable": {
+  "tipo": "fino",
+  "color": [
+   0.314,
+   0.3515,
+   0.3515
+  ],
+  "rugosidad": 0.45,
+  "metal": 0.0,
+  "radio": 46.0,
+  "variacion": 0.3
+ },
+ "pendola": {
+  "tipo": "hilo",
+  "color": [
+   0.15,
+   0.1714,
+   0.1779
+  ],
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "radio": 2.8,
+  "variacion": 0.3
+ },
+ "rejilla": {
+  "tipo": "opaco",
+  "color": [
+   0.0976,
+   0.107,
+   0.1022
+  ],
+  "rugosidad": 0.7,
+  "metal": 0.3
+ },
+ "hueco": {
+  "tipo": "opaco",
+  "color": [
+   0.016,
+   0.0176,
+   0.0194
+  ],
+  "rugosidad": 0.8,
+  "metal": 0.0
+ },
+ "hormigon": {
+  "tipo": "opaco",
+  "color": "tex/hormigon.png",
+  "normal": "tex/hormigon_n.png",
+  "rugosidad": "tex/hormigon_r.png",
+  "metal": 0.0,
+  "variacion": 0.5,
+  "detalle": "tex/det_hormigon.png",
+  "detalle_normal": "tex/det_hormigon_n.png",
+  "detalle_m": 2.2
+ },
+ "firme": {
+  "tipo": "opaco",
+  "color": "tex/firme.png",
+  "rugosidad": 0.88,
+  "metal": 0.0,
+  "variacion": 0.5,
+  "detalle": "tex/det_firme.png",
+  "detalle_normal": "tex/det_firme_n.png",
+  "detalle_m": 1.6
+ },
+ "escollera": {
+  "tipo": "opaco",
+  "color": "tex/escollera.png",
+  "normal": "tex/escollera_n.png",
+  "rugosidad": 0.88,
+  "metal": 0.0,
+  "variacion": 0.6,
+  "tinte": [
+   0.55,
+   0.54,
+   0.5
+  ]
+ },
+ "rotulo": {
+  "tipo": "opaco",
+  "color": "tex/rotulos.png",
+  "rugosidad": 0.45,
+  "metal": 0.0
+ },
+ "luz": {
+  "tipo": "opaco",
+  "color": [
+   0.6172,
+   0.6724,
+   0.6724
+  ],
+  "rugosidad": 0.2,
+  "metal": 0.0
+ },
+ "baliza": {
+  "tipo": "opaco",
+  "color": [
+   0.16,
+   0.012,
+   0.01
+  ],
+  "rugosidad": 0.25,
+  "metal": 0.0
+ },
+ "torre": {
+  "tipo": "opaco",
+  "color": "tex/torre.png",
+  "normal": "tex/torre_n.png",
+  "rugosidad": "tex/torre_r.png",
+  "metal": 0.0,
+  "variacion": 0.4,
+  "detalle": "tex/det_acero.png",
+  "detalle_normal": "tex/det_acero_n.png",
+  "detalle_m": 1.8
+ },
+ "torre_b": {
+  "tipo": "opaco",
+  "color": "tex/torre_b.png",
+  "normal": "tex/torre_b_n.png",
+  "rugosidad": "tex/torre_b_r.png",
+  "metal": 0.0,
+  "variacion": 0.55,
+  "detalle": "tex/det_acero.png",
+  "detalle_normal": "tex/det_acero_n.png",
+  "detalle_m": 1.8
+ },
+ "celosia": {
+  "tipo": "opaco",
+  "color": "tex/celosia.png",
+  "normal": "tex/celosia_n.png",
+  "rugosidad": "tex/celosia_r.png",
+  "metal": 0.0,
+  "variacion": 0.45,
+  "detalle": "tex/det_acero.png",
+  "detalle_normal": "tex/det_acero_n.png",
+  "detalle_m": 1.8
+ },
+ "cartela": {
+  "tipo": "opaco",
+  "color": "tex/cartela.png",
+  "normal": "tex/cartela_n.png",
+  "rugosidad": 0.8,
+  "metal": 0.0,
+  "variacion": 0.45,
+  "detalle": "tex/det_acero.png",
+  "detalle_normal": "tex/det_acero_n.png",
+  "detalle_m": 1.8
+ },
+ "fondo": {
+  "tipo": "opaco",
+  "color": "tex/fondo.png",
+  "normal": "tex/fondo_n.png",
+  "rugosidad": 0.8,
+  "metal": 0.0,
+  "variacion": 0.6,
+  "detalle": "tex/det_acero.png",
+  "detalle_normal": "tex/det_acero_n.png",
+  "detalle_m": 1.8
+ },
+ "anclaje": {
+  "tipo": "opaco",
+  "color": "tex/anclaje.png",
+  "normal": "tex/anclaje_n.png",
+  "rugosidad": "tex/anclaje_r.png",
+  "metal": 0.0,
+  "variacion": 0.5,
+  "detalle": "tex/det_hormigon.png",
+  "detalle_normal": "tex/det_hormigon_n.png",
+  "detalle_m": 2.2
+ },
+ "hormigon_t": {
+  "tipo": "opaco",
+  "color": "tex/hormigon.png",
+  "normal": "tex/hormigon_n.png",
+  "rugosidad": "tex/hormigon_r.png",
+  "metal": 0.0,
+  "variacion": 0.7,
+  "detalle": "tex/det_hormigon.png",
+  "detalle_normal": "tex/det_hormigon_n.png",
+  "detalle_m": 2.2,
+  "tinte": [
+   0.88,
+   0.82,
+   0.74
+  ]
+ },
+ "baranda": {
+  "tipo": "hilo",
+  "color": [
+   0.2,
+   0.225,
+   0.23
+  ],
+  "rugosidad": 0.5,
+  "metal": 0.0,
+  "radio": 3.0,
+  "variacion": 0.3
+ },
+ "luz_farola": {
+  "tipo": "opaco",
+  "color": [
+   0.44,
+   0.485,
+   0.475
+  ],
+  "rugosidad": 0.12,
+  "metal": 0.0
+ },
+ "pilar": {
+  "tipo": "opaco",
+  "color": "tex/pilar.png",
+  "normal": "tex/pilar_n.png",
+  "rugosidad": "tex/pilar_r.png",
+  "metal": 0.0,
+  "variacion": 0.35,
+  "detalle": "tex/det_hormigon.png",
+  "detalle_normal": "tex/det_hormigon_n.png",
+  "detalle_m": 2.2
+ }
+}

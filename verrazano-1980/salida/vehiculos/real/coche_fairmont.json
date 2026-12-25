@@ -1,0 +1,61 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\e2678da920cc4be68dbc193727919ffb.glb",
+ "lado": 2048,
+ "materiales": {
+  "UCB_BOTTOM": {
+   "clase": "d",
+   "lado": 1024,
+   "u": 0.00146484375,
+   "v": 0.00146484375,
+   "s": 0.4970703125,
+   "repite": null
+  },
+  "Riverside88_lights": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Bodycolor": {
+   "clase": "p",
+   "lado": 32,
+   "liso": true,
+   "u": 0.75,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "UCB_GLASS_CLEAN": {
+   "clase": "v"
+  },
+  "GEN4DR_INTERIOR": {
+   "clase": "i",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "RIMSTOCK_05": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "GENERIC_BADGES": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Numberplates": {
+   "clase": "m"
+  }
+ }
+}

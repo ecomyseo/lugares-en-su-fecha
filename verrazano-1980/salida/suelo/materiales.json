@@ -1,0 +1,136 @@
+{
+ "suelo_asfalto": {
+  "tipo": "suelo",
+  "a": "asf_a",
+  "b": "asf_b",
+  "ea": 2.0,
+  "eb": 1.6,
+  "me": 0.4,
+  "grietas": 1.0,
+  "hojas": 0.9,
+  "hojarasca": 0.0,
+  "macro": 1.0,
+  "losas": 0,
+  "fuerza": 0.9,
+  "Brillo": 0.35
+ },
+ "suelo_hormigon": {
+  "tipo": "suelo",
+  "a": "hor_a",
+  "b": "hor_b",
+  "ea": 3.0,
+  "eb": 2.0,
+  "me": 0.34,
+  "grietas": 0.35,
+  "hojas": 0.9,
+  "hojarasca": 0.0,
+  "macro": 0.7,
+  "losas": 1,
+  "fuerza": 0.8,
+  "Brillo": 0.3
+ },
+ "suelo_cesped": {
+  "tipo": "suelo",
+  "a": "ces_a",
+  "b": "ces_b",
+  "ea": 2.6,
+  "eb": 2.0,
+  "me": 0.4,
+  "grietas": 0.0,
+  "hojas": 1.0,
+  "hojarasca": 1.0,
+  "macro": 1.0,
+  "losas": 0,
+  "fuerza": 1.0,
+  "Brillo": 0.18
+ },
+ "suelo_tierra": {
+  "tipo": "suelo",
+  "a": "tie_a",
+  "b": "tie_b",
+  "ea": 2.0,
+  "eb": 1.7,
+  "me": 0.44,
+  "grietas": 0.0,
+  "hojas": 0.8,
+  "hojarasca": 0.4,
+  "macro": 0.9,
+  "losas": 0,
+  "fuerza": 0.9,
+  "Brillo": 0.2
+ },
+ "suelo_roca": {
+  "tipo": "suelo",
+  "a": "roc_a",
+  "b": "roc_b",
+  "ea": 1.3,
+  "eb": 1.1,
+  "me": 0.4,
+  "grietas": 0.0,
+  "hojas": 0.4,
+  "hojarasca": 0.2,
+  "macro": 1.0,
+  "losas": 0,
+  "fuerza": 1.0,
+  "Brillo": 0.3,
+  "marea": 1.0
+ },
+ "suelo_detalle": {
+  "tipo": "suelo_detalle"
+ },
+ "suelo_valla": {
+  "tipo": "velo",
+  "color": "tex/valla.png",
+  "rugosidad": 0.5,
+  "metal": 0.6,
+  "color_vertice": true
+ },
+ "suelo_baranda": {
+  "tipo": "velo",
+  "color": "tex/baranda.png",
+  "rugosidad": 0.55,
+  "metal": 0.2
+ },
+ "suelo_agua": {
+  "tipo": "agua"
+ },
+ "suelo_via": {
+  "tipo": "suelo",
+  "a": "hor_a",
+  "b": "hor_b",
+  "ea": 2.4,
+  "eb": 1.8,
+  "me": 0.42,
+  "grietas": 0.55,
+  "hojas": 0.35,
+  "hojarasca": 0.0,
+  "macro": 0.8,
+  "losas": 2,
+  "fuerza": 0.7,
+  "Brillo": 0.32
+ },
+ "suelo_carril": {
+  "tipo": "suelo",
+  "a": "asf_a",
+  "b": "asf_b",
+  "ea": 2.0,
+  "eb": 1.6,
+  "me": 0.4,
+  "grietas": 1.0,
+  "hojas": 0.9,
+  "hojarasca": 0.0,
+  "macro": 1.0,
+  "losas": 0,
+  "fuerza": 0.9,
+  "Brillo": 0.38,
+  "pinta": 1.0
+ },
+ "suelo_hex": {
+  "tipo": "opaco",
+  "color": "tex/hex.png",
+  "normal": "tex/hex_n.png",
+  "rugosidad": "tex/hex_r.png",
+  "metal": 0.0,
+  "color_vertice": true
+ }
+}

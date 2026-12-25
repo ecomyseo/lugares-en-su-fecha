@@ -1,0 +1,197 @@
+{
+ "zona": "John Paul Jones Park (Fort Hamilton Park, Cannonball Park), Bay Ridge, Brooklyn",
+ "limites_aprox": "Shore Road, 4th Avenue, 101st Street, Fort Hamilton Parkway",
+ "buscado": [
+  "Trazado de caminos, parterres, muretes, verjas y bancos en 1980",
+  "Cañón Rodman: sitio exacto, base, verja, fecha de instalación en el parque",
+  "Monumento Dover Patrol: sitio, plaza, plantación",
+  "Otros monumentos, placas, mástiles y banderas",
+  "Farolas, papeleras, fuentes de beber",
+  "Árboles: especie, sitio, tamaño (censos 1995/2005/2015 y planos de NYC Parks)",
+  "Arbolado de Shore Road y 4th Avenue frente al parque",
+  "Obras del parque entre 1964 y 1991",
+  "Censo municipal de arbolado de calle 1995-1996 alrededor del parque",
+  "Base, verja y balas del cañón Rodman",
+  "Medidas del monumento Dover Patrol"
+ ],
+ "hallado": [
+  {
+   "dato": "El parque se llamaba Fort Hamilton Park y el Ayuntamiento lo renombró John Paul Jones Park en 1969.",
+   "fecha": "1969",
+   "fuente_url": "https://www.heyridge.com/the-humble-beauty-of-the-resilient-cannonball-park/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "NYC Parks adquirió el terreno a la ciudad de Brooklyn.",
+   "fecha": "1897",
+   "fuente_url": "https://en.wikipedia.org/wiki/John_Paul_Jones_Park",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Cañón Rodman de 20 pulgadas (bore) fundido en 1864 por Thomas Jackson Rodman; llegó de Fort Pitt (Pensilvania).",
+   "fecha": "1864",
+   "fuente_url": "https://en.wikipedia.org/wiki/John_Paul_Jones_Park",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Calibre del cañón Rodman: 20 pulgadas. Se probó en Fort Hamilton en 1864 y se disparó de nuevo en marzo de 1867.",
+   "fecha": "1864-1867",
+   "fuente_url": "https://forgotten-ny.com/2019/07/rodman-gun-john-paul-jones-park/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "El cañón lo presentó el Ejército de EE. UU. al parque (regalo).",
+   "fecha": "1900",
+   "fuente_url": "https://en.wikipedia.org/wiki/John_Paul_Jones_Park",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Hay 'un buen número' de balas de cañón alrededor del cañón; el apodo Cannonball Park viene de ahí. Número y disposición no se indican.",
+   "fecha": "",
+   "fuente_url": "https://forgotten-ny.com/2019/07/rodman-gun-john-paul-jones-park/",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Monumento Dover Patrol (Naval War Memorial): obelisco con capitel piramidal de cobre, donado desde Inglaterra por Sir Aston Webb. Altura no indicada en la fuente leída.",
+   "fecha": "1931",
+   "fuente_url": "https://en.wikipedia.org/wiki/John_Paul_Jones_Park",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Placa de granito del monumento Dover Patrol atribuida a Sir Aston Webb; la leyenda de foto la sitúa en 1931.",
+   "fecha": "1931",
+   "fuente_url": "https://6tocelebrate.org/site/john-paul-jones-cannonball-park/",
+   "seguridad": "probable"
+  },
+  {
+   "dato": "Tablilla de bronce de la Revolución (primera resistencia a los británicos en Nueva York, agosto de 1776), concedida por la DAR de Long Island.",
+   "fecha": "1916",
+   "fuente_url": "https://en.wikipedia.org/wiki/John_Paul_Jones_Park",
+   "seguridad": "probado"
+  },
+  {
+   "dato": "Mástil de bandera de unos 70 pies, que había sido de un destructor de la Armada, añadido junto a una placa a John Paul Jones.",
+   "fecha": "1980",
+   "fuente_url": "https://en.wikipedia.org/wiki/John_Paul_Jones_Park",
+   "seguridad": "probable"
+  },
+  {
+   "dato": "Altura del mástil: la fuente de búsqueda dice 67 pies y que es un mástil refabricado del USS Daniel; no se ha leído la página original. Conflicto con los 70 pies de Wikipedia.",
+   "fecha": "1980",
+   "fuente_url": "https://www.heyridge.com/2018/10/the-full-epic-history-of-cannonball-park/",
+   "seguridad": "sin prueba"
+  },
+  {
+   "dato": "Placa a John Paul Jones 'padre de la Armada'; la fuente de búsqueda dice que se pidió en 1975 y se colocó cinco años después, al pie del mástil.",
+   "fecha": "1980",
+   "fuente_url": "https://en.wikipedia.org/wiki/John_Paul_Jones_Park",
+   "seguridad": "probable"
+  }
+ ],
+ "falta": [
+  "Trazado de caminos, parterres, muretes, verjas y bancos en 1980: sin fuente leída.",
+  "Sitio exacto, base y verja del cañón Rodman en 1980: NYC Parks monumento 562 no se pudo leer (página vacía).",
+  "Altura del monumento Dover Patrol: la fuente de búsqueda dice 75 pies, no leída en origen; Wikipedia no la da.",
+  "Plantación alrededor del monumento Dover Patrol: sin fuente.",
+  "Inscripción completa y fecha de dedicatoria de la placa de 1980: NYC Parks monumento 824 vacío al leerlo; el resumen de búsqueda dice 27/10/1980 y donante Committee for John Paul Jones, sin leer la página.",
+  "Farolas, papeleras, fuentes de beber: sin fuente.",
+  "Árboles uno a uno: NYC Parks no se pudo leer; el censo 1995 (data.cityofnewyork.us) dio 404 al consultarlo.",
+  "Arbolado de Shore Road y 4th Avenue frente al parque: sin fuente.",
+  "Obras del parque entre 1964 y 1991, salvo el mástil: sin fuente. Un resumen de búsqueda dice que un mástil anterior se quitó durante la construcción del Verrazano y no se volvió a poner; no se ha leído la fuente.",
+  "Fotos aéreas o a pie de 1976-1991 del parque: el archivo municipal tiene fotos fiscales de Brooklyn de 1982-1988 (guía de colecciones), pero no se encontró la manzana del parque."
+ ],
+ "notas": [
+  "Renovación de 2025 (1,4 millones de dólares; caminos repavimentados, bancos nuevos, entrada en 101st Street): fuera de fecha, no sirve para 1980. Fuente: https://php1-84.nycgovparks.org/news/press-releases?id=22265",
+  "Varias páginas de NYC Parks (historia, monumentos 562 y 824) salieron vacías al leerlas; lo que aparece de ellas viene de resúmenes de búsqueda, no de la página."
+ ],
+ "id": "john_paul_jones_park",
+ "encontrado": [
+  {
+   "que": "Censo de calle 1995-1996: en «9999 Shore Rd» (lat. 40,61145) plátanos de 37, 25, 11 y 7 pulgadas; en 101 Street (números 419-457) tilos de hoja pequeña de 28, 32 y 33 pulgadas y plátanos de 16, 17, 19 y 28. Las coordenadas son del número de portal, no de cada árbol.",
+   "enlace": "https://data.cityofnewyork.us/resource/kyad-zm4j.json",
+   "fecha": "1995-1996 (posterior a 1991; los troncos gruesos ya existían en 1980)",
+   "autor": "NYC Parks, NYC Open Data"
+  },
+  {
+   "que": "Monumento Dover Patrol: obelisco de granito de Westerly de 75 pies, base de 21 pies 6 pulgadas (6,55 m), trasladado al parque en 1961. Leído solo en el resumen de búsqueda (el sitio no sirve la página).",
+   "enlace": "https://www.nycgovparks.org/parks/john-paul-jones-park/monuments/397",
+   "fecha": "página actual; monumento de 1931, traslado de 1961",
+   "autor": "NYC Parks"
+  },
+  {
+   "que": "Placa a John Paul Jones fechada el 27 de octubre de 1980. Leído solo en el resumen de búsqueda (hmdb responde 403).",
+   "enlace": "https://www.hmdb.org/m.asp?m=19277",
+   "fecha": "27/10/1980",
+   "autor": "HMDB"
+  },
+  {
+   "que": "Sendas curvas de baldosa hexagonal gris con bordillo estrecho en el parque.",
+   "enlace": "https://commons.wikimedia.org/wiki/File:JP_Jones_obelisk_park_5BBT_jeh.jpg",
+   "fecha": "2010 (fuera de fecha)",
+   "autor": "Jim.henderson"
+  },
+  {
+   "que": "La baldosa hexagonal de asfalto es el pavimento propio de parques de Nueva York (aceras de parque); en Central Park, colocada en los años treinta y cuarenta.",
+   "enlace": "https://nycstreetdesign.info/node/121",
+   "fecha": "ficha actual",
+   "autor": "NYC Street Design Manual"
+  }
+ ],
+ "diferencias": [
+  {
+   "que": "La base del obelisco mide 6,55 m de lado.",
+   "donde": "monumento Dover Patrol",
+   "prueba": "https://www.nycgovparks.org/parks/john-paul-jones-park/monuments/397 (resumen de búsqueda)",
+   "que_hacer": "Comprobar el ancho de la base en el modelo."
+  },
+  {
+   "que": "Tilos de hoja pequeña de gran porte en la calle 101 (lado de los portales 419-457).",
+   "donde": "101 Street",
+   "prueba": "https://data.cityofnewyork.us/resource/kyad-zm4j.json (1995-1996)",
+   "que_hacer": "Comprobar en el arbolado de calle; no cambiar los plátanos del parque sin cotejar la aérea."
+  }
+ ],
+ "sin_prueba": [
+  "Base, cureña, verja y disposición de las balas del cañón en 1976-1991",
+  "Fotos a pie de 1976-1991 (Brooklyn Public Library, Brooklyn Eagle, HMDB y CivilWarTalk rechazan la petición automática; NYC Parks no sirve la página)",
+  "El censo de 1995 no incluye los árboles del interior del parque",
+  "Verja perimetral en 1976-1991",
+  "Sitio de bancos, papeleras y fuentes de beber",
+  "Especie de las dos perennes V1 y V2",
+  "Baldosa hexagonal y su bordillo en 1976-1991 en este parque",
+  "Arriate de arbustos junto al mástil (solo sale en 2010)",
+  "Macizo ovalado de arbustos de la pradera (solo sale en 2010; en 1996 hay un macizo redondo de flores; en 1980, una mancha oscura)"
+ ],
+ "cambiado": [
+  {
+   "fecha": "2026-12-25",
+   "que": "Hierba en relieve en el césped de la web (tools/hierba.py), segada, y suelo con la hierba escaneada de Hermann Park.",
+   "prueba": "Realismo; no cambia ningún dato de 1980."
+  },
+  {
+   "fecha": "2026-12-25",
+   "que": "Faldones en los bordes de las losas de 200 m del suelo (blender/suelo_malla.py).",
+   "prueba": "Cierra rendijas entre losas de distinto detalle."
+  },
+  {
+   "fecha": "2026-12-25",
+   "que": "Revisión por cuadros con la captura aérea de 1980 (datos/revision/cuadros.json, tools/planta_parque.py): no se ha movido ningún árbol, senda ni pieza.",
+   "prueba": "Ninguna diferencia supera el error de encaje con prueba suficiente."
+  },
+  {
+   "fecha": "2026-12-25",
+   "que": "Césped de la web en verde apagado de finales de octubre (suelo y briznas).",
+   "prueba": "Estación; color de referencia en la foto de 2010."
+  },
+  {
+   "fecha": "2026-12-25",
+   "que": "Sendas del parque de baldosa hexagonal, con bordes lisos y bordillo estrecho (tools/sendas.py).",
+   "prueba": "Continuidad razonable, no probado para 1976-1991: foto de 2010 y uso histórico de la baldosa en los parques de Nueva York."
+  },
+  {
+   "fecha": "2026-12-25",
+   "que": "Copas más cerradas en los modelos de plátano, arce y roble. Diámetros sin cambios: los círculos de los datos ya casan con las manchas de la aérea de 1980.",
+   "prueba": "Foto de 2010 para la densidad; aérea de 1980 para el diámetro."
+  }
+ ]
+}

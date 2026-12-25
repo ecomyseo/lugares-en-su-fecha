@@ -1,0 +1,49 @@
+{
+ "suelo_si1": {
+  "tipo": "opaco",
+  "color": "tex/suelo_si1.png",
+  "rugosidad": 0.93,
+  "variacion": 0.18
+ },
+ "suelo_si2": {
+  "tipo": "opaco",
+  "color": "tex/suelo_si2.png",
+  "rugosidad": 0.93,
+  "variacion": 0.18
+ },
+ "suelo_bk": {
+  "tipo": "opaco",
+  "color": "tex/suelo_bk.png",
+  "rugosidad": 0.93,
+  "variacion": 0.18
+ },
+ "suelo_bahia": {
+  "tipo": "opaco",
+  "color": "tex/suelo_bahia.png",
+  "rugosidad": 0.93,
+  "variacion": 0.18
+ },
+ "lejos": {
+  "tipo": "opaco",
+  "color": "tex/lejos.png",
+  "rugosidad": 0.93,
+  "variacion": 0.2
+ },
+ "ciudad": {
+  "tipo": "opaco",
+  "color": "tex/ciudad.png",
+  "rugosidad": 0.8,
+  "color_vertice": true
+ },
+ "copa": {
+  "tipo": "opaco",
+  "color": "tex/copa.png",
+  "rugosidad": 0.95,
+  "color_vertice": true
+ },
+ "estatua": {
+  "tipo": "opaco",
+  "color": "tex/estatua.png",
+  "rugosidad": 0.75
+ }
+}

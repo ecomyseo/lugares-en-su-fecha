@@ -1,0 +1,22 @@
+{
+ "parque_piedra": {
+  "tipo": "opaco",
+  "color": "tex/parque.png",
+  "normal": "tex/parque_n.png",
+  "rugosidad": "tex/parque_r.png",
+  "metal": 0.0
+ },
+ "parque_metal": {
+  "tipo": "opaco",
+  "color": "tex/parque.png",
+  "normal": "tex/parque_n.png",
+  "rugosidad": 0.42,
+  "metal": 0.45
+ },
+ "parque_red": {
+  "tipo": "recortado",
+  "color": "tex/parque_red.png",
+  "rugosidad": 0.6,
+  "metal": 0.0
+ }
+}

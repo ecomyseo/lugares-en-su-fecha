@@ -1,0 +1,143 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\f680ad7e98e445eaafed1a70f2c53911.glb",
+ "lado": 2048,
+ "materiales": {
+  "Paint": {
+   "clase": "p",
+   "lado": 32,
+   "liso": true,
+   "u": 0.75,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Underbody": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.765625,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Chrom": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.78125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Interior_dark": {
+   "clase": "i",
+   "lado": 32,
+   "liso": true,
+   "u": 0.796875,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Interior_light": {
+   "clase": "i",
+   "lado": 32,
+   "liso": true,
+   "u": 0.8125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Reflector": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.828125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Glass": {
+   "clase": "v"
+  },
+  "Rubber": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.84375,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Black_paint": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.859375,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Black_plastic": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.875,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Steel": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.890625,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Grates": {
+   "clase": "P",
+   "lado": 512,
+   "u": 0.00146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Headlight": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.90625,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Reverse_lights": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.921875,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Orange_plastic": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.9375,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Tail_lights": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.953125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  }
+ }
+}

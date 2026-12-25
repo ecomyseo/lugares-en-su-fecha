@@ -1,0 +1,52 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\9e8f92a215784f3d8aaaaeab1bef54c4.glb",
+ "lado": 2048,
+ "materiales": {
+  "Taxi_old_bodycolour": {
+   "clase": "d",
+   "lado": 1024,
+   "u": 0.00146484375,
+   "v": 0.00146484375,
+   "s": 0.4970703125,
+   "repite": null
+  },
+  "UCB_BOTTOM": {
+   "clase": "d",
+   "lado": 1024,
+   "u": 0.50146484375,
+   "v": 0.00146484375,
+   "s": 0.4970703125,
+   "repite": null
+  },
+  "UCB_GLASS_CLEAN": {
+   "clase": "v"
+  },
+  "RIMSTOCK_05": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.00146484375,
+   "v": 0.50146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "GEN4DR_INTERIOR": {
+   "clase": "i",
+   "lado": 512,
+   "u": 0.25146484375,
+   "v": 0.50146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "GENERIC_LIGHT_GLASS": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.50146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Numberplates": {
+   "clase": "m"
+  }
+ }
+}

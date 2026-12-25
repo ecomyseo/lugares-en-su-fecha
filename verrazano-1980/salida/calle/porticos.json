@@ -1,0 +1,156 @@
+[
+ {
+  "nombre": "portico_1",
+  "a": 10.9,
+  "b": 6.4,
+  "panel": 1,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_2",
+  "a": 7.08,
+  "b": 7.08,
+  "panel": 2,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_3",
+  "a": 13.68,
+  "b": 7.18,
+  "panel": 3,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_4",
+  "a": 14.81,
+  "b": 14.81,
+  "panel": 0,
+  "elevado": true
+ },
+ {
+  "nombre": "portico_5",
+  "a": 15.4,
+  "b": 15.4,
+  "panel": 1,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_6",
+  "a": 11.4,
+  "b": 6.4,
+  "panel": 2,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_7",
+  "a": 11.9,
+  "b": 6.4,
+  "panel": 3,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_8",
+  "a": 14.46,
+  "b": 14.46,
+  "panel": 0,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_9",
+  "a": 21.4,
+  "b": 21.4,
+  "panel": 1,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_10",
+  "a": 8.02,
+  "b": 8.02,
+  "panel": 2,
+  "elevado": true
+ },
+ {
+  "nombre": "portico_11",
+  "a": 8.22,
+  "b": 8.22,
+  "panel": 3,
+  "elevado": true
+ },
+ {
+  "nombre": "portico_12",
+  "a": 10.28,
+  "b": 10.28,
+  "panel": 0,
+  "elevado": true
+ },
+ {
+  "nombre": "portico_13",
+  "a": 6.0,
+  "b": 6.0,
+  "panel": 1,
+  "elevado": true
+ },
+ {
+  "nombre": "portico_14",
+  "a": 7.27,
+  "b": 7.27,
+  "panel": 2,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_15",
+  "a": 12.29,
+  "b": 12.29,
+  "panel": 3,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_16",
+  "a": 11.25,
+  "b": 20.75,
+  "panel": 0,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_17",
+  "a": 20.4,
+  "b": 20.4,
+  "panel": 1,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_18",
+  "a": 7.37,
+  "b": 7.37,
+  "panel": 2,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_19",
+  "a": 11.56,
+  "b": 11.56,
+  "panel": 3,
+  "elevado": true
+ },
+ {
+  "nombre": "portico_20",
+  "a": 6.67,
+  "b": 6.67,
+  "panel": 0,
+  "elevado": false
+ },
+ {
+  "nombre": "portico_21",
+  "a": 10.16,
+  "b": 10.16,
+  "panel": 1,
+  "elevado": true
+ },
+ {
+  "nombre": "portico_22",
+  "a": 11.9,
+  "b": 10.4,
+  "panel": 2,
+  "elevado": false
+ }
+]

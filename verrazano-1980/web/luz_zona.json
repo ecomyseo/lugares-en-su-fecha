@@ -1,0 +1,78 @@
+{
+ "nombre": "brooklyn_parque_1980",
+ "salida": "D:/dev/verrazano-1980/salida",
+ "web": "D:/dev/verrazano-1980/web",
+ "centro": [
+  5.0,
+  5.0,
+  14.0
+ ],
+ "sol": {
+  "azimut": 234.56,
+  "altura": 16.88
+ },
+ "hilos": 3,
+ "exposicion": 1.15,
+ "niebla_densidad": 0.00014,
+ "niebla_altura": 220,
+ "foco": [
+  0,
+  10
+ ],
+ "radio_detalle": 80,
+ "radio_arboles": 240,
+ "radio_obra": 230,
+ "pieza_arboles": "arboles",
+ "nivel_obra": 0,
+ "piezas": {
+  "suelo": "",
+  "parque": "",
+  "arboles": "^(?!hierba|hojarasca)",
+  "edificios": "",
+  "puente": ""
+ },
+ "rejillas": [
+  {
+   "nombre": "cerca",
+   "desde": [
+    -95,
+    -105,
+    9
+   ],
+   "hasta": [
+    115,
+    110,
+    28.5
+   ],
+   "paso": [
+    4,
+    4,
+    1.75
+   ]
+  },
+  {
+   "nombre": "zona",
+   "desde": [
+    -300,
+    -300,
+    1
+   ],
+   "hasta": [
+    300,
+    300,
+    81
+   ],
+   "paso": [
+    15,
+    15,
+    8
+   ]
+  }
+ ],
+ "muestras": {
+  "cerca": 80,
+  "zona": 48
+ },
+ "vistas": {},
+ "puntos": {}
+}

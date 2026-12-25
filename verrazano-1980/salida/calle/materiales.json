@@ -1,0 +1,21 @@
+{
+ "calle_metal": {
+  "tipo": "opaco",
+  "color": "tex/calle.png",
+  "normal": "tex/calle_n.png",
+  "rugosidad": "tex/calle_r.png",
+  "metal": 0.25
+ },
+ "calle_rotulo": {
+  "tipo": "opaco",
+  "color": "tex/rotulos.png",
+  "rugosidad": 0.35,
+  "metal": 0.0
+ },
+ "calle_luz": {
+  "tipo": "emisivo",
+  "color": "tex/calle.png",
+  "rugosidad": 0.2,
+  "metal": 0.0
+ }
+}

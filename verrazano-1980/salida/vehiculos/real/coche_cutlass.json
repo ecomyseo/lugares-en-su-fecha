@@ -1,0 +1,64 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\78f76d386a4341b0b71745bdc50fd5ab.glb",
+ "lado": 2048,
+ "materiales": {
+  "M_Chrome": {
+   "clase": "P",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "M_Black": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.75,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "M_Paint": {
+   "clase": "P",
+   "lado": 1024,
+   "u": 0.00146484375,
+   "v": 0.00146484375,
+   "s": 0.4970703125,
+   "repite": null
+  },
+  "M_Badge": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "M_Lights": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "M_Glass": {
+   "clase": "v"
+  },
+  "M_Wheel": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "M_Dome": {
+   "clase": "x"
+  },
+  "M_License": {
+   "clase": "m"
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\663a0953c038434a918cb85725c88ffa.glb",
+ "lado": 2048,
+ "materiales": {
+  "bodycolor": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.75,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "UCB_GLASS_CLEAN": {
+   "clase": "v"
+  },
+  "UCB_BOTTOM": {
+   "clase": "d",
+   "lado": 1024,
+   "u": 0.00146484375,
+   "v": 0.00146484375,
+   "s": 0.4970703125,
+   "repite": null
+  },
+  "wheel_truck_stamp": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "tier_1o": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "krmlgtbdy85_headlights": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "GENERIC_BADGES": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "GEN4DR_INTERIOR": {
+   "clase": "i",
+   "lado": 512,
+   "u": 0.00146484375,
+   "v": 0.50146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Numberplates": {
+   "clase": "m"
+  }
+ }
+}

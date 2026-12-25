@@ -1,0 +1,958 @@
+{
+ "mallas": {
+  "torre": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_10_15": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_11_15": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_12_15": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_12_16": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_11_16": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_13_16": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_14_16": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_14_17": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_15_17": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_16_17": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_16_18": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_17_18": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_18_18": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_19_18": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_19_19": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "cab_18_19": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_10_15": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_11_15": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_11_16": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_12_15": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_12_16": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_13_16": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_14_16": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_14_17": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_15_17": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_16_17": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_16_18": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_17_18": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_18_18": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_18_19": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_19_18": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_19_19": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "rot_17_18": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "rot_18_18": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_20_19": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "rot_20_19": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "ancl_bk": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "ancl_si": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_21_19": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_21_20": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_21_21": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_22_21": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_22_20": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_20_20": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_22_22": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_20_18": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_20_19": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_19_19": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_21_19": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_21_20": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_22_20": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_21_21": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_22_21": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_20_20": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_22_22": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_20_18": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_19_18": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_10_15": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_09_15": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_09_15": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "tab_09_14": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0
+  },
+  "pil_09_14": {
+   "lods": 3,
+   "colision": "caja",
+   "sombra": true,
+   "distancia_max": 0
+  }
+ },
+ "instancias": {
+  "torre": [
+   [
+    -369.9,
+    -264.3,
+    0.0,
+    23.5785,
+    1.0
+   ],
+   [
+    -1559.946,
+    -783.687,
+    0.0,
+    23.5785,
+    1.0
+   ]
+  ],
+  "cab_10_15": [
+   [
+    -1900.0,
+    -900.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_11_15": [
+   [
+    -1700.0,
+    -900.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_12_15": [
+   [
+    -1500.0,
+    -900.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_12_16": [
+   [
+    -1500.0,
+    -700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_11_16": [
+   [
+    -1700.0,
+    -700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_13_16": [
+   [
+    -1300.0,
+    -700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_14_16": [
+   [
+    -1100.0,
+    -700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_14_17": [
+   [
+    -1100.0,
+    -500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_15_17": [
+   [
+    -900.0,
+    -500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_16_17": [
+   [
+    -700.0,
+    -500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_16_18": [
+   [
+    -700.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_17_18": [
+   [
+    -500.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_18_18": [
+   [
+    -300.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_19_18": [
+   [
+    -100.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_19_19": [
+   [
+    -100.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cab_18_19": [
+   [
+    -300.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_10_15": [
+   [
+    -1900.0,
+    -900.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_11_15": [
+   [
+    -1700.0,
+    -900.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_11_16": [
+   [
+    -1700.0,
+    -700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_12_15": [
+   [
+    -1500.0,
+    -900.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_12_16": [
+   [
+    -1500.0,
+    -700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_13_16": [
+   [
+    -1300.0,
+    -700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_14_16": [
+   [
+    -1100.0,
+    -700.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_14_17": [
+   [
+    -1100.0,
+    -500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_15_17": [
+   [
+    -900.0,
+    -500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_16_17": [
+   [
+    -700.0,
+    -500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_16_18": [
+   [
+    -700.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_17_18": [
+   [
+    -500.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_18_18": [
+   [
+    -300.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_18_19": [
+   [
+    -300.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_19_18": [
+   [
+    -100.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_19_19": [
+   [
+    -100.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "rot_17_18": [
+   [
+    -500.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "rot_18_18": [
+   [
+    -300.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_20_19": [
+   [
+    100.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "rot_20_19": [
+   [
+    100.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "ancl_bk": [
+   [
+    -10.0,
+    -114.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "ancl_si": [
+   [
+    -1922.0,
+    -942.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_21_19": [
+   [
+    300.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_21_20": [
+   [
+    300.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_21_21": [
+   [
+    300.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_22_21": [
+   [
+    500.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_22_20": [
+   [
+    500.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_20_20": [
+   [
+    100.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_22_22": [
+   [
+    500.0,
+    500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_20_18": [
+   [
+    100.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_20_19": [
+   [
+    100.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_19_19": [
+   [
+    -100.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_21_19": [
+   [
+    300.0,
+    -100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_21_20": [
+   [
+    300.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_22_20": [
+   [
+    500.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_21_21": [
+   [
+    300.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_22_21": [
+   [
+    500.0,
+    300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_20_20": [
+   [
+    100.0,
+    100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_22_22": [
+   [
+    500.0,
+    500.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_20_18": [
+   [
+    100.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_19_18": [
+   [
+    -100.0,
+    -300.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_10_15": [
+   [
+    -1900.0,
+    -900.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_09_15": [
+   [
+    -2100.0,
+    -900.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_09_15": [
+   [
+    -2100.0,
+    -900.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "tab_09_14": [
+   [
+    -2100.0,
+    -1100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pil_09_14": [
+   [
+    -2100.0,
+    -1100.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

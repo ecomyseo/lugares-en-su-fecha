@@ -1,0 +1,93 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\e8ac3c4f12ad470c8125d7ae0b2d403d.glb",
+ "lado": 2048,
+ "materiales": {
+  "Chrome": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.75,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Paint": {
+   "clase": "p",
+   "lado": 32,
+   "liso": true,
+   "u": 0.765625,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Black": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.78125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Plastic": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.796875,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Paint2": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.8125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Glass": {
+   "clase": "v"
+  },
+  "Taillights": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.828125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Lights": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.84375,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Indicator": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.859375,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Plate": {
+   "clase": "m"
+  },
+  "Logo": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.875,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  }
+ }
+}

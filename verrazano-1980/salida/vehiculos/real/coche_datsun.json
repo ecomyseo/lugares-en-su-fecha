@@ -1,0 +1,111 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\eea2291a90f04a4b860c9e74be14f2d6.glb",
+ "lado": 2048,
+ "materiales": {
+  "510w_body": {
+   "clase": "p",
+   "lado": 32,
+   "liso": true,
+   "u": 0.75,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "510w_bottom": {
+   "clase": "d",
+   "lado": 1024,
+   "u": 0.00146484375,
+   "v": 0.00146484375,
+   "s": 0.4970703125,
+   "repite": null
+  },
+  "510w_chrome": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.765625,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "510w_glass": {
+   "clase": "v"
+  },
+  "510w_doorshut": {
+   "clase": "p",
+   "lado": 32,
+   "liso": true,
+   "u": 0.78125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "510w_interior": {
+   "clase": "i",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "bumpers_and_trim": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.796875,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "510w_headlights": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "510w_coil": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Material_1821": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.8125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "void": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.828125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "material": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "tier": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.00146484375,
+   "v": 0.50146484375,
+   "s": 0.2470703125,
+   "repite": null
+  }
+ }
+}

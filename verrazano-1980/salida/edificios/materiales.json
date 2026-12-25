@@ -1,0 +1,38 @@
+{
+ "ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/ladrillo.png",
+  "rugosidad": "tex/ladrillo_r.png",
+  "metal": 0.0,
+  "color_vertice": true,
+  "variacion": 0.35,
+  "normal": "tex/ladrillo_n.png"
+ },
+ "exterior": {
+  "tipo": "opaco",
+  "color": "tex/exterior.png",
+  "rugosidad": "tex/exterior_r.png",
+  "metal": 0.0,
+  "color_vertice": true,
+  "variacion": 0.35,
+  "normal": "tex/exterior_n.png"
+ },
+ "piezas": {
+  "tipo": "ventana",
+  "color": "tex/piezas.png",
+  "rugosidad": "tex/piezas_r.png",
+  "metal": 0.0
+ },
+ "rejas": {
+  "tipo": "recortado",
+  "color": "tex/rejas.png",
+  "rugosidad": 0.88,
+  "metal": 0.0
+ },
+ "lejos": {
+  "tipo": "opaco",
+  "color": "tex/lejos.png",
+  "rugosidad": 0.88,
+  "metal": 0.0
+ }
+}

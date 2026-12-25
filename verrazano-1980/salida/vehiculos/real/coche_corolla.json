@@ -1,0 +1,86 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\c4d66d21968c41da89114e2300578bc5.glb",
+ "lado": 2048,
+ "materiales": {
+  "Plane007__0": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.75,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Material_83": {
+   "clase": "P",
+   "lado": 1024,
+   "u": 0.00146484375,
+   "v": 0.00146484375,
+   "s": 0.4970703125,
+   "repite": null
+  },
+  "Acrylic_Opaque_Black": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.765625,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Glass_Clear": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Aluminium_Brushed_Distorted": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.78125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Material_57": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.75146484375,
+   "v": 0.00146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Material_55": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.796875,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  },
+  "Material_53": {
+   "clase": "v"
+  },
+  "Material_54": {
+   "clase": "d",
+   "lado": 512,
+   "u": 0.50146484375,
+   "v": 0.25146484375,
+   "s": 0.2470703125,
+   "repite": null
+  },
+  "Material_56": {
+   "clase": "d",
+   "lado": 32,
+   "liso": true,
+   "u": 0.8125,
+   "v": 0.75,
+   "s": 0.015625,
+   "repite": null
+  }
+ }
+}

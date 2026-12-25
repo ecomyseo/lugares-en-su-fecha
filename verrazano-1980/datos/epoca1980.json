@@ -1,0 +1,2081 @@
+{
+ "_leeme": "Cómo se veía el sitio hacia 1980 (27-10-1980). Colores sRGB aproximados. seguro=false: estimación o sin fuente directa. Cada apartado se completa por tandas; releer antes de usar.",
+ "puente": {
+  "estado": "revisado con las fotos de referencia\\ (ver indice.json)",
+  "longitudes": {
+   "valor": "vano central 4.260 ft = 1298,4 m; vanos laterales 1.215 ft = 370,3 m; entre anclajes 6.690 ft = 2039 m; total con accesos 13.700 ft = 4176 m",
+   "fuente": "http://www.nycroads.com/crossings/verrazano-narrows/",
+   "seguro": true
+  },
+  "torres": {
+   "valor": "dos torres de acero de dos pilas, alto 693 ft = 211,2 m sobre pleamar media; sin cruces de San Andrés: un portal en arco arriba y otro bajo el tablero inferior; las pilas se separan 41 mm más arriba que abajo",
+   "medidas": {
+    "alto_m": 211.2,
+    "pedestal_cajon_m": [
+     70,
+     39
+    ]
+   },
+   "fuente": "https://en.wikipedia.org/wiki/Verrazzano-Narrows_Bridge",
+   "seguro": true
+  },
+  "torres_pila_seccion": {
+   "valor": "no hay cifra publicada encontrada: medir en foto1996/2001 y en las fotos libres de referencia\\",
+   "fuente": null,
+   "seguro": false
+  },
+  "cables": {
+   "valor": "4 cables principales (dos a cada lado del tablero), diámetro 36 in = 0,914 m, 26.108 alambres cada uno, 7.205 ft = 2196 m",
+   "medidas": {
+    "numero": 4,
+    "diametro_m": 0.914
+   },
+   "fuente": "https://en.wikipedia.org/wiki/Verrazzano-Narrows_Bridge",
+   "seguro": true
+  },
+  "pendolas": {
+   "valor": "262 cables de suspensión por cable principal (cifra publicada, sin definir si cuenta grupos o ramales); la más larga unos 136 m. Separación longitudinal aproximada 15 m (medida en un modelo lidar de terceros, no oficial)",
+   "medidas": {
+    "separacion_m": 15.0
+   },
+   "fuente": "https://github.com/alexwohlbruck/landmarks/pull/121",
+   "seguro": false
+  },
+  "tablero": {
+   "valor": "ancho 103 ft = 31,4 m; dos niveles de 6 carriles (3 por sentido). El inferior se abrió el 28-6-1969. En 1980: mediana fija de barrera en el nivel superior, sin séptimo carril reversible ni carril bus",
+   "medidas": {
+    "ancho_m": 31.4,
+    "carriles_por_nivel": 6,
+    "galibo_navegacion_centro_m": 69.5
+   },
+   "fuente": "https://en.wikipedia.org/wiki/Verrazzano-Narrows_Bridge",
+   "seguro": true
+  },
+  "celosia_rigidez": {
+   "valor": "celosía tipo Warren de 24 ft = 7,3 m de canto; el nivel superior va en el cordón de arriba y el inferior dentro, abajo; arriostramiento lateral bajo el nivel inferior. Las piezas de tablero izadas medían unos 8,5 m de alto por 35 x 35 m",
+   "medidas": {
+    "canto_m": 7.3,
+    "separacion_niveles_m": 7.3
+   },
+   "fuente": "https://nisee.berkeley.edu/elibrary/getpkg?id=GoddenC30-44&t=3",
+   "seguro": true
+  },
+  "anclajes": {
+   "valor": "dos bloques de hormigón escalonados. Dos fuentes no coinciden: 130 ft alto x 160 ft ancho x 300 ft largo (nycroads, volumen visible) y 229 ft x 129 ft (Wikipedia, cimiento). El de Brooklyn está unos 425 m tierra adentro de la torre, junto al Belt Parkway en Fort Hamilton. Tomar la planta del catastro/foto y la altura de ~40 m. Forma (HAER 1991): bloque de hormigón gris claro de caras inclinadas, cuña con la punta alta donde entran los dos cables de cada lado; la cara hacia el vano es casi vertical-inclinada en dos cuerpos separados por un rehundido, y por detrás baja en pendiente hacia el viaducto, con juntas de encofrado horizontales y diagonales",
+   "medidas": {
+    "alto_m": 39.6,
+    "ancho_m": 48.8,
+    "largo_m": 91.4
+   },
+   "fuente": "http://www.nycroads.com/crossings/verrazano-narrows/",
+   "seguro": false,
+   "color": [
+    175,
+    176,
+    172
+   ],
+   "foto": "referencia\\49"
+  },
+  "pintura": {
+   "valor": "gris claro azulado-verdoso, así se ve en las diapositivas de 1969 y 1971; con bruma tira a azul. La repintada 'battleship gray' es de 1998, posterior",
+   "color": [
+    132,
+    150,
+    154
+   ],
+   "fuente": "referencia\\04 (1969) y 05 (1971); http://www.nycroads.com/crossings/verrazano-narrows/",
+   "seguro": false
+  },
+  "color_cables_pendolas": {
+   "valor": "mismo gris que las torres, algo más claro a contraluz; péndolas gris oscuro",
+   "color": [
+    145,
+    160,
+    163
+   ],
+   "color_pendolas": [
+    115,
+    128,
+    132
+   ],
+   "fuente": "referencia\\04, 07, 49",
+   "seguro": false
+  },
+  "bandera_gigante_1980": {
+   "valor": "NO ponerla el 27-10-1980. En 1976 (bicentenario) se colgó una que se rompió a los pocos días. La segunda (411 x 210 ft, sobre rejilla de acero) se desplegó por primera vez en marzo de 1980 en Evansville, Indiana; el plan de colgarla del puente dependía de una recaudación que, según las fuentes consultadas, no se logró. Wikipedia dice que se creó 'para el 4 de julio' de 1980 pero no prueba que llegara a colgarse",
+   "fuente": "https://www.flagsstore.us/blogs/news/the-great-american-flag-part-2 ; https://en.wikipedia.org/wiki/Verrazzano-Narrows_Bridge",
+   "seguro": false
+  },
+  "peajes": {
+   "valor": "en 1980 se cobraba en los DOS sentidos, con casetas en el lado de Staten Island (fuera de la zona jugable). Unidireccional desde 1986. Importe de 1980: probablemente 0,75 $ por sentido (subida de 1972); sin confirmar",
+   "fuente": "https://en.wikipedia.org/wiki/Verrazzano-Narrows_Bridge",
+   "seguro": true
+  },
+  "alumbrado_puente": {
+   "valor": "luminarias de vapor de mercurio (262 sustituidas por LED en 2008-2009): luz blanca azulada de noche, no sodio. Collar de luces en los cables",
+   "color": [
+    200,
+    225,
+    235
+   ],
+   "fuente": "https://en.wikipedia.org/wiki/Verrazzano-Narrows_Bridge",
+   "seguro": true
+  },
+  "porticos_rotulos": {
+   "valor": "rótulos verdes de autopista (Interstate) con letra blanca Highway Gothic. Texto habitual: escudo I-278, 'Verrazano-Narrows Br', 'Staten Island', 'New Jersey', 'Belt Pkwy', salida a 92 St / Fort Hamilton. Texto exacto de cada pórtico de 1980 sin fuente: comprobar en las fotos de época",
+   "color": [
+    0,
+    106,
+    78
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "nombre": {
+   "valor": "en 1980 todos los rótulos escriben 'Verrazano' con una z",
+   "fuente": "https://en.wikipedia.org/wiki/Verrazzano-Narrows_Bridge",
+   "seguro": true
+  },
+  "detalle_celosia_foto": {
+   "valor": "celosía Warren con montantes en cada nudo (montantes con agujeros redondos de aligeramiento); las péndolas bajan en grupo de 4 ramales a un montante de cada dos; bajo el nivel inferior, vigas transversales y pasarelas de mantenimiento; cables pareados uno junto a otro con abrazaderas en cada péndola",
+   "fuente": "referencia\\49",
+   "seguro": true
+  },
+  "farolas_tablero": {
+   "valor": "báculos metálicos altos con brazo curvo/quebrado y luminaria cobra en los bordes del tablero superior",
+   "medidas": {
+    "alto_m": 9.0
+   },
+   "color": [
+    140,
+    150,
+    150
+   ],
+   "fuente": "referencia\\11 (2008); sin foto de 1980",
+   "seguro": false
+  },
+  "farolas_belt_parkway": {
+   "valor": "báculo delgado liso gris con uno o dos brazos rectos inclinados y luminaria cobra; guardarraíl de chapa ondulada (W) sobre postes metálicos",
+   "medidas": {
+    "alto_m": 9.0,
+    "guardarrail_alto_m": 0.75
+   },
+   "color": [
+    165,
+    168,
+    165
+   ],
+   "fuente": "referencia\\49 (1991) y 04 (1969)",
+   "seguro": true
+  }
+ },
+ "calles": {
+  "estado": "primera tanda; se afina con fotos",
+  "farolas": {
+   "valor": "poste de aluminio (algunos de acero) de fuste OCTOGONAL ahusado, tipo DOT que desde 1963 sustituyó a los Corvington de hierro en Bay Ridge, con brazo curvo y luminaria cobra. Los postes cilíndricos y los ornamentales con sodio en forma de lágrima son de los 80 en adelante: no usarlos. Luz en 1980: mezcla de vapor de mercurio (blanco verdoso) y sodio de alta presión (naranja) en plena sustitución",
+   "medidas": {
+    "alto_poste_m": 8.2,
+    "brazo_m": 2.4,
+    "diametro_base_m": 0.25,
+    "diametro_cima_m": 0.15
+   },
+   "color": [
+    150,
+    152,
+    150
+   ],
+   "luz_mercurio": [
+    190,
+    225,
+    215
+   ],
+   "luz_sodio": [
+    255,
+    170,
+    70
+   ],
+   "fuente": "https://forgotten-ny.com/2006/02/mercury-falling/",
+   "seguro": false
+  },
+  "farolas_parque": {
+   "valor": "en el parque y Shore Road: poste bajo de parque tipo B (Bishop's crook pequeño / 'World's Fair') según tramo; confirmar con foto",
+   "medidas": {
+    "alto_m": 3.8
+   },
+   "color": [
+    45,
+    60,
+    45
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "semaforos": {
+   "valor": "poste cilíndrico o de fuste acanalado en la esquina, con brazo sostenido por tirantes en las avenidas anchas; cabezas amarillas de tres luces (lentes 8 in), a menudo dos o más por poste; peatonales con letras WALK (blanco lunar) y DONT WALK (naranja-rojo)",
+   "medidas": {
+    "alto_poste_m": 4.5,
+    "cabeza_m": [
+     0.33,
+     1.07,
+     0.25
+    ]
+   },
+   "color_caja": [
+    225,
+    170,
+    20
+   ],
+   "color_poste": [
+    60,
+    70,
+    55
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "rotulos_calle": {
+   "valor": "Brooklyn: fondo negro con letras blancas (código por distritos de 1964); en los años 80 empiezan a cambiarse a verde. Chapa en lo alto de postes/farolas, mayúsculas",
+   "medidas": {
+    "largo_m": 0.76,
+    "alto_m": 0.15
+   },
+   "color_fondo": [
+    18,
+    18,
+    18
+   ],
+   "color_letra": [
+    240,
+    240,
+    240
+   ],
+   "fuente": "https://en.wikipedia.org/wiki/Street_signs_in_New_York_City",
+   "seguro": true,
+   "nota_medidas": "medidas sin fuente"
+  },
+  "senales": {
+   "valor": "STOP rojo octogonal (76 cm); ONE WAY negro con flecha blanca; prohibiciones de aparcamiento en chapa blanca con letra roja ('NO PARKING', limpieza de calle alterna) o verde (aparcamiento con límite); poste de sección U galvanizado",
+   "medidas": {
+    "stop_m": 0.76,
+    "one_way_m": [
+     0.91,
+     0.3
+    ],
+    "aparcamiento_m": [
+     0.3,
+     0.46
+    ],
+    "alto_borde_inferior_m": 2.1
+   },
+   "fuente": "https://mutcd.fhwa.dot.gov/",
+   "seguro": false
+  },
+  "parquimetros": {
+   "valor": "de una cabeza, cúpula redondeada gris o azul-gris (Duncan / Park-O-Meter), monedas, en los tramos comerciales de 3ª y 5ª Avenidas",
+   "medidas": {
+    "alto_m": 1.3,
+    "cabeza_m": [
+     0.2,
+     0.35,
+     0.15
+    ]
+   },
+   "color": [
+    110,
+    115,
+    120
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "bocas_riego": {
+   "valor": "boca de fundición tipo Nueva York (AP Smith O'Brien), cuerpo negro con tapa plateada o de color; posiciones en hidrantes.geojson",
+   "medidas": {
+    "alto_m": 0.75,
+    "diametro_m": 0.3
+   },
+   "color": [
+    30,
+    30,
+    30
+   ],
+   "color_tapa": [
+    175,
+    180,
+    182
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "buzones": {
+   "valor": "buzón USPS azul de tapa redondeada con el águila y 'U.S. MAIL'; buzones de reparto verde oliva sin ranura",
+   "medidas": {
+    "ancho_m": 0.55,
+    "fondo_m": 0.6,
+    "alto_m": 1.25
+   },
+   "color": [
+    20,
+    45,
+    110
+   ],
+   "color_reparto": [
+    85,
+    95,
+    70
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "cabinas": {
+   "valor": "teléfonos Bell System (New York Telephone): cabina abierta de pared/poste de aluminio con paneles y campana azul; alguna cabina cerrada de vidrio y aluminio",
+   "medidas": {
+    "ancho_m": 0.75,
+    "alto_m": 2.1
+   },
+   "color": [
+    170,
+    175,
+    178
+   ],
+   "color_rotulo": [
+    30,
+    70,
+    150
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "papeleras": {
+   "valor": "cesto de malla metálica verde o gris, tronco-cónico, del Department of Sanitation",
+   "medidas": {
+    "diametro_m": 0.6,
+    "alto_m": 0.85
+   },
+   "color": [
+    60,
+    90,
+    65
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "paradas_bus": {
+   "valor": "poste con chapa de parada (roja y blanca o azul con número de línea) sin marquesina en la mayoría; marquesinas escasas",
+   "fuente": null,
+   "seguro": false
+  },
+  "metro_95": {
+   "valor": "bocas en 4ª Avenida a la altura de las calles 93 y 95: escalera estrecha en la acera con barandilla de hierro y globos",
+   "fuente": "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line",
+   "seguro": false
+  },
+  "cableado": {
+   "valor": "en el Bay Ridge de casas de 2-3 plantas hay postes de madera con cables aéreos sobre todo en traseras y algunas calles laterales; las avenidas principales tienen el alumbrado con cable soterrado",
+   "medidas": {
+    "alto_poste_m": 10.5,
+    "diametro_m": 0.3
+   },
+   "color": [
+    90,
+    70,
+    50
+   ],
+   "fuente": null,
+   "seguro": false
+  }
+ },
+ "vehiculos": {
+  "nota": "largo/ancho/alto/batalla en metros, de fichas de fábrica recogidas en Wikipedia (cifras redondeadas; 'seguro' false = de memoria técnica, sin verificar en la página). El 'top 10' es una elección representativa, no una estadística de matriculaciones (no se encontró ninguna)",
+  "modelos": [
+   {
+    "modelo": "Chevrolet Impala/Caprice 1977-79 sedán 4 puertas",
+    "largo": 5.39,
+    "ancho": 1.93,
+    "alto": 1.42,
+    "batalla": 2.95,
+    "frecuencia": "muy alta",
+    "fuente": "https://en.wikipedia.org/wiki/Chevrolet_Caprice",
+    "seguro": false
+   },
+   {
+    "modelo": "Ford LTD 1979-80 sedán (Panther)",
+    "largo": 5.31,
+    "ancho": 1.97,
+    "alto": 1.39,
+    "batalla": 2.9,
+    "frecuencia": "alta",
+    "fuente": "https://en.wikipedia.org/wiki/Ford_LTD_(Americas)",
+    "seguro": false
+   },
+   {
+    "modelo": "Cadillac Sedan DeVille 1977-79",
+    "largo": 5.62,
+    "ancho": 1.94,
+    "alto": 1.45,
+    "batalla": 3.09,
+    "frecuencia": "media",
+    "fuente": "https://en.wikipedia.org/wiki/Cadillac_de_Ville_series",
+    "seguro": false
+   },
+   {
+    "modelo": "Oldsmobile Cutlass Supreme cupé 1978-80",
+    "largo": 5.08,
+    "ancho": 1.82,
+    "alto": 1.36,
+    "batalla": 2.75,
+    "frecuencia": "muy alta",
+    "fuente": "https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme",
+    "seguro": false
+   },
+   {
+    "modelo": "Plymouth Volaré / Dodge Aspen sedán 1976-80",
+    "largo": 5.11,
+    "ancho": 1.86,
+    "alto": 1.4,
+    "batalla": 2.86,
+    "frecuencia": "alta",
+    "fuente": "https://en.wikipedia.org/wiki/Plymouth_Volar%C3%A9",
+    "seguro": false
+   },
+   {
+    "modelo": "Chevrolet Nova 1975-79",
+    "largo": 4.99,
+    "ancho": 1.83,
+    "alto": 1.35,
+    "batalla": 2.82,
+    "frecuencia": "alta",
+    "fuente": "https://en.wikipedia.org/wiki/Chevrolet_Nova",
+    "seguro": false
+   },
+   {
+    "modelo": "Ford Fairmont sedán 1978-80",
+    "largo": 4.92,
+    "ancho": 1.8,
+    "alto": 1.34,
+    "batalla": 2.68,
+    "frecuencia": "media",
+    "fuente": "https://en.wikipedia.org/wiki/Ford_Fairmont",
+    "seguro": false
+   },
+   {
+    "modelo": "Familiar Ford Country Squire / LTD wagon 1979-80 (madera imitada)",
+    "largo": 5.45,
+    "ancho": 2.01,
+    "alto": 1.45,
+    "batalla": 2.9,
+    "frecuencia": "media",
+    "fuente": "https://en.wikipedia.org/wiki/Ford_Country_Squire",
+    "seguro": false
+   },
+   {
+    "modelo": "Volkswagen Rabbit (Golf I)",
+    "largo": 3.95,
+    "ancho": 1.61,
+    "alto": 1.41,
+    "batalla": 2.4,
+    "frecuencia": "media",
+    "fuente": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk1",
+    "seguro": true
+   },
+   {
+    "modelo": "Toyota Corolla E70 / Honda Accord (compactos japoneses)",
+    "largo": 4.1,
+    "ancho": 1.62,
+    "alto": 1.36,
+    "batalla": 2.4,
+    "frecuencia": "media-baja",
+    "fuente": "https://en.wikipedia.org/wiki/Toyota_Corolla_(E70)",
+    "seguro": true
+   }
+  ],
+  "taxi_checker_A11": {
+   "largo": 5.15,
+   "ancho": 1.93,
+   "alto": 1.6,
+   "batalla": 3.05,
+   "color": [
+    242,
+    183,
+    5
+   ],
+   "detalle": "amarillo, banda de cuadros en los costados, rótulo de techo, medallón. En Bay Ridge se ven pocos taxis amarillos (son de Manhattan); sí coches de servicio privado",
+   "fuente": "https://en.wikipedia.org/wiki/Checker_Marathon",
+   "seguro": false
+  },
+  "policia_nypd": {
+   "modelo": "Plymouth Gran Fury / Fury sedán (también Chevrolet Impala)",
+   "largo": 5.59,
+   "ancho": 1.97,
+   "alto": 1.38,
+   "batalla": 3.0,
+   "decoracion": "carrocería azul claro (powder blue) con techo blanco o franjas blancas, rótulo POLICE y 'City of New York', barra de luces roja en el techo. El verde-negro-blanco se había retirado a partir de 1973",
+   "color": [
+    120,
+    165,
+    205
+   ],
+   "color_techo": [
+    238,
+    238,
+    232
+   ],
+   "fuente": "https://www.hagerty.com/media/archived/nypd-motorized-past/",
+   "seguro": false
+  },
+  "furgoneta": {
+   "modelo": "Ford Econoline / Chevrolet G 1975-80",
+   "largo": 4.75,
+   "ancho": 2.02,
+   "alto": 2.05,
+   "batalla": 3.5,
+   "fuente": "https://en.wikipedia.org/wiki/Ford_E_series",
+   "seguro": false
+  },
+  "camion": {
+   "modelo": "camión de reparto tipo step van (Grumman Olson / Chevrolet) y camión rígido Ford C (cabina avanzada)",
+   "largo": 6.5,
+   "ancho": 2.35,
+   "alto": 2.9,
+   "batalla": 3.8,
+   "colores": "UPS marrón [90,60,35]; correo USPS Jeep DJ blanco con franjas roja y azul",
+   "fuente": "https://en.wikipedia.org/wiki/Chevrolet_Step-Van",
+   "seguro": false
+  },
+  "colores_turismos": {
+   "valor": "marrón, beige, burdeos, azul oscuro y medio metalizado, verde oliva, dorado, blanco, plata, negro; dos tonos con techo de vinilo en los grandes. Parachoques y molduras cromados, ruedas con tapacubos y banda blanca",
+   "rgb": [
+    [
+     110,
+     75,
+     50
+    ],
+    [
+     195,
+     175,
+     140
+    ],
+    [
+     105,
+     30,
+     35
+    ],
+    [
+     35,
+     50,
+     90
+    ],
+    [
+     90,
+     120,
+     150
+    ],
+    [
+     100,
+     105,
+     60
+    ],
+    [
+     165,
+     135,
+     75
+    ],
+    [
+     230,
+     228,
+     220
+    ],
+    [
+     165,
+     170,
+     172
+    ],
+    [
+     25,
+     25,
+     28
+    ]
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "autobuses": {
+   "gmc_new_look": {
+    "medidas": {
+     "largo": 12.19,
+     "ancho": 2.59,
+     "alto": 3.07
+    },
+    "detalle": "el 'fishbowl', parabrisas curvo de seis piezas, costados de aluminio acanalado; el grueso de la flota en 1980",
+    "fuente": "https://en.wikipedia.org/wiki/GM_New_Look_bus",
+    "seguro": true
+   },
+   "grumman_870": {
+    "medidas": {
+     "largo": 12.19,
+     "ancho": 2.44,
+     "alto": 3.05
+    },
+    "detalle": "NYCTA recibió cientos durante 1980; caja angulosa con ventanas enrasadas. El 19-11-1980 se retiraron todos por grietas, así que el 27-10-1980 podían circular",
+    "fuente": "https://www.cptdb.ca/wiki/index.php/Grumman_Flxible_870",
+    "seguro": true,
+    "foto": "referencia\\48"
+   },
+   "rts": {
+    "detalle": "los GMC RTS llegan a Nueva York a partir de 1981: no ponerlos",
+    "seguro": false
+   },
+   "decoracion_1980": {
+    "valor": "visto en el Grumman 870 n.º 236 conservado: techo y costados blancos, franja azul marino bajo las ventanillas, faldón azul marino, banda de ventanillas negra, logotipo M de la MTA en círculo en el frente y tras la puerta, número azul/blanco. Los GMC New Look: blanco-plata con franja azul (sin foto de 1980)",
+    "color_base": [
+     236,
+     238,
+     238
+    ],
+    "color_banda": [
+     28,
+     36,
+     82
+    ],
+    "color_ventanas": [
+     38,
+     40,
+     45
+    ],
+    "fuente": "referencia\\48",
+    "seguro": true
+   }
+  },
+  "lineas": {
+   "valor": "B1 (86th St y Bay Ridge, absorbió la B34 en 1978), B8, B16 (Fort Hamilton Pkwy), B37 (3ª Avenida), B63 (5ª Avenida hasta Fort Hamilton), B70 y la S53 de Staten Island, que cruza el puente y termina en la estación de la calle 95",
+   "fuente": "https://en.wikipedia.org/wiki/List_of_bus_routes_in_Brooklyn",
+   "seguro": false
+  },
+  "metro": {
+   "valor": "línea RR, terminal Bay Ridge-95th Street (4ª Avenida), abierta en 1925; salidas en las calles 93 y 95. Bocas: escalera con barandilla de hierro pintada de verde oscuro o negro y globos de luz; rótulo SUBWAY",
+   "fuente": "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line",
+   "seguro": false
+  },
+  "matriculas": {
+   "valor": "Nueva York 1973-1986: fondo naranja-oro con caracteres azul marino en relieve, 'NEW YORK' abajo; formato 123-ABC. Medida estándar 12 x 6 in (30,5 x 15,2 cm)",
+   "color_fondo": [
+    236,
+    170,
+    30
+   ],
+   "color_texto": [
+    20,
+    30,
+    90
+   ],
+   "medidas": {
+    "ancho": 0.305,
+    "alto": 0.152
+   },
+   "fuente": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_New_York",
+   "seguro": true
+  }
+ },
+ "fachadas": {
+  "claves_clase_PLUTO": {
+   "A1": "unifamiliar de 2 plantas suelta",
+   "A5": "unifamiliar adosada o pareada",
+   "A9": "unifamiliar, otros",
+   "B1": "bifamiliar de ladrillo",
+   "B2": "bifamiliar de madera (entablado)",
+   "B3": "bifamiliar convertida",
+   "C0": "tres viviendas",
+   "C1": "bloque sin ascensor",
+   "D1/D4": "bloque de 6 plantas con ascensor (D4 cooperativa)",
+   "D7": "bloque con locales abajo",
+   "S/K": "local comercial con viviendas encima",
+   "Y": "militar/municipal",
+   "W": "colegio",
+   "M": "iglesia"
+  },
+  "tipos": {
+   "casa_ladrillo_2p": {
+    "valor": "la casa mayoritaria: bifamiliar o unifamiliar adosada/pareada de 2 plantas sobre semisótano, ladrillo, cubierta plana con pretil o falso alero de teja, porche o escalinata de 5-8 peldaños, toldos de aluminio o lona a rayas, verja baja de hierro y jardincillo",
+    "color": [
+     150,
+     75,
+     55
+    ],
+    "fuente": null,
+    "seguro": false,
+    "medidas": {
+     "ancho_m": [
+      4.9,
+      6.5
+     ],
+     "alto_m": [
+      6.5,
+      8.0
+     ],
+     "planta_m": 2.9
+    },
+    "otros_colores_ladrillo": [
+     [
+      165,
+      110,
+      75
+     ],
+     [
+      190,
+      155,
+      110
+     ],
+     [
+      120,
+      60,
+      50
+     ]
+    ]
+   },
+   "casa_madera_2p": {
+    "valor": "casa suelta de armazón de madera con entablado o tejas planas (muchas forradas de aluminio o asfalto imitando piedra), tejado a dos aguas o a cuatro, porche delantero",
+    "color": [
+     215,
+     208,
+     190
+    ],
+    "fuente": null,
+    "seguro": false,
+    "color_tejado": [
+     75,
+     75,
+     78
+    ]
+   },
+   "bloque_6p_ladrillo": {
+    "valor": "bloques de 6 plantas de 1925-1935 (ladrillo rojo o tostado con remates de piedra artificial, arcos, cornisa o pretil almenado, entrada con arco) y de 1950-1962 (ladrillo rojo/beige liso, ventanas de aluminio en esquina, cubierta plana, casetón de ascensor y depósito). Escaleras de incendios solo en los de preguerra",
+    "color": [
+     155,
+     90,
+     65
+    ],
+    "fuente": null,
+    "seguro": false,
+    "medidas": {
+     "planta_m": 3.0,
+     "alto_m": 19.5
+    },
+    "color_posguerra": [
+     180,
+     140,
+     105
+    ],
+    "color_piedra": [
+     205,
+     195,
+     170
+    ]
+   },
+   "comercial_con_vivienda": {
+    "valor": "3ª y 5ª Avenidas y 4ª: 2-4 plantas, local abajo con escaparate de aluminio, rótulo de caja o pintado, toldo de lona; vivienda arriba con cornisa metálica pintada y escalera de incendios negra",
+    "color": [
+     140,
+     70,
+     55
+    ],
+    "fuente": null,
+    "seguro": false,
+    "color_escalera_incendios": [
+     30,
+     30,
+     30
+    ]
+   },
+   "ventanas": {
+    "valor": "guillotina de dos hojas (madera pintada de blanco o aluminio), 0,9 x 1,5 m, dintel y alféizar de piedra; aparatos de aire acondicionado asomando en muchas",
+    "color": [
+     225,
+     225,
+     215
+    ],
+    "fuente": null,
+    "seguro": false
+   }
+  },
+  "tramos_PLUTO": {
+   "MARINE AVENUE": {
+    "edificios": 89,
+    "plantas": {
+     "2": 74,
+     "6": 7,
+     "4": 6,
+     "3": 1,
+     "1": 1
+    },
+    "clases": {
+     "A5": 31,
+     "A9": 13,
+     "B1": 11,
+     "B2": 10,
+     "B3": 6,
+     "D1": 4
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "95 STREET": {
+    "edificios": 82,
+    "plantas": {
+     "2": 66,
+     "3": 7,
+     "4": 6,
+     "6": 3
+    },
+    "clases": {
+     "B1": 38,
+     "B3": 7,
+     "C1": 6,
+     "A9": 6,
+     "A5": 6,
+     "B2": 5
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "BATTERY AVENUE": {
+    "edificios": 75,
+    "plantas": {
+     "2": 55,
+     "1": 13,
+     "3": 7
+    },
+    "clases": {
+     "B3": 25,
+     "A5": 21,
+     "B1": 11,
+     "B9": 6,
+     "C0": 5,
+     "A9": 3
+    },
+    "anio_mediano": 1935,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "97 STREET": {
+    "edificios": 66,
+    "plantas": {
+     "2": 46,
+     "3": 17,
+     "1": 2,
+     "6": 1
+    },
+    "clases": {
+     "C0": 16,
+     "A9": 13,
+     "A1": 11,
+     "A5": 10,
+     "B1": 8,
+     "B3": 6
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "FT HAMILTON PARKWAY": {
+    "edificios": 71,
+    "plantas": {
+     "2": 56,
+     "3": 7,
+     "6": 4,
+     "1": 3,
+     "4": 1
+    },
+    "clases": {
+     "B2": 22,
+     "A5": 20,
+     "B1": 7,
+     "S2": 4,
+     "S5": 4,
+     "Y4": 2
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "96 STREET": {
+    "edificios": 68,
+    "plantas": {
+     "2": 51,
+     "3": 7,
+     "4": 6,
+     "6": 4
+    },
+    "clases": {
+     "B1": 32,
+     "C0": 10,
+     "A5": 5,
+     "C1": 4,
+     "A1": 3,
+     "D1": 3
+    },
+    "anio_mediano": 1930,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "99 STREET": {
+    "edificios": 60,
+    "plantas": {
+     "2": 52,
+     "3": 7,
+     "6": 1
+    },
+    "clases": {
+     "A1": 16,
+     "A5": 12,
+     "A9": 11,
+     "B1": 6,
+     "B3": 5,
+     "C0": 3
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "DAHLGREN PLACE": {
+    "edificios": 56,
+    "plantas": {
+     "2": 42,
+     "1": 13,
+     "4": 1
+    },
+    "clases": {
+     "A5": 25,
+     "B3": 17,
+     "B1": 9,
+     "C0": 3,
+     "C6": 1,
+     "A9": 1
+    },
+    "anio_mediano": 1935,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "94 STREET": {
+    "edificios": 49,
+    "plantas": {
+     "2": 39,
+     "3": 8,
+     "6": 1,
+     "1": 1
+    },
+    "clases": {
+     "B1": 26,
+     "A5": 12,
+     "C0": 6,
+     "D7": 1,
+     "A9": 1,
+     "C2": 1
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "4 AVENUE": {
+    "edificios": 39,
+    "plantas": {
+     "3": 18,
+     "1": 9,
+     "2": 7,
+     "4": 3,
+     "6": 2
+    },
+    "clases": {
+     "S2": 9,
+     "S4": 4,
+     "S9": 4,
+     "K5": 2,
+     "S3": 2,
+     "D4": 2
+    },
+    "anio_mediano": 1929,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "100 STREET": {
+    "edificios": 47,
+    "plantas": {
+     "2": 29,
+     "1": 11,
+     "3": 5,
+     "6": 2
+    },
+    "clases": {
+     "B1": 13,
+     "A5": 7,
+     "A2": 6,
+     "B2": 6,
+     "C2": 4,
+     "B9": 3
+    },
+    "anio_mediano": 1929,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "92 STREET": {
+    "edificios": 35,
+    "plantas": {
+     "2": 26,
+     "3": 8,
+     "1": 1
+    },
+    "clases": {
+     "C0": 12,
+     "A5": 8,
+     "S2": 6,
+     "B1": 5,
+     "S3": 2,
+     "G4": 1
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "3 AVENUE": {
+    "edificios": 33,
+    "plantas": {
+     "2": 13,
+     "3": 9,
+     "1": 4,
+     "4": 4,
+     "6": 3
+    },
+    "clases": {
+     "S2": 6,
+     "B1": 4,
+     "S5": 4,
+     "C7": 4,
+     "C0": 3,
+     "O8": 2
+    },
+    "anio_mediano": 1929,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "98 STREET": {
+    "edificios": 32,
+    "plantas": {
+     "2": 29,
+     "3": 3
+    },
+    "clases": {
+     "A1": 32
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "GELSTON AVENUE": {
+    "edificios": 23,
+    "plantas": {
+     "2": 14,
+     "4": 8,
+     "1": 1
+    },
+    "clases": {
+     "B1": 7,
+     "B2": 7,
+     "C1": 7,
+     "C7": 1,
+     "A9": 1
+    },
+    "anio_mediano": 1928,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "101 STREET": {
+    "edificios": 20,
+    "plantas": {
+     "2": 16,
+     "4": 1,
+     "6": 1,
+     "3": 1,
+     "1": 1
+    },
+    "clases": {
+     "A5": 13,
+     "B9": 3,
+     "B1": 2,
+     "C1": 1,
+     "D7": 1
+    },
+    "anio_mediano": 1940,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "WOGAN TERRACE": {
+    "edificios": 20,
+    "plantas": {
+     "2": 20
+    },
+    "clases": {
+     "A5": 20
+    },
+    "anio_mediano": 1930,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "5 AVENUE": {
+    "edificios": 17,
+    "plantas": {
+     "3": 12,
+     "2": 3,
+     "4": 1,
+     "1": 1
+    },
+    "clases": {
+     "S5": 5,
+     "S2": 3,
+     "S9": 2,
+     "K2": 1,
+     "C7": 1,
+     "S4": 1
+    },
+    "anio_mediano": 1927,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "BARWELL TERRACE": {
+    "edificios": 16,
+    "plantas": {
+     "2": 16
+    },
+    "clases": {
+     "A5": 16
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "LAFAYETTE WALK": {
+    "edificios": 14,
+    "plantas": {
+     "2": 14
+    },
+    "clases": {
+     "A5": 14
+    },
+    "anio_mediano": 1925,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "SHORE ROAD": {
+    "edificios": 10,
+    "plantas": {
+     "6": 9,
+     "2": 1
+    },
+    "clases": {
+     "D4": 5,
+     "D1": 3,
+     "R4": 1,
+     "W2": 1
+    },
+    "anio_mediano": 1940,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "RIDGE BOULEVARD": {
+    "edificios": 9,
+    "plantas": {
+     "2": 9
+    },
+    "clases": {
+     "C0": 3,
+     "A1": 2,
+     "A5": 2,
+     "B1": 1,
+     "B2": 1
+    },
+    "anio_mediano": 1930,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "JACKSON COURT": {
+    "edificios": 11,
+    "plantas": {
+     "2": 8,
+     "1": 3
+    },
+    "clases": {
+     "A5": 7,
+     "B9": 4
+    },
+    "anio_mediano": 1940,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "GATLING PLACE": {
+    "edificios": 8,
+    "plantas": {
+     "2": 7,
+     "3": 1
+    },
+    "clases": {
+     "C3": 6,
+     "C2": 1,
+     "A9": 1
+    },
+    "anio_mediano": 1910,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "FT HILL PLACE": {
+    "edificios": 5,
+    "plantas": {
+     "2": 3,
+     "3": 2
+    },
+    "clases": {
+     "B1": 4,
+     "C0": 1
+    },
+    "anio_mediano": 1955,
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   }
+  },
+  "posteriores_a_1980_quitar_o_sustituir": {
+   "lista": [
+    {
+     "direccion": "203 DAHLGREN PLACE",
+     "clase": "B1",
+     "plantas": 2.0,
+     "anio": 2022,
+     "x": 666,
+     "y": 447
+    },
+    {
+     "direccion": "205 DAHLGREN PLACE",
+     "clase": "B1",
+     "plantas": 2.0,
+     "anio": 2022,
+     "x": 663,
+     "y": 440
+    },
+    {
+     "direccion": "174 BATTERY AVENUE",
+     "clase": "C0",
+     "plantas": 3.0,
+     "anio": 1983,
+     "x": 720,
+     "y": 483
+    },
+    {
+     "direccion": "242 BATTERY AVENUE",
+     "clase": "A5",
+     "plantas": 2.0,
+     "anio": 2008,
+     "x": 652,
+     "y": 328
+    },
+    {
+     "direccion": "9483 RIDGE BOULEVARD",
+     "clase": "R3",
+     "plantas": 3.0,
+     "anio": 1997,
+     "x": -342,
+     "y": 690
+    },
+    {
+     "direccion": "115 96 STREET",
+     "clase": "R4",
+     "plantas": 8.0,
+     "anio": 1988,
+     "x": -301,
+     "y": 588
+    },
+    {
+     "direccion": "423 95 STREET",
+     "clase": "RM",
+     "plantas": 3.0,
+     "anio": 1991,
+     "x": 307,
+     "y": 518
+    },
+    {
+     "direccion": "9729 4 AVENUE",
+     "clase": "RM",
+     "plantas": 3.0,
+     "anio": 1985,
+     "x": 148,
+     "y": 345
+    },
+    {
+     "direccion": "447 95 STREET",
+     "clase": "R3",
+     "plantas": 0.0,
+     "anio": 2001,
+     "x": 360,
+     "y": 493
+    },
+    {
+     "direccion": "9718 FT HAMILTON PARKWAY",
+     "clase": "R3",
+     "plantas": 3.0,
+     "anio": 2003,
+     "x": 257,
+     "y": 318
+    },
+    {
+     "direccion": "401 95TH STREET",
+     "clase": "RM",
+     "plantas": 7.0,
+     "anio": 2018,
+     "x": 298,
+     "y": 546
+    },
+    {
+     "direccion": "411 99 STREET",
+     "clase": "RM",
+     "plantas": 4.0,
+     "anio": 2008,
+     "x": 115,
+     "y": 267
+    },
+    {
+     "direccion": "9921 4 AVENUE",
+     "clase": "RM",
+     "plantas": 6.0,
+     "anio": 1987,
+     "x": 71,
+     "y": 223
+    },
+    {
+     "direccion": "433 101 STREET",
+     "clase": "R3",
+     "plantas": 3.0,
+     "anio": 1992,
+     "x": 64,
+     "y": 85
+    },
+    {
+     "direccion": "240 BATTERY AVENUE",
+     "clase": "A5",
+     "plantas": 2.0,
+     "anio": 2008,
+     "x": 655,
+     "y": 335
+    },
+    {
+     "direccion": "284 DAHLGREN PLACE",
+     "clase": "C0",
+     "plantas": 3.0,
+     "anio": 2003,
+     "x": 540,
+     "y": 286
+    },
+    {
+     "direccion": "286 DAHLGREN PLACE",
+     "clase": "C0",
+     "plantas": 3.0,
+     "anio": 2003,
+     "x": 537,
+     "y": 279
+    },
+    {
+     "direccion": "10031 4 AVENUE",
+     "clase": "O7",
+     "plantas": 2.0,
+     "anio": 1985,
+     "x": -1,
+     "y": 124
+    },
+    {
+     "direccion": "436 97 STREET",
+     "clase": "Z9",
+     "plantas": 0.0,
+     "anio": 2008,
+     "x": 227,
+     "y": 357
+    },
+    {
+     "direccion": "415 99 STREET",
+     "clase": "B1",
+     "plantas": 2.0,
+     "anio": 2024,
+     "x": 122,
+     "y": 263
+    },
+    {
+     "direccion": "552 94 STREET",
+     "clase": "B9",
+     "plantas": 3.0,
+     "anio": 1993,
+     "x": 398,
+     "y": 525
+    },
+    {
+     "direccion": "435 100 STREET",
+     "clase": "B1",
+     "plantas": 2.0,
+     "anio": 2020,
+     "x": 126,
+     "y": 170
+    },
+    {
+     "direccion": "10015 4 AVENUE",
+     "clase": "D4",
+     "plantas": 6.0,
+     "anio": 1985,
+     "x": 35,
+     "y": 127
+    },
+    {
+     "direccion": "423 99 STREET",
+     "clase": "A1",
+     "plantas": 0.0,
+     "anio": 2025,
+     "x": 145,
+     "y": 248
+    },
+    {
+     "direccion": "153 97 STREET",
+     "clase": "C0",
+     "plantas": 3.0,
+     "anio": 2002,
+     "x": -196,
+     "y": 550
+    },
+    {
+     "direccion": "149 97 STREET",
+     "clase": "C0",
+     "plantas": 3.0,
+     "anio": 2002,
+     "x": -204,
+     "y": 546
+    },
+    {
+     "direccion": "222 97 STREET",
+     "clase": "A5",
+     "plantas": 3.0,
+     "anio": 1987,
+     "x": -75,
+     "y": 549
+    },
+    {
+     "direccion": "224 97 STREET",
+     "clase": "A5",
+     "plantas": 3.0,
+     "anio": 1986,
+     "x": -69,
+     "y": 547
+    },
+    {
+     "direccion": "173 MARINE AVENUE",
+     "clase": "A5",
+     "plantas": 3.0,
+     "anio": 1986,
+     "x": -82,
+     "y": 540
+    },
+    {
+     "direccion": "175 MARINE AVENUE",
+     "clase": "A5",
+     "plantas": 3.0,
+     "anio": 1986,
+     "x": -83,
+     "y": 535
+    },
+    {
+     "direccion": "116 97 STREET",
+     "clase": "C0",
+     "plantas": 2.0,
+     "anio": 1993,
+     "x": -261,
+     "y": 465
+    },
+    {
+     "direccion": "118 97 STREET",
+     "clase": "C0",
+     "plantas": 3.0,
+     "anio": 1993,
+     "x": -256,
+     "y": 468
+    },
+    {
+     "direccion": "177 MARINE AVENUE",
+     "clase": "A5",
+     "plantas": 3.0,
+     "anio": 1986,
+     "x": -79,
+     "y": 530
+    },
+    {
+     "direccion": "120 97 STREET",
+     "clase": "C0",
+     "plantas": 3.0,
+     "anio": 1993,
+     "x": -250,
+     "y": 471
+    },
+    {
+     "direccion": "363 97 STREET",
+     "clase": "A5",
+     "plantas": 2.0,
+     "anio": 2016,
+     "x": 134,
+     "y": 465
+    },
+    {
+     "direccion": "9900 4 AVENUE",
+     "clase": "K7",
+     "plantas": 1.0,
+     "anio": 2008,
+     "x": 30,
+     "y": 267
+    },
+    {
+     "direccion": "10116 4 AVENUE",
+     "clase": "C6",
+     "plantas": 3.0,
+     "anio": 1983,
+     "x": -75,
+     "y": 123
+    },
+    {
+     "direccion": "9967 SHORE ROAD",
+     "clase": "C6",
+     "plantas": 3.0,
+     "anio": 1983,
+     "x": -133,
+     "y": 159
+    },
+    {
+     "direccion": "9814 4 AVENUE",
+     "clase": "K1",
+     "plantas": 1.0,
+     "anio": 2002,
+     "x": 71,
+     "y": 333
+    },
+    {
+     "direccion": "312 97TH STREET",
+     "clase": "RM",
+     "plantas": 6.0,
+     "anio": 2019,
+     "x": -7,
+     "y": 504
+    },
+    {
+     "direccion": "123A 97 STREET",
+     "clase": "R3",
+     "plantas": 3.0,
+     "anio": 2000,
+     "x": -266,
+     "y": 517
+    },
+    {
+     "direccion": "327 101 STREET",
+     "clase": "R3",
+     "plantas": 3.0,
+     "anio": 2006,
+     "x": -76,
+     "y": 214
+    },
+    {
+     "direccion": "9907 3 AVENUE",
+     "clase": "R4",
+     "plantas": 6.0,
+     "anio": 2013,
+     "x": -77,
+     "y": 326
+    },
+    {
+     "direccion": "336 99 STREET",
+     "clase": "RM",
+     "plantas": 4.0,
+     "anio": 1983,
+     "x": -18,
+     "y": 297
+    },
+    {
+     "direccion": "10002 4 AVENUE",
+     "clase": "R4",
+     "plantas": 6.0,
+     "anio": 2008,
+     "x": -9,
+     "y": 209
+    },
+    {
+     "direccion": "9935 SHORE ROAD",
+     "clase": "R4",
+     "plantas": 8.0,
+     "anio": 2004,
+     "x": -200,
+     "y": 251
+    },
+    {
+     "direccion": "9917 SHORE ROAD",
+     "clase": "RD",
+     "plantas": 9.0,
+     "anio": 2006,
+     "x": -201,
+     "y": 270
+    },
+    {
+     "direccion": "9964 3RD AVENUE",
+     "clase": "R4",
+     "plantas": 8.0,
+     "anio": 2021,
+     "x": -173,
+     "y": 254
+    },
+    {
+     "direccion": "9956 3RD AVENUE",
+     "clase": "RD",
+     "plantas": 8.0,
+     "anio": 2020,
+     "x": -164,
+     "y": 273
+    },
+    {
+     "direccion": "302 101 STREET",
+     "clase": "C6",
+     "plantas": 3.0,
+     "anio": 1983,
+     "x": -106,
+     "y": 180
+    },
+    {
+     "direccion": "361 97 STREET",
+     "clase": "A5",
+     "plantas": 2.0,
+     "anio": 2016,
+     "x": 127,
+     "y": 469
+    },
+    {
+     "direccion": "9326 4 AVENUE",
+     "clase": "G8",
+     "plantas": 1.0,
+     "anio": 2003,
+     "x": 237,
+     "y": 677
+    },
+    {
+     "direccion": "125 95 STREET",
+     "clase": "C1",
+     "plantas": 3.0,
+     "anio": 2002,
+     "x": -304,
+     "y": 674
+    },
+    {
+     "direccion": "9453 RIDGE BOULEVARD",
+     "clase": "C6",
+     "plantas": 3.0,
+     "anio": 1981,
+     "x": -283,
+     "y": 719
+    },
+    {
+     "direccion": "378 93 STREET",
+     "clase": "D7",
+     "plantas": 6.0,
+     "anio": 2003,
+     "x": 237,
+     "y": 735
+    },
+    {
+     "direccion": "347 94 STREET",
+     "clase": "A5",
+     "plantas": 3.0,
+     "anio": 2005,
+     "x": 162,
+     "y": 716
+    },
+    {
+     "direccion": "126 GATLING PLACE",
+     "clase": "C1",
+     "plantas": 3.0,
+     "anio": 2008,
+     "x": 638,
+     "y": 716
+    },
+    {
+     "direccion": "171 GELSTON AVENUE",
+     "clase": "C1",
+     "plantas": 3.0,
+     "anio": 2004,
+     "x": 462,
+     "y": 674
+    }
+   ],
+   "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+   "seguro": true,
+   "nota": "año de PLUTO; en el solar había otra cosa: mirar foto1996/1984/1976"
+  },
+  "singulares": {
+   "iglesia_san_juan": {
+    "valor": "St. John's Episcopal Church, 9818 Fort Hamilton Pkwy (esquina calle 99). Edificio de 1890 estilo Arts and Crafts: bajo, de tipo casita, basamento de piedra rústica, muros de tejuela de madera, tejado de pizarra inclinado, carpinterías en rojo, blanco y oro; rectoría de 1910 al lado; campana antigua en el césped delantero. Enfrente, el viaducto de la autopista",
+    "color": [
+     120,
+     110,
+     95
+    ],
+    "fuente": "https://www.brownstoner.com/architecture/building-of-the-day-9818-ft-hamilton-parkway/ ; https://hdc.org/wp-content/uploads/2013/03/Bay-Ridge-Walking-Tour.pdf",
+    "seguro": true,
+    "color_trim": [
+     150,
+     40,
+     35
+    ],
+    "x_y_PLUTO": [
+     205,
+     209
+    ],
+    "nota_color": "color de muros por confirmar con foto"
+   },
+   "fuerte_historico": {
+    "valor": "fuerte de casamatas de granito gris (1825-1831): planta trapezoidal, dos niveles de cañones (casamatas y barbeta), foso seco, entrada por el frente del mar; desde 1938 es el Club de Oficiales. En foto: muro de sillería de granito pardo-gris con troneras y ventanas de arco de ladrillo, encima cuerpos añadidos de ladrillo rojo oscuro con chimeneas y barandilla blanca, toldo en la entrada, cañón de bronce verde sobre pedestal de piedra en el césped",
+    "color": [
+     130,
+     118,
+     106
+    ],
+    "fuente": "https://en.wikipedia.org/wiki/Fort_Hamilton ; https://www.hmdb.org/m.asp?m=21622",
+    "seguro": true,
+    "foto": "referencia\\20"
+   },
+   "caponera": {
+    "valor": "caponera (1829) separada delante de la puerta del fuerte, granito con troneras; en 1980 ya alberga el Harbor Defense Museum (abierto ese año según algunas fuentes)",
+    "color": [
+     140,
+     138,
+     130
+    ],
+    "fuente": "https://en.wikipedia.org/wiki/Fort_Hamilton",
+    "seguro": false
+   },
+   "base_militar": {
+    "valor": "Fort Hamilton: edificios de ladrillo rojo de 2-3 plantas, pabellones blancos, césped, mástil y valla de tela metálica o hierro; año/plantas en PLUTO (clase Y4, 9275 Fort Hamilton Pkwy)",
+    "color": [
+     145,
+     75,
+     55
+    ],
+    "fuente": null,
+    "seguro": false
+   },
+   "hospital_veteranos": {
+    "valor": "VA Hospital Brooklyn, 800 Poly Place: bloque principal de ladrillo de 1950-53, unas 16 plantas en el cuerpo central (PLUTO da 6 para el lote, no fiarse); queda en x=540 y=-124",
+    "color": [
+     175,
+     125,
+     95
+    ],
+    "fuente": null,
+    "seguro": false,
+    "x_y_PLUTO": [
+     540,
+     -124
+    ]
+   },
+   "poly_prep": {
+    "valor": "Poly Prep Country Day School, 9216 7th Ave: edificio de 1917 de ladrillo rojo de estilo georgiano con piedra blanca; queda al este, fuera o en el borde de la zona",
+    "color": [
+     150,
+     70,
+     55
+    ],
+    "fuente": null,
+    "seguro": false
+   },
+   "st_patrick": {
+    "valor": "iglesia y colegio católicos de St. Patrick, 4ª Avenida y calle 95 (9501-9515 4 Av); colegio de 1958",
+    "color": [
+     170,
+     140,
+     105
+    ],
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true,
+    "x_y_PLUTO": [
+     263,
+     444
+    ]
+   },
+   "pisos_altos_shore_road": {
+    "valor": "fila de bloques de 6 plantas (1935-1961) frente al Shore Road Park: 9425, 9437, 9511, 9601, 9701, 9747, 9801, 9901-9937",
+    "color": [
+     170,
+     115,
+     85
+    ],
+    "fuente": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+    "seguro": true
+   },
+   "185_marine_avenue": {
+    "valor": "bloque de 1927 con torreón como un faro que mira a The Narrows, ladrillo muy variado con remates en punta",
+    "color": [
+     150,
+     85,
+     60
+    ],
+    "fuente": "https://forgotten-ny.com/2010/09/third-avenue-brooklyn-part-1/",
+    "seguro": true,
+    "x_y_PLUTO": [
+     -61,
+     499
+    ]
+   }
+  },
+  "instalaciones_deportivas": {
+   "valor": "campos de béisbol, pistas de balonmano/frontón de hormigón, canastas y campo de juego en Shore Road Park y en la base: posición y forma según foto1996 y parques.geojson; vallas de tela metálica de 3 m galvanizada o verde",
+   "color": [
+    120,
+    125,
+    125
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "locales_de_epoca": {
+   "valor": "pequeño comercio: barbería (p. ej. 'Dominick the Barber', 3ª Av junto a la calle 97), funeraria McLaughlin (3ª Av y 97), banco en 3ª Av y 92 con anuncio pintado, deli/candy store, pizzería, bar irlandés, farmacia, tintorería. Las dos primeras vienen de fotos de Forgotten NY sin fecha 1980: confirmar",
+   "fuente": "https://forgotten-ny.com/2010/09/third-avenue-brooklyn-part-1/",
+   "seguro": false
+  }
+ },
+ "ambiente": {
+  "luz": {
+   "valor": "27-10-1980, tarde. Horario: el 26-10-1980 terminó el horario de verano, así que es EST (UTC-5). A las 15:00 EST el sol está a unos 26 grados de altura, acimut ~220 (suroeste); a las 16:00, ~16 grados, acimut ~233; puesta hacia las 16:58",
+   "color_sol": [
+    255,
+    214,
+    165
+   ],
+   "color_cielo": [
+    120,
+    165,
+    215
+   ],
+   "fuente": "cálculo astronómico aproximado para 40,61 N 74,03 O",
+   "seguro": true,
+   "nota": "tiempo de ese día sin fuente: cielo despejado es una elección"
+  },
+  "vegetacion": {
+   "valor": "hoja de otoño a finales de octubre en Nueva York: plátanos amarillo-pardo (la especie de calle dominante según arboles1995), robles pardo-rojizos, arces rojo/naranja, ginkgo amarillo; mucha hoja aún en el árbol y algo en el suelo y alcorques; césped verde apagado",
+   "colores": [
+    [
+     185,
+     140,
+     50
+    ],
+    [
+     140,
+     85,
+     40
+    ],
+    [
+     170,
+     60,
+     35
+    ],
+    [
+     215,
+     180,
+     40
+    ],
+    [
+     95,
+     115,
+     55
+    ]
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "agua": {
+   "valor": "The Narrows: agua salobre verde-gris turbia, con oleaje corto y estelas; a contraluz del suroeste con reflejo dorado",
+   "color": [
+    75,
+    95,
+    90
+   ],
+   "fuente": "fotos Documerica 1973-74 en referencia",
+   "seguro": false
+  },
+  "barcos": {
+   "valor": "remolcadores (casco negro o rojo, superestructura blanca o crema), gabarras, petroleros y portacontenedores entrando o fondeados en el fondeadero de Gravesend; algún yate. El ferry de Staten Island no pasa por The Narrows (queda en la bahía superior)",
+   "medidas": {
+    "remolcador_largo_m": 30,
+    "petrolero_largo_m": 180,
+    "portacontenedores_largo_m": 200
+   },
+   "fuente": null,
+   "seguro": false
+  },
+  "autopista_y_parkway": {
+   "valor": "Belt (Shore) Parkway pegado a la orilla con barandilla y farolas; paseo marítimo (Shore Road promenade) con barandilla metálica sobre muro de escollera y bancos de listones de madera verde con patas de hormigón (tipo World's Fair)",
+   "color_bancos": [
+    55,
+    85,
+    60
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "anuncios": {
+   "valor": "campaña presidencial (elecciones 4-11-1980: Reagan, Carter, Anderson) y senado de Nueva York (D'Amato, Holtzman, Javits): carteles en escaparates y postes; vallas y rótulos de Coca-Cola, Marlboro, loterías NY, Schaefer. No inventar rótulos de comercios concretos sin foto",
+   "fuente": "https://en.wikipedia.org/wiki/1980_United_States_presidential_election_in_New_York",
+   "seguro": false
+  },
+  "rehenes": {
+   "valor": "crisis de los rehenes en Irán en curso: lazos amarillos en árboles y puertas y banderas en casas (más visibles hacia enero de 1981; en octubre de 1980 ya había)",
+   "color": [
+    240,
+    205,
+    30
+   ],
+   "fuente": null,
+   "seguro": false
+  },
+  "matriculas": "ver vehiculos.matriculas"
+ },
+ "parque": {
+  "limites": {
+   "valor": "John Paul Jones Park ('Cannonball Park'): entre Shore Road, 4ª Avenida, calle 101 y Fort Hamilton Parkway; 5,32 acres = 2,15 ha. Nombre desde 1969",
+   "fuente": "https://www.nycgovparks.org/parks/john-paul-jones-park/history",
+   "seguro": true
+  },
+  "canon_rodman": {
+   "valor": "cañón Rodman de 20 pulgadas de ánima, fundido en 1864 en Fort Pitt (Pittsburgh), de hierro pintado de negro, sobre apoyos, con balas de 20 in apiladas alrededor. Peso ~116.000 lb (52,6 t). Parques lo llama por error 'Parrott'",
+   "medidas": {
+    "anima_m": 0.508,
+    "largo_total_m": 6.17,
+    "diametro_mayor_culata_m": 1.63,
+    "diametro_boca_m": 0.86,
+    "bala_diametro_m": 0.5
+   },
+   "color": [
+    22,
+    22,
+    22
+   ],
+   "fuente": "https://www.nycgovparks.org/parks/john-paul-jones-park/history ; https://en.wikipedia.org/wiki/John_Paul_Jones_Park",
+   "seguro": false,
+   "nota": "ánima, fecha y peso seguros; largo y diámetros de la ficha técnica del Rodman de 20 in (243,5 x 64 x 34 pulgadas) de memoria: comprobar con las fotos y con referencia\\; forma de la base según foto",
+   "forma": "tubo negro liso en forma de botella sobre cureña fija de hierro negro de planta alargada con costados trapezoidales inclinados; muñones con tapa redonda; delante y detrás balas negras en filas y montones sobre el césped",
+   "foto": "referencia\\43, 44"
+  },
+  "obelisco_dover_patrol": {
+   "valor": "obelisco de granito de Westerly de 75 ft, diseño de Sir Aston Webb, erigido en 1931, trasladado aquí en 1961; remate piramidal de cobre según Wikipedia; en el centro de una plaza. Inscripción al frente a la Dover Patrol, lateral derecho a las fuerzas navales de EE. UU., detrás la fecha en un nicho cuadrado",
+   "medidas": {
+    "alto_m": 22.86
+   },
+   "color": [
+    196,
+    190,
+    178
+   ],
+   "color_remate": [
+    90,
+    140,
+    120
+   ],
+   "fuente": "https://www.nycgovparks.org/parks/john-paul-jones-park/highlights/19748",
+   "seguro": true,
+   "nota": "planta de la base y ahusado: medir en fotos; limpiado en 2018, en 1980 más oscuro y manchado",
+   "forma": "base muy ancha escalonada (3-4 cuerpos, con contrafuertes laterales y un nicho rectangular), fuste cuadrado que se estrecha, hiladas de sillares marcadas, punta piramidal; granito gris claro; alrededor, pavimento y verja baja negra",
+   "foto": "referencia\\41, 47"
+  },
+  "mastil_1980": {
+   "valor": "mástil de 70 ft rehecho a partir del palo del destructor USS Daniel (DE-335), con vergas para TRES banderas, inaugurado el 27-10-1980 (el día del juego); al pie, placa de bronce sobre base de piedra y hormigón: 'IN HONOR OF / JOHN PAUL JONES / FATHER OF THE U.S. NAVY / THIS FLAGPOLE HAS BEEN REFABRICATED FROM THE MAST OF THE U.S.S. DANIEL NO. 335 BY LT. ALTON DOUGLAS AND THE CREW OF THE U.S.S. SEATTLE A.O.E.3 ... ERECTED OCTOBER 27, 1980'",
+   "medidas": {
+    "alto_m": 21.34
+   },
+   "color": [
+    232,
+    234,
+    232
+   ],
+   "materiales": "acero pintado, piedra, bronce, hormigón",
+   "fuente": "https://www.nycgovparks.org/parks/john-paul-jones-park/monuments/824",
+   "seguro": true,
+   "nota": "color del palo y forma de vergas: ver foto",
+   "forma": "palo blanco delgado con una verga horizontal a unos 3/4 de altura y mastelero encima (tres banderas); en la base, macizo de arbustos/conífera con verja baja (vegetación actual, en 1980 recién plantada); placa de piedra gris enrasada en el suelo",
+   "foto": "referencia\\47, 42"
+  },
+  "roca_revolucion": {
+   "valor": "placa de bronce en un bloque errático de granito, de 1916 (Daughters of the American Revolution): primera resistencia a los británicos en Nueva York, agosto de 1776",
+   "medidas": {
+    "alto_m": 1.6,
+    "ancho_m": 1.8
+   },
+   "color": [
+    130,
+    122,
+    112
+   ],
+   "fuente": "https://www.nycgovparks.org/parks/john-paul-jones-park/history",
+   "seguro": true,
+   "nota": "medidas estimadas"
+  },
+  "bancos": {
+   "valor": "bancos de listones de madera (marrón o verde) con patas curvas de fundición negra; en 1969/1980 también listones sobre hormigón",
+   "medidas": {
+    "largo_m": 2.4,
+    "alto_asiento_m": 0.45,
+    "alto_respaldo_m": 0.85
+   },
+   "color": [
+    50,
+    80,
+    55
+   ],
+   "fuente": "referencia\\16, 43",
+   "seguro": false
+  },
+  "vallas": {
+   "valor": "verja baja de barrotes de hierro negro en el perímetro y protecciones de aros en los parterres",
+   "medidas": {
+    "alto_m": 1.1
+   },
+   "color": [
+    25,
+    25,
+    25
+   ],
+   "fuente": "referencia\\04, 18, 25",
+   "seguro": true
+  },
+  "pavimentos_sendas": {
+   "valor": "sendas curvas de adoquín hexagonal gris con bordillo; en la ladera de Shore Road sendas de losas rectangulares de hormigón. Trazado según senderos.geojson y foto1996",
+   "medidas": {
+    "hexagono_lado_m": 0.2
+   },
+   "color": [
+    105,
+    105,
+    102
+   ],
+   "fuente": "referencia\\47, 04, 18",
+   "seguro": true
+  },
+  "fuentes": {
+   "valor": "bebedero de fundición o granito; no hay fuente monumental documentada",
+   "fuente": null,
+   "seguro": false
+  },
+  "farolas_parque": {
+   "valor": "farol negro de parque sobre poste fino con linterna en lo alto",
+   "medidas": {
+    "alto_m": 3.8
+   },
+   "color": [
+    30,
+    32,
+    30
+   ],
+   "fuente": "referencia\\04 (1969), 47",
+   "seguro": true
+  }
+ }
+}

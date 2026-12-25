@@ -1,0 +1,20 @@
+{
+ "glb": "D:\\dev\\verrazano-1980_dl\\objaverse\\glb\\1fae2b50fbe14d2c98296a2560a38399.glb",
+ "lado": 2048,
+ "materiales": {
+  "RootNode": {
+   "clase": "x"
+  },
+  "Material_33": {
+   "clase": "P",
+   "lado": 2048,
+   "u": 0.0,
+   "v": 0.0,
+   "s": 1.0,
+   "repite": null
+  },
+  "Material_34": {
+   "clase": "v"
+  }
+ }
+}

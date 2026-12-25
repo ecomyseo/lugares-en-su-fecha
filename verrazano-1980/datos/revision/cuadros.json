@@ -1,0 +1,152 @@
+[
+ {
+  "id": "B1",
+  "x0": -100,
+  "y0": 50,
+  "x1": -50,
+  "y1": 100,
+  "parte_en_el_parque": 0.04,
+  "estado": "sin prueba",
+  "nota": "El aviso de la web tapa casi todo el cuadro en la única captura de 1980 que hay en disco."
+ },
+ {
+  "id": "B2",
+  "x0": -50,
+  "y0": 50,
+  "x1": 0,
+  "y1": 100,
+  "parte_en_el_parque": 0.83,
+  "estado": "sin prueba",
+  "nota": "El aviso de la web tapa casi todo el cuadro en la única captura de 1980 que hay en disco."
+ },
+ {
+  "id": "B3",
+  "x0": 0,
+  "y0": 50,
+  "x1": 50,
+  "y1": 100,
+  "parte_en_el_parque": 0.44,
+  "estado": "sin prueba",
+  "nota": "El aviso de la web tapa casi todo el cuadro en la única captura de 1980 que hay en disco."
+ },
+ {
+  "id": "C1",
+  "x0": -100,
+  "y0": 0,
+  "x1": -50,
+  "y1": 50,
+  "parte_en_el_parque": 0.52,
+  "estado": "comparado",
+  "nota": "La marca de agua tapa la esquina oeste; el resto casa con los árboles leídos."
+ },
+ {
+  "id": "C2",
+  "x0": -50,
+  "y0": 0,
+  "x1": 0,
+  "y1": 50,
+  "parte_en_el_parque": 1.0,
+  "estado": "comparado",
+  "nota": "Copas y sendas casan dentro del error de encaje (3 a 5 m)."
+ },
+ {
+  "id": "C3",
+  "x0": 0,
+  "y0": 0,
+  "x1": 50,
+  "y1": 50,
+  "parte_en_el_parque": 1.0,
+  "estado": "comparado",
+  "nota": "Sin el macizo redondo (solo sale en 1996). La mancha oscura de 1980 no se sabe qué es."
+ },
+ {
+  "id": "C4",
+  "x0": 50,
+  "y0": 0,
+  "x1": 100,
+  "y1": 50,
+  "parte_en_el_parque": 0.79,
+  "estado": "comparado",
+  "nota": "Casa dentro del error de encaje."
+ },
+ {
+  "id": "C5",
+  "x0": 100,
+  "y0": 0,
+  "x1": 150,
+  "y1": 50,
+  "parte_en_el_parque": 0.05,
+  "estado": "comparado",
+  "nota": "Casi todo fuera del parque; la marca de agua tapa la mitad."
+ },
+ {
+  "id": "D1",
+  "x0": -100,
+  "y0": -50,
+  "x1": -50,
+  "y1": 0,
+  "parte_en_el_parque": 0.79,
+  "estado": "comparado",
+  "nota": "Los árboles A1 a A5 caen sobre las copas de la aérea."
+ },
+ {
+  "id": "D2",
+  "x0": -50,
+  "y0": -50,
+  "x1": 0,
+  "y1": 0,
+  "parte_en_el_parque": 1.0,
+  "estado": "comparado",
+  "nota": "La senda curva casa dentro del error de encaje."
+ },
+ {
+  "id": "D3",
+  "x0": 0,
+  "y0": -50,
+  "x1": 50,
+  "y1": 0,
+  "parte_en_el_parque": 0.98,
+  "estado": "comparado",
+  "nota": "La franja fina de césped entre los dos pavimentos del sur no se puede confirmar en 1980 (sombra)."
+ },
+ {
+  "id": "D4",
+  "x0": 50,
+  "y0": -50,
+  "x1": 100,
+  "y1": 0,
+  "parte_en_el_parque": 0.57,
+  "estado": "comparado",
+  "nota": "La sombra del viaducto tapa el borde sur."
+ },
+ {
+  "id": "E1",
+  "x0": -100,
+  "y0": -100,
+  "x1": -50,
+  "y1": -50,
+  "parte_en_el_parque": 0.7,
+  "estado": "comparado",
+  "nota": "Viaducto y su sombra tapan el sur."
+ },
+ {
+  "id": "E2",
+  "x0": -50,
+  "y0": -100,
+  "x1": 0,
+  "y1": -50,
+  "parte_en_el_parque": 0.52,
+  "estado": "comparado",
+  "nota": "Casi todo bajo la sombra del viaducto."
+ },
+ {
+  "id": "E3",
+  "x0": 0,
+  "y0": -100,
+  "x1": 50,
+  "y1": -50,
+  "parte_en_el_parque": 0.1,
+  "estado": "sin prueba",
+  "nota": "Todo bajo el viaducto y su sombra."
+ }
+]
