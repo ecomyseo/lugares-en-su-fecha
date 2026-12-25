@@ -1,0 +1,36 @@
+{
+ "nombre": "central_park",
+ "salida": "D:/dev/central-park-1981/salida",
+ "web": "D:/dev/central-park-1981/web",
+ "centro": [45, -50, 17.6],
+ "sol": {"azimut": 222.4, "altura": 26.3},
+ "_sol": "azimut de cuadrícula (223,07 geográfico); el norte de las coordenadas es el de UTM",
+ "exposicion": 1.1,
+ "niebla_densidad": 0.00016,
+ "niebla_altura": 220,
+ "foco": [45, -50],
+ "radio_detalle": 90,
+ "radio_arboles": 330,
+ "radio_obra": 320,
+ "piezas": {"bethesda": "bethesda_", "arcos": "arco_", "suelo": "suelo_(verde|firme|roca|obra|escaleras|muro|bloque|agua)", "arboles": "^(?!hierba|hojarasca)"},
+ "rejillas": [
+  {"nombre": "cerca", "desde": [-30, -150, 16.4], "hasta": [120, 12, 32], "paso": [2, 2, 1.5]},
+  {"nombre": "zona", "desde": [-260, -370, 14], "hasta": [350, 270, 54], "paso": [8, 8, 4]}
+ ],
+ "muestras": {"cerca": 192, "zona": 96},
+ "vistas": {
+  "plaza": [18, -64, 25.2, 50, -30, 18, 72],
+  "arcada": [29.3, -103.7, 19.28, 42, -52, 18.5, 78],
+  "mall": [13, -138, 25.2, 36, -75, 21, 65]
+ },
+ "puntos": {
+  "plaza al sol": [60, -40, 18.9, "arriba"],
+  "plaza junto a la fuente": [48, -31, 19, "arriba"],
+  "boca de la arcada": [33.5, -83.5, 19.2, "arriba"],
+  "centro de la arcada": [30.7, -94.5, 19.2, "arriba"],
+  "bajo el olmo del Mall": [-0.8, -168, 24.9, "arriba"],
+  "The Mall al raso": [10, -160, 24.9, "arriba"],
+  "terraza de arriba": [14, -127, 24.9, "arriba"],
+  "orilla del lago": [48, -5, 18.8, "arriba"]
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "motor-web",
+  "private": true,
+  "type": "module",
+  "scripts": { "vendor": "node vendor/copiar.mjs" },
+  "dependencies": { "three": "0.188.0" }
+}
