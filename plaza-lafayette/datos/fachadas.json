@@ -1,0 +1,344 @@
+{
+ "fotos": {
+  "c24": {
+   "titulo": "Hale Boggs Federal Complex (55151939454).jpg",
+   "autor": "ajay_suresh",
+   "licencia": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hale_Boggs_Federal_Complex_(55151939454).jpg"
+  },
+  "c27": {
+   "titulo": "Poydras Center, New Orleans, February 2026.jpg",
+   "autor": "ajay_suresh",
+   "licencia": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Poydras_Center,_New_Orleans,_February_2026.jpg"
+  },
+  "c28": {
+   "titulo": "Gallier Hall, New Orleans 01.jpg",
+   "autor": "Ktkvtsh",
+   "licencia": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gallier_Hall,_New_Orleans_01.jpg"
+  },
+  "c31": {
+   "titulo": "John Minor Wisdom U.S. Courthouse 01.jpg",
+   "autor": "Ktkvtsh",
+   "licencia": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:John_Minor_Wisdom_U.S._Courthouse_01.jpg"
+  },
+  "c44": {
+   "titulo": "John Minor Wisdom U.S. Courthouse.jpg",
+   "autor": "Ktkvtsh",
+   "licencia": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:John_Minor_Wisdom_U.S._Courthouse.jpg"
+  },
+  "c51": {
+   "titulo": "Soule College Building, Lafayette Square, New Orleans 01.jpg",
+   "autor": "Ktkvtsh",
+   "licencia": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Soule_College_Building,_Lafayette_Square,_New_Orleans_01.jpg"
+  },
+  "c53": {
+   "titulo": "Soule College Building, Lafayette Square, New Orleans 05.jpg",
+   "autor": "Ktkvtsh",
+   "licencia": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Soule_College_Building,_Lafayette_Square,_New_Orleans_05.jpg"
+  }
+ },
+ "texturas": {
+  "fachada_soule_este": {
+   "foto": "c51",
+   "cuad": [
+    [
+     322,
+     347
+    ],
+    [
+     1594,
+     347
+    ],
+    [
+     1832,
+     2166
+    ],
+    [
+     110,
+     2166
+    ]
+   ],
+   "tam": [
+    1024,
+    1216
+   ],
+   "espejo": 0.494
+  },
+  "fachada_soule_norte": {
+   "foto": "c53",
+   "cuad": [
+    [
+     1000,
+     80
+    ],
+    [
+     1665,
+     718
+    ],
+    [
+     1748,
+     1318
+    ],
+    [
+     1012,
+     1397
+    ]
+   ],
+   "tam": [
+    2048,
+    1056
+   ],
+   "parches": [
+    [
+     0.392,
+     0.526,
+     0.52,
+     0.715,
+     -0.129
+    ],
+    [
+     0.526,
+     0.578,
+     0.52,
+     0.715,
+     0.128
+    ]
+   ],
+   "reflejos": [
+    [
+     0.466,
+     0.527,
+     0.715,
+     1.0,
+     0.54
+    ]
+   ],
+   "puertas": [
+    [
+     0.519,
+     0.562,
+     0.775,
+     0.975
+    ]
+   ]
+  },
+  "fachada_corte_oeste": {
+   "foto": "c44",
+   "cuad": [
+    [
+     505,
+     90
+    ],
+    [
+     1668,
+     690
+    ],
+    [
+     1750,
+     1110
+    ],
+    [
+     378,
+     1150
+    ]
+   ],
+   "tam": [
+    2048,
+    712
+   ]
+  },
+  "fachada_corte_norte": {
+   "foto": "c31",
+   "cuad": [
+    [
+     10,
+     668
+    ],
+    [
+     800,
+     105
+    ],
+    [
+     776,
+     1058
+    ],
+    [
+     10,
+     992
+    ]
+   ],
+   "tam": [
+    2048,
+    512
+   ],
+   "mosaico": [
+    [
+     0.89,
+     1.0,
+     1
+    ],
+    [
+     0.52,
+     0.69,
+     0
+    ],
+    [
+     0.52,
+     0.69,
+     0
+    ],
+    [
+     0.52,
+     0.69,
+     0
+    ],
+    [
+     0.52,
+     0.69,
+     0
+    ],
+    [
+     0.52,
+     0.69,
+     0
+    ],
+    [
+     0.86,
+     1.0,
+     0
+    ]
+   ]
+  },
+  "fachada_hale_oeste": {
+   "foto": "c24",
+   "cuad": [
+    [
+     431,
+     530
+    ],
+    [
+     857,
+     216
+    ],
+    [
+     857,
+     875
+    ],
+    [
+     431,
+     950
+    ]
+   ],
+   "tam": [
+    1024,
+    940
+   ]
+  },
+  "fachada_hale_sur": {
+   "foto": "c24",
+   "cuad": [
+    [
+     861,
+     217
+    ],
+    [
+     1098,
+     430
+    ],
+    [
+     1098,
+     905
+    ],
+    [
+     861,
+     875
+    ]
+   ],
+   "tam": [
+    512,
+    940
+   ]
+  },
+  "fachada_poydras": {
+   "foto": "c27",
+   "cuad": [
+    [
+     204,
+     156
+    ],
+    [
+     1755,
+     156
+    ],
+    [
+     1755,
+     1318
+    ],
+    [
+     204,
+     1318
+    ]
+   ],
+   "tam": [
+    1536,
+    1152
+   ]
+  },
+  "fachada_gallier_fronton": {
+   "foto": "c28",
+   "cuad": [
+    [
+     398,
+     90
+    ],
+    [
+     1502,
+     90
+    ],
+    [
+     1470,
+     456
+    ],
+    [
+     430,
+     456
+    ]
+   ],
+   "tam": [
+    1536,
+    512
+   ]
+  },
+  "fachada_gallier_puerta": {
+   "foto": "c28",
+   "cuad": [
+    [
+     874,
+     668
+    ],
+    [
+     1016,
+     668
+    ],
+    [
+     1012,
+     1090
+    ],
+    [
+     878,
+     1090
+    ]
+   ],
+   "tam": [
+    256,
+    768
+   ]
+  }
+ }
+}

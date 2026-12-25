@@ -1,0 +1,37 @@
+Fotografías usadas como textura de las fachadas (Wikimedia Commons).
+Se han recortado, rectificado en perspectiva y retocado (farolas y huecos tapados).
+
+Hale Boggs Federal Complex (55151939454).jpg
+  Autor: ajay_suresh. Licencia: CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Hale_Boggs_Federal_Complex_(55151939454).jpg
+  Usada en: fachada_hale_oeste, fachada_hale_sur
+
+Poydras Center, New Orleans, February 2026.jpg
+  Autor: ajay_suresh. Licencia: CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Poydras_Center,_New_Orleans,_February_2026.jpg
+  Usada en: fachada_poydras
+
+Gallier Hall, New Orleans 01.jpg
+  Autor: Ktkvtsh. Licencia: CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Gallier_Hall,_New_Orleans_01.jpg
+  Usada en: fachada_gallier_fronton, fachada_gallier_puerta
+
+John Minor Wisdom U.S. Courthouse 01.jpg
+  Autor: Ktkvtsh. Licencia: CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:John_Minor_Wisdom_U.S._Courthouse_01.jpg
+  Usada en: fachada_corte_norte
+
+John Minor Wisdom U.S. Courthouse.jpg
+  Autor: Ktkvtsh. Licencia: CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:John_Minor_Wisdom_U.S._Courthouse.jpg
+  Usada en: fachada_corte_oeste
+
+Soule College Building, Lafayette Square, New Orleans 01.jpg
+  Autor: Ktkvtsh. Licencia: CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Soule_College_Building,_Lafayette_Square,_New_Orleans_01.jpg
+  Usada en: fachada_soule_este
+
+Soule College Building, Lafayette Square, New Orleans 05.jpg
+  Autor: Ktkvtsh. Licencia: CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Soule_College_Building,_Lafayette_Square,_New_Orleans_05.jpg
+  Usada en: fachada_soule_norte
