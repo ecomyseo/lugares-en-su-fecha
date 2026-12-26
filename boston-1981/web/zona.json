@@ -1,0 +1,503 @@
+{
+ "nombre": "Boston 1981: North End",
+ "desvio": 0.0,
+ "centro": [
+  0.0,
+  -250.0,
+  0.0
+ ],
+ "radios": {
+  "detalle": 3000,
+  "medio": 4000
+ },
+ "sol": {
+  "azimut": 259.3,
+  "altura": 46.0,
+  "azimut_cuadricula": 259.3,
+  "momento_utc": "1981-07-04T20:00:00Z"
+ },
+ "inicio": [
+  91,
+  -545,
+  6.66
+ ],
+ "limite": [
+  [
+   -600,
+   -880
+  ],
+  [
+   600,
+   -880
+  ],
+  [
+   600,
+   200
+  ],
+  [
+   -600,
+   200
+  ]
+ ],
+ "vistas": [
+  {
+   "nombre": "salida",
+   "titulo": "La casa de Paul Revere, en North Square",
+   "pos": [
+    91,
+    -545,
+    8.31
+   ],
+   "mira": [
+    77,
+    -543,
+    10.6
+   ],
+   "fov": 44.5,
+   "fov_h": 72
+  },
+  {
+   "nombre": "plaza",
+   "titulo": "North Square, los frentes del este",
+   "pos": [
+    88,
+    -542.5,
+    8.33
+   ],
+   "mira": [
+    104,
+    -552,
+    12.7
+   ],
+   "fov": 46.7,
+   "fov_h": 75
+  },
+  {
+   "nombre": "campo",
+   "titulo": "El campo Puopolo desde el plato",
+   "pos": [
+    33,
+    -61,
+    6.11
+   ],
+   "mira": [
+    -30,
+    -20,
+    9.32
+   ],
+   "fov": 49.0,
+   "fov_h": 78
+  },
+  {
+   "nombre": "barco",
+   "titulo": "El USS Constitution empavesado, desde la orilla del campo",
+   "pos": [
+    -40,
+    28,
+    4.73
+   ],
+   "mira": [
+    -159,
+    424,
+    18
+   ],
+   "fov": 29.4,
+   "fov_h": 50
+  },
+  {
+   "nombre": "focos",
+   "titulo": "El campo con sus focos",
+   "pos": [
+    -60,
+    5,
+    5.31
+   ],
+   "mira": [
+    10,
+    -60,
+    16.49
+   ],
+   "fov": 46.7,
+   "fov_h": 75
+  },
+  {
+   "nombre": "old_north",
+   "titulo": "Old North Church",
+   "pos": [
+    -40,
+    -232,
+    12.25
+   ],
+   "mira": [
+    1,
+    -247,
+    30.17
+   ],
+   "fov": 63.1,
+   "fov_h": 95
+  },
+  {
+   "nombre": "mall",
+   "titulo": "Paul Revere Mall y la estatua",
+   "pos": [
+    122,
+    -345,
+    8.11
+   ],
+   "mira": [
+    100,
+    -330,
+    10.5
+   ],
+   "fov": 44.5,
+   "fov_h": 72
+  },
+  {
+   "nombre": "copps",
+   "titulo": "Copp's Hill Burying Ground",
+   "pos": [
+    -122,
+    -78,
+    10.98
+   ],
+   "mira": [
+    -160,
+    -100,
+    10.16
+   ],
+   "fov": 44.5,
+   "fov_h": 72
+  },
+  {
+   "nombre": "cenital",
+   "titulo": "El North End a vista de pájaro",
+   "pos": [
+    0,
+    -330,
+    625.83
+   ],
+   "mira": [
+    0,
+    -329,
+    5.81
+   ],
+   "fov": 37.3,
+   "fov_h": 62
+  }
+ ],
+ "recorridos": [],
+ "solidos": [],
+ "fabrica": {
+  "radios": {
+   "*": 99999
+  },
+  "fuera": [],
+  "niveles": {
+   "suelo/": [
+    110,
+    320
+   ],
+   "arboles/": [
+    28,
+    90
+   ]
+  },
+  "cortes": [
+   70,
+   220
+  ],
+  "celdas": [
+   200,
+   200,
+   360
+  ],
+  "radio_min": {
+   "90": 1.0,
+   "240": 5
+  },
+  "distancia_max": {
+   "arboles/mata": 90,
+   "historicos/lapida": 160
+  },
+  "tope_objeto": 14000,
+  "alcance_por_radio": 240,
+  "colision": {
+   "paso": 0.6,
+   "capas": 2
+  },
+  "instanciar": [
+   "arboles/",
+   "vehiculos/",
+   "mobiliario/",
+   "historicos/lapida"
+  ],
+  "suelo": [
+   "suelo/suelo_14_20",
+   "suelo/suelo_14_21",
+   "suelo/suelo_14_22",
+   "suelo/suelo_14_23",
+   "suelo/suelo_14_24",
+   "suelo/suelo_14_25",
+   "suelo/suelo_15_20",
+   "suelo/suelo_15_21",
+   "suelo/suelo_15_22",
+   "suelo/suelo_15_23",
+   "suelo/suelo_15_24",
+   "suelo/suelo_15_25",
+   "suelo/suelo_16_20",
+   "suelo/suelo_16_21",
+   "suelo/suelo_16_22",
+   "suelo/suelo_16_23",
+   "suelo/suelo_16_24",
+   "suelo/suelo_16_25",
+   "suelo/suelo_17_16",
+   "suelo/suelo_17_17",
+   "suelo/suelo_17_18",
+   "suelo/suelo_17_19",
+   "suelo/suelo_17_20",
+   "suelo/suelo_17_21",
+   "suelo/suelo_17_22",
+   "suelo/suelo_17_23",
+   "suelo/suelo_17_24",
+   "suelo/suelo_17_25",
+   "suelo/suelo_18_16",
+   "suelo/suelo_18_17",
+   "suelo/suelo_18_18",
+   "suelo/suelo_18_19",
+   "suelo/suelo_18_20",
+   "suelo/suelo_18_21",
+   "suelo/suelo_18_22",
+   "suelo/suelo_18_23",
+   "suelo/suelo_18_24",
+   "suelo/suelo_18_25",
+   "suelo/suelo_19_16",
+   "suelo/suelo_19_17",
+   "suelo/suelo_19_18",
+   "suelo/suelo_19_19",
+   "suelo/suelo_19_20",
+   "suelo/suelo_19_21",
+   "suelo/suelo_19_22",
+   "suelo/suelo_19_23",
+   "suelo/suelo_19_24",
+   "suelo/suelo_19_25",
+   "suelo/suelo_20_16",
+   "suelo/suelo_20_17",
+   "suelo/suelo_20_18",
+   "suelo/suelo_20_19",
+   "suelo/suelo_20_20",
+   "suelo/suelo_20_21",
+   "suelo/suelo_20_22",
+   "suelo/suelo_20_23",
+   "suelo/suelo_20_24",
+   "suelo/suelo_20_25",
+   "suelo/suelo_21_16",
+   "suelo/suelo_21_17",
+   "suelo/suelo_21_18",
+   "suelo/suelo_21_19",
+   "suelo/suelo_21_20",
+   "suelo/suelo_21_21",
+   "suelo/suelo_21_22",
+   "suelo/suelo_21_23",
+   "suelo/suelo_21_24",
+   "suelo/suelo_21_25",
+   "suelo/suelo_22_16",
+   "suelo/suelo_22_17",
+   "suelo/suelo_22_18",
+   "suelo/suelo_22_19",
+   "suelo/suelo_22_20",
+   "suelo/suelo_22_21",
+   "suelo/suelo_22_22",
+   "suelo/suelo_22_23",
+   "suelo/suelo_22_24",
+   "suelo/suelo_22_25",
+   "suelo/suelo_23_16",
+   "suelo/suelo_23_17",
+   "suelo/suelo_23_18",
+   "suelo/suelo_23_19",
+   "suelo/suelo_23_20",
+   "suelo/suelo_23_21",
+   "suelo/suelo_23_22",
+   "suelo/suelo_23_23",
+   "suelo/suelo_23_24",
+   "suelo/suelo_23_25",
+   "suelo/suelo_24_16",
+   "suelo/suelo_24_17",
+   "suelo/suelo_24_18",
+   "suelo/suelo_24_19",
+   "suelo/suelo_24_20",
+   "suelo/suelo_24_21",
+   "suelo/suelo_24_22",
+   "suelo/suelo_24_23",
+   "suelo/suelo_24_24",
+   "suelo/suelo_24_25",
+   "suelo/suelo_25_16",
+   "suelo/suelo_25_17",
+   "suelo/suelo_25_18",
+   "suelo/suelo_25_19",
+   "suelo/suelo_25_20",
+   "suelo/suelo_25_21",
+   "suelo/suelo_25_22",
+   "suelo/suelo_25_23",
+   "suelo/suelo_25_24",
+   "suelo/suelo_25_25",
+   "campo/puopolo",
+   "campo/cuadro",
+   "campo/langone",
+   "campo/bochas",
+   "campo/orilla",
+   "historicos/north_square",
+   "historicos/paul_revere_mall",
+   "historicos/copps_hill",
+   "historicos/copps_terrace",
+   "historicos/rachel_revere_square"
+  ],
+  "alturas": {
+   "medio": 900,
+   "paso": 2,
+   "mallas": [
+    "suelo/suelo_14_20",
+    "suelo/suelo_14_21",
+    "suelo/suelo_14_22",
+    "suelo/suelo_14_23",
+    "suelo/suelo_14_24",
+    "suelo/suelo_14_25",
+    "suelo/suelo_15_20",
+    "suelo/suelo_15_21",
+    "suelo/suelo_15_22",
+    "suelo/suelo_15_23",
+    "suelo/suelo_15_24",
+    "suelo/suelo_15_25",
+    "suelo/suelo_16_20",
+    "suelo/suelo_16_21",
+    "suelo/suelo_16_22",
+    "suelo/suelo_16_23",
+    "suelo/suelo_16_24",
+    "suelo/suelo_16_25",
+    "suelo/suelo_17_16",
+    "suelo/suelo_17_17",
+    "suelo/suelo_17_18",
+    "suelo/suelo_17_19",
+    "suelo/suelo_17_20",
+    "suelo/suelo_17_21",
+    "suelo/suelo_17_22",
+    "suelo/suelo_17_23",
+    "suelo/suelo_17_24",
+    "suelo/suelo_17_25",
+    "suelo/suelo_18_16",
+    "suelo/suelo_18_17",
+    "suelo/suelo_18_18",
+    "suelo/suelo_18_19",
+    "suelo/suelo_18_20",
+    "suelo/suelo_18_21",
+    "suelo/suelo_18_22",
+    "suelo/suelo_18_23",
+    "suelo/suelo_18_24",
+    "suelo/suelo_18_25",
+    "suelo/suelo_19_16",
+    "suelo/suelo_19_17",
+    "suelo/suelo_19_18",
+    "suelo/suelo_19_19",
+    "suelo/suelo_19_20",
+    "suelo/suelo_19_21",
+    "suelo/suelo_19_22",
+    "suelo/suelo_19_23",
+    "suelo/suelo_19_24",
+    "suelo/suelo_19_25",
+    "suelo/suelo_20_16",
+    "suelo/suelo_20_17",
+    "suelo/suelo_20_18",
+    "suelo/suelo_20_19",
+    "suelo/suelo_20_20",
+    "suelo/suelo_20_21",
+    "suelo/suelo_20_22",
+    "suelo/suelo_20_23",
+    "suelo/suelo_20_24",
+    "suelo/suelo_20_25",
+    "suelo/suelo_21_16",
+    "suelo/suelo_21_17",
+    "suelo/suelo_21_18",
+    "suelo/suelo_21_19",
+    "suelo/suelo_21_20",
+    "suelo/suelo_21_21",
+    "suelo/suelo_21_22",
+    "suelo/suelo_21_23",
+    "suelo/suelo_21_24",
+    "suelo/suelo_21_25",
+    "suelo/suelo_22_16",
+    "suelo/suelo_22_17",
+    "suelo/suelo_22_18",
+    "suelo/suelo_22_19",
+    "suelo/suelo_22_20",
+    "suelo/suelo_22_21",
+    "suelo/suelo_22_22",
+    "suelo/suelo_22_23",
+    "suelo/suelo_22_24",
+    "suelo/suelo_22_25",
+    "suelo/suelo_23_16",
+    "suelo/suelo_23_17",
+    "suelo/suelo_23_18",
+    "suelo/suelo_23_19",
+    "suelo/suelo_23_20",
+    "suelo/suelo_23_21",
+    "suelo/suelo_23_22",
+    "suelo/suelo_23_23",
+    "suelo/suelo_23_24",
+    "suelo/suelo_23_25",
+    "suelo/suelo_24_16",
+    "suelo/suelo_24_17",
+    "suelo/suelo_24_18",
+    "suelo/suelo_24_19",
+    "suelo/suelo_24_20",
+    "suelo/suelo_24_21",
+    "suelo/suelo_24_22",
+    "suelo/suelo_24_23",
+    "suelo/suelo_24_24",
+    "suelo/suelo_24_25",
+    "suelo/suelo_25_16",
+    "suelo/suelo_25_17",
+    "suelo/suelo_25_18",
+    "suelo/suelo_25_19",
+    "suelo/suelo_25_20",
+    "suelo/suelo_25_21",
+    "suelo/suelo_25_22",
+    "suelo/suelo_25_23",
+    "suelo/suelo_25_24",
+    "suelo/suelo_25_25",
+    "campo/puopolo",
+    "campo/cuadro",
+    "campo/langone",
+    "campo/bochas",
+    "campo/orilla",
+    "historicos/north_square",
+    "historicos/paul_revere_mall",
+    "historicos/copps_hill",
+    "historicos/copps_terrace",
+    "historicos/rachel_revere_square"
+   ]
+  },
+  "troncos": {
+   "mallas": [
+    "arboles/"
+   ],
+   "radio": 0.3,
+   "alto_min": 3
+  },
+  "vetos": [],
+  "rampas": [],
+  "recortes": [],
+  "matas": [
+   "mata_cerca_a",
+   "mata_cerca_b",
+   "mata_lejos_a",
+   "mata_lejos_b"
+  ],
+  "texel": {
+   "min": 0.0024,
+   "por_metro": 0.0016,
+   "lado_sin_uso": 256,
+   "normal_suelo": 0.6,
+   "rugosidad": 0.5
+  },
+  "rejillas_alfa": {}
+ }
+}

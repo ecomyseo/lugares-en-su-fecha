@@ -1,0 +1,14 @@
+{
+ "north_rotulos": {
+  "tipo": "opaco",
+  "color": "tex/north_rotulos.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.6,
+   0.55,
+   0.48
+  ],
+  "rugosidad_v": 0.6
+ }
+}

@@ -15,6 +15,7 @@ import numpy as np
 R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'tools'))
 from lamina import base  # noqa: E402
+import suelo_1981  # noqa: E402
 
 ANCHO = {'primary': 11, 'secondary': 10, 'tertiary': 10, 'residential': 8, 'unclassified': 8, 'service': 6, 'primary_link': 7, 'secondary_link': 7}
 
@@ -63,7 +64,10 @@ def pintar(t, calco, clases, px, linea, X0, Y1, E):
         if f < (.62 if g['highway'] == 'service' else .4):
             no += 1
             continue
-        linea(calles, q, ANCHO[g['highway']])
+        v = np.r_[False, suelo_1981.calle_1983(d['id'], q), False]
+        for a, b in np.flatnonzero(v[1:] != v[:-1]).reshape(-1, 2):       # tramos seguidos que sí van
+            if b - a > 1:
+                linea(calles, q[a:b], ANCHO[g['highway']])
         hechas.append({'osm': d['id'], 'nombre': g.get('name'), 'clase': g['highway'], 'firme_1995': round(float(f), 2)})
     n0 = np.isin(t, HIERBAS) & (libre > 0)
     c = (calles > 0) & n0 & (casas == 0)
@@ -75,6 +79,10 @@ def pintar(t, calco, clases, px, linea, X0, Y1, E):
     sub = cv2.morphologyEx(cv2.morphologyEx(sub, cv2.MORPH_CLOSE, el(5)), cv2.MORPH_OPEN, el(8))
     m = cv2.resize(sub, (W, HH), interpolation=cv2.INTER_NEAREST)
     m[(libre == 0) | (calles > 0) | (casas > 0)] = 0
+    fuera = np.zeros((HH, W), np.uint8)
+    for q in suelo_1981.QUITAR_FIRME:
+        cv2.fillPoly(fuera, [px(q)], 1, cv2.LINE_8, 4)
+    m[cv2.dilate(fuera, el(5 * E)) > 0] = 0
     m = cv2.morphologyEx(m, cv2.MORPH_OPEN, el(12))
     luz = base(X0, X1, Y0, Y1, 1).mean(2)
     zonas = []

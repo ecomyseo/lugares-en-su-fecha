@@ -1,0 +1,39 @@
+{
+ "arb_corteza": {
+  "tipo": "opaco",
+  "color": "tex/corteza.png",
+  "normal": "tex/corteza_n.png",
+  "rugosidad": "tex/corteza_r.png",
+  "metal": 0.0
+ },
+ "arb_hoja": {
+  "tipo": "hoja",
+  "color": "tex/hojas.png",
+  "rugosidad": 0.72,
+  "metal": 0.0,
+  "variacion": 0.3,
+  "normal": "tex/hojas_n.png"
+ },
+ "arb_hoja2": {
+  "tipo": "hoja",
+  "color": "tex/hojas2.png",
+  "rugosidad": 0.72,
+  "metal": 0.0,
+  "variacion": 0.3,
+  "normal": "tex/hojas2_n.png"
+ },
+ "arb_lejos": {
+  "tipo": "hoja",
+  "color": "tex/lejos.png",
+  "rugosidad": 0.9,
+  "metal": 0.0,
+  "variacion": 0.3
+ },
+ "arb_lejos2": {
+  "tipo": "hoja",
+  "color": "tex/lejos2.png",
+  "rugosidad": 0.9,
+  "metal": 0.0,
+  "variacion": 0.3
+ }
+}

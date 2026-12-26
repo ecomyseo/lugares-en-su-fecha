@@ -41,6 +41,7 @@ ap.add_argument("--mundo", action="store_true")
 ap.add_argument("--arcilla", action="store_true")
 ap.add_argument("--suelo", action="store_true")
 ap.add_argument("--blend")
+ap.add_argument("--vistas", help="json {imagen: [x,y,z, x,y,z]} en metros del juego: carga una vez y pinta todas")
 ar = ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
 
 EJE = json.loads((RAIZ / "datos" / "eje.json").read_text(encoding="utf-8"))
@@ -100,6 +101,8 @@ def material(ranura):
             print("SIN MATERIAL", ranura)
         return m
     d, tipo = f["_dir"], f.get("tipo", "opaco")
+    if tipo == "suelo" and "color" not in f and "a" in f:          # césped del motor: sus capas están en plaza/tex
+        f = dict(f, color=str(SAL / "plaza" / "tex" / (f["a"] + ".png")))
     tinte = f.get("tinte", [1, 1, 1])
     vc = N.new("ShaderNodeVertexColor")
     vc.layer_name = "Color"
@@ -328,5 +331,14 @@ r.image_settings.quality = 92
 r.filepath = str(Path(ar.salida).resolve())
 if ar.blend:
     bpy.ops.wm.save_as_mainfile(filepath=str(Path(ar.blend).resolve()))
-bpy.ops.render.render(write_still=True)
-print("HECHO", r.filepath)
+if ar.vistas:
+    r.use_persistent_data = True
+    for fin, v in json.loads(Path(ar.vistas).read_text(encoding="utf-8")).items():
+        cam.location = Vector(v[:3])
+        cam.rotation_euler = (Vector(v[3:]) - Vector(v[:3])).to_track_quat("-Z", "Y").to_euler()
+        r.filepath = str(Path(fin).resolve())
+        bpy.ops.render.render(write_still=True)
+        print("HECHO", r.filepath, flush=True)
+else:
+    bpy.ops.render.render(write_still=True)
+    print("HECHO", r.filepath)

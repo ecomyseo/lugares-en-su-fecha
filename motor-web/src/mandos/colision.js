@@ -1,7 +1,7 @@
 // Por dónde se anda: la rejilla de pisos que escribe «fabrica» (colision.json dice el formato; consulta.mjs la referencia).
 // Ya viene sin obstáculos, sin agua, dentro del límite y con medio cuerpo de margen: basta con consultar un punto.
 // Hacia fuera todo es relativo a centro, ejes del juego (z arriba).
-const BAJADA = 0.6;
+const BAJADA = 0.6, EPS = 1e-6;
 
 export function dentro(pol, x, y) {
   let d = false;
@@ -37,8 +37,8 @@ export class Colision {
 
   // el piso bajo los pies viniendo de z: se sube un escalón y se baja como mucho BAJADA (de la terraza no se tira nadie)
   suelo(x, y, z) {
-    const h = this.bajo(x, y, z + this.escalon);
-    return h !== null && h >= z - BAJADA ? h : null;
+    const h = this.bajo(x, y, z + this.escalon + EPS);
+    return h !== null && h >= z - BAJADA - EPS ? h : null;
   }
 
   // avanza (dx, dy); si de frente no se puede, prueba cada vez más de lado: así se resbala por muros en cualquier ángulo
@@ -47,7 +47,10 @@ export class Colision {
       const c = Math.cos(g * Math.PI / 12), s = Math.sin(g * Math.PI / 12);
       for (const l of g ? [1, -1] : [1]) {
         const nx = x + (dx * c - dy * s * l) * c, ny = y + (dy * c + dx * s * l) * c, h = this.suelo(nx, ny, z);
-        if (h !== null) return [nx, ny, h];
+        if (h === null) continue;
+        // Ni siquiera en diagonal se puede cruzar la unión de dos obstáculos.
+        if (nx !== x && ny !== y && this.suelo(nx, y, z) === null && this.suelo(x, ny, z) === null) continue;
+        return [nx, ny, h];
       }
     }
     return null;

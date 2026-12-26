@@ -1958,29 +1958,7 @@
     0.08
    ]
   },
-  "suelo_agua_golf_norte": {
-   "lods": 3,
-   "colision": "ninguna",
-   "sombra": false,
-   "distancia_max": 0,
-   "pantallas": [
-    1.0,
-    0.25,
-    0.08
-   ]
-  },
-  "suelo_agua_golf_central": {
-   "lods": 3,
-   "colision": "ninguna",
-   "sombra": false,
-   "distancia_max": 0,
-   "pantallas": [
-    1.0,
-    0.25,
-    0.08
-   ]
-  },
-  "suelo_agua_golf_sur": {
+  "suelo_agua_golf_media_luna": {
    "lods": 3,
    "colision": "ninguna",
    "sombra": false,
@@ -3634,8 +3612,8 @@
   ],
   "suelo_agua_lago": [
    [
-    -7.817,
-    -452.598,
+    -12.229,
+    -455.886,
     0.0,
     0.0,
     1.0
@@ -3650,28 +3628,10 @@
     1.0
    ]
   ],
-  "suelo_agua_golf_norte": [
+  "suelo_agua_golf_media_luna": [
    [
-    381.438,
-    -724.145,
-    0.0,
-    0.0,
-    1.0
-   ]
-  ],
-  "suelo_agua_golf_central": [
-   [
-    436.738,
-    -792.37,
-    0.0,
-    0.0,
-    1.0
-   ]
-  ],
-  "suelo_agua_golf_sur": [
-   [
-    390.384,
-    -808.226,
+    462.0,
+    -801.0,
     0.0,
     0.0,
     1.0

@@ -1,0 +1,13 @@
+{
+ "nombre": "Washington Square",
+ "centro": [40.73085, -73.99745],
+ "radio": 200,
+ "fecha": "1986-06-14",
+ "hora": "15:00",
+ "zona_horaria": "America/New_York",
+ "margen": {"antes": 5, "despues": 10},
+ "carpeta": "../obras/washington_square_1986",
+ "pruebas": [
+  {"id": "bin:1088400", "construido": "1892", "fuente": "Arco de Washington Square: el año 2013 del catastro no es el de la obra (start_date de OpenStreetMap, way 248166269)"}
+ ]
+}

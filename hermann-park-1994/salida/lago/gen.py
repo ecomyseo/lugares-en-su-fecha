@@ -1,14 +1,12 @@
-"""Lo construido alrededor del lago McGovern (octubre de 1981, antes de la remodelación), la orilla de tierra del estanque largo y el obelisco de los pioneros.
+"""Todo lo construido alrededor del lago McGovern (finales de 1994), la orilla de tierra del estanque largo y el obelisco de los pioneros.
 
     python -X utf8 salida/lago/gen.py [malla ...]        sin nombres, todo (orilla.json se rehace siempre)
 
-La lámina de agua y el terreno NO son de esta pieza. El paramento del lado del agua cae exactamente sobre el contorno de datos/lago_1981.json, punto a punto.
+La lámina de agua y el terreno NO son de esta pieza. El paramento del lado del agua cae exactamente sobre el contorno de datos/lago_1995.json, punto a punto.
 """
 import json
 import math
-import shutil
 import sys
-import tempfile
 from pathlib import Path
 
 import cv2
@@ -26,7 +24,7 @@ AQUI = R / "salida" / "lago"
 (AQUI / "tex").mkdir(parents=True, exist_ok=True)
 AGUAS = json.loads((R / "datos/suelo/aguas.json").read_text(encoding="utf-8"))
 NIVEL = AGUAS["lago"]["nivel"]
-ELE = json.loads((R / "datos/lago_1981.json").read_text(encoding="utf-8"))["elementos"]
+ELE = json.loads((R / "datos/lago_1995.json").read_text(encoding="utf-8"))["elementos"]
 INV = {e["id"]: e for e in json.loads((R / "datos/investigacion/lago.json").read_text(encoding="utf-8"))}
 V = np.array([0, 0, 1.0])
 azar = np.random.default_rng(11)
@@ -43,6 +41,12 @@ def antihorario(p):
 
 LAGO = antihorario(local(ELE["lago_mcgovern"]["puntos"]))
 LARGO_ = antihorario(local(ELE["estanque_largo"]["puntos"]))
+MURO = local(INV["muro_orilla_lago"]["linea"])
+PASEO = local(INV["paseo_muelle_este"]["linea"])
+MUELLE = local(INV["muelle_pesca_oeste"]["poligono"])
+TERRAZA = local(INV["terraza_norte_lago"]["linea"])
+
+
 def normales(P, sigma=0.0):
     """Normal hacia tierra en cada punto de un contorno cerrado antihorario."""
     d = np.roll(P, -1, 0) - np.roll(P, 1, 0)
@@ -70,16 +74,39 @@ def coronacion(P, nivel, lo, hi):
 N_ = len(LAGO)
 NOR = normales(LAGO)
 NS = normales(LAGO, 2.0)
-SUR = (LAGO[:, 1] < -537) & (LAGO[:, 0] > -45) & (LAGO[:, 0] < 55)     # borde sur, el del paseo recto de la aérea de 1981
-ZC = np.where(SUR, coronacion(LAGO, NIVEL, .4, .6), coronacion(LAGO, NIVEL, .1, .35))
-# el terreno se rehace siguiendo orilla.json: si la cota volviera a salir del terreno, subiría en cada vuelta.
-# Por eso manda la ya publicada de este estado (borrar orilla.json para recalcularla desde cero).
+ZC = coronacion(LAGO, NIVEL, .45, .95)
+# el terreno se rehace siguiendo orilla.json: si la cota volviera a salir del terreno, subiría unos 4 cm en cada vuelta.
+# Por eso manda la ya publicada (borrar orilla.json para recalcularla desde cero).
 if (AQUI / "orilla.json").exists():
-    _j = json.loads((AQUI / "orilla.json").read_text(encoding="utf-8"))
-    if _j.get("estado") == "1981":
-        _ant = np.array(_j["contorno_lago"])
-        _d = np.linalg.norm(LAGO[:, None] - _ant[None, :, :2], axis=2)
-        ZC = np.where(_d.min(1) < 3.0, _ant[_d.argmin(1), 2], ZC)
+    _ant = np.array(json.loads((AQUI / "orilla.json").read_text(encoding="utf-8"))["contorno_lago"])
+    _d = np.linalg.norm(LAGO[:, None] - _ant[None, :, :2], axis=2)
+    ZC = np.where(_d.min(1) < 3.0, _ant[_d.argmin(1), 2], ZC)
+# borde sur: muelles rectangulares. Ahí las normales son las de inglete, para que las esquinas salgan vivas
+SUR = (LAGO[:, 1] < -535) & (LAGO[:, 0] > -25) & (LAGO[:, 0] < 36.5)
+_e = np.roll(LAGO, -1, 0) - LAGO
+_b = np.column_stack([_e[:, 1], -_e[:, 0]]) / np.linalg.norm(_e, axis=1, keepdims=True)
+_a = np.roll(_b, 1, 0)
+_co = (_a * _b).sum(1)
+INGLETE = (_a + _b) / np.maximum(1 + _co, .3)[:, None]
+ESQUINA = SUR & (_co < .7)
+NM = np.where(SUR[:, None], INGLETE, NS)
+FORMAL = np.array([(p[1] < -520 and -46 < p[0] < 70) or dist_linea(p, PASEO) < 4.5 or dist_linea(p, np.vstack([MUELLE, MUELLE[:1]])) < 3.5 or dist_linea(p, MURO) < 3.5 for p in LAGO])
+
+
+def tramos(mascara):
+    """Tramos seguidos (índices) donde la máscara es cierta, en un contorno cerrado."""
+    n = len(mascara)
+    ini = int(np.nonzero(~mascara)[0][0])
+    out, a = [], []
+    for k in range(n + 1):
+        i = (ini + k) % n
+        if mascara[i] and k < n:
+            a.append(i)
+        elif a:
+            if len(a) > 1:
+                out.append(a)
+            a = []
+    return out
 
 
 # ------------------------------------------------------------------ materiales
@@ -144,27 +171,142 @@ def juntas(m, P, z, nr, idx):
 
 
 def orilla_lago():
-    """Orilla natural de tierra; solo el borde sur lleva canto de hormigón (supuesto: en la aérea se ve el paseo, no el canto)."""
-    paso = 90                                             # ~90 m por malla
-    for k, ini in enumerate(range(0, N_, paso)):
-        idx = [j % N_ for j in range(ini, min(ini + paso, N_) + 1)]
+    m_por = {}
+    paso = 36                                             # ~90 m por malla
+    cortes = [c + 1 if ESQUINA[c] else c for c in range(0, N_, paso)] + [N_]
+    for k, (ini, fin) in enumerate(zip(cortes[:-1], cortes[1:])):
+        idx = [j % N_ for j in range(ini, fin + 1)]
         m = pz.malla(f"orilla_{k:02d}")
-        for a, b in zip(idx[:-1], idx[1:]):
-            P, z = LAGO[[a, b]], ZC[[a, b]]
-            if SUR[a] and SUR[b]:
-                with m.en(0, 1):
-                    franja(m, P, z, ALBARDILLA_L, "c_hormigon", HORM)
+        P, z = LAGO[idx], ZC[idx]
+        with m.en(0, 1):
+            franja(m, P, z, ALBARDILLA_L, "c_hormigon", HORM)
+        with m.en(2):
+            franja(m, P, z, [(.42, -.3), (.42, 0), (-.05, 0), (-.05, -.13)], "c_hormigon", HORM)
+        paramento(m, P, z, NIVEL, False)
+        juntas(m, LAGO, ZC, NOR, idx[:-1])
+        for j, i in enumerate(idx[:-1]):                  # manchas y desconchones: variación paño a paño
+            if azar.random() < .35:
+                a, b = LAGO[i], LAGO[(i + 1) % N_]
+                t0, t1 = azar.uniform(.1, .4), azar.uniform(.5, .95)
+                d = -NOR[i] * .002
+                with m.en(0):
+                    p0, p1 = a + (b - a) * t0 + d, a + (b - a) * t1 + d
+                    alto = azar.uniform(.08, .22)
+                    m.cuad([[[*p1, NIVEL + .09], [*p0, NIVEL + .09], [*p0, NIVEL + .09 + alto * .6], [*p1, NIVEL + .09 + alto]]], "c_hormigon", "#8b8775")
+        m_por[k] = m
+    return m_por
+
+
+def marco_orilla(i, z):
+    """Marco en un punto de la orilla: a = a lo largo, c = hacia el agua."""
+    n = NOR[i % N_]
+    f = Marco((*LAGO[i % N_], z), (n[1], -n[0]))
+    if f.n[:2] @ n > 0:
+        f = Marco(f.o, -f.u)
+    return f
+
+
+def muro_formal():
+    """Pilastras, paños con cerco, desagües, barandilla y antepechos macizos de los tramos sur, este y muelle oeste.
+
+    Cada tramo se parte por las esquinas de los muelles: ninguna pieza las cruza.
+    """
+    for k, idx in enumerate(tramos(FORMAL)):
+        P, z, n = LAGO[idx], ZC[idx], NM[idx]
+        m = pz.malla(f"muro_{k:02d}")
+        s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))]
+        cortes = [0] + [j for j in range(1, len(idx) - 1) if ESQUINA[idx[j]]] + [len(idx) - 1]
+        lados = list(zip(cortes[:-1], cortes[1:]))
+
+        def en(t, fuera=0.0, alto=0.0):
+            t = np.clip(t, 0, s[-1])
+            return np.array([np.interp(t, s, P[:, 0] + n[:, 0] * fuera), np.interp(t, s, P[:, 1] + n[:, 1] * fuera), np.interp(t, s, z) + alto])
+
+        F = .2
+        macizo_n = 0
+        for i0, i1 in lados:
+            a_, b_ = s[i0], s[i1]
+            p0, p1 = P[i0], P[i1]
+            # qué lado es: frente de muelle, costado con escalera (poniente de cada muelle) o fondo de entrante que llega a ella
+            frente = ESQUINA[idx[i0]] and ESQUINA[idx[i1]] and abs(p0[1] - p1[1]) < .2 and p0[1] > -541
+            costado = ESQUINA[idx[i0]] and ESQUINA[idx[i1]] and abs(p0[0] - p1[0]) < .2 and p1[1] > p0[1] + 1 and p0[0] < 30
+            llega = ESQUINA[idx[i1]] and p1[1] < -541 and abs(p0[1] - p1[1]) < .8 and p1[0] < 30
+
+            def marco_en(t):
+                q0, q1 = en(max(t - .3, a_)), en(min(t + .3, b_))
+                return Marco(en(t), (q1 - q0)[:2])              # la tierra queda a la derecha: f.n mira a tierra
+            if not costado and b_ - a_ > 1.2:
+                pil = np.linspace(a_ + .3, b_ - .3, max(2, int(round((b_ - a_) / 4.8)) + 1))
+                for t in pil:
+                    f = marco_en(t)                             # c negativa: hacia el agua
+                    bajo = NIVEL - 1.3 - f.o[2]
+                    m.caja(f, -.24, .24, bajo, -.135, -.13, .02, "c_hormigon", varia("#b0ab9f", .05, azar), sin=("abajo",), bisel=.012)
+                    with m.en(0):
+                        m.caja(f, -.27, .27, -.2, -.135, -.15, .02, "c_hormigon", "#bbb6aa", sin=(), bisel=.01)
+                for t0, t1 in zip(pil[:-1], pil[1:]):
+                    f = marco_en((t0 + t1) / 2)
+                    w = (t1 - t0) / 2 - .4
+                    if w > .5:
+                        alto = -(f.o[2] - NIVEL) + .12
+                        with m.en(0, 1):
+                            for c0, c1, d0, d1 in ((-w, w, -.24, -.21), (-w, w, alto, alto + .03), (-w, -w + .03, alto, -.21), (w - .03, w, alto, -.21)):
+                                m.caja(f, c0, c1, d0, d1, -.028, .0, "c_hormigon", "#b8b3a7", sin=())
+                        with m.en(0):
+                            c = f.p(0, NIVEL + .16 - f.o[2], 0)
+                            m.barras([c + f.n * .0], [c - f.n * .03], .17, "c_hormigon", "#8d897c", 12)
+                            m.barras([c - f.n * .028], [c - f.n * .032], .11, "c_negro", "#0c0c0b", 12)
+                            m.cuad([f.p([-.05, .05, .08, -.08][::-1], [NIVEL - f.o[2], NIVEL - f.o[2], NIVEL + .1 - f.o[2], NIVEL + .1 - f.o[2]][::-1], -.003)], "c_hormigon", "#5e5646")
+            if costado:
+                escalones(m, p0, p1, float(z[i0]))
+            # barandilla a 25 cm del borde; antepechos macizos en los cantos de los muelles y cada tantos vanos
+            t_ini, t_fin = a_ + (.1 if i0 == 0 else 0), b_ - (.1 if i1 == len(idx) - 1 else 0)
+            postes = np.linspace(t_ini, t_fin, max(2, int(round((t_fin - t_ini) / 1.9)) + 1))
+            for j, t in enumerate(postes):
+                if j == 0 and i0:
+                    continue                                    # el poste de la esquina ya lo puso el lado anterior
+                m.barras([en(t, F)], [en(t, F, 1.08)], .06, "c_pintura", BARANDA, 8)
+                with m.en(0):
+                    m.barras([en(t, F)], [en(t, F, .02)], .13, "c_pintura", "#b9bab4", 8)
+                    m.barras([en(t, F, 1.08)], [en(t, F, 1.10)], .045, "c_pintura", BARANDA, 8)
+            vanos = len(postes) - 1
+            for j, (t0, t1) in enumerate(zip(postes[:-1], postes[1:])):
+                if llega and j == vanos - 1:
+                    continue                                    # paso a la escalera
+                a, b = en(t0, F), en(t1, F)
+                macizo_n += 1
+                if (frente and j in (0, vanos - 1)) or (not SUR[idx[i0]] and macizo_n % 9 == 1):
+                    g = Marco(a, (b - a)[:2])
+                    lon = float(np.linalg.norm((b - a)[:2]))
+                    m.caja(g, .05, lon - .05, .04, 1.02, -.07, .07, "c_hormigon", "#cfccc2", sin=(), bisel=.02)
+                    m.caja(g, .02, lon - .02, 1.02, 1.08, -.09, .09, "c_hormigon", "#d9d6cc", sin=(), bisel=.015)
+                    continue
+                for h, d in ((1.05, .055), (.90, .03), (.14, .035)):
+                    m.barras([a + V * h], [b + V * h], d, "c_pintura", BARANDA, 8 if h > 1 else 6)
+                nb = max(1, int(round(float(np.linalg.norm(b - a)) / .13)))
+                k_ = (np.arange(1, nb) / nb)[:, None]
+                Q = a + (b - a) * k_
+                with m.en(0):
+                    m.barras(Q + V * .14, Q + V * .90, .018, "c_pintura", BARANDA, 6)
+                with m.en(1):
+                    m.barras(Q[::2] + V * .14, Q[::2] + V * .90, .028, "c_pintura", BARANDA, 3)
                 with m.en(2):
-                    franja(m, P, z, [(.42, -.3), (.42, 0), (-.05, 0), (-.05, -.13)], "c_hormigon", HORM)
-                paramento(m, P, z, NIVEL, False)
-            else:
-                franja(m, P, z, [(.55, -.14), (.22, 0), (0, -.06)], "c_estuco_viejo", "#6e5c42")
-                Q = [[[*P[1], NIVEL - 1.0], [*P[0], NIVEL - 1.0], [*P[0], z[0] - .06], [*P[1], z[1] - .06]]]
-                m.cuad(Q, "c_estuco_viejo", "#4a3f2c")
+                    m.barras(Q[2::5] + V * .14, Q[2::5] + V * .90, .05, "c_pintura", BARANDA, 3)
+
+
+def escalones(m, p0, p1, z):
+    """Escalera de hormigón pegada al costado de poniente de un muelle: baja del paseo (p0) hasta el agua (p1). Forma y sitio supuestos."""
+    f = Marco((p0[0], p0[1], 0), (p1 - p0))             # a: hacia el agua abierta; b: cota; c negativa: hacia el entrante
+    largo_ = float(np.linalg.norm(p1 - p0))
+    n = 6
+    huella = (largo_ - .1) / n
+    contra = (z - NIVEL + .12) / n
+    for k in range(n):
+        alto = z - .02 - contra * k
+        m.caja(f, .05 + huella * k, .05 + huella * (k + 1), NIVEL - 1.3, alto, -1.2, -.003, "c_hormigon", varia("#b3aea2", .05, azar), sin=("abajo",), bisel=.015)
 
 
 # ------------------------------------------------------------------ pavimentos
-def losa(m, dentro, fuera, color="#bcb6a8", alto=.06, ancho_pano=1.8, z_fija=None, vertices=False, plana=False):
+def losa(m, dentro, fuera, color="#bcb6a8", alto=.06, ancho_pano=1.8, z_fija=None, vertices=False):
     """Losa de 6 cm entre dos bordes (n, 2) emparejados, sobre la cota del terreno, en paños con junta."""
     s = np.r_[0, np.cumsum(np.linalg.norm(np.diff((dentro + fuera) / 2, axis=0), axis=1))]
     t = np.arange(0, s[-1], ancho_pano)
@@ -189,8 +331,6 @@ def losa(m, dentro, fuera, color="#bcb6a8", alto=.06, ancho_pano=1.8, z_fija=Non
         za = z_fija(A)
         k = np.clip(np.linalg.norm(X - A[:, None], axis=2) / 1.2, 0, 1)
         Z = za[:, None] * (1 - k) + np.maximum(Z, za[:, None] - .25) * k
-        if plana:                                         # de canto a canto a la cota de la orilla; el terreno se rebaja debajo
-            Z = np.repeat(za[:, None], X.shape[1], 1)
     G = np.dstack([X, Z])
     tapa = []
     for i in range(len(t) - 1):
@@ -213,7 +353,6 @@ def losa(m, dentro, fuera, color="#bcb6a8", alto=.06, ancho_pano=1.8, z_fija=Non
         for a, b in zip(borde[:-1], borde[1:]):
             m.cuad([[a - V * .08, b - V * .08, b, a]], "c_hormigon", "#97928a")
             m.cuad([[b - V * .08, a - V * .08, a, b]], "c_hormigon", "#97928a")
-    return [[round(float(v), 3) for v in (*a, *b, c)] for a, b, c in zip(G[:, 0, :2], G[:, -1, :2], G[:, 0, 2])]
 
 
 def coron_en(A):
@@ -223,19 +362,152 @@ def coron_en(A):
 
 
 def paseos():
-    """Paseo recto de la orilla sur (aérea de 1981)."""
     m = pz.malla("paseo_sur")
-    idx = sorted(np.nonzero(SUR)[0], key=lambda i: LAGO[i, 0])
+    idx = [i for i in range(N_) if LAGO[i, 1] < -520 and -46 < LAGO[i, 0] < 56]
+    idx = sorted(idx, key=lambda i: (i - idx[0]) % N_)
+    A = LAGO[idx] + NM[idx] * .40
+    B = LAGO[idx] + np.where(SUR[:, None], INGLETE, normales(LAGO, 3.0))[idx] * 3.9   # aérea de 1995: franja clara de 3,9 m que sigue los muelles; detrás, los arriates
+    z_ = SUR[idx]                                                  # en los ingletes el borde de atrás no puede retroceder
+    B[z_, 0] = np.maximum.accumulate(B[z_, 0]) + np.arange(z_.sum()) * 1e-3
+    losa(m, A, B, z_fija=coron_en, ancho_pano=2.5, vertices=True)
+    m = pz.malla("paseo_este")
+    idx = [i for i in range(N_) if dist_linea(LAGO[i], PASEO) < 4.5 and LAGO[i, 1] >= -539.6]
+    idx = sorted(idx, key=lambda i: LAGO[i, 1])
+    ii = np.arange(min(idx), max(idx) + 1) if max(idx) - min(idx) < N_ / 2 else np.array(idx)
+    A = LAGO[ii] + NS[ii] * .40
+    nn = normales(LAGO, 4.0)[ii]
+    ancho = np.full(len(ii), 4.8)
+    c982, d982 = np.array([87.6, -499.6]), np.array([-.509, -.861])
+    for k in range(len(ii)):                              # sin meterse en el recinto de la 982
+        for w in np.arange(.6, 5.0, .2):
+            q = LAGO[ii[k]] + nn[k] * w - c982
+            if abs(q @ d982) < 15.2 and abs(q @ np.array([-d982[1], d982[0]])) < 4.2:
+                ancho[k] = w - .3
+                break
+    B = LAGO[ii] + nn * np.maximum(ancho, .9)[:, None]
+    losa(m, A, B, z_fija=coron_en, ancho_pano=2.0)
+
+
+def muelle_oeste():
+    """Bucle de hormigón con césped y arbustos dentro (orto 1995). El borde del agua lo pone la orilla."""
+    m = pz.malla("muelle_oeste")
+    P = antihorario(MUELLE)
+    c = P.mean(0)
+    s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(np.vstack([P, P[:1]]), axis=0), axis=1))]
+    t = np.linspace(0, s[-1], 56)
+    B = np.column_stack([np.interp(t, s, np.r_[P[:, k], P[0, k]]) for k in (0, 1)])
+    d = B - c
+    largo_dir = np.linalg.svd(d)[2][0]
+    across = np.array([-largo_dir[1], largo_dir[0]])
+    u, v = d @ largo_dir, d @ across
+    A = c + np.outer(u * .78, largo_dir) + np.outer(v * .52, across)
+    zz = float(np.median(cota(B[:, 0], B[:, 1]))) + .08
+    losa(m, A, B, z_fija=lambda X: np.full(len(X), zz), ancho_pano=1.6)
+    Q = np.column_stack([A[:-1], np.full(len(A) - 1, zz)])
+    if geo.area(Q[:, :2]) < 0:
+        Q = Q[::-1]
+    m.barrido(Q, V, [(.02, -.2), (.02, .22), (-.02, .26), (-.24, .26), (-.28, .22), (-.28, -.2)], "c_hormigon", "#c3beb2", cerrado=True)
+    # dentro es césped (el terreno) con arbustos, que planta salida/arboles/colocar.py: así se ve en las aéreas de 1988 y 1995
+
+
+def mata(m, pos, r):
+    n = 70
+    d = azar.normal(size=(n, 3))
+    d /= np.linalg.norm(d, axis=1, keepdims=True)
+    d[:, 2] = np.abs(d[:, 2]) * .8
+    cent = np.asarray(pos) + d * r * azar.uniform(.6, 1, (n, 1))
+    a = azar.normal(size=(n, 3))
+    a /= np.linalg.norm(a, axis=1, keepdims=True)
+    b = np.cross(a, d)
+    b /= np.linalg.norm(b, axis=1, keepdims=True) + 1e-9
+    T = np.stack([cent - a * r * .28, cent + b * r * .16, cent + a * r * .28], 1)
+    for col, sel in (("#3f5c2a", T[::2]), ("#567236", T[1::2])):
+        m.tri(sel, "c_pintura_vieja", col)
+        m.tri(sel[:, ::-1], "c_pintura_vieja", col)
+
+
+def terraza():
+    """Franja clara curva de la orilla norte, en el eje del obelisco (puede ser paseo o mirador: dudoso)."""
+    m = pz.malla("terraza_norte")
+    B = TERRAZA.copy()
+    idx = [int(np.argmin(np.linalg.norm(LAGO - p, axis=1))) for p in B]
     A = LAGO[idx] + NS[idx] * .40
-    B = LAGO[idx] + normales(LAGO, 6.0)[idx] * 3.4
-    return losa(m, A, B, z_fija=coron_en, ancho_pano=2.0, plana=True)
+    d = B - A
+    lon = np.linalg.norm(d, axis=1)
+    B = np.where((lon < 1.2)[:, None], A + NS[idx] * 1.2, B)
+    losa(m, A, B, color="#c6c0b0", z_fija=coron_en, ancho_pano=1.8)
+    with m.en(0, 1):                                      # bordillo exterior
+        Q = np.column_stack([B, cota(B[:, 0], B[:, 1]) + .06])
+        for a, b in zip(Q[:-1], Q[1:]):
+            g = Marco(a, (b - a)[:2])
+            m.caja(g, 0, float(np.linalg.norm((b - a)[:2])), -.1, .1, -.1, .1, "c_hormigon", "#aba598", sin=("abajo",), bisel=.02)
+
+
+# ------------------------------------------------------------------ pasarela peatonal
+def pasarela():
+    """Pasarela arqueada de madera oscura sobre el brazo noroeste (vídeos de 1985, 3:20, y 1989, 6:12)."""
+    m = pz.malla("pasarela")
+    p0, p1 = local(INV["puente_peatonal_brazo"]["linea"])[[0, -1]]
+    u = (p1 - p0) / np.linalg.norm(p1 - p0)
+
+    def seca(p, d):
+        for k in range(20):
+            q = p + d * k * .5
+            if cv2.pointPolygonTest(LAGO.astype(np.float32), (float(q[0]), float(q[1])), True) < -.9:
+                return q
+        return p
+    p0, p1 = seca(p0, -u), seca(p1, u)
+    L = float(np.linalg.norm(p1 - p0))
+    z0, z1 = (max(float(cota(*p)) + .08, NIVEL + .75) for p in (p0, p1))
+    F = .75
+
+    def zd(a):
+        t = np.clip(a / L, 0, 1)
+        return z0 + (z1 - z0) * t + F * np.sin(np.pi * t)
+    f = Marco((*p0, 0), u)                               # b = cota absoluta
+    n = int(L / .24)
+    for k in range(n):
+        a0, a1 = L * k / n, L * (k + 1) / n
+        col = varia("#4e3b2d", .2, azar)
+        a, b = a0 + .008, a1 - .008
+        ya, yb = zd(a), zd(b)
+        w = 1.04 + azar.uniform(0, .03)
+        alto = [f.p([a, b, b, a], [ya, yb, yb, ya], [w, w, -w, -w])]
+        m.cuad(alto, "c_madera_tabla", col, marco=f)
+        m.cuad([f.p([a, b, b, a], [ya - .06, yb - .06, yb - .06, ya - .06], [-w, -w, w, w])], "c_madera_tabla", col, marco=f)
+        for c, s in ((w, 1), (-w, -1)):
+            q = f.p([a, b, b, a], [ya - .06, yb - .06, yb, ya], c)
+            m.cuad([q if s > 0 else q[::-1]], "c_madera", col, marco=f)
+    k = np.linspace(0, L, 25)
+    for c in (-.85, 0, .85):                             # vigas curvas
+        m.barrido(f.p(k, zd(k) - .06, c), V, [(.08, -.26), (.08, 0), (-.08, 0), (-.08, -.26), (.08, -.26)], "c_madera", "#3a2c22")
+    for a in np.arange(1.6, L - .8, 3.0):                # caballetes
+        y = zd(a)
+        m.caja(f, a - .1, a + .1, y - .48, y - .32, -1.02, 1.02, "c_madera", "#33261d", sin=(), bisel=.015)
+        for c in (-.85, .85):
+            m.barras([f.p(a, NIVEL - 1.3, c)], [f.p(a, y - .45, c)], .22, "c_madera", varia("#34281f", .15, azar), 10)
+        with m.en(0):
+            m.barras([f.p(a, y - .5, -.85)], [f.p(a, NIVEL + .06, .85)], .07, "c_madera", "#302419", 6)
+    pos = np.linspace(.08, L - .08, int(round(L / 1.6)) + 1)
+    for c in (-.98, .98):
+        for a in pos:
+            y = zd(a)
+            m.caja(f, a - .06, a + .06, y - .3, y + 1.08, c - .06, c + .06, "c_madera", varia("#4a372a", .15, azar), sin=(), bisel=.012)
+        for h, g in ((1.05, .09), (.55, .07)):
+            m.barrido(f.p(k, zd(k) + h, c), V, [(.035, -g), (.035, 0), (.02, .012), (-.02, .012), (-.035, 0), (-.035, -g), (.035, -g)], "c_madera", "#5a4433")
+    for p, d, z in ((p0, -u, z0), (p1, u, z1)):          # arranques
+        nor = np.array([-d[1], d[0]])
+        A = np.array([p + nor * 1.2 + d * s for s in np.linspace(0, 2.4, 4)])
+        B = np.array([p - nor * 1.2 + d * s for s in np.linspace(0, 2.4, 4)])
+        losa(m, A, B, color="#b7b0a0", z_fija=lambda X, z=z: np.full(len(X), z - .02), ancho_pano=1.2)
+    return (p0, p1, L, z0, z1)
 
 
 # ------------------------------------------------------------------ surtidor
 def surtidor():
     m = pz.malla("surtidor")
     s = INV["surtidor_lago"]
-    x, y = -58.5, -474.0                                  # aérea de 1981; en 1982 se corrió algo al oeste
+    x, y = -65.0, -483.0
     c = (x, y, 0)
     m.torno(c, [(.85, NIVEL - 1.3), (.85, NIVEL - .08), (.8, NIVEL - .03), (.55, NIVEL - .03), (.001, NIVEL - .02)], "c_hormigon", "#565548", 28)
     m.torno(c, [(.19, NIVEL - .03), (.19, NIVEL + .1), (.13, NIVEL + .13), (.11, NIVEL + .26), (.14, NIVEL + .28), (.14, NIVEL + .32), (.07, NIVEL + .32), (.06, NIVEL + .1)], "c_bronce", None, 24)
@@ -321,27 +593,23 @@ def obelisco():
 # ------------------------------------------------------------------ todo
 def main():
     orilla_lago()
-    secciones = paseos()
+    muro_formal()
+    paseos()
+    muelle_oeste()
+    terraza()
+    p0, p1, L, z0, z1 = pasarela()
     boca = surtidor()
     zl = estanque_largo()
     obelisco()
-    datos = {"estado": "1981", "nivel_agua": NIVEL, "contorno_lago": [[round(float(p[0]), 3), round(float(p[1]), 3), round(float(z), 3)] for p, z in zip(LAGO, ZC)],
+    datos = {"nivel_agua": NIVEL, "contorno_lago": [[round(float(p[0]), 3), round(float(p[1]), 3), round(float(z), 3)] for p, z in zip(LAGO, ZC)],
              "contorno_estanque_largo": [[round(float(p[0]), 3), round(float(p[1]), 3), round(float(z), 3)] for p, z in zip(LARGO_, zl)],
-             "boca_surtidor": boca, "paseo_sur": secciones,
+             "boca_surtidor": boca, "pasarela": {"extremos": [[round(float(v), 2) for v in p] for p in (p0, p1)], "largo_m": round(L, 1), "cotas": [round(z0, 2), round(z1, 2)]},
              "nota": "contornos (x, y, cota de coronación del bordillo); el terreno debe llegar a esa cota por fuera y bajar bajo el agua justo por dentro del contorno"}
     (AQUI / "orilla.json").write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     d = [dist_linea(p, np.vstack([LAGO, LAGO[:1]])) for p in local(ELE["lago_mcgovern"]["puntos"])]
-    print(f"contorno: {N_} puntos, {abs(geo.area(LAGO)):.0f} m², desviación máxima {max(d):.4f} m")
+    print(f"contorno: {N_} puntos, {abs(geo.area(LAGO)):.0f} m², desviación máxima {max(d):.4f} m; tramos formales {[len(t) for t in tramos(FORMAL)]}")
     solo = sys.argv[1:] or None
-    tmp = Path(tempfile.mkdtemp(prefix="lago_"))          # las mallas se escriben aparte y se cambian al final
-    for f in AQUI.glob("*.json"):
-        shutil.copy(f, tmp / f.name)
-    pz.dir = tmp
     pz.guardar(solo=solo, suelo=False, rayos=20, dist=1.5)
-    for f in tmp.iterdir():
-        if f.is_file():
-            shutil.move(str(f), str(AQUI / f.name))
-    shutil.rmtree(tmp, ignore_errors=True)
 
 
 main()

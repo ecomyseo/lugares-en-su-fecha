@@ -666,20 +666,48 @@ def revelar(lin):
 
 
 def grua(im, obs):
-    """La grúa de la obra de Sacramento con Joice, donde se ve en 1981: se pinta al final, por encima de todo."""
+    """La grúa torre de la obra de Sacramento con Joice, donde se ve en 1981: celosía de dos cordones, contrapluma con su contrapeso,
+    mástil y sombra, para que a plomo se lea como una grúa y no como una raya suelta. Se pinta al final, por encima de todo."""
     o = obs["obra"]
-    p = np.round(pix(np.array(o["pluma"])) * 16).astype(np.int32)
-    for c, g in (((84, 58, 40), .85), ((206, 146, 92), .6)):
-        cv2.line(im, tuple(int(v) for v in p[0]), tuple(int(v) for v in p[1]), c, max(1, round(g * PX)), cv2.LINE_AA, 4)
-    n = 40
-    for k in range(n):                                                                    # celosía
-        a, b = p[0] + (p[1] - p[0]) * k / n, p[0] + (p[1] - p[0]) * (k + .5) / n
-        d = np.array([0, .28 * PX * 16 * (1 if k % 2 else -1)])
-        cv2.line(im, tuple(int(v) for v in a - d), tuple(int(v) for v in b + d), (120, 82, 54), 1, cv2.LINE_AA, 4)
-    q = np.round(pix([o["torre"]])[0]).astype(int)
-    r = round(.9 * PX)
-    cv2.rectangle(im, (int(q[0] - r), int(q[1] - r)), (int(q[0] + r), int(q[1] + r)), (214, 156, 102), -1)
-    cv2.rectangle(im, (int(q[0] - r), int(q[1] - r)), (int(q[0] + r), int(q[1] + r)), (96, 66, 44), max(1, PX // 5))
+    a, b = pix(np.array(o["pluma"]))
+    q = pix([o["torre"]])[0]
+    if np.linalg.norm(a - q) > np.linalg.norm(b - q):
+        a, b = b, a                                                                       # «b» es la punta larga
+    u = (b - q) / np.linalg.norm(b - q)
+    n = np.array([-u[1], u[0]])
+    cola = q - u * 14 * PX
+    ancho = .8 * PX
+
+    def linea(p0, p1, color, g, lienzo=None):
+        cv2.line(im if lienzo is None else lienzo, tuple(int(v) for v in np.round(p0 * 16)), tuple(int(v) for v in np.round(p1 * 16)), color, max(1, round(g * PX)), cv2.LINE_AA, 4)
+
+    def celosia(p0, p1, color, lienzo=None, off=0):
+        for lado in (-1, 1):
+            linea(p0 + n * ancho * lado + off, p1 + n * ancho * lado + off, color, .28, lienzo)
+        k = max(1, int(np.linalg.norm(p1 - p0) / (2 * ancho)))
+        for i in range(k):
+            m0, m1 = p0 + (p1 - p0) * i / k, p0 + (p1 - p0) * (i + .5) / k
+            m2 = p0 + (p1 - p0) * (i + 1) / k
+            linea(m0 - n * ancho + off, m1 + n * ancho + off, color, .14, lienzo)
+            linea(m1 + n * ancho + off, m2 - n * ancho + off, color, .14, lienzo)
+
+    sombra = np.zeros(im.shape[:2], np.uint8)                                             # sol de poniente y algo al sur
+    off = np.array([14.0, -7.0]) * PX
+    celosia(cola, b, 255, sombra, off)
+    linea(q, q + off, 255, 1.6, sombra)
+    im[sombra > 0] = (im[sombra > 0] * .68).astype(np.uint8)
+    celosia(cola, b, (206, 128, 58))
+    for d in (12.0, 9.8):                                                                 # contrapeso de hormigón
+        c = q - u * d * PX
+        linea(c - n * 1.5 * PX, c + n * 1.5 * PX, (150, 148, 142), 1.8)
+    r = 1.7 * PX
+    caja = np.round(np.array([q + u * r + n * r, q - u * r + n * r, q - u * r - n * r, q + u * r - n * r])).astype(np.int32)
+    cv2.fillPoly(im, [caja], (214, 140, 66), cv2.LINE_AA)
+    cv2.polylines(im, [caja], True, (96, 60, 34), max(1, PX // 4), cv2.LINE_AA)
+    for i, j in ((0, 2), (1, 3)):
+        linea(caja[i].astype(float), caja[j].astype(float), (96, 60, 34), .2)
+    cab = q + u * 1.4 * PX + n * 2.4 * PX                                                 # cabina del gruista
+    linea(cab - u * .7 * PX, cab + u * .7 * PX, (226, 222, 210), 1.3)
 
 
 def hacer():

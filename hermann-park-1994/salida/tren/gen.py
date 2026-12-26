@@ -27,7 +27,7 @@ DAT = json.loads((R / "datos/tren_1994.json").read_text(encoding="utf-8"))
 V = np.array([0, 0, 1.0])
 MEDIA_VIA = .305
 SOBRE_SUELO = .20                                       # carril sobre el terreno
-LAGO = json.loads((R / "datos/lago_1981.json").read_text(encoding="utf-8"))["elementos"]["lago_mcgovern"]["puntos"]
+LAGO = json.loads((R / "datos/lago_1995.json").read_text(encoding="utf-8"))["elementos"]["lago_mcgovern"]["puntos"]
 LAGO = np.array([geo.a_local(*p) for p in LAGO])
 azar = np.random.default_rng(7)
 
@@ -685,10 +685,10 @@ def coche(nombre, toldo, lateral, franja, poste, asiento):
 
 
 # ------------------------------------------------------------------ Southern Pacific 982
-# en 1981, al sureste del lago, junto a la entrada del zoo, mirando al oeste (aérea de 1981 y PBworks); en 1982 pasó a la orilla este
-L982 = np.array([[54.6, -561.6], [81.2, -567.0]])                       # morro y cola
+# en la orilla este, como en la aérea del 17/02/1983
+L982 = np.array([[81.2, -510.8], [94.5, -488.3]])                       # morro y cola
 C982 = L982.mean(0)
-D982 = (L982[0] - L982[1]) / np.linalg.norm(L982[0] - L982[1])          # el morro mira al oeste
+D982 = (L982[0] - L982[1]) / np.linalg.norm(L982[0] - L982[1])          # el morro mira al sur-suroeste
 Z982 = float(cota(*C982)) + .42                                          # carril sobre solera y traviesas
 
 
@@ -852,7 +852,7 @@ def loco982():
 
 
 def valla982():
-    """Solera, vía de ancho normal y alambrada de malla (la verja de hierro negra es de 1982-1985)."""
+    """Solera, vía de ancho normal y verja negra de barrotes de 1,6 m."""
     m = pz.malla("valla_982")
     f = Marco((*C982, Z982), D982)
     z = -.42                                             # suelo, respecto al carril
@@ -867,10 +867,7 @@ def valla982():
     for (a0, c0), (a1, c1) in lados:
         L = math.hypot(a1 - a0, c1 - c0)
         g = Marco.entre(f.p(a0, 0, c0), f.p(a1, 0, c1), Z982)
-        m.verja(g, 0, L, z + .05, 1.8, paso=L, barra=.02, slot="c_acero", color="#8d918f", puntas=False, postes=2.6, travesanos=(.99,))
-        T = .5657                                        # baldosa de la malla del zoo: rombos de 5 cm, alambre de 3,5 mm
-        m.cuad([g.p([0, L, L, 0], [z + .08, z + .08, z + 1.83, z + 1.83])], "tren_torsion", "#ffffff",
-               UV=[[[0, 0], [L / T, 0], [L / T, 1.75 / T], [0, 1.75 / T]]])
+        m.verja(g, 0, L, z + .05, 1.6, paso=.14, barra=.02, slot="c_hierro", color="#141414", postes=2.4)
     return m
 
 

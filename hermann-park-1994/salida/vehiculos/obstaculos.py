@@ -17,7 +17,7 @@ from cota import cota  # noqa: E402
 import geo  # noqa: E402
 import suelo_1981  # noqa: E402
 
-X0, X1, Y0, Y1, RES = -480.0, 840.0, -1520.0, 360.0, 0.25
+X0, X1, Y0, Y1, RES = -500.0, 1010.0, -1660.0, 420.0, 0.25
 NX, NY = int((X1 - X0) / RES), int((Y1 - Y0) / RES)
 MIAS = ("vehiculos", "mobiliario", "gente")
 # piezas que no son obstáculo (suelo) o que se tratan aparte
@@ -118,7 +118,7 @@ def construir():
                     yield from anillos(v)
         for q in anillos(json.loads(h.read_text(encoding="utf-8"))):
             llena(duro, [p[:2] for p in q])
-    for k, d in leer("datos/lago_1981.json")["elementos"].items():
+    for k, d in leer("datos/lago_1995.json")["elementos"].items():
         if d.get("cerrado"):
             llena(agua if "isla" not in k else np.zeros_like(agua), [geo.a_local(*p) for p in d["puntos"]])
     A = leer("salida/arboles/instancias.json")

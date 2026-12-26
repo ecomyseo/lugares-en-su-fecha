@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nueva Orleans 1981: Lafayette Square</title>
+<style>
+	html, body { margin: 0; height: 100%; overflow: hidden; background: #14130f; }
+	canvas#lienzo { display: block; width: 100%; height: 100%; }
+	#carga { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+		background: #14130f; color: #e9e2d0; font: 15px/1.5 Georgia, 'Times New Roman', serif; z-index: 100; }
+	#carga[hidden] { display: none; }
+	#carga h1 { margin: 0; font-weight: normal; font-size: 34px; letter-spacing: .12em; }
+	#carga small { letter-spacing: .18em; color: #a89f8a; }
+	#barra { width: min(360px, 70vw); height: 2px; background: #3a372e; }
+	#barra i { display: block; height: 100%; width: 0; background: #d8b56a; }
+	#texto { min-height: 1.5em; max-width: 80vw; white-space: pre-wrap; color: #a89f8a; }
+	#carga.mal #texto { color: #f0a08a; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/vendor/three/three.module.js", "three/addons/": "/vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="lienzo"></canvas>
+<div id="carga">
+	<h1>LAFAYETTE SQUARE 1981</h1>
+	<small>NUEVA ORLEANS, SÁBADO 17 DE OCTUBRE, 16:00</small>
+	<div id="barra"><i></i></div>
+	<div id="texto">Cargando</div>
+</div>
+<script>
+	// antes que los módulos: también caza los que no lleguen a cargar
+	window.fallo = e => {
+		const c = document.getElementById('carga');
+		c.hidden = false;
+		c.classList.add('mal');
+		document.getElementById('texto').textContent = 'No se ha podido cargar.\n' + (e?.stack || e?.message || e);
+		document.title = 'ERROR';
+	};
+	addEventListener('error', e => { if (document.title !== 'LISTO') fallo(e.error || e.message || 'No carga ' + (e.target?.src || '')); }, true);
+	addEventListener('unhandledrejection', e => { console.error(e.reason); if (document.title !== 'LISTO') fallo(e.reason); });
+</script>
+<script type="module">
+import {Motor} from '/src/motor/motor.js';
+
+const q = new URLSearchParams(location.search), quieto = q.get('quieto') === '1';
+const carpeta = q.get('datos') || 'datos';
+try {
+	const lienzo = document.getElementById('lienzo');
+	if (!lienzo.getContext) throw new Error('Este navegador no tiene lienzo.');
+	const motor = new Motor({lienzo, base: carpeta.replace(/\/?$/, '/'), calidad: q.get('calidad') || 'tope',
+		ligero: q.has('ligero') ? +q.get('ligero') : undefined});
+	motor.alFallar = fallo;
+	await motor.cargar((p, t) => {
+		document.querySelector('#barra i').style.width = (p * 100).toFixed(1) + '%';
+		document.getElementById('texto').textContent = t;
+	});
+	const r = await fetch('zona.json', {cache: 'no-cache'});
+	if (!r.ok && r.status !== 404) throw new Error('zona.json: ' + r.status);
+	const zona = r.ok ? await r.json() : {};
+
+	const {crearMandos} = await import('/src/mandos/index.js');
+	const mandos = await crearMandos(motor, {lienzo, zona, nombre: 'plaza-lafayette-1981', sinHud: q.get('hud') === '0'});
+	window.juego = {motor, mandos, ver: n => mandos.ver(n), ir: (...a) => mandos.ir(...a)};
+	const vista = q.get('vista');
+	if (vista && !mandos.ver(isNaN(vista) ? vista : +vista)) throw new Error('No hay ninguna vista «' + vista + '» en zona.json');
+	if (quieto) motor.pintar();
+	else motor.empezar();
+	// dos fotogramas del navegador: que lo pintado esté en pantalla antes de decir LISTO
+	await new Promise(s => requestAnimationFrame(() => requestAnimationFrame(s)));
+	if (document.title !== 'ERROR') {
+		document.getElementById('carga').hidden = true;
+		if (quieto) document.title = 'LISTO';
+	}
+} catch (e) {
+	console.error(e);
+	fallo(e);
+}
+</script>
+</body>
+</html>

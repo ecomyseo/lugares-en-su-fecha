@@ -559,7 +559,7 @@ for i in range(30):                                               # hojas en aba
 tai = pz.malla("pabellon_taipei")
 PX, PY = 486.3, -141.0
 bz = cota(PX, PY)
-MARMOL, LACA, TEJA_T, VIGA = "#e4e0d4", "#8e2f24", "#6f7446", "#2f5a4c"
+MARMOL, LACA, TEJA_T, VIGA = "#e4e0d4", "#8e2f24", "#deded4", "#2f5a4c"     # cubierta casi blanca en la aérea de 17/02/1983
 GIRO = math.radians(150)                                          # la escalinata mira al noroeste, hacia el Garden Center
 
 
@@ -613,6 +613,10 @@ for i in range(6):
 anillos_t = ((4.05, 4.62, .55), (3.0, 5.05, .24), (2.0, 5.6, .09), (1.05, 6.3, .0), (.22, 7.05, .0))    # radio, altura, cuánto suben las puntas
 
 
+# la cubierta va en su propia malla y sin oclusión: con ella salía casi negra
+tai_techo = pz.malla("pabellon_taipei_techo")
+
+
 def punto_t(i, s, nivel):
     r, h, sube = anillos_t[nivel]
     e = hexa(r, h)
@@ -628,7 +632,7 @@ for i in range(6):
         for k in range(8):
             q = [punto_t(i, k / 8, n), punto_t(i, (k + 1) / 8, n), punto_t(i, (k + 1) / 8, n + 1), punto_t(i, k / 8, n + 1)]
             for t3 in ((q[0], q[1], q[2]), (q[0], q[2], q[3])):
-                placa(tai, t3, "c_pintura", TEJA_T)
+                placa(tai_techo, t3, "c_pintura", TEJA_T, arriba=(0, 0, 1))
                 placa(tai, [p - (0, 0, .1) for p in t3], "c_pintura", "#5a2a20", arriba=(0, 0, -1))
         with tai.en(0):
             for k in range(1, 8):                                  # canales de teja
@@ -662,4 +666,7 @@ esculpe(mon, figura(2.15, (HX, HY, hz + 2.45), giro=-45), "c_bronce", "#3f4436",
 
 # Sin jardín japonés (inaugurado en 1992): en 1981-1983 solo había arboleda y una calzada en curva.
 
-pz.guardar(solo=sys.argv[1:] or None)
+solo = sys.argv[1:] or None
+pz.guardar(solo=solo)
+if not solo or "pabellon_taipei_techo" in solo:
+    pz.guardar(oclusion=False, solo=["pabellon_taipei_techo"])

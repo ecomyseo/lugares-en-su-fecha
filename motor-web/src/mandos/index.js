@@ -14,10 +14,12 @@ import { Hud } from './hud.js';
 import { Video } from './video.js';
 import { Sonido } from './sonido.js';
 import { Atlas, leerLugares } from './mapa.js';
+import { Aerea, leerAerea } from './aerea.js';
+import { crearPanel } from './calendario.js';
 
 const SENSIBILIDAD = 0.0022, FOV = 52;
 const TECLAS = new Set(['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ShiftLeft', 'ShiftRight', 'Space', 'KeyC']);
-const CALIDADES = { KeyJ: 'ahorro', KeyK: 'normal', KeyL: 'fluido', Semicolon: 'tope' };
+const CALIDADES = { KeyJ: 'ahorro', KeyK: 'normal', KeyL: 'fluido', Semicolon: 'tope', KeyU: 'fsr' };
 
 export async function crearMandos(motor, { lienzo = motor.lienzo || motor.renderer?.domElement || document.querySelector('canvas'),
   zona = {}, base = motor.base || 'datos/', baseMandos = 'mandos/', nombre = 'central-park-1981', sinHud = false } = {}) {
@@ -25,6 +27,8 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
   const DESVIO = zona.desvio ?? 0.67;           // lo que se aparta la cuadrícula UTM del norte verdadero, en grados (0,67 en Nueva York)
   const col = await cargarColision(base, mundo);
   const paseo = new Paseo(col);
+  const claveFisica = 'motor-web.fisica';
+  try { paseo.cambiarFisica(localStorage.getItem(claveFisica) !== '0'); } catch { /* sin almacenamiento */ }
   const hud = new Hud();
   if (sinHud) hud.raiz.hidden = true;
   const video = new Video(lienzo, nombre, t => hud.decir(t, 6));
@@ -49,6 +53,19 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
   const sonido = datos ? new Sonido(baseMandos + 'sonido/', datos) : null;
 
   const pulsadas = new Set();
+  let botonFisica = null;
+  function indicarFisica() {
+    if (!botonFisica) return;
+    botonFisica.textContent = paseo.fisica ? 'Físicas activadas (G)' : 'Paseo sencillo (G)';
+    botonFisica.setAttribute('aria-pressed', String(paseo.fisica));
+    botonFisica.title = paseo.fisica ? 'Pasar al paseo sencillo, con suelo y paredes' : 'Activar inercia, balanceo y salto';
+  }
+  function alternarFisica() {
+    paseo.cambiarFisica(!paseo.fisica);
+    try { localStorage.setItem(claveFisica, paseo.fisica ? '1' : '0'); } catch { /* solo esta sesión */ }
+    indicarFisica();
+    hud.decir(paseo.fisica ? 'Físicas activadas. Espacio para saltar a pie' : 'Paseo sencillo. Se mantienen el suelo, las paredes y las escaleras', 4);
+  }
   let pausado = false, mapa = false, soltado = false, medidas = false, tMedidas = 0, tLugar = 0, lugar = '';
 
   const absoluta = () => { const [x, y, z] = paseo.ojos(); return [x + cx, y + cy, z + cz]; };
@@ -72,7 +89,7 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
   }
 
   // viaje en tren: los ojos van en el asiento y el rumbo gira con el coche
-  let viaje = null;
+  let viaje = null, botonTren = null;
   function subirBajar() {
     const m = motor.moviles;
     if (viaje) {
@@ -83,15 +100,18 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
       const [x, y] = [p.x + d.x * lado, -(p.z + d.z * lado)];
       paseo.poner(x, y, p.y + OJOS + 0.3);
       colocar();
+      if (botonTren) botonTren.textContent = 'Subir al tren (E)';
       hud.decir('Has bajado del tren', 3);
       return true;
     }
-    const q = m?.cocheCerca?.(motor.camara.position, 5);
+    const q = m?.cocheCerca?.(motor.camara.position, 1e9);         // de lejos también: te lleva hasta él
     if (!q) return false;
     const asientos = q.v.def.asientos;
     viaje = { v: q.v, a: asientos[Math.floor(asientos.length / 2)], giro: Math.atan2(q.v.f.x, -q.v.f.z) };
     paseo.rumbo = viaje.giro;
     paseo.cabeceo = 0;
+    m.salir?.(q.v.tren);
+    if (botonTren) botonTren.textContent = 'Bajar del tren (E)';
     hud.decir('Vas en el tren. E para bajar', 5);
     return true;
   }
@@ -123,6 +143,7 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
   // ojos en (x, y, z) mirando a (mx, my, mz), todo absoluto; exacto, sin bajar al suelo
   function ir(x, y, z, mx, my, mz, angulo) {
     viaje = null;
+    if (botonTren) botonTren.textContent = 'Subir al tren (E)';
     const dx = mx - x, dy = my - y, dz = mz - z;
     const piso = col.bajo(x - cx, y - cy, z - cz);
     paseo.volando = piso === null || z - cz - piso > 4;       // las vistas aéreas dejan volando
@@ -170,6 +191,26 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
     cerrar: () => { abrirMapa(false); if (!pausado) capturarAvisando(); },
   });
 
+  const fotos = await leerAerea();
+  const aerea = fotos && new Aerea({
+    datos: fotos, rotulos: datos?.rotulos,
+    estado: () => { const [x, y, z] = absoluta(); return { x, y, rumbo: paseo.rumbo, lugar: nombreLugar(x, y, z) }; },
+    cerrar: () => { abrirAerea(false); if (!pausado) capturarAvisando(); },
+  });
+  const tapado = () => !!(atlas?.abierto || aerea?.abierto);
+  const calendario = motor.crearCalendario?.(nombre, zona);
+  const cielo = calendario && !sinHud ? crearPanel(calendario, () => {
+    pulsadas.clear();
+    paseo.pideSalto = false;
+    hud.ayuda.hidden = true;
+    if (document.pointerLockElement) { soltado = true; document.exitPointerLock(); }
+  }) : null;
+  function abrirCielo() {
+    if (tapado() || mapa) return;
+    if (motor.sirioActivo?.()) { hud.decir('Pulsa N para salir de Sirio antes de cambiar el cielo.', 5); return; }
+    cielo?.abrir();
+  }
+
   // ¿se puede llegar hoy a pos? Con zonas lo dice el motor; sin ellas, tiene que haber suelo pisable al lado
   function disponible([x, y]) {
     if (motor.hayZona) return motor.hayZona([x, y]);
@@ -215,7 +256,9 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
     if (atlas) {
       if (si === atlas.abierto) return;
       pulsadas.clear();
+      paseo.pideSalto = false;
       hud.raiz.hidden = si || sinHud;
+      if (botonera) botonera.hidden = si;
       video.pausar(si || pausado);
       sonido?.pausar(si || pausado);
       if (si) {
@@ -238,14 +281,37 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
     }
   }
 
+  function abrirAerea(si) {
+    if (!aerea || si === aerea.abierto) return;
+    if (si && mapa) abrirMapa(false);
+    pulsadas.clear();
+    paseo.pideSalto = false;
+    hud.raiz.hidden = si || sinHud;
+    if (botonera) botonera.hidden = si;
+    video.pausar(si || pausado);
+    sonido?.pausar(si || pausado);
+    if (si) {
+      if (document.pointerLockElement) { soltado = true; document.exitPointerLock(); }
+      hud.ayuda.hidden = true;
+      hud.pausa.hidden = true;
+      motor.pausar();                               // con la foto abierta el mundo no se pinta
+      aerea.abrir();
+    } else {
+      aerea.cerrar();
+      hud.pausa.hidden = !pausado;
+      if (!pausado) motor.empezar();
+    }
+  }
+
   function pausar(si) {
     if (pausado === si) return;
     pausado = si;
-    hud.pausa.hidden = !si || mapa || !hud.ayuda.hidden;
+    hud.pausa.hidden = !si || mapa || !!aerea?.abierto || !hud.ayuda.hidden;
     pulsadas.clear();
-    video.pausar(si || !!atlas?.abierto);
-    sonido?.pausar(si || !!atlas?.abierto);
-    if (si || atlas?.abierto) motor.pausar(); else motor.empezar();
+    paseo.pideSalto = false;
+    video.pausar(si || tapado());
+    sonido?.pausar(si || tapado());
+    if (si || tapado()) motor.pausar(); else motor.empezar();
   }
 
   const capturar = () => {
@@ -257,17 +323,25 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
   addEventListener('keydown', e => {
     const k = e.code;
     if (atlas?.abierto) return atlas.tecla(e);
+    if (aerea?.abierto) return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (TECLAS.has(k)) { pulsadas.add(k); e.preventDefault(); }
     if (e.repeat) return;
+    if (k === 'Space' && !pausado && !mapa && !viaje && paseo.fisica && !paseo.volando && paseo.enSuelo) {
+      // No perder una pulsación completa entre dos fotogramas lentos.
+      paseo.pideSalto = true;
+    }
     if (k === 'Tab') {
       if (document.pointerLockElement) { soltado = true; document.exitPointerLock(); hud.decir('Ratón suelto. Haz clic en el juego o pulsa Tab para volver a mirar', 5); }
       else capturar();
-    } else if (k === 'KeyF') {
+    } else if (k === 'KeyQ' && cielo) abrirCielo();
+    else if (k === 'KeyG' && !mapa) alternarFisica();
+    else if (k === 'KeyF' && !viaje) {
       paseo.alternar();
       hud.decir(paseo.volando ? 'Volando. Espacio sube, C baja, rueda cambia la velocidad' : 'A pie', 3);
     } else if (k === 'KeyE' && subirBajar()) { /* al tren o a tierra */ }
     else if (k === 'KeyM') abrirMapa(!mapa);
+    else if (k === 'KeyV' && aerea) abrirAerea(true);
     else if (k === 'KeyH') { hud.ayuda.hidden = !hud.ayuda.hidden; hud.pausa.hidden = !pausado || !hud.ayuda.hidden; }
     else if (k === 'F9') video.alternar();
     else if (k === 'F3') { medidas = !medidas; hud.medidas.hidden = !medidas; if (medidas) hud.verMedidas(motor.medidas()); }
@@ -276,7 +350,7 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
       else if (k === 'Escape') pausar(true);                  // Esc no puede volver a capturar el ratón
       else { pausar(!pausado); if (pausado) { soltado = true; document.exitPointerLock(); } else capturar(); }
     } else if (k === 'KeyX' && sonido) hud.decir(sonido.silenciar() ? 'Sonido callado' : 'Sonido puesto', 2);
-    else if (CALIDADES[k]) { motor.calidad(CALIDADES[k]); hud.decir('Calidad: ' + CALIDADES[k], 2); if (pausado) motor.pintar(); }
+    else if (CALIDADES[k]) { motor.calidad(CALIDADES[k]); hud.decir(k === 'KeyU' ? 'FSR 1 · Calidad ultra' : k === 'Semicolon' ? 'Calidad máxima nativa' : 'Calidad: ' + CALIDADES[k], 2); if (pausado) motor.pintar(); }
     else if (/^Digit[1-9]$/.test(k)) { if (ver(+k[5] - 1) && pausado) motor.pintar(); }
     else return;
     e.preventDefault();
@@ -298,7 +372,7 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
     paseo.cabeceo = Math.max(-1.53, Math.min(1.53, paseo.cabeceo - e.movementY * SENSIBILIDAD));
   });
   addEventListener('wheel', e => {
-    if (!paseo.volando || atlas?.abierto) return;
+    if (!paseo.volando || tapado() || cielo?.panel.open) return;
     paseo.vueloVel = Math.max(1, Math.min(80, paseo.vueloVel * (e.deltaY < 0 ? 1.25 : 0.8)));
     hud.decir(`Velocidad de vuelo: ${Math.round(paseo.vueloVel * 3.6)} km/h`, 2);
   }, { passive: true });
@@ -308,9 +382,11 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
   document.addEventListener('visibilitychange', () => { if (document.hidden) pausar(true); });
 
   const de = (a, b) => (pulsadas.has(a) || pulsadas.has(b) ? 1 : 0);
-  motor.alCada(dt => {
+  motor.alCada(function actualizarPaseo(dt) {
     if (viaje) viajar();
-    else paseo.avanzar(dt, {
+    // El motor recorta el tiempo del tráfico a 100 ms. El paseo integra hasta 250 ms
+    // en pasos de 1/120 s y conserva dt = 0 para las capturas en pausa.
+    else if (dt > 0) paseo.avanzar(dt >= 0.1 ? Math.max(dt, motor.dtReal || 0) : dt, {
       adelante: de('KeyW', 'ArrowUp') - de('KeyS', 'ArrowDown'), lado: de('KeyD', 'ArrowRight') - de('KeyA', 'ArrowLeft'),
       subir: de('Space') - de('KeyC'), correr: de('ShiftLeft', 'ShiftRight'), saltar: pulsadas.has('Space'),
     });
@@ -330,11 +406,42 @@ export async function crearMandos(motor, { lienzo = motor.lienzo || motor.render
     hud.grabando(video.segundos);
   });
 
+  // botones para quien no conozca las teclas
+  let botonera = null;
+  if (!sinHud) {
+    botonera = document.createElement('div');
+    botonera.className = 'botonera';
+    const pon = (texto, f) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = texto;
+      b.onclick = () => { b.blur(); f(); };
+      botonera.append(b);
+      return b;
+    };
+    botonFisica = pon('', alternarFisica);
+    botonFisica.setAttribute('aria-label', 'Físicas del paseo');
+    indicarFisica();
+    if (cielo) pon('Cielo y calendario (Q)', abrirCielo);
+    if (aerea) pon('Foto aérea (V)', () => abrirAerea(true));
+    if (motor.moviles?.trenes?.length) botonTren = pon('Subir al tren (E)', () => { pausar(false); subirBajar(); capturarAvisando(); });
+    const estilo = document.createElement('style');
+    estilo.textContent = `.botonera{position:fixed;right:24px;top:140px;z-index:12;display:flex;gap:4px}.botonera[hidden]{display:none}
+.botonera button{font:14px/1.45 Roboto,"Segoe UI",Arial,sans-serif;color:#ebe6d6;background:rgba(10,12,20,.72);border:1px solid rgba(235,230,214,.28);border-radius:4px;padding:6px 11px;cursor:pointer}
+.botonera button[aria-pressed=true]{border-color:#ffc01a}
+.botonera button:focus-visible,.botonera button:hover{background:#121921;outline:1px solid #fff}
+@media (max-height:760px){.botonera{top:114px}.botonera button{font-size:13px}}
+@media (max-width:1000px){.botonera{top:74px;right:10px;flex-direction:column}.hud:has(.panel:not([hidden]))~.botonera{display:none}}`;
+    document.head.append(estilo);
+    document.body.append(botonera);
+    motor.alCada(() => { botonera.hidden = hud.raiz.hidden; });
+  }
+
   inicio();
   hud.nombrar(nombreLugar(...absoluta()));
-  hud.decir('Haz clic para mirar  ·  W A S D andar  ·  Mayús correr  ·  F volar  ·  M plano  ·  F9 grabar  ·  H todos los mandos', 14);
+  hud.decir('Haz clic para mirar  ·  W A S D andar  ·  Mayús acelerar  ·  F volar  ·  M plano  ·  H todos los mandos', 14);
 
-  return { ir, irA, atlas, ver, vistas, pausar, abrirMapa, paseo, colision: col, hud, video, sonido, pulsadas, lugar: () => nombreLugar(...absoluta()) };
+  return { ir, irA, atlas, aerea, abrirAerea, calendario, abrirCielo, ver, vistas, pausar, abrirMapa, paseo, colision: col, hud, video, sonido, pulsadas, lugar: () => nombreLugar(...absoluta()) };
 }
 
 const cachePares = new WeakMap();

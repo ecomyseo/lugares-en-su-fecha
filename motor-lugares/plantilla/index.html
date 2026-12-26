@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@TITULO@</title>
+<style>
+	html, body { margin: 0; height: 100%; overflow: hidden; background: #14130f; }
+	canvas#lienzo { display: block; width: 100%; height: 100%; }
+	#carga { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+		background: #14130f; color: #e9e2d0; font: 15px/1.5 Georgia, 'Times New Roman', serif; z-index: 100; text-align: center; padding: 0 20px; }
+	#carga[hidden] { display: none; }
+	#carga h1 { margin: 0; font-weight: normal; font-size: 34px; letter-spacing: .12em; text-transform: uppercase; }
+	#carga small { letter-spacing: .12em; color: #a89f8a; }
+	#barra { width: min(360px, 70vw); height: 2px; background: #3a372e; }
+	#barra i { display: block; height: 100%; width: 0; background: #d8b56a; }
+	#texto { min-height: 1.5em; max-width: 80vw; white-space: pre-wrap; color: #a89f8a; }
+	#carga.mal #texto { color: #f0a08a; }
+	#creditos { position: fixed; right: 6px; bottom: 3px; font: 11px sans-serif; color: #fff; text-shadow: 0 0 3px #000; z-index: 10; }
+	#creditos a { color: inherit; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/vendor/three/three.module.js", "three/addons/": "/vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="lienzo"></canvas>
+<div id="creditos">Reconstrucción aproximada · © colaboradores de OpenStreetMap · <a href="fuentes.json" target="_blank">fuentes y licencias</a></div>
+<div id="carga">
+	<h1>@TITULO@</h1>
+	<small>@CUANDO@</small>
+	<small>Lo que no tiene prueba es supuesto: ver informe.md</small>
+	<div id="barra"><i></i></div>
+	<div id="texto">Cargando</div>
+</div>
+<script>
+	window.fallo = e => {
+		const c = document.getElementById('carga');
+		c.hidden = false;
+		c.classList.add('mal');
+		document.getElementById('texto').textContent = 'No se ha podido cargar.\n' + (e?.stack || e?.message || e);
+		document.title = 'ERROR';
+	};
+	addEventListener('error', e => { if (document.title !== 'LISTO') fallo(e.error || e.message || 'No carga ' + (e.target?.src || '')); }, true);
+	addEventListener('unhandledrejection', e => { console.error(e.reason); if (document.title !== 'LISTO') fallo(e.reason); });
+</script>
+<script type="module">
+import {Motor} from '/src/motor/motor.js';
+
+const q = new URLSearchParams(location.search), quieto = q.get('quieto') === '1';
+try {
+	const lienzo = document.getElementById('lienzo');
+	const motor = new Motor({lienzo, base: 'datos/', calidad: q.get('calidad') || 'normal', ligero: q.has('ligero') ? +q.get('ligero') : undefined});
+	motor.alFallar = fallo;
+	await motor.cargar((p, t) => {
+		document.querySelector('#barra i').style.width = (p * 100).toFixed(1) + '%';
+		document.getElementById('texto').textContent = t;
+	});
+	const r = await fetch('zona.json', {cache: 'no-cache'});
+	if (!r.ok) throw new Error('zona.json: ' + r.status);
+	const zona = await r.json();
+	const {crearMandos} = await import('/src/mandos/index.js');
+	const mandos = await crearMandos(motor, {lienzo, zona, nombre: '@CLAVE@', sinHud: q.get('hud') === '0'});
+	window.juego = {motor, mandos, ver: n => mandos.ver(n), ir: (...a) => mandos.ir(...a)};
+	const vista = q.get('vista');
+	if (vista && !mandos.ver(isNaN(vista) ? vista : +vista)) throw new Error('No hay ninguna vista «' + vista + '» en zona.json');
+	if (quieto) motor.pintar();
+	else motor.empezar();
+	await new Promise(s => requestAnimationFrame(() => requestAnimationFrame(s)));
+	if (document.title !== 'ERROR') {
+		document.getElementById('carga').hidden = true;
+		if (quieto) document.title = 'LISTO';
+	}
+} catch (e) {
+	console.error(e);
+	fallo(e);
+}
+</script>
+</body>
+</html>

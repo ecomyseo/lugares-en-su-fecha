@@ -1,0 +1,40 @@
+{
+ "suelo_cesped": {
+  "tipo": "suelo",
+  "a": "cesped_a",
+  "b": "cesped_b",
+  "ea": 1.0,
+  "eb": 0.8,
+  "me": 0.34,
+  "grietas": 0.0,
+  "hojas": 0.21,
+  "hojarasca": 0.0,
+  "macro": 0.6,
+  "losas": 0,
+  "fuerza": 1.0,
+  "Brillo": 0.15,
+  "color": "tex/cesped_a.png",
+  "normal": "tex/cesped_a_n.png",
+  "rugosidad": "tex/cesped_a_r.png",
+  "color_vertice": true
+ },
+ "suelo_asfalto": {
+  "tipo": "suelo",
+  "a": "asfalto_a",
+  "b": "asfalto_b",
+  "ea": 1.0,
+  "eb": 0.8,
+  "me": 0.3,
+  "grietas": 0.8,
+  "hojas": 0.12,
+  "hojarasca": 0.0,
+  "macro": 0.6,
+  "losas": 0,
+  "fuerza": 1.0,
+  "Brillo": 0.3,
+  "color": "tex/asfalto_a.png",
+  "normal": "tex/asfalto_a_n.png",
+  "rugosidad": "tex/asfalto_a_r.png",
+  "color_vertice": true
+ }
+}

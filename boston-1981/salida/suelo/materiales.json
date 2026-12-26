@@ -1,0 +1,201 @@
+{
+ "suelo_calzada": {
+  "tipo": "suelo",
+  "a": "suelo_asfalto_a",
+  "b": "suelo_asfalto_b",
+  "ea": 1.0,
+  "eb": 0.8,
+  "me": 0.46,
+  "grietas": 0.55,
+  "hojas": 0.0,
+  "hojarasca": 0.0,
+  "macro": 0.6,
+  "losas": 0,
+  "fuerza": 1.15,
+  "pinta": 0.0,
+  "color": "tex/suelo_asfalto_a.png",
+  "normal": "tex/suelo_asfalto_a_n.png",
+  "rugosidad": "tex/suelo_asfalto_a_r.png",
+  "color_vertice": true,
+  "tinte": [
+   2.16,
+   1.971,
+   1.755
+  ]
+ },
+ "suelo_acera": {
+  "tipo": "opaco",
+  "color": "tex/suelo_acera.png",
+  "normal": "tex/suelo_acera_n.png",
+  "rugosidad": 0.82,
+  "color_vertice": true,
+  "tinte": [
+   1.12,
+   1.12,
+   1.12
+  ]
+ },
+ "suelo_adoquin": {
+  "tipo": "opaco",
+  "color_vertice": true,
+  "lado_m": 2.0,
+  "color": "tex/suelo_adoquin.jpg",
+  "media": [
+   0.302,
+   0.2752,
+   0.231
+  ],
+  "normal": "tex/suelo_adoquin_n.jpg",
+  "rugosidad": "tex/suelo_adoquin_r.jpg"
+ },
+ "suelo_ladrillo": {
+  "tipo": "opaco",
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "color": "tex/suelo_ladrillo.jpg",
+  "media": [
+   0.3631,
+   0.1777,
+   0.1166
+  ],
+  "normal": "tex/suelo_ladrillo_n.jpg",
+  "rugosidad": "tex/suelo_ladrillo_r.jpg"
+ },
+ "suelo_hierba": {
+  "tipo": "opaco",
+  "color_vertice": true,
+  "lado_m": 2.5,
+  "color": "tex/suelo_hierba.jpg",
+  "media": [
+   0.1283,
+   0.1626,
+   0.0349
+  ],
+  "normal": "tex/suelo_hierba_n.jpg",
+  "rugosidad": 0.9
+ },
+ "suelo_patio": {
+  "tipo": "opaco",
+  "color_vertice": true,
+  "lado_m": 4.0,
+  "color": "tex/suelo_patio.jpg",
+  "media": [
+   0.2404,
+   0.2246,
+   0.2125
+  ],
+  "normal": "tex/suelo_patio_n.jpg",
+  "rugosidad": "tex/suelo_patio_r.jpg"
+ },
+ "suelo_fondo": {
+  "tipo": "opaco",
+  "color_vertice": true,
+  "lado_m": 6.0,
+  "color": "tex/suelo_fondo.jpg",
+  "media": [
+   0.1121,
+   0.1103,
+   0.098
+  ],
+  "normal": "tex/suelo_fondo_n.jpg",
+  "rugosidad": "tex/suelo_fondo_r.jpg"
+ },
+ "suelo_muelle": {
+  "tipo": "opaco",
+  "color_vertice": true,
+  "lado_m": 2.4,
+  "color": "tex/suelo_muelle.jpg",
+  "media": [
+   0.5541,
+   0.4083,
+   0.1833
+  ],
+  "normal": "tex/suelo_muelle_n.jpg",
+  "rugosidad": "tex/suelo_muelle_r.jpg"
+ },
+ "suelo_granito": {
+  "tipo": "opaco",
+  "color_vertice": true,
+  "lado_m": 1.5,
+  "color": "tex/suelo_granito.jpg",
+  "media": [
+   0.4902,
+   0.469,
+   0.4436
+  ],
+  "normal": "tex/suelo_granito_n.jpg",
+  "rugosidad": 0.9
+ },
+ "suelo_solar": {
+  "tipo": "opaco",
+  "color_vertice": true,
+  "lado_m": 3.5,
+  "color": "tex/suelo_solar.jpg",
+  "media": [
+   0.126,
+   0.0858,
+   0.0491
+  ],
+  "normal": "tex/suelo_solar_n.jpg",
+  "rugosidad": "tex/suelo_solar_r.jpg"
+ },
+ "suelo_parche": {
+  "tipo": "suelo",
+  "a": "suelo_asfalto_a",
+  "b": "suelo_asfalto_b",
+  "ea": 1.0,
+  "eb": 0.8,
+  "me": 0.6,
+  "grietas": 0.0,
+  "hojas": 0.0,
+  "hojarasca": 0.0,
+  "macro": 0.35,
+  "losas": 0,
+  "fuerza": 0.8,
+  "pinta": 0.0,
+  "color": "tex/suelo_asfalto_a.png",
+  "normal": "tex/suelo_asfalto_a_n.png",
+  "rugosidad": "tex/suelo_asfalto_a_r.png",
+  "color_vertice": true,
+  "tinte": [
+   2.16,
+   1.971,
+   1.755
+  ]
+ },
+ "suelo_pintura": {
+  "tipo": "recortado",
+  "color": "tex/suelo_pintura.png",
+  "rugosidad": 0.6,
+  "color_vertice": true
+ },
+ "suelo_cesped_viejo": {
+  "tipo": "opaco",
+  "color_vertice": true,
+  "lado_m": 2.5,
+  "color": "tex/suelo_cesped_viejo.jpg",
+  "media": [
+   0.1333,
+   0.1329,
+   0.0626
+  ],
+  "normal": "tex/suelo_hierba_n.jpg",
+  "rugosidad": 0.9
+ },
+ "suelo_hierro": {
+  "tipo": "opaco",
+  "color": "tex/suelo_hierro.png",
+  "rugosidad": 0.5,
+  "metal": 0.5,
+  "color_vertice": true
+ },
+ "suelo_agua": {
+  "tipo": "agua",
+  "color": [
+   0.018,
+   0.045,
+   0.05
+  ],
+  "rugosidad": 0.05
+ }
+}

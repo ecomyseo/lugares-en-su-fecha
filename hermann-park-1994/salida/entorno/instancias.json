@@ -55,17 +55,6 @@
     0.08
    ]
   },
-  "golf_recinto": {
-   "lods": 3,
-   "colision": "compleja",
-   "sombra": true,
-   "distancia_max": 0,
-   "pantallas": [
-    1.0,
-    0.25,
-    0.08
-   ]
-  },
   "golf_bandera": {
    "lods": 3,
    "colision": "ninguna",
@@ -231,17 +220,6 @@
     0.08
    ]
   },
-  "barrio_3_5": {
-   "lods": 3,
-   "colision": "compleja",
-   "sombra": true,
-   "distancia_max": 0,
-   "pantallas": [
-    1.0,
-    0.25,
-    0.08
-   ]
-  },
   "barrio_5_0": {
    "lods": 3,
    "colision": "compleja",
@@ -308,6 +286,17 @@
     0.08
    ]
   },
+  "barrio_3_5": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
   "barrio_2_6": {
    "lods": 3,
    "colision": "compleja",
@@ -330,7 +319,7 @@
     0.08
    ]
   },
-  "barrio_5_3": {
+  "barrio_4_6": {
    "lods": 3,
    "colision": "compleja",
    "sombra": true,
@@ -342,17 +331,6 @@
    ]
   },
   "barrio_4_5": {
-   "lods": 3,
-   "colision": "compleja",
-   "sombra": true,
-   "distancia_max": 0,
-   "pantallas": [
-    1.0,
-    0.25,
-    0.08
-   ]
-  },
-  "barrio_4_6": {
    "lods": 3,
    "colision": "compleja",
    "sombra": true,
@@ -441,6 +419,17 @@
    ]
   },
   "barrio_6_1": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_3": {
    "lods": 3,
    "colision": "compleja",
    "sombra": true,
@@ -824,6 +813,105 @@
     0.25,
     0.08
    ]
+  },
+  "barrio_1_4_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_4": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_4_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_2_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_2_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_3_3": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_4_3_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "barrio_5_0_menudo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": false,
+   "distancia_max": 900,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "plaza_1983": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
   }
  },
  "instancias": {
@@ -864,15 +952,6 @@
    ]
   ],
   "golf_nave_principal": [
-   [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0
-   ]
-  ],
-  "golf_recinto": [
    [
     0.0,
     0.0,
@@ -960,9 +1039,9 @@
     1.0
    ],
    [
-    229.0,
+    226.25,
     -1070.0,
-    12.4189,
+    12.3512,
     251.4023,
     1.0
    ],
@@ -992,6 +1071,13 @@
     -1243.0,
     10.4083,
     278.2896,
+    1.0
+   ],
+   [
+    292.0,
+    -868.0,
+    12.2057,
+    20.0,
     1.0
    ]
   ],
@@ -1121,15 +1207,6 @@
     1.0
    ]
   ],
-  "barrio_3_5": [
-   [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0
-   ]
-  ],
   "barrio_5_0": [
    [
     0.0,
@@ -1184,6 +1261,15 @@
     1.0
    ]
   ],
+  "barrio_3_5": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
   "barrio_2_6": [
    [
     0.0,
@@ -1202,7 +1288,7 @@
     1.0
    ]
   ],
-  "barrio_5_3": [
+  "barrio_4_6": [
    [
     0.0,
     0.0,
@@ -1212,15 +1298,6 @@
    ]
   ],
   "barrio_4_5": [
-   [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0
-   ]
-  ],
-  "barrio_4_6": [
    [
     0.0,
     0.0,
@@ -1293,6 +1370,15 @@
    ]
   ],
   "barrio_6_1": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_3": [
    [
     0.0,
     0.0,
@@ -1599,6 +1685,87 @@
    ]
   ],
   "barrio_1_1_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_1_4_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_4": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_4_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_2_3": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_2_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_3_3": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_4_3_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "barrio_5_0_menudo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "plaza_1983": [
    [
     0.0,
     0.0,

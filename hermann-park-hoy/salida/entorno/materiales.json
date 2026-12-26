@@ -1,0 +1,171 @@
+{
+ "entorno_casa": {
+  "tipo": "opaco",
+  "color": "tex/casa.png",
+  "normal": "tex/casa_n.png",
+  "rugosidad": "tex/casa_r.png",
+  "color_vertice": true,
+  "lado_m": 4.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_bloque": {
+  "tipo": "opaco",
+  "color": "tex/bloque.png",
+  "normal": "tex/bloque_n.png",
+  "rugosidad": "tex/bloque_r.png",
+  "color_vertice": true,
+  "lado_m": 3.4,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_oficina": {
+  "tipo": "opaco",
+  "color": "tex/oficina.png",
+  "normal": "tex/oficina_n.png",
+  "rugosidad": "tex/oficina_r.png",
+  "color_vertice": true,
+  "lado_m": 6.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_warwick": {
+  "tipo": "opaco",
+  "color": "tex/warwick.png",
+  "normal": "tex/warwick_n.png",
+  "rugosidad": "tex/warwick_r.png",
+  "color_vertice": true,
+  "lado_m": 4.2,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_hotel": {
+  "tipo": "opaco",
+  "color": "tex/hotel.png",
+  "normal": "tex/hotel_n.png",
+  "rugosidad": "tex/hotel_r.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_parklane": {
+  "tipo": "opaco",
+  "color": "tex/parklane.png",
+  "normal": "tex/parklane_n.png",
+  "rugosidad": "tex/parklane_r.png",
+  "color_vertice": true,
+  "lado_m": 3.6,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_metodista": {
+  "tipo": "opaco",
+  "color": "tex/metodista.png",
+  "normal": "tex/metodista_n.png",
+  "rugosidad": "tex/metodista_r.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_vidrio": {
+  "tipo": "opaco",
+  "color": "tex/vidrio.png",
+  "normal": "tex/vidrio_n.png",
+  "rugosidad": "tex/vidrio_r.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_club": {
+  "tipo": "opaco",
+  "color": "tex/club.png",
+  "normal": "tex/club_n.png",
+  "rugosidad": "tex/club_r.png",
+  "color_vertice": true,
+  "lado_m": 3.2,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_teja": {
+  "tipo": "opaco",
+  "color": "tex/teja.png",
+  "normal": "tex/teja_n.png",
+  "rugosidad": "tex/teja_r.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_azotea": {
+  "tipo": "opaco",
+  "color": "tex/azotea.png",
+  "normal": "tex/azotea_n.png",
+  "rugosidad": "tex/azotea_r.png",
+  "color_vertice": true,
+  "lado_m": 6.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_asfalto": {
+  "tipo": "opaco",
+  "color": "tex/asfalto.png",
+  "normal": "tex/asfalto_n.png",
+  "rugosidad": "tex/asfalto_r.png",
+  "color_vertice": true,
+  "lado_m": 4.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "entorno_hormigon": {
+  "tipo": "opaco",
+  "color": "tex/hormigon.png",
+  "normal": "tex/hormigon_n.png",
+  "rugosidad": "tex/hormigon_r.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ }
+}

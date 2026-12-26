@@ -566,27 +566,44 @@ def hopkins():
             m.quad("carteles_pintura", [p - np.array([0, 0, .03]) for p in q[::-1]], color=lineal("#c4c0b4"), det=1)
         cinta(m, f, arr, .09, 2.27, 2.36, "#1a1a1a")
         cinta(m, f, aba[::-1], .07, 2.27, 2.34, "#1a1a1a", det=1)
-        tubo(m, [f.p(cx, 3.85 + fl, 2.3), f.p(cx, 3.85 + fl + .34, 2.3)], .03, "#1a1a1a", det=1)
-        caja(m, f.p(cx, 4.22 + fl, 2.3), f.r * .07, f.u * .09, f.n * .07, "#1a1a1a", det=0)
-        liso(m, Marco(f.p(cx, 3.72 + fl * .55, 2.31), n), circulo(0, 0, .14, 12, .1), .03, "#8a857a", det=0)
+        # ojos-A-05 (sfm005-01292, 1974): remate negro torneado en cada lóbulo; medallón con escudo en el central, rúbricas en los laterales
+        base = 3.85 + fl
+        for y0_, y1_, r_ in ((0, .07, .175), (.07, .14, .075), (.14, .27, .12), (.27, .33, .05), (.33, .41, .022)):
+            tubo(m, [f.p(cx, base + y0_, 2.3), f.p(cx, base + y1_, 2.3)], r_, "#1a1a1a", lados=10, det=1)
+        mm = Marco(f.p(cx, 3.72 + fl * .55, 2.31), n)
+        if cx == 0:
+            liso(m, mm, circulo(0, 0, .325, 20, .2), .03, "#1a1a1a", det=1)
+            liso(m, mm, circulo(0, 0, .27, 20, .16), .045, "#d8d4c8", det=0)
+            liso(m, mm, [(-.11, .09), (.11, .09), (.11, -.02), (0, -.13), (-.11, -.02)], .06, "#3a3a36", det=0)
+        else:
+            for sg in (-1, 1):
+                pts = [mm.p(sg * (.05 + .5 * u), .11 * math.sin(u * 7.5) * (1 - .55 * u), .04) for u in np.linspace(0, 1, 18)]
+                tubo(m, pts, .016, "#6a675e", lados=4, det=0)
+            liso(m, mm, circulo(0, 0, .06, 8, .09), .045, "#6a675e", det=0)
     for x in (-6.35, -2.1, 2.1, 6.35):
         tubo(m, [f.p(x, -.02, 2.2), f.p(x, 3.45, 2.2)], .055, "#1a1a1a", det=2)
         barra(m, f.p(x, 3.4, 2.2), f.p(x, 3.4, .25), .035, "#1a1a1a")
     m = puesto("RO-009", "mark")
-    k = panel("hopkins_nombre", 2.2, 1.45, None, lambda l, w, h: cajon_letras(
-        [("HOTEL", .2), ("MARK", .5), ("HOPKINS", .82)], "romanan", "#3a3a38", [.19, .25, .19])(l, w, h),
-        ppm=220, recorte=True, fuerza=.3, oxido=False, chorretones=False)
+    def nombre(l, w, h):          # ojos-A-04: letra fina y espaciada, mayúsculas de 0,17 m, tres líneas a 0,38 m
+        for k_, tx in enumerate(("HOTEL", "MARK", "HOPKINS")):
+            l.texto(w / 2, h / 2 + (k_ - 1) * .38, tx, "romana", .17, "#3a3a38", esp=.055)
+    k = panel("hopkins_nombre", 2.2, 1.45, None, nombre, ppm=220, recorte=True, fuerza=.3, oxido=False, chorretones=False)
     calco(m, Marco(f.p(0, 5.95, -.095), n), 2.2, 1.45, k, z=0)
     m = puesto("RO-010", "mark")
 
-    def escudo(l, w, h):
-        gr = "#55544e"
-        l.poli([(w * .2, h * .3), (w * .8, h * .3), (w * .82, h * .6), (w * .5, h * .93), (w * .18, h * .6)], gr)
-        l.poli([(w * .26, h * .3), (w * .22, h * .08), (w * .36, h * .2), (w * .5, h * .04), (w * .64, h * .2), (w * .78, h * .08), (w * .74, h * .3)], gr)
-        for sg in (-1, 1):
-            l.d.arc([(w / 2 + sg * w * .3 - w * .16) * l.ppm, h * .35 * l.ppm, (w / 2 + sg * w * .3 + w * .16) * l.ppm, h * .75 * l.ppm],
-                    90 if sg < 0 else -90, 330 if sg < 0 else 150, fill=gr, width=int(.06 * l.ppm))
-        l.texto(w / 2, h * .53, "MH", "romanan", h * .2, "#e8e4d8")
+    def escudo(l, w, h):          # ojos-A-04: escudo heráldico labrado y oscuro, sin letras (sfm005-01292, 1974)
+        gr, cl = "#3a3a36", "#8a877d"
+        blason = [(w * .33, h * .33), (w * .67, h * .33), (w * .69, h * .6), (w * .5, h * .80), (w * .31, h * .6)]
+        l.poli(blason, gr)
+        l.poli([(w * .39, h * .39), (w * .61, h * .39), (w * .62, h * .58), (w * .5, h * .71), (w * .38, h * .58)], cl)
+        l.poli([(w * .43, h * .43), (w * .57, h * .43), (w * .5, h * .66)], gr)
+        l.poli([(w * .36, h * .31), (w * .33, h * .12), (w * .43, h * .21), (w * .5, h * .07), (w * .57, h * .21), (w * .67, h * .12), (w * .64, h * .31)], gr)
+        for sg in (-1, 1):          # roleos a los lados
+            for r_, y_, a0_ in ((.15, .50, 0), (.09, .66, 40), (.07, .33, -30)):
+                cx_ = w / 2 + sg * w * (.27 if r_ > .1 else .23)
+                l.d.arc([(cx_ - w * r_) * l.ppm, (h * y_ - w * r_) * l.ppm, (cx_ + w * r_) * l.ppm, (h * y_ + w * r_) * l.ppm],
+                        (70 - a0_) if sg < 0 else (-110 + a0_), (340 - a0_) if sg < 0 else (160 + a0_), fill=gr, width=int(.055 * l.ppm))
+        l.poli([(w * .12, h * .80), (w * .5, h * .88), (w * .88, h * .80), (w * .84, h * .90), (w * .5, h * .97), (w * .16, h * .90)], gr)
     k = panel("hopkins_escudo", 1.5, 1.3, None, escudo, ppm=180, recorte=True, fuerza=.4, oxido=False, chorretones=False)
     for x in (-3.95, 3.95):
         calco(m, Marco(f.p(x, 6.05, -.095), n), 1.5, 1.3, k, z=0)

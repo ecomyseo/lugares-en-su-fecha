@@ -1,0 +1,118 @@
+{
+ "fondo_ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/fondo_ladrillo.jpg",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.45,
+   0.45,
+   0.45
+  ],
+  "rugosidad": 0.8
+ },
+ "fondo_rejilla": {
+  "tipo": "opaco",
+  "color": "tex/fondo_rejilla.jpg",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.45,
+   0.45,
+   0.45
+  ],
+  "rugosidad": 0.8
+ },
+ "fondo_oscuro": {
+  "tipo": "opaco",
+  "color": "tex/fondo_oscuro.jpg",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.45,
+   0.45,
+   0.45
+  ],
+  "rugosidad": 0.35
+ },
+ "fondo_franjas": {
+  "tipo": "opaco",
+  "color": "tex/fondo_franjas.jpg",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.45,
+   0.45,
+   0.45
+  ],
+  "rugosidad": 0.35
+ },
+ "fondo_vertical": {
+  "tipo": "opaco",
+  "color": "tex/fondo_vertical.jpg",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.45,
+   0.45,
+   0.45
+  ],
+  "rugosidad": 0.8
+ },
+ "fondo_granito": {
+  "tipo": "opaco",
+  "color": "tex/fondo_granito.jpg",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.45,
+   0.45,
+   0.45
+  ],
+  "rugosidad": 0.8
+ },
+ "fondo_piedra": {
+  "tipo": "opaco",
+  "color": "tex/fondo_piedra.jpg",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.45,
+   0.45,
+   0.45
+  ],
+  "rugosidad": 0.8
+ },
+ "fondo_tierra": {
+  "tipo": "opaco",
+  "color": "tex/fondo_tierra.jpg",
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   0.6,
+   0.6,
+   0.6
+  ],
+  "rugosidad": 0.9
+ },
+ "fondo_agua": {
+  "tipo": "agua",
+  "color": [
+   0.018,
+   0.045,
+   0.05
+  ],
+  "rugosidad": 0.05
+ },
+ "fondo_liso": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "lado_m": 1,
+  "rugosidad": 0.85
+ }
+}

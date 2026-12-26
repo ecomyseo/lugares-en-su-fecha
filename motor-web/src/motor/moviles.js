@@ -3,6 +3,7 @@
 // Datos: mundo.moviles (los pone fabrica.mjs con datos/trafico*.json). Sin ellos no hace ni cuesta nada.
 import * as THREE from 'three';
 import {comunes} from './luz.glsl.js';
+import {chapa} from '../materiales/chapa.js';
 
 const PASO = 1 / 60;                   // la marcha se calcula a paso fijo y se interpola: igual a 30 que a 60 fotogramas
 const RES_SOMBRA = 1024, ALCANCE_SOMBRA = 60;
@@ -187,6 +188,8 @@ void main() { salida = vec4((vAntes.xy / vAntes.w - vAhora.xy / vAhora.w) * 0.5,
 			const [x0, y0, , x1, y1] = malla.caja;
 			const v = {tipo: 'tren', def: q, malla: q.malla, r, hl: (x1 - x0) / 2, hw: (y1 - y0) / 2, radio: Math.hypot(x1 - x0, y1 - y0) / 2 + 1.5, tren: t, s: 0, sAntes: 0, v: 0, cruces: [], paradas: [],
 				fundido: 0, fuera: 0, pos: new THREE.Vector3(), f: new THREE.Vector3(1, 0, 0), derecha: new THREE.Vector3(0, 0, 1), matriz: new THREE.Matrix4(), antes: new THREE.Matrix4(), nuevo: true, id: this.vehiculos.length};
+			v.s = v.sAntes = t.s - (q.atras || 0);
+			this.colocar(v, v.s);
 			this.vehiculos.push(v);
 			t.coches.push(v);
 		}
@@ -220,6 +223,9 @@ void main() { salida = vec4((vAntes.xy / vAntes.w - vAhora.xy / vAhora.w) * 0.5,
 		for (const v of t.coches) { v.sAntes = t.sAntes - (v.def.atras || 0); v.s = t.s - (v.def.atras || 0); v.v = t.v; }
 	}
 
+	/** Ha subido alguien: si está parado en la estación, sale en unos segundos. */
+	salir(t) { if (t.espera > 3) t.espera = 3; }
+
 	/** Coche de tren más próximo a un punto del mundo de three: {v, d} o null. */
 	cocheCerca(p, hasta = 4) {
 		let mejor = null;
@@ -232,6 +238,7 @@ void main() { salida = vec4((vAntes.xy / vAntes.w - vAhora.xy / vAhora.w) * 0.5,
 
 	grupo(nombre, def, cosas, listas) {
 		const n = cosas.length;
+		cosas.forEach((o, i) => { o.chapa = chapa(new Float32Array(3), 0, nombre, i); });
 		const lods = def.lods.map((l, k) => listas.primitivas(l.f, true, k > 1).map(p => {
 			const malla = (material, escena, extra) => {
 				const geo = new THREE.BufferGeometry();
@@ -249,7 +256,8 @@ void main() { salida = vec4((vAntes.xy / vAntes.w - vAhora.xy / vAhora.w) * 0.5,
 				return o;
 			};
 			const fundido = new THREE.InstancedBufferAttribute(new Float32Array(n), 1).setUsage(THREE.DynamicDrawUsage);
-			const prim = {local: p.local, vista: malla(p.material, this.escena, {aFundido: fundido}), fundido, sombra: null, velocidad: null, antes: null};
+			const pintura = p.ficha?.pintura ? new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3).setUsage(THREE.DynamicDrawUsage) : null;
+			const prim = {local: p.local, vista: malla(p.material, this.escena, {aFundido: fundido, ...(pintura && {aPintura: pintura})}), fundido, pintura, sombra: null, velocidad: null, antes: null};
 			if (p.sombra !== null) {                // lo translúcido ni da sombra ni escribe profundidad: no necesita movimiento
 				prim.sombra = malla(p.sombra, this.escenaSombra);
 				prim.antes = new THREE.InstancedBufferAttribute(new Float32Array(n * 16), 16).setUsage(THREE.DynamicDrawUsage);
@@ -285,7 +293,7 @@ void posiciones(out vec4 a, out vec4 b) {
 			if (v.s + v.hl + d > v.r.largo) break;
 			for (const o of cerca) {
 				_c.subVectors(_p, o.pos);
-				if (Math.abs(_c.y - (_p.y - o.pos.y)) < 4 && Math.abs(_c.dot(o.f)) < o.hl + 0.2 && Math.abs(_c.dot(o.derecha)) < o.hw + v.hw * 0.85) return d;
+				if (Math.abs(_c.y) < 4 && Math.abs(_c.dot(o.f)) < o.hl + 0.2 && Math.abs(_c.dot(o.derecha)) < o.hw + v.hw * 0.85) return d;
 			}
 			for (const q of this.obstaculos) if (Math.abs(q[1] - _p.y) < 2.5 && Math.hypot(q[0] - _p.x, q[2] - _p.z) < q[3] + v.hw) { v.porEl = q; return d; }
 		}
@@ -293,8 +301,8 @@ void posiciones(out vec4 a, out vec4 b) {
 	}
 
 	paso(v, h) {
-		v.sAntes = v.s;
 		if (v.tren) return;                      // lo lleva su tren
+		v.sAntes = v.s;
 		if (v.fuera > 0) return this.relevo(v, h);
 		const tranvia = v.tipo === 'tranvia', acel = tranvia ? 0.9 : 1.7, freno = tranvia ? 1.1 : 1.8;
 		let tope = v.vmax, d = 1e9;           // d: metros hasta donde hay que estar parado
@@ -380,15 +388,18 @@ void posiciones(out vec4 a, out vec4 b) {
 			this.tic++;
 			this.t += PASO;
 			for (const v of this.vehiculos) this.paso(v, PASO);
-			for (const t of this.trenes || []) this.pasoTren(t, PASO);
 		}
-		const alfa = this.resto / PASO;
+		// El motor recorta el paso a 0,1 s cuando el equipo va cargado; el tren, que se calcula en nada, sigue el reloj de verdad para no eternizarse.
+		// Coches y tranvías no: se miran unos a otros y ponerse al día costaría más que el propio fotograma.
+		this.restoTren = (this.restoTren || 0) + (this.trenes?.length && dt > 0 ? Math.max(dt, Math.min(1, this.motor.dtReal || 0)) : 0);
+		for (; this.restoTren >= PASO; this.restoTren -= PASO) for (const t of this.trenes) this.pasoTren(t, PASO);
+		const alfa = this.resto / PASO, alfaTren = this.restoTren / PASO;
 		_frustum.setFromProjectionMatrix(_m.multiplyMatrices(camara.projectionMatrix, camara.matrixWorldInverse));
 		for (const v of this.vehiculos) {
 			// la matriz del fotograma anterior, para el movimiento en pantalla
 			if (dt > 0) v.antes.copy(v.matriz);
 			if (v.fuera > 0) continue;
-			this.colocar(v, v.sAntes + (v.s - v.sAntes) * alfa);
+			this.colocar(v, v.sAntes + (v.s - v.sAntes) * (v.tren ? alfaTren : alfa));
 			// recién puesto, o imagen suelta con todo quieto: sin movimiento
 			if (v.nuevo || dt === 0) { v.antes.copy(v.matriz); v.nuevo = false; }
 			_esfera.center.copy(v.pos);
@@ -424,6 +435,7 @@ void posiciones(out vec4 a, out vec4 b) {
 					visibles++;
 					for (const p of g.lods[k]) {
 						_n.multiplyMatrices(o.matriz, p.local).toArray(p.vista.instanceMatrix.array, p.nv * 16);
+						p.pintura?.array.set(o.chapa, p.nv * 3);
 						p.fundido.array[p.nv++] = v.fundido;
 						if (p.velocidad) {
 							_n.toArray(p.velocidad.instanceMatrix.array, p.nm * 16);
@@ -445,7 +457,7 @@ void posiciones(out vec4 a, out vec4 b) {
 					llamadas++;
 					m.instanceMatrix.needsUpdate = true;
 				}
-				if (p.nv) p.fundido.needsUpdate = true;
+				if (p.nv) { p.fundido.needsUpdate = true; if (p.pintura) p.pintura.needsUpdate = true; }
 				if (p.nm) p.antes.needsUpdate = true;
 			}
 		}

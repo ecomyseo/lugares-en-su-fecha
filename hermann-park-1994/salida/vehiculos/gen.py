@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parents[1]
 sys.path[:0] = [str(AQUI), str(RAIZ / "blender"), str(RAIZ / "tools")]
-from kit import Pieza  # noqa: E402
+from kit import Pieza, hexa  # noqa: E402
 from cota import cota  # noqa: E402
 import coches  # noqa: E402
 import obstaculos as ob  # noqa: E402
@@ -44,8 +44,7 @@ def radial(cx, cy):
 
 def plazas():
     L = {}
-    L["personal_oeste"] = [p for a, b in (((380, 180), (490, 440)), ((565, 180), (660, 390)), ((670, 400), (775, 575)), ((815, 230), (915, 530)), ((945, 145), (1075, 430)))
-                           for p in columna(-170, -570, 10, a, b)] + recorte(-170, -570, 10, [(62, 245), (245, 490)], 23)
+    # personal_oeste (peines de 1995) fuera: en 1983 es firme corrido sin filas (diferencias_1981.json, Z4-04)
     L["este_norte_fila"] = recorte(190, -690, 10, [(195, 115), (240, 112), (300, 140), (342, 148), (385, 160), (422, 172), (458, 186), (496, 196)], 73)
     L["este_sur_fila"] = recorte(190, -690, 10, [(192, 278), (232, 290), (262, 302), (296, 314), (336, 330), (397, 348), (430, 358), (471, 362)], 73)
     L["golf_sur"] = recorte(170, -815, 10, [(235, 90), (275, 148), (272, 238), (265, 325), (248, 415), (252, 478), (232, 558), (202, 795), (122, 180), (120, 213)], -4)
@@ -65,12 +64,46 @@ def plazas():
     for i, (a, b) in enumerate((((95, 579), (193, 627)), ((89, 597), (186, 645)), ((84, 611), (159, 650)))):
         L[f"zoo_1983_{i}"] = columna(0, 0, 1, a, b, 2.9)
     L["museo_1983"] = columna(0, 0, 1, (170, -62), (196, -80), 2.9) + columna(0, 0, 1, (163, -73), (189, -91), 2.9)
+    # aparcamientos nuevos del suelo (diferencias_1981.json), con las filas y la ocupación que se ven en la aérea de 1983
+    for ident, (poli, angulo, ocupa) in APARCAMIENTOS_1983.items():
+        L[ident] = filas_en(poli, angulo, ocupa)
     return L
 
 
-CLARO = ["#d8d8d2", "#a9adb0", "#c3b59a"]          # blanco, plata, beige
-OSCURO = ["#17264a", "#4c0e16", "#12141a"]         # azul marino, granate, negro
-MEDIO = ["#8c1512", "#14565a", "#585d63"]          # rojo, verde azulado, gris
+def filas_en(poli, angulo, ocupa):
+    """Filas dobles de coches (culo con culo y calle en medio) dentro de `poli`; angulo: el de las filas, antihorario desde el este."""
+    q = np.asarray(poli, np.float32)
+    c = q.mean(0)
+    u = np.array([math.cos(math.radians(angulo)), math.sin(math.radians(angulo))])
+    n = np.array([-u[1], u[0]])
+    a, b = (q - c) @ u, (q - c) @ n
+    azar = random.Random(int(abs(c[0]) * 1000 + abs(c[1])))
+    out, v, k = [], float(b.min()) + 3, 0
+    while v <= b.max() - 2.5:
+        for s in np.arange(a.min() + 1.5, a.max() - 1, 2.8):
+            p = c + u * s + n * v
+            if cv2.pointPolygonTest(q, (float(p[0]), float(p[1])), True) > 2.4 and azar.random() < ocupa:
+                out.append((float(p[0]), float(p[1]), angulo + 90))
+        v += 5.3 if k % 2 == 0 else 11.0
+        k += 1
+    return out
+
+
+APARCAMIENTOS_1983 = {                              # id de la diferencia: (contorno, ángulo de las filas, ocupación)
+    "Z5-04": ([(870, -340), (905, -340), (905, -400), (870, -400)], -70, .8),
+    "Z5-05": ([(748, -111), (759, -108), (817, -145), (802, -172), (780, -191), (766, -160)], -38, .7),
+    "Z5-06": ([(800, -505), (822, -505), (846, -532), (836, -550), (815, -550)], -65, .45),
+    "Z6-03": ([(-390, -1045), (-345, -990), (-300, -1045), (-345, -1100)], 51, .85),
+    "Z8a-01": ([(-257, -1148), (-150, -1217), (-210, -1290), (-315, -1220)], 52, .85),
+    "Z8a-03": ([(-238, -1381), (-207, -1339), (-167, -1408)], -22, .8),
+    "Z8b-10": ([(-448, -1524), (-333, -1524), (-333, -1605), (-448, -1605)], 0, .75),
+    "Z8b-11": ([(-490, -1470), (-455, -1470), (-455, -1600), (-490, -1600)], 90, .5),
+}
+
+
+CLARO = ["#d8d8d2", "#a9adb0", "#c3b59a", "#d6c98e", "#8fa9c4"]          # blanco, plata, beige, crema, azul claro
+OSCURO = ["#17264a", "#4c0e16", "#12141a", "#16402a", "#3b2418"]         # azul marino, granate, negro, verde, marrón
+MEDIO = ["#8c1512", "#14565a", "#585d63", "#a8751c", "#3f5f86", "#6f7340"]          # rojo, verde azulado, gris, dorado, azul, oliva
 TIPOS = ["cuadrada", "sedan70", "ranchera", "utilitario", "escarabajo", "camioneta"]      # parque móvil de 1981: sin monovolúmenes ni todoterrenos modernos
 PESOS = [26, 28, 11, 9, 8, 18]
 
@@ -90,6 +123,25 @@ def placas():
     d.rectangle([256, 0, 511, 63], fill="#f0c020")
     d.text((384, 32), "YELLOW CAB", font=ImageFont.truetype("C:/Windows/Fonts/arialbd.ttf", 34), fill="#111111", anchor="mm")
     im.save(AQUI / "tex" / "placas.png")
+
+
+def vehiculo_largo(pz, puestos, colores):
+    """El vehículo largo blanco (unos 13 x 4 m) de la aérea de 1983 junto a la franja vegetal del noroeste del zoo (Z4-04).
+    Qué es no se distingue: caja de remolque blanca sobre ruedas."""
+    x, y, giro, largo, ancho = -72.0, -611.0, 26.0, 13.0, 3.6
+    m = pz.malla("largo", instancias=[(x, y, float(cota(x, y)), giro, 1)], colision="caja", pantallas=(1.0, .10, .03))
+    coches.caja(m, -largo / 2, largo / 2, -ancho / 2, ancho / 2, 1.05, 3.4, coches.CHAPA)
+    coches.caja(m, -largo / 2 + .2, largo / 2 - .2, -ancho / 2 + .25, ancho / 2 - .25, .75, 1.05, "#2a2b2c")
+    for nivel in (0, 1, 2):
+        with m.en(nivel):
+            for xr in (-largo / 2 + 1.2, -largo / 2 + 2.5, largo / 2 - 1.5):
+                for lado in (1, -1):
+                    coches.rueda(m, xr, lado * (ancho / 2 - .2), .5, .5, nivel, lado)
+    u = np.array([math.cos(math.radians(giro)), math.sin(math.radians(giro))])
+    n = np.array([-u[1], u[0]])
+    poli = [(np.array([x, y]) + u * a * largo / 2 + n * b * ancho / 2).round(3).tolist() for a, b in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+    puestos.append(dict(zona="Z4-04", tipo="largo", malla="largo", color="#d8d8d2", x=x, y=y, giro=giro, ortofoto=[x, y], poli=poli))
+    colores["largo"] = [[round(float(v), 4) for v in hexa("#d8d8d2")]]
 
 
 def main():
@@ -117,8 +169,9 @@ def main():
             d = coches.M["cuadrada" if tipo == "taxi" else tipo]
             q = gris[int(600 - y) - 1:int(600 - y) + 2, int(x + 1068) - 1:int(x + 1068) + 2]
             b = float(q.max())
-            tono = CLARO if b > 165 else OSCURO if b < 95 else MEDIO
-            color = "#e3a81a" if tipo == "taxi" else tono[TIPOS.index(tipo) % 3]       # un color por tipo y claridad: pocas mallas
+            # color de cada coche: dentro de lo claro u oscuro que se ve en su sitio, y si no se distingue, cualquiera
+            tono = CLARO if b > 165 else OSCURO if b < 95 else MEDIO + CLARO + OSCURO
+            color = "#e3a81a" if tipo == "taxi" else rng.choice(tono)
             if rng.random() < .5 and zona not in ("calle_museo", "glorieta"):
                 giro += 180
             hacer = lambda u, v: ob.rect(u, v, giro, d["L"] + .15, d["W"] + .22)
@@ -132,20 +185,31 @@ def main():
 
     pz = Pieza("vehiculos")
     pz.material("vehiculos_pintura", tipo="opaco", color=[1, 1, 1], color_vertice=True, rugosidad=.24)
+    (AQUI / "tex").mkdir(exist_ok=True)
+    Image.new("RGB", (8, 8), "#ffffff").save(AQUI / "tex" / "chapa.png")             # máscara: toda la ranura es chapa
+    pz.material("vehiculos_chapa", tipo="opaco", color=[1, 1, 1], color_vertice=True, rugosidad=.24, pintura="tex/chapa.png")
     pz.material("vehiculos_cristal", tipo="cristal")
     pz.material("vehiculos_luna", tipo="luna", color=[.018, .024, .028], rugosidad=.14)
     pz.material("vehiculos_placas", tipo="opaco", color="tex/placas.png", color_vertice=True, rugosidad=.4)
     grupos = {}
     for p in puestos:
-        grupos.setdefault((p["tipo"], p["color"]), []).append(p)
-    for k, ((tipo, color), L) in enumerate(sorted(grupos.items())):
+        grupos.setdefault(p["tipo"], []).append(p)
+    colores = {}
+    for k, (tipo, L) in enumerate(sorted(grupos.items())):
         inst = [(p["x"], p["y"], float(cota(p["x"], p["y"])), p["giro"], 1) for p in L]
-        nombre = f"{tipo}_{color[1:]}"
-        m = pz.malla(nombre, instancias=inst, colision="caja", pantallas=(1.0, .10, .03))
-        coches.coche(m, "cuadrada" if tipo == "taxi" else tipo, color, taxi=tipo == "taxi", placa=k)
+        m = pz.malla(tipo, instancias=inst, colision="caja", pantallas=(1.0, .10, .03))
+        coches.coche(m, "cuadrada" if tipo == "taxi" else tipo, coches.CHAPA, taxi=tipo == "taxi", placa=k)
+        colores[tipo] = [[round(float(v), 4) for v in hexa(p["color"])] for p in L]
         for p in L:
-            p["malla"] = nombre
+            p["malla"] = tipo
+    vehiculo_largo(pz, puestos, colores)
+    for viejo_ in AQUI.glob("*.glb"):
+        viejo_.unlink()
     pz.guardar(rayos=24, dist=1.2, fuerza=.75)
+    f = AQUI / "instancias.json"
+    ficha = json.loads(f.read_text(encoding="utf-8"))
+    ficha["colores"] = colores                                   # el color de chapa de cada copia (motor-web, fabrica.mjs)
+    f.write_text(json.dumps(ficha), encoding="utf-8")
     (AQUI / "huellas.json").write_text(json.dumps(puestos), encoding="utf-8")
     (AQUI / "descartados.json").write_text(json.dumps(fuera), encoding="utf-8")
     lamina(puestos)

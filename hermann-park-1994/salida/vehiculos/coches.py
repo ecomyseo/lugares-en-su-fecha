@@ -5,6 +5,7 @@ import math
 import numpy as np
 
 PINTA, VIDRIO, LUNA, PLACAS = "vehiculos_pintura", "vehiculos_cristal", "vehiculos_luna", "vehiculos_placas"
+CHAPA, RANURA_CHAPA = "#d4d4d4", "vehiculos_chapa"          # «color» CHAPA = chapa pintada; 0,66 lineal, como espera el sombreador
 
 # largo, ancho, ejes (x trasero, x delantero), radio de rueda, bajos, cubierta delantera: [(x, z)], habitáculo: (base del parabrisas, techo delante, techo detrás, base de la luneta, z techo)
 M = {
@@ -87,7 +88,7 @@ def hacia_fuera(m, Q, slot, color, centro):
     n = np.cross(Q[1] - Q[0], Q[2] - Q[0]) + np.cross(Q[2] - Q[0], Q[3] - Q[0])
     if np.dot(n, Q.mean(0) - centro) < 0:
         Q = Q[::-1]
-    m.cuad([Q], slot, color)
+    m.cuad([Q], RANURA_CHAPA if color == CHAPA else slot, color)
 
 
 def caja(m, x0, x1, y0, y1, z0, z1, color, slot=PINTA):
@@ -123,7 +124,7 @@ def _nivel(m, d, modelo, color, nivel, taxi, placa):
             T = [c, a[i], a[(i + 1) % len(a)]]
             if np.cross(T[1] - T[0], T[2] - T[0])[0] * s < 0:
                 T = [T[0], T[2], T[1]]
-            m.tri([T], PINTA, color)
+            m.tri([T], RANURA_CHAPA if color == CHAPA else PINTA, color)
 
     # habitáculo
     xa, xb, xc, xd, zr = d["cab"]

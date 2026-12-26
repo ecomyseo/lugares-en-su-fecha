@@ -100,7 +100,7 @@ def main():
     por = {e['id']: e for e in inv}
     calco = suelo_1981.calco_1981(leer('datos/suelo/calco_1995.json'))
     aguas = leer('datos/suelo/aguas.json')
-    lago = leer('datos/lago_1981.json')['elementos']
+    lago = leer('datos/lago_1995.json')['elementos']
     t = np.zeros((HH, W), np.uint8)
     nuevo = lambda: np.zeros((HH, W), np.uint8)
 
@@ -136,7 +136,7 @@ def main():
         if e['tipo'] == 'green':
             poli(t, e['poligono_local'], GREEN)
     for e in inv:
-        if e['tipo'] == 'bunker':
+        if e['tipo'] == 'bunker' and e['id'] not in suelo_1981.FUERA_BUNKERS:
             poli(t, e['poligono_local'], ARENA)
 
     # ---- firme: recintos de la máscara y líneas
@@ -178,6 +178,8 @@ def main():
 
     for z in suelo_1981.APARCAMIENTOS:                                # ortofoto de 1983
         poli(t, z['poligono'], v[z['clase']])
+    for _, clase, q in suelo_1981.PIEZAS:
+        poli(t, q, NOMBRES.index(clase))
 
     # donde salida/vehiculos aparca coches vistos en la ortofoto de 1983, firme: ningún coche sobre la hierba
     f = R / 'salida/vehiculos/huellas.json'
@@ -191,11 +193,25 @@ def main():
 
     # ---- calles y aparcamientos de fuera del parque
     barrio.pintar(t, calco, {'asfalto': ASFALTO, 'hormigon': HORMIGON, 'senda': SENDA, 'agua': AGUA, 'canal': CANAL, 'hierbas': (CESPED, BOSQUE)}, px, linea, X0, Y1, E)
+    k = nuevo()
+    for q in suelo_1981.ARBOLADO_1983:
+        poli(k, q)
+    t[(k > 0) & (t == CESPED)] = BOSQUE
 
     # ---- edificios
     for e in inv:
         if e['tipo'] in ('edificio', 'museo') and e.get('poligono_local') and e.get('estado_1981') != 'no_existia':
             poli(t, e['poligono_local'], EDIFICIO)
+
+    # ---- bordes de caminos: los tramos de anchos distintos dejaban dientes
+    firme_, blando_ = np.isin(t, (SENDA, HORMIGON, PLAZA)), np.isin(t, (CESPED, PRADERA, BOSQUE, TIERRA))
+    borra = lambda m_: cv2.GaussianBlur(m_.astype(np.float32), (0, 0), .8 * E)
+    duro_ = (firme_ | blando_) & (borra(firme_) > .5 * borra(firme_ | blando_))
+    gana_, pierde_ = duro_ & ~firme_, firme_ & ~duro_
+    peso_ = [borra(t == c_) for c_ in (HORMIGON, SENDA, PLAZA)]
+    t[gana_] = np.array([HORMIGON, SENDA, PLAZA], t.dtype)[np.argmax([p_[gana_] for p_ in peso_], 0)]
+    peso_ = [borra(t == c_) for c_ in (CESPED, PRADERA, BOSQUE, TIERRA)]
+    t[pierde_] = np.array([CESPED, PRADERA, BOSQUE, TIERRA], t.dtype)[np.argmax([p_[pierde_] for p_ in peso_], 0)]
 
     # ---- cotas a 0,5 m
     z = cv2.imread(str(R / 'datos/base/terreno.tif'), cv2.IMREAD_UNCHANGED)
@@ -212,6 +228,10 @@ def main():
             polis[n] = [geo.a_local(*p) for p in lago[a['poligono']]['puntos']]
             poli(ag, polis[n])
             poli(t, polis[n], AGUA)
+    for n, a in suelo_1981.AGUAS_1981.items():
+        polis[n], aguas[n] = a['puntos'], a
+        poli(ag, polis[n])
+        poli(t, polis[n], AGUA)
     for n, q in polis.items():
         k = nuevo()
         poli(k, q)
@@ -261,6 +281,12 @@ def main():
     # las calles que cruzan el cauce van por puente: ahí el suelo es talud
     z1 = cv2.resize(z, (W, HH), interpolation=cv2.INTER_LINEAR)
     t[(dist < 45) & (z1 < 9.0) & np.isin(t, (ASFALTO, HORMIGON, SENDA))] = CESPED
+
+    # canal de desagüe que entra en el bayou (Z8b-03): solera a ras del cauce y taludes de 3 m a cada lado
+    k = np.zeros((h2, w2), np.uint8)
+    cv2.polylines(k, [np.round(np.c_[([-109, -66] - np.float64(X0)) * 2, (Y1 - np.array([-1539, -1586.])) * 2]).astype(np.int32)], False, 1, 1)
+    de_canal = cv2.distanceTransform(1 - k, cv2.DIST_L2, 5) * .5
+    z = np.where(de_canal < 9, np.minimum(z, nb - .7 + np.maximum(de_canal - 3, 0) * .6), z)
 
     # calzadas: rasante alisada y 12 cm por debajo del bordillo (el escalón lo pone la malla)
     cal = cv2.resize((t == ASFALTO).astype(np.float32), (w2, h2), interpolation=cv2.INTER_AREA)

@@ -1,0 +1,57 @@
+{
+ "autopista_asfalto": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "rugosidad": 0.9
+ },
+ "autopista_hormigon": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "rugosidad": 0.85
+ },
+ "autopista_acero": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "rugosidad": 0.55
+ },
+ "autopista_pintura": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "rugosidad": 0.6
+ },
+ "autopista_cartel": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "rugosidad": 0.5
+ }
+}

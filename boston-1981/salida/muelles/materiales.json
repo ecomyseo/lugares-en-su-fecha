@@ -1,0 +1,13 @@
+{
+ "muelles_rotulo": {
+  "tipo": "opaco",
+  "color": "tex/muelles_rotulo.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ }
+}

@@ -27,7 +27,7 @@ import lib_cat  # noqa: E402
 for m_ in pz.mallas:
     lib_cat.aligerar(m_)
 pz.dir = AQUI / "_tmp"
-pz.guardar(oclusion="--rapido" not in sys.argv, rayos=28)
+pz.guardar(oclusion="--rapido" not in sys.argv, rayos=28, solo=[a for a in sys.argv[1:] if a != "--rapido"] or None)
 for f in pz.dir.iterdir():
     os.replace(f, AQUI / f.name)
 shutil.rmtree(pz.dir)

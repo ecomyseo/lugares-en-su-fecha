@@ -95,7 +95,7 @@ VISTAS = [
     vista("plaza", "La entrada de la plaza St. Mary's, con el palo de los altavoces", (603, -4, 1.65), (616, -40, 6), 72),
     vista("sun_yat_sen", "Sun Yat-sen, en la plaza", (622, -44, 1.65), (612.9, -53.4, 3.2), 62),
     vista("porter", "La esquina de Grant en agosto de 1979 (Jon Porter)", (570, -3, 2.0), (640, -13, 6), 52),
-    vista("porter_kearny", "California desde Kearny en 1979 (Jon Porter)", (716, -18, 14), (590, 0, 6), 30),
+    {**vista("porter_kearny", "California desde Kearny en 1979 (Jon Porter)", (716, -18, 14), (590, 0, 6), 30), "aire": True},  # La foto de Porter se toma a 14 m sobre la calle.
     vista("welsh_a", "Bajando de Stockton en mayo de 1983 (Tim Welsh)", (448, 8, 1.7), (700, 0, -6), 55),
     vista("welsh_b", "La acera sur en mayo de 1983 (Tim Welsh)", (455, -10.5, 1.7), (700, 2, -6), 55),
     vista("escalera", "La escalera en chaflán de St. Mary's Square", (601, -5.5, 1.65), (616, -18, 2.5), 66),
@@ -118,10 +118,11 @@ def suelos_de_las_piezas():
     """Mallas por las que se anda: el suelo de la calle y los que hacen el parque, la plaza, los patios y las escalinatas."""
     s = ["suelo/"]
     for f in sorted(SALIDA.glob("*/instancias.json")):
-        if f.parent.name in ("suelo", "fondo"):
+        if f.parent.name in ("suelo", "fondo", "vehiculos", "gente", "carteles", "mobiliario"):
             continue
         for n in json.loads(f.read_text(encoding="utf-8")).get("mallas", {}):
-            if any(k in n for k in ("suelo", "pavimento", "escalinata", "camino", "patio", "jardin", "cesped", "terraza")):
+            # sin «losa», «escalera» y «acera», St. Mary's Square y las escaleras del parque eran muros: no se podía entrar
+            if not n.startswith("muro") and any(k in n for k in ("suelo", "pavimento", "escalinata", "escalera", "losa", "acera", "solar", "camino", "patio", "jardin", "cesped", "terraza")):
                 s.append(f"{f.parent.name}/{n}")
     return s
 

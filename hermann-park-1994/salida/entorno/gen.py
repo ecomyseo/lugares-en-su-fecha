@@ -7,6 +7,7 @@ se calca del lidar. Alturas: superficie_2001 menos terreno. Deja además `edific
 """
 import json
 import math
+import os
 import struct
 import sys
 from pathlib import Path
@@ -21,13 +22,14 @@ sys.path.insert(0, str(R / "tools"))
 from kit import Marco, Pieza, geo, triangular  # noqa: E402
 from cota import cota  # noqa: E402
 
-SAL = R / "salida/entorno"
+SAL = Path(os.environ.get("ENTORNO_SAL") or R / "salida/entorno")
 TEX = SAL / "tex"
 TEX.mkdir(parents=True, exist_ok=True)
 for viejo in SAL.glob("*.glb"):
     viejo.unlink()
 rng = np.random.default_rng(1994)
 pz = Pieza("entorno")
+pz.dir = SAL
 
 
 def leer(f):
@@ -444,7 +446,7 @@ for ident, alto_min in (("golf_nave_alargada", 3.2), ("golf_nave_principal", 3.6
     h = float(np.clip(altura(p), alto_min, 7))
     muros(m, p, z0, zs + h, "entorno_hormigon", "#b5b6ae")
     c, ex, ey, a, b = rect_minimo(p)
-    cuatro_aguas(m, c, ex, ey, a, b, zs + h, 1.3, "#d4d6d4")
+    cuatro_aguas(m, c, ex, ey, a, b, zs + h, 1.3, "#d4d6d4" if ident == "golf_nave_alargada" else "#6f7a72")   # oscura en la aérea de 1983
     with m.en(0):
         for i in range(int(2 * a // 6)):
             for lado in (-1, 1):
@@ -452,31 +454,7 @@ for ident, alto_min in (("golf_nave_alargada", 3.2), ("golf_nave_principal", 3.6
                 caja(m, caja_o(o, ex, ey, 1.7, .03), zs, zs + min(h - .5, 3.0), "c_pintura", "#6f766f")
     HECHAS.append((ident, p))
 
-# recinto vallado junto a MacGregor
-edif_rec = ccw([(405, -1352), (415, -1354), (423, -1366), (432, -1375), (423, -1406), (413, -1405), (411, -1395), (397, -1380)])
-m = pz.malla("golf_recinto")
-z0, zs = suelo_de(edif_rec)
-h = float(np.clip(altura(edif_rec), 3.5, 9))
-extruye(m, edif_rec, z0, zs + h, "entorno_bloque", "#d8d0bc", color_techo="#8a8a86", peto=.5)
-HECHAS.append(("golf_recinto", edif_rec))
-valla = [(408, -1345), (441, -1357), (445, -1369), (430, -1412), (409, -1414), (391, -1381), (402, -1350)]
-for p0, p1 in zip(valla[:-1], valla[1:]):                                       # el hueco entre el último y el primero es la entrada
-    p0, p1 = np.array(p0, float), np.array(p1, float)
-    L = np.linalg.norm(p1 - p0)
-    t = (p1 - p0) / L
-    n = np.array([-t[1], t[0]])
-    with m.en(0):
-        for k in range(int(L / 2.5) + 1):
-            q = p0 + t * min(k * 2.5, L)
-            zz = float(cota(*q))
-            caja(m, caja_o(q, t, n, .05, .05), zz - .1, zz + 1.9, "c_hierro", "#2c2e2c")
-        for k in np.arange(0, L - .1, 2.5):
-            q, r = p0 + t * k, p0 + t * min(k + 2.5, L)
-            for alto in (.35, 1.0, 1.7):
-                za, zb = float(cota(*q)) + alto, float(cota(*r)) + alto
-                cara = [(*q, za), (*r, zb), (*r, zb + .07), (*q, za + .07)]
-                m.cuad([cara], "c_hierro", "#2c2e2c")
-                m.cuad([cara[::-1]], "c_hierro", "#2c2e2c")
+# el recinto vallado de MacGregor es posterior: en 1983 solo hay una caseta (datos/edificios_1983.json)
 
 # banderas de los greens conocidos
 greens = [e for e in INV.values() if e["tipo"] == "green"]
@@ -537,13 +515,20 @@ def torre(nombre, ident, mat, cortes, color=None, techo="#9a988f", corona=3.0):
     return m, cs, zs
 
 
-torre("warwick", 1474466680, "entorno_warwick", [(2.5, 30), (30, 90), (90, 0)], corona=4.0)
+torre("warwick", 1474466680, "entorno_warwick", [(2.5, 30), (30, 90), (90, 0)], techo="#d6d5cd", corona=4.0)
 # The Parklane (terminada en 1983): no se pone; NOMBRADOS impide que vuelva como «resto»
 torre("scurlock", 419880475, "entorno_metodista", [(2.5, 45), (45, 0)], color="#f0efe8", corona=4.0)
 # Smith Tower (1989) y St. Luke's / O'Quinn (1990) no existían en 1981: no se ponen (NOMBRADOS impide que vuelvan como «resto»).
 
 # Hotel Warwick: cuerpo de 1925 con cornisas y ala de balcones curvos
-m, cs, zs = torre("hotel_warwick", 45776254, "entorno_hotel", [(2.5, 16), (16, 38), (38, 0)], techo="#8a7a70", corona=3.0)
+m, cs, zs = torre("hotel_warwick", 45776254, "entorno_hotel", [(2.5, 16), (16, 38), (38, 0)], techo="#d8d6cc", corona=3.0)
+# piscina de la aérea de 1983, en la terraza del patio: a la altura del cuerpo que tenga debajo
+pc = np.array([75.0, 276.5])
+zp = max([zs + h for c, h, _ in cs if cv2.pointPolygonTest(c.astype(np.float32), (75.0, 276.5), False) >= 0] or [float(cota(*pc))])
+g_ = np.linspace(0, 2 * np.pi, 29)[:-1]
+vaso = pc + np.c_[6.0 * np.cos(g_), 4.5 * np.sin(g_)]
+losa(m, ccw(pc + (vaso - pc) * 1.35), zp + .06, "entorno_hormigon", "#e2ded2")
+losa(m, ccw(vaso), zp + .09, "c_pintura", "#4f9ac4")
 for c, h, _ in cs:
     if h < 25:
         continue
@@ -664,6 +649,40 @@ resto = quedan
 (SAL / "quitados_1981.json").write_text(json.dumps(posteriores), encoding="utf-8")
 print("quitados por ser vegetación en 1983:", len(posteriores), "de", antes)
 
+# ---------------------------------------------------------------- calco de la aérea de 1983 (datos/edificios_1983.json)
+A83 = leer("datos/edificios_1983.json")
+fuera83 = {int(k) for k in A83["quitar_osm"]}
+
+
+def al_suroeste(p):
+    """Recorta al suroeste de la línea (344,200)-(401,159): al otro lado, en 1983, había un aparcamiento."""
+    lado = lambda v: (v[0] - 344) * 41 + (v[1] - 200) * 57
+    sale = []
+    for a_, b_ in zip(p, np.roll(p, -1, 0)):
+        la, lb = lado(a_), lado(b_)
+        if la <= 0:
+            sale.append(a_)
+        if (la <= 0) != (lb <= 0):
+            sale.append(a_ + (b_ - a_) * la / (la - lb))
+    return np.array(sale, float)
+
+
+# Z2a-09 y Z2b-14: la losa única de hoy se cambia por un zócalo bajo (supuesto), el tambor, sus tres lóbulos y el cuerpo del nordeste
+zocalo = [al_suroeste(np.asarray(q[0], float)) for q in resto if q[3] == 229202680]
+redondo = lambda x_, y_, r_: np.c_[x_ + r_ * np.cos(g83), y_ + r_ * np.sin(g83)]
+g83 = np.linspace(0, 2 * np.pi, 29)[:-1]
+cuerpos83 = [(p_, 5.0) for p_ in zocalo] + [(redondo(345, 137, 13), 22.8), (redondo(338, 151, 14), 18.0), (redondo(360, 135, 15), 20.0),
+            (redondo(334, 123, 13), 16.0), (al_suroeste(np.array([(350, 150), (390, 150), (390, 180), (350, 180)], float)), 12.0)]
+resto = [q for q in resto if q[3] not in fuera83 and not (q[2] == "lidar" and any(
+    cv2.pointPolygonTest(q[0].astype(np.float32), tuple(map(float, v)), False) >= 0 for v in A83["quitar_lidar_puntos"]))]
+EXTRA = {d["id"]: d for d in A83["edificios"]}
+for k_, xm in A83["recortar_x_min"].items():                                  # huellas de hoy que entonces empezaban más al este
+    resto = [((ccw(np.c_[np.maximum(q[0][:, 0], xm), q[0][:, 1]]), *q[1:]) if str(q[3]) == k_ else q) for q in resto]
+resto += [(ccw(d["p"]), float(d["h"]), "calco1983", d["id"]) for d in A83["edificios"]]
+for i_, (p_, h_) in enumerate(cuerpos83):
+    EXTRA[f"Z2b-14_{i_}"] = {"tipo": "bloque", "techo": ("#8e918d", "#b4b6b0", "#a2a5a0", "#989b97", "#c0c2bc", "#aaada8")[i_ % 6]}
+    resto.append((ccw(p_), h_, "calco1983", f"Z2b-14_{i_}"))
+
 BARRIO = 400
 mallas = {}
 PAREDES = {"casa": ["#f2ece0", "#d9c6a8", "#c9d0d2", "#e6d6b0", "#c79a84", "#ffffff", "#b8c0ae"], "bloque": ["#ffffff", "#e8d8c0", "#c89878", "#d8d8d4", "#b88a70"],
@@ -676,6 +695,7 @@ for p, h, fuente, ident in resto:
     area = abs(geo.area(p))
     cen, ex, ey, a, b = rect_minimo(p)
     tipo = "casa" if area < 420 and h < 11 else ("oficina" if h > 15 else "bloque")
+    tipo = EXTRA[ident]["tipo"] if ident in EXTRA else tipo
     cuenta[tipo] += 1
     clave = (int(cen[0] // BARRIO), int(cen[1] // BARRIO), area < 140)
     if clave not in mallas:
@@ -686,6 +706,11 @@ for p, h, fuente, ident in resto:
     claro = float(np.median(orto[k[0]][k[1]][:, 1])) if k and k[1].any() else 120
     gris = int(np.clip(claro * 1.25, 80, 240))
     techo = f"#{gris:02x}{gris:02x}{max(gris - 6, 0):02x}"
+    mano = EXTRA.get(ident, {})
+    forzado = mano.get("techo") or A83["techos"].get(str(ident)) or next((c_ for x0_, x1_, y0_, y1_, c_ in A83["techos_caja"]
+                                                                          if x0_ <= cen[0] <= x1_ and y0_ <= cen[1] <= y1_), None)
+    techo = forzado or techo
+    color = mano.get("pared", color)
     with m.en(*((0, 1) if clave[2] else (0, 1, 2))):
         if tipo == "casa":
             alero = zs + float(np.clip(h * .78, 2.8, 7.5))
@@ -693,12 +718,14 @@ for p, h, fuente, ident in resto:
             q = ccw(caja_o(cen, ex, ey, a * .97, b * .97)) if rectangular else p
             muros(m, q, z0, alero, "entorno_casa", color)
             if rectangular:
-                cuatro_aguas(m, cen, ex, ey, a * .97, b * .97, alero, float(np.clip(b * .42, .9, 2.6)), TEJAS[rng.integers(len(TEJAS))])
+                teja = TEJAS[rng.integers(len(TEJAS))]
+                cuatro_aguas(m, cen, ex, ey, a * .97, b * .97, alero, float(np.clip(b * .42, .9, 2.6)), forzado or teja)
             else:
-                losa(m, q, alero, "entorno_teja", TEJAS[rng.integers(len(TEJAS))])
+                teja = TEJAS[rng.integers(len(TEJAS))]
+                losa(m, q, alero, "entorno_teja", forzado or teja)
         else:
             cuerpo = [(p, h, 0)]
-            if area > 900:
+            if area > 900 and fuente != "calco1983":
                 v = H[k[0]][k[1]]
                 lo, hi = np.percentile(v, [35, 92])
                 if hi - lo > 7:
@@ -721,6 +748,85 @@ print("fuera de la malla del suelo:", fuera, "de", len(lista), "- suelo cubre", 
 (SAL / "edificios.json").write_text(json.dumps({"nombrados": [{"id": n, "p": np.round(p, 2).tolist()} for n, p in HECHAS], "resto": lista, "puentes": PUENTES}, ensure_ascii=False), encoding="utf-8")
 print("edificios", cuenta, "de lidar", sum(1 for e in lista if e["fuente"] == "lidar"), "descartes", descartes, flush=True)
 print("puentes", PUENTES, flush=True)
+# ====================================================================== 5. lo menudo de la aérea de 1983
+def sobre_suelo(m, p, alza, mat, color, paso=3.0):
+    """Losa que sigue el terreno."""
+    pend = [np.array([p[i] for i in t], float) for t in triangular(ccw(p))]
+    while pend:
+        t = pend.pop()
+        lados = np.linalg.norm(t - np.roll(t, -1, 0), axis=1)
+        i = int(np.argmax(lados))
+        if lados[i] > paso:
+            a, b, c = t[i], t[(i + 1) % 3], t[(i + 2) % 3]
+            med = (a + b) / 2
+            pend += [np.array([a, med, c]), np.array([med, b, c])]
+            continue
+        m.tri(np.array([[(*q, float(cota(*q)) + alza) for q in t]]), mat, color)
+
+
+m = pz.malla("plaza_1983")
+# Z2a-01: recinto de bordillo claro de esquinas redondeadas, abierto en el centro de cada lado, y pila redonda
+esq = [np.array(v, float) for v in ((151, 401), (167, 389), (151, 368), (135, 380))]
+for i in range(4):
+    a, v, b = esq[i - 1], esq[i], esq[(i + 1) % 4]
+    u0, u1 = (a - v) / np.linalg.norm(a - v), (b - v) / np.linalg.norm(b - v)
+    p0, p1 = v + u0 * 4.0, v + u1 * 4.0
+    esquina = [(1 - t) ** 2 * p0 + 2 * t * (1 - t) * v + t * t * p1 for t in np.linspace(0, 1, 7)]
+    for tramo in ([v + u0 * (np.linalg.norm(a - v) / 2 - 1.5), p0], esquina, [p1, v + u1 * (np.linalg.norm(b - v) / 2 - 1.5)]):
+        for q0, q1 in zip(tramo[:-1], tramo[1:]):
+            d = (q1 - q0) / max(np.linalg.norm(q1 - q0), 1e-6)
+            n_ = np.array([-d[1], d[0]]) * .6
+            sobre_suelo(m, np.array([q0 - n_, q1 - n_, q1 + n_, q0 + n_]), .12, "entorno_hormigon", "#e4e0d4")
+g_ = np.linspace(0, 2 * np.pi, 25)[:-1]
+cen = np.array([151.5, 385.0])
+aro = cen + 3.5 * np.c_[np.cos(g_), np.sin(g_)]
+zc = float(cota(*cen))
+for q0, q1 in zip(aro, np.roll(aro, -1, 0)):
+    caja(m, np.array([q0, q1, cen + (q1 - cen) * .86, cen + (q0 - cen) * .86]), zc - .3, zc + .45, "entorno_hormigon", "#cfcabc")
+losa(m, ccw(cen + (aro - cen) * .87), zc + .08, "entorno_hormigon", "#7d8280")
+# Z1-14: seto o talud curvo (naturaleza sin probar): loma vegetal baja
+eje_s = np.array([(-154, -89), (-144, -81), (-137, -71), (-129, -60), (-120, -50), (-115, -40), (-110, -33)], float)
+ls = longitudes(eje_s)
+sv = np.linspace(0, ls[-1], int(ls[-1] / 1.5) + 2)
+ps = np.c_[np.interp(sv, ls, eje_s[:, 0]), np.interp(sv, ls, eje_s[:, 1])]
+ts = np.gradient(ps, axis=0)
+ts /= np.linalg.norm(ts, axis=1, keepdims=True)
+perfil = ((-2.0, -.1), (-1.4, .8), (0, 1.25), (1.4, .8), (2.0, -.1))
+alto_s = np.minimum(1, np.minimum(sv, sv[-1] - sv) / 4 + .25) * (1 + rng.uniform(-.18, .18, len(sv)))
+filas = [[(*(q + np.array([-d[1], d[0]]) * o), float(cota(*(q + np.array([-d[1], d[0]]) * o))) + h * (k if h > 0 else 1)) for o, h in perfil]
+         for q, d, k in zip(ps, ts, alto_s)]
+for f0, f1 in zip(filas[:-1], filas[1:]):
+    for j in range(len(perfil) - 1):
+        m.cuad([[f0[j + 1], f0[j], f1[j], f1[j + 1]]], "c_pintura", ("#3b4a2c", "#465634")[j % 2])
+
+# Z2b-02: piscina redondeada con andén claro
+g_ = np.linspace(0, 2 * np.pi, 29)[:-1]
+anden = np.c_[416 + 10 * np.cos(g_), 49 + 9 * np.sin(g_)]
+sobre_suelo(m, anden, .1, "entorno_hormigon", "#e2ded2")
+sobre_suelo(m, np.c_[416 + 5.5 * np.cos(g_), 49 + 4.5 * np.sin(g_)], .16, "c_pintura", "#4f9ac4")
+
+# Z5-14: piscina con su andén claro y muros del recinto de las casas (1983)
+sobre_suelo(m, np.array([(846, -594), (866, -594), (875, -622), (859, -630)], float), .1, "entorno_hormigon", "#e2ded2")
+sobre_suelo(m, np.array([(851.4, -601.4), (860.7, -598.6), (870, -620.7), (860, -623.6)], float), .17, "c_pintura", "#2f5a86")
+
+# Z5-17 seto de 3 m y Z5-18 muro bajo o seto de 1,5 m (naturaleza sin probar)
+def franja(m, pts, ancho, alto, color):
+    pts = np.array(pts, float)
+    L = longitudes(pts)
+    s_ = np.linspace(0, L[-1], int(L[-1] / 3) + 2)
+    q = np.c_[np.interp(s_, L, pts[:, 0]), np.interp(s_, L, pts[:, 1])]
+    for a, b in zip(q[:-1], q[1:]):
+        d = (b - a) / max(np.linalg.norm(b - a), 1e-6)
+        n_ = np.array([-d[1], d[0]]) * ancho / 2
+        z_ = float(cota(*((a + b) / 2)))
+        caja(m, np.array([a - n_, b - n_, b + n_, a + n_]), z_ - .4, z_ + alto, "c_pintura", color)
+
+
+franja(m, [(850, -492), (878, -476), (902, -463), (945, -458), (960, -492), (941, -503), (924, -518)], 3.0, 1.8, "#3f5030")
+franja(m, [(892, -661.4), (929, -670), (925.7, -688.6), (889, -679), (892, -661.4)], .5, 1.8, "#cfcabc")
+franja(m, [(890, -684), (912, -690), (916, -698)], .5, 1.8, "#8a877e")
+franja(m, [(367, -207), (375, -202), (387, -195), (395, -188), (400, -181)], 1.5, 1.1, "#47543a")
+
 # sin oclusión por vértice: en muros de 100 m con cuatro vértices dejaba franjas negras; la luz la hornea el motor
 avisos = pz.guardar(oclusion=False)
 (SAL / "ESTADO.txt").write_text("v1\n", encoding="utf-8")

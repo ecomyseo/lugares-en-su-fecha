@@ -14,6 +14,8 @@ void main() {
   vec2 p = planta();
   vec3 v = normalize(cameraPosition - vP);
   float lejos = distance(cameraPosition, vP);
+  // de canto, un píxel abarca muchas olas: su pendiente se promedia (los últimos niveles de la textura pintaban una cuadrícula blanca y negra en el puerto)
+  float huella = max(length(dFdx(p)), length(dFdy(p))), lisa = smoothstep(0.3, 1.5, huella);
   // ratos de brisa: manchas rizadas entre otras casi lisas
   float racha = texture(ruidos, p / 95.0 + tiempo * vec2(-0.0011, 0.0009)).a;
   float soplo = mix(0.25, 1.0, smoothstep(0.38, 0.66, racha));
@@ -39,16 +41,20 @@ void main() {
       espuma = cerca * smoothstep(0.42, 0.74, textureLod(ruidos, d * 0.45 + tiempo * vec2(0.23, 0.17), lod).b * 0.6 + textureLod(ruidos, d * 1.7 - tiempo * vec2(0.31, 0.19), lod).a * 0.4 + cerca * 0.18);
     }
   #endif
-  N *= clamp(28.0 / lejos, 0.25, 1.0);                           // lejos se promedian
+  N *= clamp(28.0 / lejos, 0.25, 1.0) * (1.0 - lisa);
+  #ifndef FUENTE
+    // de lejos quedan las ondas largas, que son las que se ven como vetas
+    N += ((texture(olas, gira(p, 0.9) / 34.0 + tiempo * vec2(0.004, 0.003)).rg - 0.5) + (texture(olas, gira(p, -0.35) / 13.0 - tiempo * vec2(0.007, 0.005)).rg - 0.5) * (1.0 - smoothstep(1.2, 5.0, huella))) * 0.03 * soplo * lisa * (1.0 - smoothstep(4.0, 14.0, huella));
+  #endif
   vec3 n = normalize(vec3(-N.x, 1.0, -N.y));
-  float nv = clamp(dot(n, v), 0.0, 1.0);
+  float nv = max(clamp(dot(n, v), 0.0, 1.0), 0.13 * lisa * soplo);  // agua rizada vista de canto: refleja menos que un espejo
   float F = 0.02 + 0.98 * pow(1.0 - nv, 5.0);
   vec3 r = reflect(-v, n);
   r.y = max(abs(r.y), 0.004);
   #ifdef FUENTE
     vec3 refl = reflejo(vP, r, rugosidad);
   #else
-    vec3 refl = reflejoAgua(vP, n, rugosidad);                    // el plano del motor; si no toca, el cielo
+    vec3 refl = reflejoAgua(vP, n, mix(rugosidad, 0.55, lisa));     // el plano del motor; si no toca, el cielo
   #endif
   float s = sombraSol(vP, vec3(0.0, 1.0, 0.0));
   vec3 luz = irradiancia(vP, vec3(0.0, 1.0, 0.0)) + luzSol() * s * max(dirSol().y, 0.0);

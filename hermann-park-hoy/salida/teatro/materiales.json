@@ -1,0 +1,14 @@
+{
+ "teatro_letrero": {
+  "tipo": "recortado",
+  "color": "tex/letrero.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.7
+ }
+}

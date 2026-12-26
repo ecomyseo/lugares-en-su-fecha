@@ -1,0 +1,26 @@
+{
+ "mobiliario_placas": {
+  "tipo": "opaco",
+  "color": "tex/placas.png",
+  "rugosidad": 0.4,
+  "metal": 0.0,
+  "lado_m": 1.0
+ },
+ "mobiliario_globo": {
+  "tipo": "opaco",
+  "color": [
+   0.74,
+   0.77,
+   0.72
+  ],
+  "rugosidad": 0.14,
+  "metal": 0.0,
+  "lado_m": 1.0,
+  "media": [
+   0.74,
+   0.77,
+   0.72
+  ],
+  "color_vertice": true
+ }
+}

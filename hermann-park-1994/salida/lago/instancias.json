@@ -99,7 +99,73 @@
     0.08
    ]
   },
+  "muro_00": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "muro_01": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
   "paseo_sur": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "paseo_este": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "muelle_oeste": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terraza_norte": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "pasarela": {
    "lods": 3,
    "colision": "compleja",
    "sombra": true,
@@ -259,7 +325,61 @@
     1.0
    ]
   ],
+  "muro_00": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "muro_01": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
   "paseo_sur": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "paseo_este": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "muelle_oeste": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terraza_norte": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pasarela": [
    [
     0.0,
     0.0,

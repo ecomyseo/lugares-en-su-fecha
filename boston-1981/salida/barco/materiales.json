@@ -1,0 +1,26 @@
+{
+ "barco_banderas": {
+  "tipo": "opaco",
+  "color": "tex/barco_banderas.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.6047,
+   0.4399,
+   0.374
+  ],
+  "rugosidad_valor": 0.85
+ },
+ "barco_rotulo": {
+  "tipo": "opaco",
+  "color": "tex/barco_rotulo.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.2,
+   0.2,
+   0.2
+  ],
+  "rugosidad_valor": 0.7
+ }
+}

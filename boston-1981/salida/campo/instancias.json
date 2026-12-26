@@ -1,0 +1,226 @@
+{
+ "mallas": {
+  "puopolo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "recinto": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "focos": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "grada_1976": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "banquillos": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "cuadro": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "langone": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "bochas": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "piscina": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "orilla": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "matas": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "puopolo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "recinto": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "focos": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "grada_1976": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "banquillos": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cuadro": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "langone": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "bochas": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "piscina": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "orilla": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "matas": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

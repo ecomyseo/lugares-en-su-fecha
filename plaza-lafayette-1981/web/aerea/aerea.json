@@ -1,0 +1,16 @@
+{
+ "fotos": [
+  {
+   "id": "1978",
+   "nombre": "1978",
+   "credito": "USGS, 1978, dominio público. La copia libre tiene unos 3 m por píxel.",
+   "m_px": 0.5,
+   "ancho": 2360,
+   "alto": 2360,
+   "niveles": 4,
+   "x0": -590,
+   "y1": 590,
+   "v": 1798223133
+  }
+ ]
+}

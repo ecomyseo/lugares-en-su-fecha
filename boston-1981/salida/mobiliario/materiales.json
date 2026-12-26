@@ -1,0 +1,26 @@
+{
+ "mobiliario_senales": {
+  "tipo": "opaco",
+  "color": "tex/senales.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.55
+ },
+ "mobiliario_calles": {
+  "tipo": "opaco",
+  "color": "tex/calles.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": 0.55
+ }
+}

@@ -277,14 +277,19 @@ def cubierta(m):
             m.torno((x, y, Z0 + 7.45), [(5.5, 0), (4.4, .75), (2.4, 1.3), (0, 1.5)], "c_cubierta", "#969592", 24, suave=20)
         with m.en(2):
             m.torno((x, y, Z0 + 7.45), [(5.5, 0), (0, 1.4)], "c_cubierta", "#969592", 8)
-    x, y = xy(225.2, 35.0)
-    m.torno((x, y, z), [(4.7, 0), (4.7, .5), (0, 2.1)], "c_cubierta", "#cbc4b4", 20)
     # casetones medidos con láser
     for s0, s1, t0, t1, h in ((184, 191, 17, 25, 4.0), (200, 207, 84, 92, 3.5), (210, 217, 66, 74, 3.0), (176, 183, 62, 68, 2.5), (228, 234, 70, 78, 4.5)):
         caseton(m, s0, s1, t0, t1, z, Z0 + 29.9 + h)
     # ático de 1927 en la esquina sureste (láser: 125-128 m)
     caseton(m, 217, 235.5, 17, 46, z, Z0 + 37.6, ventanas=True)
-    caseton(m, 222, 230, 20, 32, Z0 + 37.6, Z0 + 40.0)
+    # cuadrado blanco de 9 x 9 m y cúpula blanca de unos 10 m sobre el ático (aéreas de 1981 y 1984; alturas del láser: 128 y 130 m) (z5-008)
+    caseton(m, 220.5, 229.5, 17.5, 26.5, Z0 + 37.6, Z0 + 40.0)
+    m.cuad([camino([(220.5, 17.5), (229.5, 17.5), (229.5, 26.5), (220.5, 26.5)], Z0 + 40.03)], "c_estuco", "#eeeae0")
+    x, y = xy(225.2, 32.5)
+    with m.en(0, 1):
+        m.torno((x, y, Z0 + 37.6), [(5.0, 0), (5.0, 1.3), (5.2, 1.45), (4.8, 1.6), (4.3, 2.7), (3.0, 3.6), (1.4, 4.1), (0, 4.2)], "c_estuco", "#f0ede4", 24, suave=35)
+    with m.en(2):
+        m.torno((x, y, Z0 + 37.6), [(5.0, 0), (5.0, 1.45), (3.6, 3.2), (0, 4.2)], "c_estuco", "#f0ede4", 10)
     # mástiles de la azotea, sin paño (dudosos en 1980)
     for s, t, h in ((185, 45, 7.0), (185, 68, 7.0)):
         x, y = xy(s, t)

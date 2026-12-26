@@ -1,0 +1,1566 @@
+{
+ "mallas": {
+  "n279_285": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n287_295": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n307_309": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n315_317": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n319_323": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n325_329": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n331": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n267_275": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n261_263": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n255_257": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n249_251": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n245_247": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n239_243": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n229_237": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n225": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n215_221": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n248_252": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n256_262": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n240_242": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n234_238": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "n216_228": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p270": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p276": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p280": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p284": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p288": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p290": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p298": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p304": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p310": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i333": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i337": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i341": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i345": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i349": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i353": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i357": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p326": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p328": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p342": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i363": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i371": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i375": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i379": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i383": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i387": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i391": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i415": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i417": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i421": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i425": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i431": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i441": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i459": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i465": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i471": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i406c": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p344": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p346": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p352": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p354": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p358": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p364": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p_charter": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p396": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p400": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p406": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p408": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p412": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p416": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p422": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p426": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p430": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p440": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p448": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p464": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "p466": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "i_salutation": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "n279_285": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n287_295": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n307_309": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n315_317": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n319_323": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n325_329": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n331": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n267_275": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n261_263": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n255_257": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n249_251": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n245_247": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n239_243": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n229_237": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n225": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n215_221": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n248_252": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n256_262": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n240_242": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n234_238": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "n216_228": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p270": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p276": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p280": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p284": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p288": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p290": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p298": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p304": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p310": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i333": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i337": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i341": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i345": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i349": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i353": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i357": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p326": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p328": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p342": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i363": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i371": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i375": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i379": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i383": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i387": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i391": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i415": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i417": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i421": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i425": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i431": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i441": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i459": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i465": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i471": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i406c": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p344": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p346": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p352": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p354": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p358": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p364": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p_charter": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p396": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p400": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p406": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p408": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p412": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p416": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p422": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p426": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p430": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p440": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p448": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p464": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "p466": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "i_salutation": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

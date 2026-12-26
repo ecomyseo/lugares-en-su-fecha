@@ -1,0 +1,16 @@
+{
+ "fotos": [
+  {
+   "id": "1990s",
+   "nombre": "años 90",
+   "credito": "MassGIS, ortofotos en blanco y negro 1:5.000 de los años 90: la vertical pública más cercana a 1981.",
+   "m_px": 0.25,
+   "ancho": 4960,
+   "alto": 6800,
+   "niveles": 5,
+   "x0": -620,
+   "y1": 800,
+   "v": 1798223158
+  }
+ ]
+}

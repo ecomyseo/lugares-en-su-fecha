@@ -17,7 +17,10 @@ sys.path.insert(0, str(R / 'tools'))
 sys.dont_write_bytecode = True
 import suelo_1981  # noqa: E402
 
-ACEPTADOS = {}      # (línea, 0 = principio, 1 = final): por qué se deja
+ACEPTADOS = {       # (línea, 0 = principio, 1 = final): por qué se deja
+    ('anillo_norte_1983', 0): 'sale del anillo, que no es una línea del calco',
+    ('anillo_norte_1983', 1): 'en la aérea de 1983 la senda muere junto a la diagonal oscura (Z2b-07)',
+}
 
 
 def distancia(p, q):

@@ -88,8 +88,8 @@ export class Sonido {
 
     if (!paseo.volando && paseo.enSuelo && paseo.velocidad() > 0.3) {
       const corre = paseo.velocidad() > 2.6;
-      if (paseo.andado - this.zancada >= (corre ? 1.25 : 0.75)) {
-        this.zancada = paseo.andado;
+      if (Math.floor(paseo.pasos) > this.zancada) {
+        this.zancada = Math.floor(paseo.pasos);
         const uno = (de, v) => this.suelto(de[Math.random() * de.length | 0], v, 0, 0.92 + Math.random() * 0.16);
         const fuerza = corre ? 0.55 : 0.32;
         uno(blando ? this.hierba : this.duro, fuerza);

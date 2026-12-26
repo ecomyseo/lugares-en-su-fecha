@@ -738,7 +738,8 @@
     35.49
    ],
    "fov": 17.1,
-   "fov_h": 30
+   "fov_h": 30,
+   "aire": true
   },
   {
    "nombre": "welsh_a",
@@ -1014,9 +1015,15 @@
    "mansion/jardin",
    "mark_stanford/mark_patios",
    "parque/suelo_parque",
+   "parque/escaleras_parque",
+   "plaza/losa",
    "plaza/cespedes",
    "plaza/jardineras",
-   "vegetacion/jardin"
+   "plaza/escalera_california",
+   "plaza/aceras_pine",
+   "plaza/solar",
+   "vegetacion/jardin",
+   "vegetacion/hiedra_suelo"
   ],
   "alturas": {
    "medio": 700,
@@ -1030,9 +1037,15 @@
     "mansion/jardin",
     "mark_stanford/mark_patios",
     "parque/suelo_parque",
+    "parque/escaleras_parque",
+    "plaza/losa",
     "plaza/cespedes",
     "plaza/jardineras",
+    "plaza/escalera_california",
+    "plaza/aceras_pine",
+    "plaza/solar",
     "vegetacion/jardin",
+    "vegetacion/hiedra_suelo",
     "fondo/fondo_suelo"
    ]
   },

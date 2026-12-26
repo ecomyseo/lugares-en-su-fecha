@@ -26,10 +26,66 @@ function andar(x, y, z, rumbo, seg, fps = 30, m = {}) {
 const prueba = (nombre, f) => { f(); n++; console.log('bien:', nombre); };
 
 prueba('la velocidad no depende de los fotogramas', () => {
-  const d = [20, 30, 60, 144].map(f => andar(20, 0, 0, NORTE, 5, f).p[1]);
+  const d = [5, 20, 30, 60, 144].map(f => andar(20, 0, 0, NORTE, 5, f).p[1]);
   assert.ok(Math.max(...d) - Math.min(...d) < 0.03, d.join(' '));
   assert.ok(Math.abs(d[1] - (5 * ANDAR - ANDAR / 10)) < 0.1, String(d[1]));
-  assert.ok(andar(20, 0, 0, NORTE, 3, 30, { correr: true }).p[1] > 3 * CORRER - 0.6);
+  const carreras = [5, 30, 60, 144].map(f => andar(20, 0, 0, NORTE, 3, f, { correr: true }));
+  assert.ok(carreras.every(p => p.p[1] > 13 && p.p[1] < 15 && Math.abs(p.velocidad() - CORRER) < 0.001));
+  assert.ok(Math.max(...carreras.map(p => p.p[1])) - Math.min(...carreras.map(p => p.p[1])) < 0.06);
+});
+prueba('la zancada se alarga y la carrera acelera sin ventaja en diagonal', () => {
+  const p = andar(20, 0, 0, NORTE, 2, 60);
+  assert.ok(Math.abs(p.andado / p.pasos - 0.88) < 0.001 && ANDAR > 1.6);
+  const tramo = segundos => {
+    for (let i = 0; i < segundos * 60; i++) p.avanzar(1 / 60, { adelante: 1, lado: 1, correr: true });
+    return p.velocidad();
+  };
+  const a = tramo(0.25), b = tramo(0.5), c = tramo(1.5);
+  assert.ok(ANDAR < a && a < b && b < c && Math.abs(c - CORRER) < 0.01, [a,b,c].join(' '));
+  assert.ok(p.andado / p.pasos > 1);
+  for (let i = 0; i < 40; i++) p.avanzar(1 / 60, { adelante: 0, lado: 0 });
+  assert.equal(p.velocidad(), 0);
+});
+prueba('el paseo sencillo respeta las escaleras, la pared y el vuelo separado', () => {
+  const p = new Paseo(col);
+  p.poner(-14, -6, OJOS);
+  p.rumbo = SUR;
+  p.cambiarFisica(false);
+  for (let i = 0; i < 300; i++) p.avanzar(1 / 30, { adelante: 1, lado: 0, saltar: true });
+  assert.ok(p.enSuelo && p.piso === 6 && p.p[2] === 6);
+  p.poner(-28, -30, 6 + OJOS);
+  p.rumbo = NORTE;
+  for (let i = 0; i < 200; i++) p.avanzar(1 / 30, { adelante: 1, lado: 0, correr: true });
+  assert.ok(p.p[1] <= -20.2 && p.p[1] > -21);
+  p.avanzar(1 / 30, { adelante: 0, lado: 0 });
+  assert.equal(p.velocidad(), 0);
+  p.alternar();
+  const xyz = [...p.p];
+  p.cambiarFisica(true);
+  assert.ok(p.volando);
+  assert.deepEqual(p.p, xyz);
+  p.alternar();
+  assert.equal(p.p[2], 6);
+});
+prueba('un toque corto salta una vez y mantener espacio no repite el salto', () => {
+  for (const mantener of [false, true]) {
+    const p = new Paseo(col);
+    p.poner(20, 10, OJOS);
+    let saltos = 0;
+    for (let i = 0; i < 480; i++) {
+      const suelo = p.enSuelo;
+      p.avanzar(1 / 240, { adelante: 0, lado: 0, saltar: mantener || i === 0 });
+      if (suelo && !p.enSuelo) saltos++;
+    }
+    assert.ok(p.enSuelo && saltos === 1 && p.pasos === 0);
+  }
+});
+prueba('las esquinas cerradas bloquean y la altura máxima de un peldaño se admite', () => {
+  const c = new Colision({ ...json, n: [2,2], capas: 1, origen: [0,0], z0: 0, paso: 1, escala: 0.01, escalon: 0.42 },
+    new Int16Array([100, json.vacio, json.vacio, 142]), [0,0,0]);
+  assert.equal(c.suelo(1.5, 1.5, 1), 1.42);
+  const n = c.mover(0.99, 0.99, 1, 0.03, 0.03);
+  assert.ok(!n || n[0] < 1 || n[1] < 1);
 });
 prueba('subir la escalinata sin tirones', () => {
   const p = andar(-14, -6, 0, SUR, 12);

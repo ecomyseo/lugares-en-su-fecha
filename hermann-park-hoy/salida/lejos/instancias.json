@@ -1,0 +1,746 @@
+{
+ "mallas": {
+  "terreno_lejos_0_0": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_0_1": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_0_2": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_0_3": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_0_4": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_0_5": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_0_6": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_1_0": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_1_1": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_1_2": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_1_3": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_1_4": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_1_5": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_1_6": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_2_0": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_2_5": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_2_6": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_3_0": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_3_5": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_3_6": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_4_0": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_4_5": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_4_6": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_5_0": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_5_1": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_5_2": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_5_3": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_5_4": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_5_5": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_5_6": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_6_0": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_6_1": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_6_2": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_6_3": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_6_4": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_6_5": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "terreno_lejos_6_6": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "terreno_lejos_0_0": [
+   [
+    -868.0,
+    -1639.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_0_1": [
+   [
+    -868.0,
+    -1239.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_0_2": [
+   [
+    -868.0,
+    -839.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_0_3": [
+   [
+    -868.0,
+    -439.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_0_4": [
+   [
+    -868.0,
+    -39.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_0_5": [
+   [
+    -868.0,
+    361.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_0_6": [
+   [
+    -868.0,
+    761.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_1_0": [
+   [
+    -468.0,
+    -1639.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_1_1": [
+   [
+    -468.0,
+    -1239.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_1_2": [
+   [
+    -468.0,
+    -839.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_1_3": [
+   [
+    -468.0,
+    -439.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_1_4": [
+   [
+    -468.0,
+    -39.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_1_5": [
+   [
+    -468.0,
+    361.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_1_6": [
+   [
+    -468.0,
+    761.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_2_0": [
+   [
+    -68.0,
+    -1639.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_2_5": [
+   [
+    -68.0,
+    361.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_2_6": [
+   [
+    -68.0,
+    761.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_3_0": [
+   [
+    332.0,
+    -1639.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_3_5": [
+   [
+    332.0,
+    361.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_3_6": [
+   [
+    332.0,
+    761.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_4_0": [
+   [
+    732.0,
+    -1639.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_4_5": [
+   [
+    732.0,
+    361.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_4_6": [
+   [
+    732.0,
+    761.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_5_0": [
+   [
+    1132.0,
+    -1639.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_5_1": [
+   [
+    1132.0,
+    -1239.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_5_2": [
+   [
+    1132.0,
+    -839.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_5_3": [
+   [
+    1132.0,
+    -439.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_5_4": [
+   [
+    1132.0,
+    -39.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_5_5": [
+   [
+    1132.0,
+    361.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_5_6": [
+   [
+    1132.0,
+    761.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_6_0": [
+   [
+    1532.0,
+    -1639.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_6_1": [
+   [
+    1532.0,
+    -1239.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_6_2": [
+   [
+    1532.0,
+    -839.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_6_3": [
+   [
+    1532.0,
+    -439.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_6_4": [
+   [
+    1532.0,
+    -39.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_6_5": [
+   [
+    1532.0,
+    361.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "terreno_lejos_6_6": [
+   [
+    1532.0,
+    761.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

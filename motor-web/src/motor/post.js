@@ -1,6 +1,7 @@
 // Escena HDR a una muestra por píxel, oclusión de contacto a media resolución, acumulación temporal (alisa bordes y sube a la resolución de salida),
 // brillo suave, AgX con contraste de película y salida sRGB tramada.
 import * as THREE from 'three';
+import {EASU, RCAS} from './fsr1.js';
 import {comunes} from './luz.glsl.js';
 
 const VERTICE = 'out vec2 vUv;\nvoid main() { vUv = position.xy * 0.5 + 0.5; gl_Position = vec4(position.xy, 0., 1.); }';
@@ -137,6 +138,7 @@ void main() {
 
 const FINAL = `
 uniform sampler2D uT, uBrillo;
+uniform bool uFsr;
 uniform float uExpo;
 uniform vec2 uLook;       // contraste y saturación de la copia
 uniform vec2 uPaso;
@@ -163,14 +165,17 @@ vec3 agx(vec3 c) {
 
 void main() {
 	vec3 c = textureLod(uT, vUv, 0.).rgb;
+	if (!uFsr) {
 	// nitidez: devuelve el detalle fino que la acumulación ablanda, en proporción a la luz para que no deje cercos
 	const vec3 Y = vec3(0.2126, 0.7152, 0.0722);
 	float v = 0.25 * (dot(textureLod(uT, vUv + vec2(uPaso.x, 0.), 0.).rgb, Y) + dot(textureLod(uT, vUv - vec2(uPaso.x, 0.), 0.).rgb, Y)
 		+ dot(textureLod(uT, vUv + vec2(0., uPaso.y), 0.).rgb, Y) + dot(textureLod(uT, vUv - vec2(0., uPaso.y), 0.).rgb, Y)), y = dot(c, Y);
 	c *= clamp(1. + 0.9 * (y - v) / max(y + v, 1e-4), 0.8, 1.25);
+	}
 	c = mix(c, texture(uBrillo, vUv).rgb, 0.035);
 	c = agx(c * uExpo);
 	c = mix(c * 12.92, 1.055 * pow(c, vec3(1. / 2.4)) - 0.055, step(0.0031308, c));
+	if (uFsr) { salida = vec4(clamp(c, 0., 1.), 1.); return; }
 	vec2 r = gl_FragCoord.xy;
 	float t = fract(52.9829189 * fract(dot(r, vec2(0.06711056, 0.00583715)))) - fract(sin(dot(r, vec2(12.9898, 78.233))) * 43758.5453);
 	salida = vec4(c + t / 255., 1.);
@@ -202,7 +207,7 @@ export class Post {
 		this.mMedia = material({...this.lente, uAo: {value: this.ao[0].texture}, uPaso: {value: new THREE.Vector2()}}, MEDIA);
 		this.mBajar = material({uT: u(), uPaso: {value: new THREE.Vector2()}}, BAJAR);
 		this.mSubir = material({uT: u(), uBajo: u(), uPaso: {value: new THREE.Vector2()}}, SUBIR);
-		this.mFinal = material({uT: u(), uBrillo: {value: this.arriba[0].texture}, uExpo: {value: 1}, uLook: {value: new THREE.Vector2(1.1, 1.14)}, uPaso: {value: new THREE.Vector2()}}, FINAL);
+		this.mFinal = material({uFsr: {value: false}, uT: u(), uBrillo: {value: this.arriba[0].texture}, uExpo: {value: 1}, uLook: {value: new THREE.Vector2(1.1, 1.14)}, uPaso: {value: new THREE.Vector2()}}, FINAL);
 		const geo = new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute([-1, -1, 0, 3, -1, 0, -1, 3, 0], 3));
 		this.cuadro = new THREE.Mesh(geo, this.mFinal);
 		this.cuadro.frustumCulled = false;
@@ -211,9 +216,31 @@ export class Post {
 	}
 
 	/** w x h: lo que se pinta de la escena; W x H: lo que sale a pantalla. */
-	tamano(w, h, W = w, H = h) {
+	tamano(w, h, W = w, H = h, fsr = false) {
+		// El historial y el brillo trabajan a resolución interna antes de EASU.
+		const aplicar = fsr && w <= W && h <= H && (w < W || h < H);
+		this.mFinal.uniforms.uFsr.value = aplicar;
+		if (aplicar) {
+			if (!this.fsr) {
+				const opciones = {type: THREE.HalfFloatType, depthBuffer: false, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter};
+				const color = new THREE.WebGLRenderTarget(w, h, opciones);
+				const bordes = new THREE.WebGLRenderTarget(W, H, opciones);
+				const easu = material({uT: {value: color.texture}}, EASU);
+				const rcas = material({uT: {value: bordes.texture}}, RCAS);
+				easu.name = 'FSR1_EASU';
+				rcas.name = 'FSR1_RCAS';
+				this.fsr = {color, bordes, easu, rcas};
+			}
+			this.fsr.color.setSize(w, h);
+			this.fsr.bordes.setSize(W, H);
+			W = w;
+			H = h;
+		} else if (this.fsr) {
+			for (const parte of Object.values(this.fsr)) parte.dispose();
+			this.fsr = null;
+		}
 		this.escena.setSize(w, h);
-		for (const t of this.ao) t.setSize(w >> 1, h >> 1);
+		for (const t of this.ao) t.setSize(Math.max(1, w >> 1), Math.max(1, h >> 1));
 		if (this.historia[0].width !== W || this.historia[0].height !== H) {
 			for (const t of this.historia) t.setSize(W, H);
 			this.nuevo = true;
@@ -288,6 +315,11 @@ export class Post {
 			this.pase(this.mSubir, this.arriba[i]);
 			de = this.arriba[i];
 		}
-		this.pase(this.mFinal, null);
+		if (this.fsr) {
+			const {color, bordes, easu, rcas} = this.fsr;
+			this.pase(this.mFinal, color);
+			this.pase(easu, bordes);
+			this.pase(rcas, null);
+		} else this.pase(this.mFinal, null);
 	}
 }

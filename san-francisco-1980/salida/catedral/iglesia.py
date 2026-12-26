@@ -399,6 +399,16 @@ def roseton(pz, f, a, b, R):
                 g0, g1 = t + i * math.pi / 7, t + (i + 1) * math.pi / 7
                 gema(m, f, [q + d * np.array([math.cos(g), math.sin(g)]) for d, g in ((.38, g0), (r - .09, g0), (r - .09, g1), (.38, g1))], -.605, azar)
     with m.en(2):
+        # las enjutas se pierden al aligerar el nivel 2 y quedaba un cuadrado hueco: una sola placa de piedra detrás del vidrio
+        placa(m, f, [(a - R, b - R), (a + R, b - R), (a + R, b + R), (a - R, b + R)], -.64, CONC, HORM)
+        # de lejos, los mismos doce pétalos y doce círculos con sus colores: con un disco liso el rosetón cambiaba al alejarse
+        for k in range(12):
+            t = math.radians(30 * k + 15)
+            v = math.radians(30 * k)
+            placa(m, f, [polar(.55, t - .16), polar(1.9, t - .2), polar(2.08, t), polar(1.9, t + .2), polar(.55, t + .16)], -.6, DALLE, GEMAS[k % len(GEMAS)])
+            placa(m, f, circulo(*polar(rc, t), r - .1, 8)[:-1], -.59, DALLE, GEMAS[(k + 4) % len(GEMAS)])
+            cinta(m, f, [polar(.55, v), polar(largo, v)], .14, z0, z1, CONC, piedra)
+        placa(m, f, circulo(a, b, .5, 8)[:-1], -.58, DALLE, GEMAS[6])
         cinta(m, f, circulo(a, b, R * .62, 12), .2, z0, z1, CONC, piedra, cerrado=True)
         cinta(m, f, circulo(a, b, R - .08, 16), .24, -.45, .16, CONC, piedra, cerrado=True)
 

@@ -1,6 +1,6 @@
 // «Mostrar Sirio, la estrella»: noche de invierno con el cielo exacto del sitio, el día y la hora que se elijan. Se enciende con zona.sirio:
 //   {lat, lon, utc: -6, pos: [x, y], desde: '1981-12-01', hasta: '1982-03-20', dia: '1982-01-15', estrellas: 'estrellas.json', sinHoja: 'regex', sinGente: 'regex'}
-// Teclas: N encender o apagar · R día siguiente (Mayús, el anterior) · T hora adelante (Mayús, atrás) · G mirar a Sirio · U dejar correr la noche.
+// Teclas: N encender o apagar · R día siguiente (Mayús, el anterior) · T hora adelante (Mayús, atrás) · Y mirar a Sirio · Z dejar correr la noche.
 import * as THREE from 'three';
 import { Noche } from '../motor/noche.js';
 import { diaJuliano, estrella, horizonte, pasos } from '../motor/astros.js';
@@ -78,7 +78,7 @@ export async function ponerSirio(motor, mandos, zona) {
   }
   const dl = e('dl', '', '', caja), dato = n => { e('dt', '', n, dl); return e('dd', '', '', dl); };
   const vAz = dato('Dirección'), vAlt = dato('Altura'), vSale = dato('Sale'), vSur = dato('Pasa por el sur'), vPone = dato('Se pone'), vLuna = dato('Luna');
-  const fila = e('div', 'fila', '', caja), bMirar = e('button', '', 'Mirar a Sirio (G)', fila), bCorre = e('button', '', 'Correr la noche (U)', fila);
+  const fila = e('div', 'fila', '', caja), bMirar = e('button', '', 'Mirar a Sirio (Y)', fila), bCorre = e('button', '', 'Correr la noche (Z)', fila);
   const nota = e('p', 'nota', '', caja), nombre = e('div', 'sirio-nombre', 'Sirio', document.body);
 
   function escribir() {
@@ -123,6 +123,7 @@ export async function ponerSirio(motor, mandos, zona) {
   let ensena = 0;
   function senalar(s) { ensena = s; }
 
+  motor.sirioActivo = () => noche.puesta;
   function alternar() {
     if (noche.puesta) {
       corre = false;
@@ -134,6 +135,7 @@ export async function ponerSirio(motor, mandos, zona) {
       if (!motor.activo()) motor.pintar();
       return;
     }
+    mandos.calendario?.restaurar();
     preparar(dia);
     poner(tramo.culmina);                       // de entrada, justo al sur y en lo más alto
     caja.hidden = false;
@@ -159,12 +161,12 @@ export async function ponerSirio(motor, mandos, zona) {
     else if (!noche.puesta) return;
     else if (q.code === 'KeyR') ponerDia(dia + signo);
     else if (q.code === 'KeyT') poner(ms + signo * 10 * MINUTO);
-    else if (q.code === 'KeyG' && !q.repeat) mirar();
-    else if (q.code === 'KeyU' && !q.repeat) correr();
+    else if (q.code === 'KeyY' && !q.repeat) mirar();
+    else if (q.code === 'KeyZ' && !q.repeat) correr();
     else return;
     q.preventDefault();
   });
-  MANDOS.push(['N', 'mostrar Sirio (noche de invierno) o volver al día'], ['R · T · G · U', 'con Sirio: día · hora · mirarla · correr la noche']);
+  MANDOS.push(['N', 'mostrar Sirio (noche de invierno) o volver al día'], ['R · T · Y · Z', 'con Sirio: día · hora · mirarla · correr la noche']);
   const tabla = mandos.hud.ayuda.querySelector('table');
   for (const [t, q] of MANDOS.slice(-2)) { const f = tabla.insertRow(); f.insertCell().textContent = t; f.insertCell().textContent = q; }
 

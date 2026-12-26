@@ -1,0 +1,12 @@
+{
+ "veg_hoja": {
+  "tipo": "hoja",
+  "color": "tex/arboles.png",
+  "normal": "tex/arboles_n.png",
+  "rugosidad": 0.6,
+  "metal": 0.0,
+  "variacion": 0.08,
+  "chispa": 0.45,
+  "transluz": 0.45
+ }
+}

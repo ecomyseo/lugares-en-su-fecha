@@ -1,0 +1,82 @@
+{
+ "campo_cesped": {
+  "tipo": "opaco",
+  "color": "tex/campo_cesped.png",
+  "normal": "tex/campo_cesped_n.png",
+  "rugosidad": 0.96,
+  "color_vertice": true,
+  "lado_m": 2.5,
+  "variacion": 0.35,
+  "media": [
+   0.1186,
+   0.1524,
+   0.0303
+  ]
+ },
+ "campo_tierra": {
+  "tipo": "opaco",
+  "color": "tex/campo_tierra.png",
+  "normal": "tex/campo_tierra_n.png",
+  "rugosidad": 0.96,
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "variacion": 0.35,
+  "media": [
+   0.4815,
+   0.4815,
+   0.4815
+  ]
+ },
+ "campo_asfalto": {
+  "tipo": "opaco",
+  "color": "tex/campo_asfalto.png",
+  "normal": "tex/campo_asfalto_n.png",
+  "rugosidad": 0.96,
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "variacion": 0.35,
+  "media": [
+   0.1887,
+   0.1887,
+   0.1886
+  ]
+ },
+ "campo_mezcla": {
+  "tipo": "opaco",
+  "color": "tex/campo_mezcla.png",
+  "normal": "tex/campo_cesped_n.png",
+  "rugosidad": 0.97,
+  "color_vertice": true,
+  "lado_m": 2.0,
+  "media": [
+   0.6216616471252612,
+   0.6216616471252612,
+   0.6216616471252612
+  ]
+ },
+ "campo_polvo": {
+  "tipo": "opaco",
+  "color": "tex/campo_polvo.png",
+  "normal": "tex/campo_polvo_n.png",
+  "rugosidad": 0.97,
+  "color_vertice": true,
+  "lado_m": 4.0,
+  "media": [
+   0.5701993148739469,
+   0.5701993148739469,
+   0.5701993148739469
+  ]
+ },
+ "campo_agua": {
+  "tipo": "opaco",
+  "color": "tex/campo_agua.png",
+  "color_vertice": true,
+  "lado_m": 4.0,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "rugosidad": "tex/campo_agua_r.png"
+ }
+}

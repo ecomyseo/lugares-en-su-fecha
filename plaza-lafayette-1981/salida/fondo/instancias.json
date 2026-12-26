@@ -1,0 +1,106 @@
+{
+ "mallas": {
+  "fondo_01": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "fondo_11": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "fondo_00": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "fondo_10": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "fondo_suelo": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "fondo_01": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "fondo_11": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "fondo_00": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "fondo_10": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "fondo_suelo": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

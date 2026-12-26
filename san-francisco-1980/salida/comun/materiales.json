@@ -179,7 +179,7 @@
   ],
   "variacion": 0.35,
   "normal": "tex/c_granito_n.png",
-  "rugosidad": "tex/c_granito_r.png"
+  "rugosidad": 0.75
  },
  "c_granito_claro": {
   "tipo": "opaco",
@@ -193,7 +193,7 @@
   ],
   "variacion": 0.35,
   "normal": "tex/c_granito_claro_n.png",
-  "rugosidad": "tex/c_granito_claro_r.png"
+  "rugosidad": 0.75
  },
  "c_marmol": {
   "tipo": "opaco",

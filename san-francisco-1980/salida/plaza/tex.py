@@ -59,39 +59,79 @@ def cesped():
 
 
 def medallon():
-    """Aro de acero con la leyenda «DR SUN YAT SEN 1866-1925» y el disco liso del centro."""
-    n = 768
-    im = Image.new("RGB", (n, n), (176, 178, 176))
-    d = ImageDraw.Draw(im)
+    """Placa redonda de acero inoxidable del pedestal: aro remachado con la leyenda grabada en inglés y disco central con la
+    misma en chino, en columnas (foto de la placa publicada por ISSF, «Sun Yat-sen»; en 1974, sfm005-01302, se ve igual).
+    Del chino solo se escriben los caracteres que se leen en la foto; el resto son trazos."""
+    n = 1024
     c = n / 2
-    d.ellipse([c - 270, c - 270, c + 270, c + 270], outline=(120, 122, 120), width=5)
-    for k in range(90):
-        a = k / 90 * 2 * np.pi
-        d.ellipse([c + 368 * np.cos(a) - 6, c + 368 * np.sin(a) - 6, c + 368 * np.cos(a) + 6, c + 368 * np.sin(a) + 6], fill=(214, 216, 214), outline=(100, 100, 98))
+    im = Image.new("RGB", (n, n), (188, 186, 178))
+    d = ImageDraw.Draw(im)
+    tinta = (58, 56, 50)
+    d.ellipse([c - 372, c - 372, c + 372, c + 372], fill=(172, 170, 162), outline=(92, 90, 82), width=9)
+    d.ellipse([c - 360, c - 360, c + 360, c + 360], outline=(222, 220, 210), width=3)
 
-    def aro(texto, radio, a0, a1, tam):
+    def aro(texto, radio, centro, tam, abajo=False):
         f = _fuente(LETRA, tam)
-        anchos = [f.getlength(ch) + tam * .08 for ch in texto]
-        tot = sum(anchos)
-        ang = a0 + (a1 - a0 - tot / radio) / 2
+        anchos = [f.getlength(ch) + tam * .07 for ch in texto]
+        ang = np.radians(centro) + (1 if abajo else -1) * sum(anchos) / radio / 2
         for ch, w in zip(texto, anchos):
-            m = ang + w / 2 / radio
-            t = Image.new("RGBA", (tam * 2, tam * 2), (0, 0, 0, 0))
-            ImageDraw.Draw(t).text((tam, tam), ch, font=f, fill=(46, 46, 44, 255), anchor="mm")
-            t = t.rotate(-np.degrees(m), resample=Image.BICUBIC)
-            x, y = c + radio * np.sin(m), c - radio * np.cos(m)
-            im.paste(t, (int(x - tam), int(y - tam)), t)
-            ang += w / radio
+            paso = (-1 if abajo else 1) * w / radio
+            m = ang + paso / 2
+            tq = Image.new("RGBA", (tam * 2, tam * 2), (0, 0, 0, 0))
+            ImageDraw.Draw(tq).text((tam, tam), ch, font=f, fill=tinta + (255,), anchor="mm")
+            tq = tq.rotate(-np.degrees(m) + (180 if abajo else 0), resample=Image.BICUBIC)
+            im.paste(tq, (int(c + radio * np.sin(m) - tam), int(c - radio * np.cos(m) - tam)), tq)
+            ang += paso
 
-    aro("DR. SUN YAT SEN", 328, -1.25, 1.25, 56)
-    d.text((c, c - 292), "1866 – 1925", font=_fuente(LETRA, 36), fill=(46, 46, 44), anchor="mm")
-    # la orla de abajo no se lee en las fotos: trazos sin letras
+    aro("DR\u00b7SUN\u00b7YAT\u00b7SEN", 438, 0, 58)
+    aro("1866 \u2013 1925", 396, 0, 40)
+    aro("FATHER OF THE CHINESE REPVBLIC", 440, -73, 25)
+    aro("AND FIRST PRESIDENT", 404, -71, 25)
+    aro("FOVNDER OF THE KVO MIN TANG", 440, 73, 25)
+    aro("CHAMPION OF DEMOCRACY", 404, 72, 25)
+    aro("LOVER OF MANKIND: PROPONENT OF FRIENDSHIP AND PEACE", 401, 180, 24, True)
+    aro("AMONG THE NATIONS, BASED ON EQVALITY, JVSTICE AND GOODWILL", 441, 180, 24, True)
+    # columnas de derecha a izquierda; «·» es un carácter que en la foto no se distingue
+    cols = [(.46, -.52, "\u00b7\u83ef\u570b\u7236\u00b7\u00b7\u00b7\u00b7\u4ed9"), (.33, -.58, "\u63a8\u00b7\u5c08\u5236\u00b7\u89e3\u00b7\u00b7"), (.19, -.54, "\u00b7\u00b7\u00b7\u52d9\u00b7\u00b7\u00b7\u00b7"),
+            (.05, -.50, "\u00b7\u00b7\u00b7\u5b88\u00b7\u5927\u00b7\u00b7"), (-.08, -.50, "\u00b7\u00b7\u00b7\u5fb7\u00b7\u4e2d\u00b7\u00b7"), (-.21, -.50, "\u00b7\u00b7\u00b7\u7fa9\u00b7\u4e16\u00b7\u00b7"),
+            (-.34, .08, "\u00b7\u656c\u9801"), (-.49, -.04, "\u4e8c\u5341\u516d\u5e74\u4e94\u6708")]
+    han = _fuente("C:/Windows/Fonts/msjh.ttc", 33)
     r = np.random.default_rng(9)
-    for a in np.linspace(1.45, 2 * np.pi - 1.45, 150):
-        x, y = c + 322 * np.sin(a), c - 322 * np.cos(a)
-        d.line([(x, y), (x + r.uniform(-9, 9), y + r.uniform(-9, 9))], fill=(78, 80, 76), width=4)
-    a = np.asarray(im, float) + (_ruido(n, 90, 11) * 14)[..., None]
+    ri = 360
+    for x, y, texto in cols:
+        for k, ch in enumerate(texto):
+            u, v = c + x * ri, c + y * ri + k * 38
+            if ch == "\u00b7":
+                for _ in range(7):
+                    x0, y0 = u + r.uniform(-13, 13), v + r.uniform(-13, 13)
+                    dx, dy = [(12, 0), (0, 12), (8, 9), (-8, 9)][int(r.integers(4))]
+                    d.line([(x0 - dx / 2, y0 - dy / 2), (x0 + dx / 2, y0 + dy / 2)], fill=(104, 100, 90), width=2)
+            else:
+                d.text((u, v), ch, font=han, fill=(84, 80, 70), anchor="mm")
+    a = np.asarray(im, float) + (_ruido(n, 5, 12) * 26 + _ruido(n, 90, 11) * 10)[..., None]
     return _guarda("medallon", a)
+
+
+def inox():
+    """Chapa de acero inoxidable al aire desde 1937: cepillada a lo alto, con aguas anchas de la chapa batida y algo de
+    suciedad en regueros (sfm005-01302, 1974). Color, rugosidad y relieve."""
+    n, r = 512, np.random.default_rng(1937)
+    rayas = np.tile(np.asarray(Image.fromarray(r.random((1, 256)).astype(np.float32), "F").resize((n, 1), Image.BICUBIC)) - .5, (n, 1))
+    ancho = _ruido(n, 5, 31)
+    a = np.zeros((n, n, 3)) + np.array([205, 207, 206.0])
+    a += (rayas * 16 + ancho * 26 + _ruido(n, 64, 33) * 7)[..., None]
+    mugre = np.clip(_ruido(n, 12, 35) * 2 - .35, 0, 1)[..., None]
+    a -= mugre * np.array([34, 36, 40.0])
+    media = _guarda("inox", a)
+    rug = 58 + rayas * 22 + _ruido(n, 9, 36) * 40 + mugre[..., 0] * 80
+    _guarda("inox_r", np.repeat(rug[..., None], 3, 2))
+    h = (_ruido(n, 4, 41) + .45 * _ruido(n, 9, 42)) * 7.0 + rayas * .10        # aguas de la chapa: hondas y anchas
+    gx, gy = (np.roll(h, -1, 1) - np.roll(h, 1, 1)) / 2, (np.roll(h, -1, 0) - np.roll(h, 1, 0)) / 2
+    nz = np.ones_like(h)
+    v = np.stack([-gx * 1.6, gy * 1.6, nz], -1)
+    v /= np.linalg.norm(v, axis=2, keepdims=True)
+    _guarda("inox_n", (v * .5 + .5) * 255)
+    return media
 
 
 def placa():
@@ -126,4 +166,4 @@ def materiales(pz):
     pz.material("plaza_cesped", tipo="suelo", a="cesped_a", b="cesped_b", ea=.57, eb=.45, me=.34, hojas=.2, macro=.6, Brillo=.15, color_vertice=True, lado_m=1.7, media=[.1355, .1161, .0322])         # el mismo césped escaneado de Hermann Park
     pz.material("plaza_medallon", tipo="opaco", color="tex/medallon.png", color_vertice=True, lado_m=1, media=medallon(), rugosidad=.28, metal=.85)
     pz.material("plaza_placa", tipo="opaco", color="tex/placa.png", color_vertice=True, lado_m=1, media=placa(), rugosidad=.45, metal=.55)
-    pz.material("plaza_inox", tipo="opaco", color=[.84, .77, .70], color_vertice=True, lado_m=1, media=[1, 1, 1], rugosidad=.40, metal=.45)
+    pz.material("plaza_inox", tipo="opaco", color="tex/inox.png", normal="tex/inox_n.png", rugosidad="tex/inox_r.png", color_vertice=True, lado_m=1.6, media=inox(), metal=1.0)

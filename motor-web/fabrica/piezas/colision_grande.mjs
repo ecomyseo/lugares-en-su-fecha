@@ -112,10 +112,16 @@ export function rejillaGrande({limite, paso, z0, inicio, vetos = [], capas: CAPA
         }
       }
       // solo queda lo que se alcanza andando desde el inicio
-      const ii = Math.floor((inicio[0] - x0) / paso), ij = Math.floor((inicio[1] - y0) / paso), ik = ij * nx + ii;
-      let primero = -1;
-      for (let n = 0; n < HUECOS; n++) if (margen[ik * HUECOS + n] !== VACIO && Math.abs(margen[ik * HUECOS + n] - cm(inicio[2])) < 100) { primero = n; break; }
-      if (primero < 0) throw new Error(`colisión: en el inicio ${inicio} no hay piso`);
+      const ii = Math.floor((inicio[0] - x0) / paso), ij = Math.floor((inicio[1] - y0) / paso);
+      let ik = -1, primero = -1, mejor = 8 * 8;             // si algo tapa el inicio (un coche aparcado), la casilla libre más cercana, hasta 8 m
+      const radio = Math.ceil(8 / paso);
+      for (let j = Math.max(0, ij - radio); j <= Math.min(ny - 1, ij + radio); j++) for (let i = Math.max(0, ii - radio); i <= Math.min(nx - 1, ii + radio); i++) {
+        const d = ((i - ii) ** 2 + (j - ij) ** 2) * paso * paso, k = j * nx + i;
+        if (d >= mejor) continue;
+        for (let n = 0; n < HUECOS; n++) if (margen[k * HUECOS + n] !== VACIO && Math.abs(margen[k * HUECOS + n] - cm(inicio[2])) < 100) { ik = k; primero = n; mejor = d; break; }
+      }
+      if (primero < 0) throw new Error(`colisión: en el inicio ${inicio} no hay piso ni a 8 m`);
+      const corrido = mejor > 0 ? [x0 + (ik % nx + 0.5) * paso, y0 + (Math.floor(ik / nx) + 0.5) * paso, Math.sqrt(mejor)] : null;
       const visto = new Uint8Array(N), cola = [ik * 8 + primero];
       visto[ik] = 1 << primero;
       while (cola.length) {
@@ -145,7 +151,7 @@ export function rejillaGrande({limite, paso, z0, inicio, vetos = [], capas: CAPA
       const json = {paso, origen: [x0, y0], n: [nx, ny], capas: CAPAS, z0, escala: 0.01, vacio: VACIO, escalon: ESCALON,
         formato: 'Int16 little-endian, capas seguidas; en cada capa x corre antes que y. cota = z0 + v * escala. Capa 0 = piso más alto. '
           + 'El margen de medio cuerpo ya está quitado.'};
-      return {json, bin, casillas, sobran, sueltas};
+      return {json, bin, casillas, sobran, sueltas, corrido};
     },
   };
 }

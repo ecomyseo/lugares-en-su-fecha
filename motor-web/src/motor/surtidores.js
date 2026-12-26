@@ -40,12 +40,13 @@ void main() {
   // al romperse la vena, las gotas se separan
   float rompe = smoothstep(0.12, 0.55, k);
   float g2 = 6.2831853 * a1;
-  lado += vec2(cos(g2), sin(g2)) * sqrt(a5) * (0.03 + 0.055 * uBoca.w * rompe * k);
+  lado += vec2(cos(g2), sin(g2)) * sqrt(a5) * (0.03 + 0.07 * uBoca.w * rompe * k);
   // el viento se lleva sobre todo lo menudo, a rachas
   float racha = 1.0 + 0.35 * sin(uTiempo * 0.31) + 0.2 * sin(uTiempo * 0.83 + 1.9);
   float tuerce = 0.3 * sin(uTiempo * 0.17);
   vec2 aire = mat2(cos(tuerce), sin(tuerce), -sin(tuerce), cos(tuerce)) * uForma.xy * racha;
-  float lleva = pow(k, 1.7) * (0.02 + 0.98 * a2 * (0.75 + 0.35 * menuda));
+  float ligera = 0.72 * menuda * menuda + 0.28 * a2 * a2;       // casi toda el agua cae cerca; lejos llega solo lo pulverizado
+  float lleva = pow(k, 1.7) * (0.03 + 0.97 * ligera);
   lado += aire * lleva;
   vec3 w = vec3(uBoca.x + lado.x, uBoca.y + y, uBoca.z + lado.y);
   vec3 vel = vec3((dir.x * uForma.z + aire.x * 1.7 * lleva / max(k, 0.05)) / vida0, vy, (dir.y * uForma.z + aire.y * 1.7 * lleva / max(k, 0.05)) / vida0);
@@ -60,7 +61,8 @@ void main() {
 
   float bajo = uBoca.y - uGota.y;
   float dentro = step(bajo, w.y) * smoothstep(0.0, 0.015, s);
-  vA = dentro * mix(0.50, mix(0.20, 0.085, menuda), rompe) * smoothstep(0.0, 0.5, w.y - bajo + 0.25);
+  vA = dentro * mix(0.50, mix(0.20, 0.085, menuda), rompe) * smoothstep(0.0, 0.5, w.y - bajo + 0.25)
+    * mix(1.0, smoothstep(1.02, 0.5, k), menuda * step(0.5, uBoca.w - 6.0));   // en los chorros altos lo menudo se evapora antes de llegar al agua
   vRoto = rompe;
   vSemilla = a5 * 61.0 + a1 * 7.0;
   vUv = position.xy * 2.0;
@@ -119,7 +121,7 @@ export function ponerSurtidores(motor, lista) {
 		}));
 		const ancho = Math.max(deriva * 1.6, abre * 1.2) + (s.radio || 0) + 2;
 		m.geometry.boundingSphere = new THREE.Sphere(pos.clone().setY(pos.y + s.alto / 2), Math.hypot(ancho, s.alto / 2 + 1));
-		if (s.lago) surtidorLago.value.set(pos.x + Math.sin(rumbo) * deriva * .45, pos.z - Math.cos(rumbo) * deriva * .45, s.lago, 1);
+		if (s.lago) surtidorLago.value.set(pos.x + Math.sin(rumbo) * deriva * .22, pos.z - Math.cos(rumbo) * deriva * .22, s.lago, 1);
 		m.renderOrder = 200;
 		m.name = s.id || 'surtidor';
 		// lejos basta con menos gotas: el grueso de cada una no baja de un píxel

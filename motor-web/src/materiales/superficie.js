@@ -17,10 +17,18 @@ uniform float detalleMetros, detalleFuerza;
 #ifdef BARNIZ
 uniform float barniz;
 #endif
+#ifdef PINTURA
+uniform sampler2D mapaPintura;
+flat in vec3 vPintura;
+#endif
 
 void main() {
   vec4 t = texture(mapa, vUv);
   vec3 base = t.rgb * tinte;
+  #ifdef PINTURA
+    vec3 chapa = dot(vPintura, vec3(1.0)) > 0.0 ? vPintura * vPintura : vec3(.60, .60, .57);      // sin color puesto, blanco
+    base = mix(base, base / 0.66 * chapa, smoothstep(0.35, 0.65, texture(mapaPintura, vUv).r));
+  #endif
   float alfa = 1.0;
   #ifdef RECORTADO
     // borde de un píxel, con trama; los niveles lejanos pierden alfa y se compensa

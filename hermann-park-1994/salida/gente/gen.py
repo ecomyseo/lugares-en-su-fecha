@@ -145,8 +145,8 @@ def main():
     corro("museo", 165, -36, 2, mira=(150, 10))
     corro("museo", 158, -18, 3)
     # lago
-    corro("lago", 92, -505, 3, mira=(0, -450))
-    corro("lago", -100, -447, 2, mira=(-30, -450))
+    corro("lago", 74, -497, 3, mira=(0, -450))
+    corro("lago", -96, -444, 2, mira=(-30, -450))
     corro("lago", 12, -549, 4, mira=(0, -430))
     # hierba de la colina del teatro, mirando al escenario
     for x, y in ((168, -262), (169.2, -262.6), (182, -255), (195, -268), (196.1, -267.4), (174, -282), (204, -258), (30, -556)):

@@ -1,0 +1,46 @@
+{
+ "mallas": {
+  "cruce_bayou_este": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "cruce_bayou_oeste": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "cruce_bayou_este": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "cruce_bayou_oeste": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

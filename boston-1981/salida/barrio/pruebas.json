@@ -1,0 +1,265 @@
+{
+ "58 salem st": {
+  "tiendas": [
+   {
+    "nombre": "D & R MEAT MARKET"
+   }
+  ],
+  "prueba_de": [
+   "bajo comercial y rótulo"
+  ],
+  "fuente": "BRA, ca. 1974-1985, commonwealth nz80fp675: rótulo «D&R Meat Market» en el 58"
+ },
+ "64 salem st": {
+  "tiendas": [
+   {
+    "nombre": "Meyer's MEAT MARKET"
+   },
+   {
+    "nombre": "SUPREME MARKET"
+   }
+  ],
+  "prueba_de": [
+   "bajo comercial y rótulo"
+  ],
+  "fuente": "BRA, ca. 1974-1985, commonwealth nz80fp675: rótulos «Meyer's Meat Market» y «Supreme Market» pasado el 58 (número exacto supuesto)"
+ },
+ "* fleet st": {
+  "tiendas": [
+   {
+    "nombre": "CASA MIA · Italian Restaurant"
+   },
+   {
+    "nombre": "CHINA VITTORIA · Chinese Food"
+   },
+   {
+    "nombre": "J. MANNE & SONS · BAKERS"
+   }
+  ],
+  "prueba_de": [],
+  "fuente": "diapositivas de Fleet Street, 28-05-1975 (Digital Commonwealth): rótulos legibles; número no legible, casa supuesta"
+ },
+ "#336": {
+  "medio_punto": true,
+  "marquesina": true,
+  "panel": true,
+  "incendios": false,
+  "color": "#8e4434",
+  "mirador": "no",
+  "prueba_de": [
+   "ventanas y dinteles",
+   "mirador",
+   "escalera de incendios"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 de Commercial St frente al campo (scratchpad de Clio, c8.jpg); colores de una foto en blanco y negro, supuestos; arcos, marquesina clara y panel blanco"
+ },
+ "#339": {
+  "color": "#874a3c",
+  "mirador": "no",
+  "prueba_de": [],
+  "fuente": "aérea oblicua de hacia 1976 de Commercial St frente al campo (scratchpad de Clio, c8.jpg); colores de una foto en blanco y negro, supuestos"
+ },
+ "#338": {
+  "color": "#5c332a",
+  "mirador": "no",
+  "incendios": false,
+  "prueba_de": [],
+  "fuente": "aérea oblicua de hacia 1976 de Commercial St frente al campo (scratchpad de Clio, c8.jpg); colores de una foto en blanco y negro, supuestos; casa oscura estrecha"
+ },
+ "#341": {
+  "color": "#5c332a",
+  "mirador": "no",
+  "prueba_de": [],
+  "fuente": "aérea oblicua de hacia 1976 de Commercial St frente al campo (scratchpad de Clio, c8.jpg); colores de una foto en blanco y negro, supuestos"
+ },
+ "#344": {
+  "pares": true,
+  "color": "#cfc7b4",
+  "incendios": false,
+  "mirador": "no",
+  "prueba_de": [
+   "ventanas y dinteles",
+   "color de ladrillo"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 de Commercial St frente al campo (scratchpad de Clio, c8.jpg); colores de una foto en blanco y negro, supuestos; edificio claro con huecos en parejas"
+ },
+ "#346": {
+  "galerias": true,
+  "incendios": false,
+  "mirador": "no",
+  "color": "#93705a",
+  "prueba_de": [
+   "mirador"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 de Commercial St frente al campo (scratchpad de Clio, c8.jpg); colores de una foto en blanco y negro, supuestos; bloque con galerías corridas"
+ },
+ "#1319": {
+  "color": "#a5573c",
+  "hueco": "sardinel",
+  "paneles": [
+   1,
+   1
+  ],
+  "cornisa": "ladrillo",
+  "incendios": false,
+  "mirador": "no",
+  "imposta": false,
+  "aires": 0.3,
+  "bajo_blanco": true,
+  "puerta_rombos": true,
+  "prueba_de": [
+   "color de ladrillo",
+   "ventanas y dinteles",
+   "cornisa",
+   "escalera de incendios",
+   "mirador",
+   "bajo comercial y rótulo"
+  ],
+  "fuente": "North Square, fotos de 1975 (pk02jx00g) y 1974-1985 (rb6965303), lectura confirmada por Clio: ladrillo naranja liso, cornisa dentada, bajo blanco, puerta doble blanca con rombos, aires"
+ },
+ "#1321": {
+  "color": "#a5573c",
+  "hueco": "sardinel",
+  "paneles": [
+   1,
+   1
+  ],
+  "cornisa": "ladrillo",
+  "incendios": false,
+  "mirador": "no",
+  "imposta": false,
+  "aires": 0.3,
+  "bajo_blanco": true,
+  "puerta_rombos": true,
+  "prueba_de": [
+   "color de ladrillo",
+   "ventanas y dinteles",
+   "cornisa",
+   "escalera de incendios",
+   "mirador",
+   "bajo comercial y rótulo"
+  ],
+  "fuente": "North Square, fotos de 1975 (pk02jx00g) y 1974-1985 (rb6965303), lectura confirmada por Clio: ladrillo naranja liso, cornisa dentada, bajo blanco, puerta doble blanca con rombos, aires"
+ },
+ "#1323": {
+  "color": "#a5573c",
+  "hueco": "sardinel",
+  "paneles": [
+   1,
+   1
+  ],
+  "cornisa": "ladrillo",
+  "incendios": false,
+  "mirador": "no",
+  "imposta": false,
+  "aires": 0.3,
+  "bajo_blanco": true,
+  "puerta_rombos": true,
+  "prueba_de": [
+   "color de ladrillo",
+   "ventanas y dinteles",
+   "cornisa",
+   "escalera de incendios",
+   "mirador",
+   "bajo comercial y rótulo"
+  ],
+  "fuente": "North Square, fotos de 1975 (pk02jx00g) y 1974-1985 (rb6965303), lectura confirmada por Clio: ladrillo naranja liso, cornisa dentada, bajo blanco, puerta doble blanca con rombos, aires"
+ },
+ "#1227": {
+  "color": "#6d3529",
+  "mirador": "cobre",
+  "color_mirador": "#4a4038",
+  "dos_miradores": true,
+  "incendios": true,
+  "prueba_de": [
+   "mirador",
+   "escalera de incendios"
+  ],
+  "fuente": "North Square, fotos de 1975 (Digital Commonwealth pk02jx00g) y 1974-1985 (rb6965303); casa identificada por su posición, supuesto; miradores curvos oscuros y escalera de incendios"
+ },
+ "#1232": {
+  "color": "#5c332a",
+  "mirador": "cobre",
+  "color_mirador": "#3d342e",
+  "incendios": true,
+  "prueba_de": [
+   "color de ladrillo",
+   "mirador",
+   "escalera de incendios"
+  ],
+  "fuente": "North Square, fotos de 1975 (pk02jx00g) y 1974-1985 (rb6965303), lectura confirmada por Clio: ladrillo oscuro, miradores poligonales, escalera de incendios y tiendas"
+ },
+ "#1234": {
+  "color": "#5c332a",
+  "mirador": "cobre",
+  "color_mirador": "#3d342e",
+  "incendios": true,
+  "prueba_de": [
+   "color de ladrillo",
+   "mirador",
+   "escalera de incendios"
+  ],
+  "fuente": "North Square, fotos de 1975 (pk02jx00g) y 1974-1985 (rb6965303), lectura confirmada por Clio: ladrillo oscuro, miradores poligonales, escalera de incendios y tiendas"
+ },
+ "#370": {
+  "cubierta": "#cbc8bf",
+  "incendios": false,
+  "mirador": "no",
+  "prueba_de": [
+   "azotea"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 (6h440x90z): escuela junto al cementerio con la cubierta clara"
+ },
+ "#453": {
+  "cubierta": "#cbc8bf",
+  "incendios": false,
+  "mirador": "no",
+  "prueba_de": [
+   "azotea"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 (6h440x90z): escuela junto al cementerio con la cubierta clara"
+ },
+ "#878": {
+  "cubierta": "#dedbd2",
+  "prueba_de": [
+   "azotea",
+   "ventanas y dinteles"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 (6h440x90z), diferencias anotadas por el director: cubierta blanca y ventanales en arco",
+  "medio_punto": true,
+  "incendios": false,
+  "mirador": "no"
+ },
+ "#622": {
+  "prueba_de": [
+   "azotea"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 (6h440x90z), diferencias anotadas por el director: cubierta blanca",
+  "cubierta": "#dedbd2"
+ },
+ "#760": {
+  "prueba_de": [
+   "azotea"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 (6h440x90z), diferencias anotadas por el director: cubierta blanca",
+  "cubierta": "#dedbd2"
+ },
+ "#1103": {
+  "prueba_de": [
+   "azotea"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 (6h440x90z), diferencias anotadas por el director: cubierta blanca",
+  "cubierta": "#dedbd2"
+ },
+ "#437": {
+  "atico": true,
+  "prueba_de": [
+   "azotea"
+  ],
+  "fuente": "aérea oblicua de hacia 1976 (6h440x90z), diferencias anotadas por el director: ático blanco con hilera de ventanas sobre Sheafe St 35; medidas supuestas"
+ },
+ "#305": {
+  "prueba_de": [],
+  "fuente": "aérea oblicua de hacia 1976 (6h440x90z), diferencias anotadas por el director: no enseña un volumen de 17 m; altura bajada a la del vecino, supuesta"
+ }
+}

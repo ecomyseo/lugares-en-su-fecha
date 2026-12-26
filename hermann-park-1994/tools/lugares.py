@@ -25,13 +25,15 @@ ORTO = 'Ortofoto del 23 de enero de 1995 (posición)'
 
 # id, nombre, original, tipo, (x, y), distancia de llegada, rumbo preferido desde el lugar (grados, 0 = este, 90 = norte), altura de la mirada, año, autor, resumen, placa
 L = [
-    ('lago', 'Lago', 'Grand Basin, luego McGovern Lake', 'lago', (-13, -451), None, None, 0, 'desde 1925', '',
-     'El lago antes de la remodelación de 1981-1983: orillas naturales, la península arbolada al norte y el brazo estrecho del noroeste.', None),
-    ('surtidor', 'Surtidor del lago', '', 'fuente', (-58.5, -474), 46, 180, 4, 'anterior a 1981', '', 'Chorro en la mitad oeste del lago. Se ve en la foto aérea de 1981.', None),
-    ('puente_tren', 'Puente del tren miniatura', '', 'puente', (-81, -395), 34, -40, 1, '1958', '', 'El tren cruza por aquí el brazo noroeste del lago, cerca de la península arbolada.', None),
+    ('lago', 'Lago', 'Grand Basin, luego McGovern Lake', 'lago', (-13, -451), None, None, 0, 'desde 1925; reforma de 1981-1983', '',
+     'El lago con su paseo, los muelles del sur y del oeste, la península arbolada al norte y los dos puentes del brazo noroeste. En la aérea de febrero de 1983 aún está vacío y en obras.', None),
+    ('surtidor', 'Surtidor del lago', '', 'fuente', (-65, -483), 46, 180, 4, 'anterior a 1981', '', 'Chorro en la mitad oeste del lago, tan alto como los árboles en los vídeos de 1985 y 1989.', None),
+    ('puente_tren', 'Puente del tren miniatura', '', 'puente', (-81, -395), 34, -40, 1, '1958', '', 'El tren cruza por aquí el brazo noroeste del lago, junto al puente de peatones.', None),
+    ('puente_peatones', 'Puente de peatones', '', 'puente', (-72, -411), 22, -120, 1, 'en la aérea de febrero de 1983', '', 'Lleva el camino de la orilla oeste a la península arbolada. Se ve en las aéreas de 1983 y 1995 y en los vídeos de 1985 y 1989.', None),
+    ('muelle_oeste', 'Muelle del oeste', '', 'lago', (-95, -439), 10, 180, 1, '1983-1988', '', 'Plataforma con jardinera en el centro y dos salientes sobre el agua.', None),
     ('estacion_tren', 'Estación del tren miniatura', '', 'juego', (145, -527), 24, 215, 2, '', '', 'Salida del tren que da la vuelta al parque. Se puede subir con la tecla E cuando está parado.', None),
-    ('locomotora_982', 'Locomotora 982', 'Southern Pacific 982', 'monumento', (68, -564), 17, 90, 2, 'en el parque desde 1957', '',
-     'Locomotora de vapor negra con su ténder, rodeada de una alambrada, al sureste del lago, junto a la entrada del zoológico.', None),
+    ('locomotora_982', 'Locomotora 982', 'Southern Pacific 982', 'monumento', (88, -500), 17, 150, 2, 'en el parque desde 1957', '',
+     'Locomotora de vapor negra con su ténder, dentro de una verja, en la orilla este del lago.', None),
     ('estanque_largo', 'Estanque largo', 'Reflection Pool', 'lago', (3, -203), None, None, 0, 'primer llenado en 1925', '', 'Rectángulo de agua entre Sam Houston y el obelisco, con orillas de césped, como en las fotos de 1983.', None),
     ('obelisco', 'Obelisco de los pioneros', 'Pioneer Memorial', 'monumento', (7, -297.5), 16, 90, 5, '1936', 'Frank Teich', 'Obelisco de granito entre el estanque largo y el lago.',
      {'texto': 'PIONEER MEMORIAL\nIN HONOR OF THE PIONEER MEN AND WOMEN OF HOUSTON\nERECTED BY THE SAN JACINTO CENTENNIAL ASSOCIATION\nDEDICATED AUGUST 30, 1936\nTHE ONE HUNDREDTH ANNIVERSARY OF THE FOUNDING OF THE CITY OF HOUSTON',

@@ -190,6 +190,17 @@ for q in leer("salida/mark_stanford/plantas.json", []):
 pon("pl_bola_a", 307.8, 9.5, 1.0, "CA-ARB-002")
 pon("pl_bola_b", 315.2, 9.3, 1.0, "CA-ARB-052")
 pon("cipres", 327.5, 15.5, .9, "AC-01")
+# ojos-A-02: dos coníferas oscuras y estrechas junto al pórtico de Mason (foto de hacia 1970 y de 2008: fecha interpolada; especie sin prueba)
+pon("cipres_estrecho", 168.0, 66.5, 1.05, "conífera norte del pórtico de Mason", var=0)
+pon("cipres_estrecho", 168.0, 45.0, .90, "conífera sur del pórtico de Mason", var=0)
+# ojos-B-03: matas al pie del University Club (The Streets of San Francisco, h. 1975), dejando libre la entrada de Powell (t 29-33)
+for k, t_ in enumerate((15.8, 17.4, 19.1, 20.8, 22.4, 24.0, 25.7, 27.3, 34.2)):
+    pon(("mata_p", "mata_m")[k % 2], 301.05, t_, (.72, .62, .78)[k % 3], "pie del University Club", var=.1)
+for s_ in (304.6, 306.2):
+    pon("mata_p", s_, 12.65, .68, "University Club, esquina de California", var=.1)
+# ojos-B-02: cortina de hiedra junto a lo alto del rótulo KSFO (foto de 1971: la hiedra, menos probada que las ventanas)
+for k, s_ in enumerate((267.2, 268.0)):
+    pon("hiedra", s_, 14.12, (.44, .36)[k], "hiedra del anexo del Fairmont", z=(84.3, 85.0)[k], giro=ANG, var=0)
 pon("pl_bola_a", 336.5, 10.0, 1.0, "casa baja")
 pon("jardin", 339.5, 15.2, 1.0, "AC-02")
 pon("fino", 345.5, 13.5, 1.0, "jardín")
@@ -310,20 +321,20 @@ for i, (g, q) in BED.items():                           # arbustos bajos solo en
         if b.contains(Point(*p)) and all(math.dist(p, u) > 1.35 for u in puestas):
             puestas.append(p)
             pon(rng.choice(("mata_m", "mata_p", "mata_p", "mata_m")), *p, rng.uniform(.5, .8), f"arriate {i}")
-    # cubresuelos de mata baja, al tresbolillo; la especie no está probada
-    b = g.buffer(-.62)
+    # hiedra por el suelo, al tresbolillo y montada una sobre otra; la especie no está probada
+    b = g.buffer(-.42)
     s0, t0, s1, t1 = b.bounds if not b.is_empty else (0, 0, 0, 0)
-    for f in range(int((t1 - t0) / 1.02) + 1):
-        for k in range(int((s1 - s0) / 1.18) + 1):
-            p = (s0 + (k + .5 * (f % 2)) * 1.18 + rng.uniform(-.14, .14), t0 + f * 1.02 + rng.uniform(-.14, .14))
+    for f in range(int((t1 - t0) / .95) + 1):
+        for k in range(int((s1 - s0) / 1.08) + 1):
+            p = (s0 + (k + .5 * (f % 2)) * 1.08 + rng.uniform(-.14, .14), t0 + f * .95 + rng.uniform(-.12, .12))
             if b.contains(Point(*p)):
                 x_, y_ = (float(v) for v in geo.de_calle(*p))
                 h_ = suelos.cota_de_pieza(x_, y_, q["z_tierra"])       # con la tierra del arriate de guía: junto a la escalera el terreno queda 1,3 m más abajo
-                pon("tapiz", *p, rng.uniform(.82, 1.08), f"cubresuelo {i}", z=h_[0] if h_ else q["z_tierra"], giro=rng.uniform(0, 360))
+                pon("hiedra_suelo", *p, rng.uniform(.95, 1.3), f"cubresuelo {i}", z=h_[0] if h_ else q["z_tierra"], giro=rng.uniform(0, 360))
 
 # ------------------------------------------------------------------ comprobaciones de sitio
 CALZADA = LineString([geo.de_calle(-20, 0), geo.de_calle(735, 0)]).buffer(7.6, cap_style=2)
-FINOS = ("tapiz", "seto_a", "seto_b", "seto_c", "hiedra", "mata_p", "mata_m", "mata_g", "bola_copa", "laurel_maceta")
+FINOS = ("hiedra_suelo", "tapiz", "seto_a", "seto_b", "seto_c", "hiedra", "mata_p", "mata_m", "mata_g", "bola_copa", "laurel_maceta")
 arb = [p for p in plantados if p[0] not in FINOS]
 for m, x, y, r, ref in arb:
     if CALZADA.contains(Point(x, y)):
@@ -335,10 +346,10 @@ for a in range(len(arb)):
             avisos.append(f"{arb[a][0]} {arb[a][4]} y {arb[b][0]} {arb[b][4]} a {d:.1f} m")
 
 mallas = {}
-BAJOS = ("tapiz", "mata_p", "mata_m", "seco", "bola_copa", "laurel_maceta")
+BAJOS = ("hiedra_suelo", "tapiz", "mata_p", "mata_m", "seco", "bola_copa", "laurel_maceta")
 for m in inst:
     lods = sum((AQUI / f"{m}{s}.glb").exists() for s in ("", "_lod1", "_lod2"))
-    mallas[m] = {"lods": lods, "colision": "caja" if m.startswith("seto") else "ninguna", "sombra": m not in ("hiedra", "tapiz"),
+    mallas[m] = {"lods": lods, "colision": "caja" if m.startswith("seto") else "ninguna", "sombra": m not in ("hiedra", "tapiz", "hiedra_suelo"),
                  "distancia_max": 120 if m in BAJOS else 0, "pantallas": [1.0, .25, .08]}
 
 pedidos = [o["id"] for o in objetos if o.get("pieza") == "vegetacion" and o.get("en_1980") == "si"]

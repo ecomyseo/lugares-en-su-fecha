@@ -130,6 +130,7 @@ def malla(nivel):
     r = np.unique(np.round(np.vstack([g, f]), 3), axis=0)
     r = r[cKDTree(pts).query(r)[0] > rej * .3]
     s_ = suelo_1981.muestras_paseo()[:, :2]
+    s_ = s_ if len(s_) else np.array([[0., -5000.]])             # sin losa de 1981 no hay nada que afinar
     gx_, gy_ = np.meshgrid(np.arange(s_[:, 0].min() - 2, s_[:, 0].max() + 2), np.arange(s_[:, 1].min() - 2, s_[:, 1].max() + 2))
     g_ = np.c_[gx_.ravel(), gy_.ravel()]
     g_ = g_[(cKDTree(s_).query(g_)[0] < 2.0) & (cKDTree(pts).query(g_)[0] > .3)]
@@ -201,7 +202,7 @@ def main():
                 pts_.append(q_[:-1] * (1 - u_) + q_[1:] * u_)
         pts_ = np.vstack(pts_)
         coron = (cKDTree(pts_[:, :2]), pts_[:, 2] - .03)
-    lago_ = json.loads((R / 'datos/lago_1981.json').read_text(encoding='utf-8'))['elementos']
+    lago_ = json.loads((R / 'datos/lago_1995.json').read_text(encoding='utf-8'))['elementos']
     for n_, a_ in json.loads((R / 'datos/suelo/aguas.json').read_text(encoding='utf-8')).items():
         if n_ in ('lago', 'largo'):
             con_muro.append((np.array([geo.a_local(*q_) for q_ in lago_[a_['poligono']]['puntos']], np.float32), a_['nivel']))
@@ -300,7 +301,7 @@ def main():
 
     # ---- agua: una lámina por vaso con el contorno exacto
     from kit import triangular
-    lago = json.loads((R / 'datos/lago_1981.json').read_text(encoding='utf-8'))['elementos']
+    lago = json.loads((R / 'datos/lago_1995.json').read_text(encoding='utf-8'))['elementos']
     aguas = json.loads((R / 'datos/suelo/aguas.json').read_text(encoding='utf-8'))
     byu = json.loads((R / 'datos/suelo/bayou.json').read_text(encoding='utf-8'))
 
@@ -320,6 +321,10 @@ def main():
             if np.allclose(p[0], p[-1]):
                 p = p[:-1]
             lamina(f'suelo_agua_{n}', p, np.asarray(triangular(p)), a['nivel'])
+    for n_, a in suelo_1981.AGUAS_1981.items():
+        p = np.array(a['puntos'], float)
+        p = p[::-1] if geo.area(p) < 0 else p
+        lamina(f'suelo_agua_{n_}', p, np.asarray(triangular(p)), a['nivel'])
     f = R / 'salida/zoo/caminos.json'
     if f.exists():
         c = json.loads(f.read_text(encoding='utf-8'))

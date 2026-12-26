@@ -102,7 +102,7 @@ def pilar_farol(m, s, t, giro_deg=45):
 
 
 def suelo_poligono(m, pts, slot, color, paso=2.6, z=None, alza=.02):
-    """Pavimento sobre un polígono (s, t), trocéado para que siga la cota."""
+    """Pavimento sobre un polígono (s, t), troceado para que siga la cota."""
     p = np.array(pts, float)
     if geo.area(p) < 0:
         p = p[::-1]
@@ -124,15 +124,34 @@ def suelo_poligono(m, pts, slot, color, paso=2.6, z=None, alza=.02):
             m.tri([np.array([PT(a, b, (z(a, b) if callable(z) else z if z is not None else suelo(a, b)) + alza) for a, b in p[t]])], slot, color)
 
 
+def rampa_mark(m, mason, sur, norte, california):
+    """Desde los dos bordillos de la parcela hasta la junta con el ladrillo, entre los pilares."""
+    def falda(a, b):
+        # Cierra el canto bajo el piso. La acera y la rampa tienen triangulaciones distintas.
+        dz = np.array([0., 0., .35])
+        return [a, b, b - dz, a - dz]
+
+    esquina = (mason[0], california[1])
+    umbral = SUELO_PATIO - .01
+    for niveles, n in (((0, 1), 16), ((2,), 6)):
+        with m.en(*niveles):
+            exterior = np.vstack([np.linspace(mason, esquina, n, endpoint=False),
+                                  np.linspace(esquina, california, n + 1)])
+            acera = np.array([PT(s, t, suelo(s, t) + .015) for s, t in exterior])
+            junta = np.array([PT(s, t, umbral) for s, t in np.linspace(sur, norte, 2 * n + 1)])
+            caras = [[a, p, q, b] for a, b, p, q in zip(acera, acera[1:], junta, junta[1:])]
+            m.cuad(caras, "c_hormigon", "#97948c")
+            m.cuad([falda(a, b) for a, b in zip(acera, acera[1:])], "c_hormigon", "#86847e")
+            # Extremo corto junto al pilar de California, hasta el primer sillar.
+            arriba = PT(*california, umbral)
+            m.tri([[junta[-1], arriba, acera[-1]]], GRAN, GRANC)
+
+
 def patios(m):
     # patio de ladrillo del Mark Hopkins: llano a la altura de las puertas
-    patio = [(157.0, -20.0), (163.0, -20.0), (170.0, -12.9), (181.8, -12.9), (181.6, -21.4), (178.5, -24.5), (169.3, -33.6), (165.8, -37.3), (160.4, -37.3), (160.4, -78.5), (157.0, -78.5)]
+    patio = [(157.0, -24.367742), (163.0, -20.4), (170.9, -13.6), (170.9, -12.95), (181.8, -12.95), (181.6, -21.4), (178.5, -24.5), (169.3, -33.6), (165.8, -37.3), (160.4, -37.3), (160.4, -78.5), (157.0, -78.5)]
     suelo_poligono(m, patio, "c_ladrillo_rojo", "#7c3f35", paso=1.8, z=lambda s, t: max(SUELO_PATIO - .03, suelo(s, t) + .025))
-    def rampa(s, t):                                       # de la acera a la línea entre los dos faroles, sin escalón
-        fuera = max(0.0, ((s - 163.0) * -7.1 + (t + 20.0) * 7.0) / 9.97)
-        k = min(1.0, fuera / 3.5)
-        return (SUELO_PATIO - .03) * (1 - k) + suelo(s, t) * k
-    suelo_poligono(m, [(157.0, -12.9), (170.0, -12.9), (163.0, -20.0), (157.0, -20.0)], "c_hormigon", "#97948c", paso=1.2, z=rampa)
+    rampa_mark(m, patio[0], patio[1], patio[2], patio[3])
     with m.en(0):                                          # hiladas de canto que dividen el ladrillo en cuadros de 1,8 m
         _, us, nt, _ = geo.eje_california()
         o = np.array(XY(170.0, -26.0))

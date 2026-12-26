@@ -235,7 +235,23 @@ export class Sombras {
 		if (z.sigue) z.mapas.push(mapaSombra());
 		this.encuadrar(z.camara, z.centro, lado, fondo, z.matriz);
 		while (this.trozoZona());
-		if (!z.sigue) z.conj.soltar();
+		if (!z.sigue) { z.conj.soltar(); z.conj = null; }
+	}
+
+	// Al cambiar la fecha, reutilizar los destinos y las listas de la zona.
+	reorientar(ojo, progresivo = false) {
+		const z = this.lejana;
+		z.conj ||= new Conjunto(this.mundo, 'sombra');
+		if (progresivo && z.mapas.length === 1) z.mapas.unshift(mapaSombra());
+		if (z.sigue) z.centro.set(ojo.x, 0, ojo.z);
+		this.encuadrar(z.camara, z.centro, z.lado, z.fondo, z.matriz);
+		z.trozo = 0;
+		this.cerca.centro.x = Infinity;
+		this.trozo = -1;
+		if (!progresivo) {
+			while (this.trozoZona());
+			this.actualizar(ojo, true);
+		}
 	}
 
 	trozoZona() {
@@ -252,7 +268,7 @@ export class Sombras {
 	/** En las zonas grandes, la sombra de lejos se vuelve a centrar en el jugador cuando se aparta 240 m. Devuelve si ha pintado. */
 	seguirZona(ojo, entero) {
 		const z = this.lejana;
-		if (!z?.sigue) return false;
+		if (!z || (!z.sigue && z.trozo < 0)) return false;
 		if (z.trozo < 0) {
 			if (Math.hypot(ojo.x - z.centro.x, ojo.z - z.centro.z) <= 240) return false;
 			z.centro.set(ojo.x, 0, ojo.z);
@@ -313,6 +329,16 @@ export class Reflejo {
 		comunes.uReflejo.value = this.destinos[0].texture;
 	}
 
+	calidad(nitido) {
+		if (!this.destinos || this.destinos[0].samples === (nitido ? 4 : 0)) return;
+		for (const t of this.destinos) {
+			t.samples = nitido ? 4 : 0;
+			t.setSize(nitido ? 1536 : 512, nitido ? 864 : 288);
+		}
+		this.parte = 0;
+		comunes.uHayReflejo.value = 0;
+	}
+
 	actualizar(camara, frustum, forzar) {
 		if (!this.aguas.length) return;
 		let agua = null, d = Infinity;
@@ -328,7 +354,12 @@ export class Reflejo {
 		r.setRenderTarget(this.destinos[1]);
 		if (this.parte === 0) r.clear();
 		for (let i = 0; i < this.lista.length; i++) this.lista[i].visible = entero || i % 3 === this.parte;
-		r.render(this.conj.escena, this.camara);
+		try {
+			r.render(this.conj.escena, this.camara);
+		} finally {
+			// Restituir también los objetos externos al conjunto, como los surtidores.
+			for (const objeto of this.lista) objeto.visible = true;
+		}
 		this.parte = hasta % 3;
 		if (this.parte === 0) {
 			this.destinos.reverse();

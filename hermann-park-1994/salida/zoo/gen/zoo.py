@@ -83,6 +83,23 @@ def cartel_suelto(m, x, y, mira, ancho, clave, altura=1.6):
     cartel(m, f, 0, altura, ancho, clave, 0)
 
 
+def azotea(m, p, z, slot, color):
+    """Cubierta plana con un anillo junto al peto: así la oclusión de las esquinas no oscurece toda la losa."""
+    d = np.roll(p, -1, 0) - p
+    d = d / np.maximum(np.linalg.norm(d, axis=1, keepdims=True), 1e-6)
+    n = np.c_[-d[:, 1], d[:, 0]]
+    n0 = np.roll(n, 1, 0)
+    v = (n + n0) / np.maximum(1 + (n * n0).sum(1), .3)[:, None]
+    lado = np.linalg.norm(np.roll(p, -1, 0) - p, axis=1)
+    mete = min(1.8, .3 * float(max(lado.min(), 1.0)), .4 * geo.area(p) / lado.sum())
+    q = p + v * mete
+    A, B = np.column_stack([p, np.full(len(p), z)]), np.column_stack([q, np.full(len(q), z)])
+    for i in range(len(p)):
+        j = (i + 1) % len(p)
+        m.cuad([[A[i], A[j], B[j], B[i]]], slot, color)
+    m.tri(B[triangular(q)], slot, color)
+
+
 def edificio(m, pts, alto, muro, color, techo="plano", cub="c_cubierta_clara", color_cub="#d8d9d4", ventanas=0.0, alero=0.3, puertas=(), peto=0.35, subida=2.0, z=None):
     """Volumen con muros (y ventanas cada `ventanas` m), y cubierta plana con peto, a cuatro aguas o a dos aguas."""
     p = ccw(pts)
@@ -108,8 +125,7 @@ def edificio(m, pts, alto, muro, color, techo="plano", cub="c_cubierta_clara", c
         m.caja(f, 0, l, 0, .35, 0, .03, "c_hormigon", "#9b958a", sin="atras")
     top = z + alto
     if techo == "plano":
-        T = triangular(p)
-        m.tri(np.column_stack([p, np.full(len(p), top - .02)])[T], cub, color_cub)
+        azotea(m, p, top - .02, cub, color_cub)
         for f, l in marcos_de(p, z):
             m.caja(f, -.05, l + .05, alto - .25, alto + peto, -.18, .08, "c_pintura", "#8f9296", sin="")
     else:
@@ -353,7 +369,7 @@ apunta("casa_aves_tropicales", rect(-37.5, -763, 17, 58), 7.6, "Tres cuerpos seg
 # reptiles (planta en L)
 rep = INV["casa_reptiles"]["poligono_local"]
 rep = [p[:2] for p in rep]
-zr = edificio(m, rep, 4.4, "c_ladrillo_pardo", "#a87a5e", puertas=(), cub="c_cubierta_clara", color_cub="#dddcd2")
+zr = edificio(m, rep, 4.4, "c_ladrillo_pardo", "#a87a5e", puertas=(), cub="c_cubierta_clara", color_cub="#c4c6c0")
 f_ = Marco((46, -748, zr), (0, -1))
 H = Hueco(16, .16, 2.4, 2.6, prof=.1)
 m.puerta(f_, H, hojas=2, color="#2e3a30", slot="c_pintura", tirador="c_hierro", c=.2)
@@ -404,7 +420,7 @@ for f_, l in marcos_de(ccw(mam), zm):
 apunta("mundo_pequenos_mamiferos", mam, 5.2, "La cubierta de la aérea es un rectángulo de unos 40 x 49 m, algo al este de la huella del inventario")
 
 # naves del lado oeste del estanque: pajareras cubiertas y aviario en V
-for ident, pts, alto, col in (("pajarera_oeste", rect(-80, -735, 37, 9), 3.6, "#dfe2e0"), ("pajarera_oeste_b", rect(-77, -744.5, 40, 3.2), 2.8, "#e4e6e4"),
+for ident, pts, alto, col in (("pajarera_oeste", rect(-80, -735, 37, 9), 3.6, "#eef0ee"), ("pajarera_oeste_b", rect(-77, -744.5, 40, 3.2), 2.8, "#f0f2f0"),
                               ("aves_norte_a", rect(-37, -669, 6, 25, 38), 3.4, "#e0e2de"), ("aves_norte_b", rect(-65.5, -672, 5.5, 29, -6), 3.6, "#e6e8e2")):
     edificio(m, pts, alto, "c_estuco", "#b3a890", color_cub=col, puertas="larga")
     apunta(ident, pts, alto, "Cubierta blanca de la aérea")
@@ -438,11 +454,11 @@ edificio(m, rect(-91.2, -1121, 6, 4.5, 30), 3.0, "c_estuco", "#c3b394", techo="c
 
 # ============================================================ felinos, osos, establos
 m = pz.malla("zoo_fieras")
-fel = rect(13, -943.3, 54, 7.6)
+fel = rect(10.5, -946.5, 57, 11)                              # construcción rayada de la aérea de 1983: x -18..39, y -928..-952
 edificio(m, fel, 4.0, "c_estuco", "#b9ab8c", cub="c_cubierta_clara", color_cub="#e8e8e0", puertas=(0,))
 apunta("felinos_casa", fel, 4.4, "Cubierta blanca alargada de la aérea")
 for k in range(6):
-    jaula(m, rect(3.3 + k * 6.7, -951.5, 6.4, 8), 3.6, paso=.5)
+    jaula(m, rect(-12.9 + k * 6.7, -934.5, 6.4, 12), 3.6, paso=.5)
 for ident, pts, alto in (("granero_sur", rect(-51, -1093.5, 15, 13, 8), 3.8),):
     edificio(m, pts, alto, "c_estuco", "#aa9c80", cub="c_cubierta_clara", color_cub="#e6e6dc", puertas="larga")
     apunta(ident, pts, alto, "Cubierta blanca de la aérea; uso supuesto")
@@ -615,7 +631,7 @@ m = pz.malla("zoo_corrales")
 for c in CAMINOS:
     if c["nombre"].startswith(("corral de", "corral oeste", "corral suroeste", "corral este", "prado del")):
         torsion(m, c["poligono"])
-for cx_, cy_, w, h_, g_ in ((-152, -727, 12, 6, -38), (-199, -779, 14, 4, -28), (83, -962, 9, 6, 40), (52, -1022, 8, 5, 55), (-179, -912, 9, 7, 10), (-133, -932, 8, 12, 5)):
+for cx_, cy_, w, h_, g_ in ((-152, -727, 12, 6, -38), (-199, -779, 14, 4, -28), (83, -962, 9, 6, 40), (52, -1022, 8, 5, 55), (-133, -932, 8, 12, 5)):
     cobertizo(m, cx_, cy_, w, h_, g_)
 
 # ============================================================ valla perimetral, por cuartos
@@ -646,6 +662,52 @@ for tr in tramos:                                                  # los cabos d
             valla(m, [p, ac + (p - ac) * 16.1 / d], alto=2.3)
 for a, b in ((ec - u * 13, ec - u * 11), (ec + u * 11, ec + u * 13)):
     valla(m, [a, b], alto=2.3)
+
+# ============================================================ lo que se ve en la aérea de 17/02/1983 (uso sin identificar)
+def sobre_suelo(m, pts, alza, slot, color, paso=3.5):
+    """Losa que sigue el terreno."""
+    pend = [np.array([pts[i] for i in t], float) for t in triangular(ccw(pts))]
+    while pend:
+        t = pend.pop()
+        lados = np.linalg.norm(t - np.roll(t, -1, 0), axis=1)
+        i = int(np.argmax(lados))
+        if lados[i] > paso:
+            a, b, c = t[i], t[(i + 1) % 3], t[(i + 2) % 3]
+            med = (a + b) / 2
+            pend += [np.array([a, med, c]), np.array([med, b, c])]
+            continue
+        m.tri(np.array([[(*q, suelo(*q) + alza) for q in t]]), slot, color)
+
+
+m = pz.malla("zoo_hallazgos_1983")
+# Z6-08: anillo de unos 27 m (interior 13 m) con sus dos bordillos
+dentro_, fuera_ = circ(10, -912, 6.5, 36), circ(10, -912, 13.5, 36)
+for i in range(36):
+    j = (i + 1) % 36
+    sobre_suelo(m, [dentro_[i], fuera_[i], fuera_[j], dentro_[j]], .16, "c_hormigon", "#c3beb0")
+aro_piedra(m, fuera_, .5, .45, "#a9a395")
+aro_piedra(m, dentro_, .5, .45, "#a9a395")
+# Z6-09: líneas de valla de las praderas, casilla clara y mancha redonda
+for a, b in (((8, -1063), (46, -1081)), ((10, -1093), (31, -1098))):
+    valla(m, [a, b], alto=1.3, barrotes=0, color="#8d8a80")
+edificio(m, rect(35, -1102, 6, 8, -20), 2.6, "c_estuco", "#d9ceb0", cub="c_cubierta_clara", color_cub="#e6e6dc", peto=.1)
+aro_piedra(m, circ(8, -1066, 2.2, 16), .5, .35, "#6d6a60")
+# Z6-12: superficies muy claras
+for pts in ([(77, -719), (104, -719), (104, -760), (77, -760)], [(84, -766), (103, -766), (103, -791), (84, -791)],
+            [(103, -786), (109, -786), (111, -800), (105, -800)]):
+    sobre_suelo(m, pts, .2, "c_hormigon", "#d9d5c8")
+# Z6-13: cubierta blanca anterior al Brown Center
+edificio(m, [(104, -716), (132, -716), (133, -734), (104, -734)], 3.5, "c_estuco", "#d9ceb0", cub="c_cubierta_clara", color_cub="#eeeee8", peto=.15)
+# Z6-05: dos filas de vehículos o remolques blancos en la franja pavimentada (uso sin probar)
+for k in range(9):
+    for vx, giro_ in ((-185.5, 4), (-165.5, -3)):
+        vy = -894 - k * 8.1
+        m.prisma(rect(vx, vy, 5.6 - (k % 3) * .7, 2.3, giro_), suelo(vx, vy) + .35, suelo(vx, vy) + 2.2 + (k % 2) * .3, "c_pintura", "#d8d8d2", color_tapa="#ececE6".lower())
+# Z6-14: parterre redondo de la plaza de entrada
+aro_piedra(m, circ(-50, -835, 5.5, 28), .4, .4, "#bdb6a6")
+sobre_suelo(m, circ(-50, -835, 5.3, 20), .25, "c_pintura", "#4c6034")
+for gx, gy, rr in ((-50, -835, 1.6), (-52.6, -833.4, .9), (-48, -837.6, 1.0), (-47.6, -833.2, .8), (-52.2, -837.4, .8)):
+    m.torno((gx, gy, suelo(gx, gy)), [(rr, .1), (rr * .85, rr * .6), (rr * .4, rr * .95), (0, rr)], "c_pintura", "#3f532c", n=10, suave=40)
 
 # ============================================================ rocas, bancos y papeleras
 for k in range(3):
@@ -792,4 +854,8 @@ animal("pato", .5, "l", [(x, y, AZ.uniform(0, 360), 1) for x, y in zip(AZ.normal
 # ============================================================ salida
 (pz.dir / "huellas.json").write_text(json.dumps(HUELLAS, ensure_ascii=False, indent=1), encoding="utf-8")
 print("bancos", len(bancos), "rocas", sum(map(len, ROCAS)))
-pz.guardar(oclusion="--sin-oclusion" not in sys.argv, rayos=16, dist=1.8)
+solo = [a for a in sys.argv[1:] if not a.startswith("--")] or None             # zoo.py [mallas]: rehace solo esas
+pz.guardar(oclusion="--sin-oclusion" not in sys.argv, rayos=16, dist=1.8, solo=solo)
+# las losas pegadas al suelo van sin oclusión: el terreno del lidar con que se calcula las tapa y salen negras
+if not solo or "zoo_hallazgos_1983" in solo:
+    pz.guardar(oclusion=False, solo=["zoo_hallazgos_1983"])

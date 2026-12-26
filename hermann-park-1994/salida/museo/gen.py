@@ -11,6 +11,8 @@ sys.path.insert(0, "D:/dev/hermann-park-1994/salida/monumentos")
 from comun import *  # noqa: E402,F403
 
 pz = Pieza("museo")
+if __import__("os").environ.get("MUSEO_SAL"):
+    pz.dir = type(pz.dir)(__import__("os").environ["MUSEO_SAL"])
 Z = 12.7                                  # suelo alrededor del museo (lidar 2001)
 MURO, CUB, CLARA = "#d8d3c6", "#8f9294", "#d9dde0"
 
@@ -20,14 +22,30 @@ def orto(px, py):
     return (50 + px / 7, 120 - py / 7)
 
 
+def azotea(m, p, z, slot, color):
+    """Cubierta plana con un anillo junto al peto: así la oclusión de las esquinas no oscurece toda la losa."""
+    d = np.roll(p, -1, 0) - p
+    d = d / np.maximum(np.linalg.norm(d, axis=1, keepdims=True), 1e-6)
+    n = np.c_[-d[:, 1], d[:, 0]]
+    n0 = np.roll(n, 1, 0)
+    v = (n + n0) / np.maximum(1 + (n * n0).sum(1), .3)[:, None]
+    lado = np.linalg.norm(np.roll(p, -1, 0) - p, axis=1)
+    mete = min(2.4, .3 * float(max(lado.min(), 1.0)), .4 * geo.area(p) / lado.sum())
+    q = p + v * mete
+    A, B = np.column_stack([p, np.full(len(p), z)]), np.column_stack([q, np.full(len(q), z)])
+    for i in range(len(p)):
+        j = (i + 1) % len(p)
+        m.cuad([[A[i], A[j], B[j], B[i]]], slot, color)
+    m.tri(B[kit.triangular(q)], slot, color)
+
+
 def volumen(m, pol, alto, color=MURO, tapa_color=CLARA, peto=.6, juntas=True, z=Z):
     """Edificio ciego de sillería prefabricada: paredes, azotea, peto y juntas verticales."""
     p = np.asarray(pol, float)
     if geo.area(p) < 0:
         p = p[::-1]
     m.prisma(p, z - .3, z + alto, "c_prefabricado", color, tapa=False)
-    T = kit.triangular(p)
-    m.tri(np.column_stack([p, np.full(len(p), z + alto - peto)])[T], "c_cubierta_clara", tapa_color)
+    azotea(m, p, z + alto - peto, "c_cubierta_clara", tapa_color)
     for f, L in marcos_de(p, z):
         q0, q1 = f.p(0, 0, 0), f.p(L, 0, 0)
         n = -f.n * .3

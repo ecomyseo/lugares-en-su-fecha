@@ -1,54 +1,38 @@
-# Places on their date
+# Places in time
 
-*[Versión en castellano](LEEME.md)*
+[Versión en castellano](LEEME.md) · [Places, screenshots and sources](LUGARES.md) · [Photo catalogue](fotos/README.md) · [Credits and licences](LICENCIAS.md)
 
-Real places rebuilt as they were on one exact day around 1981, and walkable in a web browser. Every building, tree, planter, sign and shoreline is placed from period aerial photographs, street photographs, laser terrain surveys and public records. Whatever has no evidence is written down as unproven instead of being presented as fact.
+Walk through five American neighbourhoods and parks as reconstructed for specific dates in 1980 and 1981. Cross Commercial Street in Boston, climb to Copp’s Hill Terrace, or switch between two versions of Hermann Park in Houston. [The field notes](LUGARES.md) describe what period photographs establish and what remains uncertain.
 
-| Place | Date shown | Folder |
-|---|---|---|
-| San Francisco: California Street, Nob Hill, St. Mary's Square and Chinatown | Saturday 6 September 1980 | [`san-francisco-1980`](san-francisco-1980) |
-| Houston: Hermann Park, McGovern Lake, the zoo and the Museum of Natural Science | Saturday 17 October 1981, 4 pm | [`hermann-park-1994`](hermann-park-1994) (the folder keeps its first name) |
-| Brooklyn: John Paul Jones Park and the Verrazzano-Narrows Bridge | 1980 | [`verrazano-1980`](verrazano-1980) |
-| New York: Central Park, the area around Bethesda Terrace and the Lake | Saturday 24 October 1981 | [`central-park-1981`](central-park-1981) |
+![Boston, Puopolo Field and the harbour in the game](capturas/boston.png)
 
-![California Street and Old St. Mary's, San Francisco](capturas/san_francisco.jpg)
-![McGovern Lake, Houston, as it was in 1981](capturas/houston.jpg)
-![John Paul Jones Park and the Verrazzano bridge, Brooklyn](capturas/brooklyn.jpg)
+## Run a scene
 
-## How to open a place
+Download and extract the full archive or clone with `git clone --depth 1`. Allow several gigabytes for assets. Use [Node.js](https://nodejs.org/) 18 or newer and a WebGL 2 browser. Three.js and the prepared scene data are included. The interface is in Spanish.
 
-You need a computer with a graphics card, a recent Chrome or Firefox, and [Node.js](https://nodejs.org) 18 or later. Nothing else has to be installed.
+On Windows, double-click the scene’s `web/jugar_web.bat`. On any platform run one of these commands from the repository root, then open the address printed in the terminal. Keep the server running while you play. Press **Ctrl+C** to stop it.
 
-1. Download this repository (green **Code** button, then **Download ZIP**, about 2 GB) or clone it with `git clone --depth 1`.
-2. Open a terminal in the folder and run one of these:
+| Place | Starting date | Command |
+| --- | --- | --- |
+| [Boston, North End](boston-1981) | 4 July 1981 | `node motor-web/servidor.mjs boston-1981/web 8129` |
+| [New Orleans, Lafayette Square](plaza-lafayette-1981) | 17 October 1981 | `node motor-web/servidor.mjs plaza-lafayette-1981/web 8130` |
+| [San Francisco, Nob Hill and Chinatown](san-francisco-1980) | 6 September 1980 | `node motor-web/servidor.mjs san-francisco-1980/web 8132` |
+| [Brooklyn, John Paul Jones Park](verrazano-1980) | 27 October 1980 | `node motor-web/servidor.mjs verrazano-1980/web 8125` |
+| [Houston, Hermann Park](hermann-park-1994) | 17 October 1981 | `node motor-web/servidor.mjs hermann-park-1994/web 8126` |
+| [Present-day Houston](hermann-park-hoy) | Same starting sunlight as in 1981 | Use the Houston server and visit [the present-day park](http://127.0.0.1:8126/hoy/) |
+| [New York, Central Park](central-park-1981) | 24 October 1981 | `node motor-web/servidor.mjs central-park-1981/web 8127` |
 
-   ```
-   node motor-web/servidor.mjs san-francisco-1980/web 8124
-   node motor-web/servidor.mjs hermann-park-1994/web 8126
-   node motor-web/servidor.mjs verrazano-1980/web 8125
-   node motor-web/servidor.mjs central-park-1981/web 8127
-   ```
+For Boston, open [http://127.0.0.1:8129/](http://127.0.0.1:8129/). If a port is busy, change the last number in the command. Houston’s historical folder retains its original 1994 name. Start the server from that folder as shown to switch both ways with **O**. Central Park retains its previous build.
 
-3. Open the address it prints, for example `http://127.0.0.1:8124/`.
+## Controls
 
-On Windows you can double-click `jugar_web.bat` inside the `web` folder of each place instead.
+- Click to look around. Walk with **W A S D** or the arrow keys. Hold **Shift** to accelerate. Walk onto steps to climb or descend.
+- **G** switches between physics and a simpler walking mode. Both respect walls and floors. Press **Space** to jump with physics enabled. Toggle flight with **F**, ascend with **Space** and descend with **C**.
+- **Q** opens the local calendar in the five updated places. Choose a date and time and select **Aplicar y dejar fijo** to keep it fixed. Set a speed and press **Iniciar reloj** to advance or **Detener reloj** to stop. **Cielo inicial** restores the original light. The calendar updates the sky and shadows while preserving the scenery.
+- **H** opens help, **M** the map, **1–9** jump to viewpoints, and **V** shows aerial imagery when available. Check the date printed on the image.
+- **J K L** set quality levels. **Ñ** selects native resolution and **U** enables FSR 1 Ultra Quality. Add `?ligero=1` to the URL if memory is tight.
+- In Houston, **E** boards the train and **O** switches between historical and contemporary builds.
 
-**Controls:** click to look around, `W A S D` to walk, `Shift` to run, `F` to fly, `M` for the map with the landmarks (click one to travel there), `1` to `9` for prepared views, `J K L` for lighter graphics, `H` for help. The on-screen text is in Spanish.
+The [engine](motor-web) serves each scene directly from its web folder. Rebuilding the source assets can require Blender, Python, external datasets and local development paths. The original Lafayette Unreal project is documented separately.
 
-## What is in here
-
-- `motor-web/`: the engine (three.js) and the tools that turn models into something a browser can load, bake the light and check that no tree contradicts the period photographs.
-- `<place>/web/`: the finished place, ready to open.
-- `<place>/tools`, `blender`, `salida`: the scripts that generate the ground, the buildings, the trees and everything else.
-- `<place>/datos`: the evidence. Tree lists with species and proof, notes on each block, and `dudas/` for what could not be proven.
-- `fotos/`: the reference photographs, sorted by place and year. [`fotos/indice.csv`](fotos/indice.csv) lists **all** the photographs and videos consulted, with title, author, year, licence and link.
-
-Photographs under copyright (home videos, press and private archives) appear in that index with their link but not as files, because they belong to their authors. The free ones are included.
-
-## Limits
-
-- The building scripts expect the repository at `D:/dev` and some of them download their base data again (terrain, aerial images, OpenStreetMap). You do not need them to walk around a place.
-- `plaza-lafayette` contains only scripts and data: that place was made for Unreal Engine and has no web version.
-- This is a fan-made, non-commercial reconstruction. Shop signs and names appear only because they were there at the time.
-
-Licences and credits: [LICENCIAS.md](LICENCIAS.md).
+[Archive references](fotos) include descriptions, authors, dates, usage terms and source links where available. [Game screenshots](capturas) are separate from archive photographs. Google Earth and Street View references open in their own viewers. This is a non-commercial project. Check the [credits](LICENCIAS.md) before reusing assets.

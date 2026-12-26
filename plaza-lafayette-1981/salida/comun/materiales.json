@@ -1,0 +1,529 @@
+{
+ "c_ladrillo_rojo": {
+  "tipo": "opaco",
+  "color": "tex/c_ladrillo_rojo.png",
+  "color_vertice": true,
+  "lado_m": 4.08,
+  "media": [
+   0.2873,
+   0.122,
+   0.0847
+  ],
+  "variacion": 0.3,
+  "normal": "tex/c_ladrillo_rojo_n.png",
+  "rugosidad": "tex/c_ladrillo_rojo_r.png"
+ },
+ "c_ladrillo_klinker": {
+  "tipo": "opaco",
+  "color": "tex/c_ladrillo_klinker.png",
+  "color_vertice": true,
+  "lado_m": 4.08,
+  "media": [
+   0.1557,
+   0.0752,
+   0.0571
+  ],
+  "variacion": 0.3,
+  "normal": "tex/c_ladrillo_klinker_n.png",
+  "rugosidad": "tex/c_ladrillo_klinker_r.png"
+ },
+ "c_ladrillo_pardo": {
+  "tipo": "opaco",
+  "color": "tex/c_ladrillo_pardo.png",
+  "color_vertice": true,
+  "lado_m": 4.08,
+  "media": [
+   0.2038,
+   0.1275,
+   0.0886
+  ],
+  "variacion": 0.3,
+  "normal": "tex/c_ladrillo_pardo_n.png",
+  "rugosidad": "tex/c_ladrillo_pardo_r.png"
+ },
+ "c_ladrillo_crema": {
+  "tipo": "opaco",
+  "color": "tex/c_ladrillo_crema.png",
+  "color_vertice": true,
+  "lado_m": 4.08,
+  "media": [
+   0.4455,
+   0.3403,
+   0.2342
+  ],
+  "variacion": 0.3,
+  "normal": "tex/c_ladrillo_crema_n.png",
+  "rugosidad": "tex/c_ladrillo_crema_r.png"
+ },
+ "c_ladrillo_pintado": {
+  "tipo": "opaco",
+  "color": "tex/c_ladrillo_pintado.png",
+  "color_vertice": true,
+  "lado_m": 4.08,
+  "media": [
+   0.5548,
+   0.5298,
+   0.4819
+  ],
+  "variacion": 0.45,
+  "normal": "tex/c_ladrillo_pintado_n.png",
+  "rugosidad": "tex/c_ladrillo_pintado_r.png"
+ },
+ "c_piedra": {
+  "tipo": "opaco",
+  "color": "tex/c_piedra.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   0.6164,
+   0.6167,
+   0.6171
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_piedra_n.png",
+  "rugosidad": "tex/c_piedra_r.png"
+ },
+ "c_arenisca": {
+  "tipo": "opaco",
+  "color": "tex/c_arenisca.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   0.4009,
+   0.3988,
+   0.3962
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_arenisca_n.png",
+  "rugosidad": "tex/c_arenisca_r.png"
+ },
+ "c_sillar": {
+  "tipo": "opaco",
+  "color": "tex/c_sillar.png",
+  "color_vertice": true,
+  "lado_m": 3.6,
+  "media": [
+   0.5936,
+   0.5936,
+   0.5936
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_sillar_n.png",
+  "rugosidad": "tex/c_sillar_r.png"
+ },
+ "c_estuco": {
+  "tipo": "opaco",
+  "color": "tex/c_estuco.png",
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "media": [
+   0.7405,
+   0.7404,
+   0.7406
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_estuco_n.png",
+  "rugosidad": "tex/c_estuco_r.png"
+ },
+ "c_estuco_viejo": {
+  "tipo": "opaco",
+  "color": "tex/c_estuco_viejo.png",
+  "color_vertice": true,
+  "lado_m": 2.4,
+  "media": [
+   0.6593,
+   0.6592,
+   0.6605
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_estuco_viejo_n.png",
+  "rugosidad": "tex/c_estuco_viejo_r.png"
+ },
+ "c_hormigon": {
+  "tipo": "opaco",
+  "color": "tex/c_hormigon.png",
+  "color_vertice": true,
+  "lado_m": 2.4,
+  "media": [
+   0.516,
+   0.516,
+   0.516
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_hormigon_n.png",
+  "rugosidad": "tex/c_hormigon_r.png"
+ },
+ "c_hormigon_tablas": {
+  "tipo": "opaco",
+  "color": "tex/c_hormigon_tablas.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   0.4997,
+   0.4995,
+   0.4998
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_hormigon_tablas_n.png",
+  "rugosidad": "tex/c_hormigon_tablas_r.png"
+ },
+ "c_granito": {
+  "tipo": "opaco",
+  "color": "tex/c_granito.png",
+  "color_vertice": true,
+  "lado_m": 0.9,
+  "media": [
+   0.4598,
+   0.4598,
+   0.4592
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_granito_n.png",
+  "rugosidad": 0.75
+ },
+ "c_granito_claro": {
+  "tipo": "opaco",
+  "color": "tex/c_granito_claro.png",
+  "color_vertice": true,
+  "lado_m": 1.1,
+  "media": [
+   0.599,
+   0.599,
+   0.5988
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_granito_claro_n.png",
+  "rugosidad": 0.75
+ },
+ "c_marmol": {
+  "tipo": "opaco",
+  "color": "tex/c_marmol.png",
+  "color_vertice": true,
+  "lado_m": 2.6,
+  "media": [
+   0.7002,
+   0.7001,
+   0.7003
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_marmol_n.png",
+  "rugosidad": "tex/c_marmol_r.png"
+ },
+ "c_travertino": {
+  "tipo": "opaco",
+  "color": "tex/c_travertino.png",
+  "color_vertice": true,
+  "lado_m": 2.2,
+  "media": [
+   0.6199,
+   0.62,
+   0.6201
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_travertino_n.png",
+  "rugosidad": "tex/c_travertino_r.png"
+ },
+ "c_cubierta": {
+  "tipo": "opaco",
+  "color": "tex/c_cubierta.png",
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "media": [
+   0.3,
+   0.3,
+   0.3
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_cubierta_n.png",
+  "rugosidad": "tex/c_cubierta_r.png"
+ },
+ "c_cubierta_clara": {
+  "tipo": "opaco",
+  "color": "tex/c_cubierta_clara.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   0.4403,
+   0.44,
+   0.4405
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_cubierta_clara_n.png",
+  "rugosidad": "tex/c_cubierta_clara_r.png"
+ },
+ "c_madera_tabla": {
+  "tipo": "opaco",
+  "color": "tex/c_madera_tabla.png",
+  "color_vertice": true,
+  "lado_m": 2.0,
+  "media": [
+   0.3398,
+   0.34,
+   0.3401
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_madera_tabla_n.png",
+  "rugosidad": "tex/c_madera_tabla_r.png"
+ },
+ "c_prefabricado": {
+  "tipo": "opaco",
+  "color": "tex/c_prefabricado.png",
+  "color_vertice": true,
+  "lado_m": 0.9,
+  "media": [
+   0.7359,
+   0.7359,
+   0.7359
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_prefabricado_n.png",
+  "rugosidad": "tex/c_prefabricado_r.png"
+ },
+ "c_terracota": {
+  "tipo": "opaco",
+  "color": "tex/c_terracota.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.6324,
+   0.6324,
+   0.6324
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_terracota_n.png",
+  "rugosidad": "tex/c_terracota_r.png"
+ },
+ "c_pintura": {
+  "tipo": "opaco",
+  "color": "tex/c_pintura.png",
+  "color_vertice": true,
+  "lado_m": 1.2,
+  "media": [
+   0.6494,
+   0.6494,
+   0.6494
+  ],
+  "variacion": 0.2,
+  "normal": "tex/c_pintura_n.png",
+  "rugosidad": "tex/c_pintura_r.png"
+ },
+ "c_pintura_vieja": {
+  "tipo": "opaco",
+  "color": "tex/c_pintura_vieja.png",
+  "color_vertice": true,
+  "lado_m": 1.2,
+  "media": [
+   0.5731,
+   0.5707,
+   0.5691
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_pintura_vieja_n.png",
+  "rugosidad": "tex/c_pintura_vieja_r.png"
+ },
+ "c_madera": {
+  "tipo": "opaco",
+  "color": "tex/c_madera.png",
+  "color_vertice": true,
+  "lado_m": 1.2,
+  "media": [
+   0.4161,
+   0.3264,
+   0.2371
+  ],
+  "variacion": 0.15,
+  "normal": "tex/c_madera_n.png",
+  "rugosidad": "tex/c_madera_r.png"
+ },
+ "c_hierro": {
+  "tipo": "opaco",
+  "color": "tex/c_hierro.png",
+  "color_vertice": true,
+  "lado_m": 0.8,
+  "media": [
+   0.0582,
+   0.055,
+   0.0537
+  ],
+  "variacion": 0.1,
+  "normal": "tex/c_hierro_n.png",
+  "rugosidad": "tex/c_hierro_r.png"
+ },
+ "c_bronce": {
+  "tipo": "opaco",
+  "color": "tex/c_bronce.png",
+  "color_vertice": true,
+  "lado_m": 0.8,
+  "media": [
+   0.11,
+   0.1126,
+   0.0791
+  ],
+  "variacion": 0.15,
+  "normal": "tex/c_bronce_n.png",
+  "rugosidad": "tex/c_bronce_r.png",
+  "metal": 0.35
+ },
+ "c_cobre": {
+  "tipo": "opaco",
+  "color": "tex/c_cobre.png",
+  "color_vertice": true,
+  "lado_m": 1.4,
+  "media": [
+   0.228,
+   0.3852,
+   0.3175
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_cobre_n.png",
+  "rugosidad": "tex/c_cobre_r.png"
+ },
+ "c_acero": {
+  "tipo": "opaco",
+  "color": "tex/c_acero.png",
+  "color_vertice": true,
+  "lado_m": 0.8,
+  "media": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "variacion": 0.1,
+  "normal": "tex/c_acero_n.png",
+  "rugosidad": "tex/c_acero_r.png",
+  "metal": 0.85
+ },
+ "c_dorado": {
+  "tipo": "opaco",
+  "color": "tex/c_dorado.png",
+  "color_vertice": true,
+  "lado_m": 0.8,
+  "media": [
+   0.83,
+   0.57,
+   0.2
+  ],
+  "variacion": 0.1,
+  "normal": "tex/c_dorado_n.png",
+  "rugosidad": "tex/c_dorado_r.png",
+  "metal": 0.9
+ },
+ "c_teja": {
+  "tipo": "opaco",
+  "color": "tex/c_teja.png",
+  "color_vertice": true,
+  "lado_m": 2.4,
+  "media": [
+   0.2942,
+   0.0867,
+   0.0436
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_teja_n.png",
+  "rugosidad": "tex/c_teja_r.png"
+ },
+ "c_teja_vidriada": {
+  "tipo": "opaco",
+  "color": "tex/c_teja_vidriada.png",
+  "color_vertice": true,
+  "lado_m": 1.68,
+  "media": [
+   0.2924,
+   0.2924,
+   0.2924
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_teja_vidriada_n.png",
+  "rugosidad": "tex/c_teja_vidriada_r.png"
+ },
+ "c_pizarra": {
+  "tipo": "opaco",
+  "color": "tex/c_pizarra.png",
+  "color_vertice": true,
+  "lado_m": 1.8,
+  "media": [
+   0.1989,
+   0.1989,
+   0.1989
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_pizarra_n.png",
+  "rugosidad": "tex/c_pizarra_r.png"
+ },
+ "c_azulejo": {
+  "tipo": "opaco",
+  "color": "tex/c_azulejo.png",
+  "color_vertice": true,
+  "lado_m": 1.2,
+  "media": [
+   0.6358,
+   0.6358,
+   0.6358
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_azulejo_n.png",
+  "rugosidad": "tex/c_azulejo_r.png"
+ },
+ "c_lona": {
+  "tipo": "opaco",
+  "color": "tex/c_lona.png",
+  "color_vertice": true,
+  "lado_m": 0.5,
+  "media": [
+   0.6022,
+   0.6022,
+   0.6022
+  ],
+  "variacion": 0.35,
+  "normal": "tex/c_lona_n.png",
+  "rugosidad": 0.9
+ },
+ "c_ventana": {
+  "tipo": "cristalera",
+  "color": [
+   0.02,
+   0.024,
+   0.026
+  ],
+  "rugosidad": 0.06,
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "c_escaparate": {
+  "tipo": "cristalera",
+  "color": [
+   0.03,
+   0.032,
+   0.034
+  ],
+  "rugosidad": 0.04,
+  "color_vertice": true,
+  "lado_m": 1,
+  "media": [
+   1,
+   1,
+   1
+  ],
+  "tienda": true
+ },
+ "c_negro": {
+  "tipo": "opaco",
+  "color": [
+   0.006,
+   0.006,
+   0.006
+  ],
+  "rugosidad": 0.95,
+  "lado_m": 1,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ }
+}

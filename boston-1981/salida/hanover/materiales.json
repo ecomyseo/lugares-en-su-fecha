@@ -1,0 +1,26 @@
+{
+ "hanover_rotulos": {
+  "tipo": "opaco",
+  "color": "tex/hanover_rotulos.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "hanover_ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/hanover_ladrillo.png",
+  "normal": "tex/hanover_ladrillo_n.png",
+  "rugosidad": "tex/hanover_ladrillo_r.png",
+  "color_vertice": true,
+  "lado_m": 2.16,
+  "media": [
+   0.388,
+   0.1567,
+   0.0864
+  ]
+ }
+}

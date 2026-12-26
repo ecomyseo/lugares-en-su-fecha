@@ -17,7 +17,7 @@ for x in "$@"; do
 		malla) paso malla $P tools/suelo_malla.py ;;
 		lejos) paso lejos $P tools/suelo_lejos.py ;;
 		arboles) paso arboles $P salida/arboles/colocar.py ;;
-		zona) paso hierba $P tools/hierba.py; paso zona $P tools/zona_web.py ;;
+		zona) paso detalles $P tools/detalles_1981.py; paso hierba $P tools/hierba.py; paso zona $P tools/zona_web.py ;;
 		fabrica) paso completo $P tools/completo.py 600; (cd D:/dev/motor-web && paso_f() { node fabrica/piezas/fabrica.mjs D:/dev/hermann-park-1994/web; }; paso_f) > registros/fabrica.log 2>&1 || { echo "FALLO en fabrica:"; tail -15 registros/fabrica.log; exit 1; }; echo "fabrica bien" ;;
 		luz) (cd D:/dev/motor-web/fabrica/luz && $P hornear.py D:/dev/hermann-park-1994/web/luz_zona.json --todo) > registros/luz.log 2>&1 || { echo "FALLO en luz:"; tail -15 registros/luz.log; exit 1; }; echo "luz bien" ;;
 	esac

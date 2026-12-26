@@ -137,6 +137,20 @@ def farola_alta(m, n):
         tubo(m, pt(0, 0, 0), pt(0, 0, .5), .3, "#a8a59d", 10)
 
 
+def farola_lago(m, n):
+    """Poste alto y oscuro con caja de luz, junto al puente a pie del lago (Bill Block, 1984, 2:18, y 1989, 6:06)."""
+    tubo(m, pt(0, 0, 0), pt(0, 0, 9.0), .09, "#3b332c", (8, 5, 3)[n], .06)
+    caja(m, -.15, .55, -.17, .17, 8.9, 9.1, "#2e2a26")
+    if n == 0:
+        caja(m, -.08, .48, -.12, .12, 8.88, 8.9, "#d8d6c4")
+
+
+def cartel_blanco(m, n):
+    """Cartel blanco de la orilla; en el vídeo de 1989 (7:30 y 7:40) no se lee, así que va sin letra."""
+    tubo(m, pt(0, 0, 0), pt(0, 0, 2.3), .04, "#8d918f", (6, 4, 3)[n])
+    caja(m, .04, .065, -.32, .32, 1.6, 2.3, "#e9e8e2")
+
+
 def verja(m, n):
     """Tramo de 3 m de tela metálica de 2,4 m, a lo largo de +x (Turner, Cite, 1983)."""
     for x in (-1.5, 1.5):
@@ -292,9 +306,9 @@ def main():
                 break
     # lago: bancos mirando al agua, papeleras y farolas de paseo
     lago = json.loads((RAIZ / "datos/inventario.json").read_text(encoding="utf-8"))["elementos"]
-    orilla = json.loads((RAIZ / "datos/lago_1981.json").read_text(encoding="utf-8"))["elementos"]["lago_mcgovern"]["puntos"]     # orilla de 1981
+    orilla = json.loads((RAIZ / "datos/lago_1995.json").read_text(encoding="utf-8"))["elementos"]["lago_mcgovern"]["puntos"]
     next(e for e in lago if e["id"] == "lago_mcgovern")["poligono_local"] = [list(ob.geo.a_local(*p)) for p in orilla]
-    for ident, paso, fuera, tope in (("lago_mcgovern", 17, 5.5, 26), ("estanque_largo", 24, 6.0, 14)):
+    for ident, paso, fuera, tope in (("lago_mcgovern", 17, 5.5, 48), ("estanque_largo", 24, 6.0, 14)):
         poli = np.array(next(e for e in lago if e["id"] == ident)["poligono_local"], float)
         area = np.sum(poli[:, 0] * np.roll(poli[:, 1], -1) - np.roll(poli[:, 0], -1) * poli[:, 1])
         hechos = 0
@@ -309,8 +323,11 @@ def main():
                 lado = q + t * 2.0
                 if i % 3 == 0:
                     pon("papelera_parda", *lado, 0, radio=.32)
-                if i % 2 == 0 and ident == "lago_mcgovern":
-                    pon("farola_paseo", *(q - t * 3.2), 0, radio=.25)
+                if i % 3 == 1 and ident == "lago_mcgovern":
+                    pon("farola_lago", *(q - t * 3.2), g, radio=.25)
+    for x, y, g in ((-88.5, -419.5, 200), (-93.5, -404.5, 60), (-66.5, -389.0, 150)):       # junto a los dos puentes del brazo
+        pon("cartel_blanco", x, y, g, radio=.2)
+    pon("farola_lago", -90.5, -421.5, 30, radio=.25)
     # plazas: museo, teatro y entrada del zoo
     # la plaza de entrada del museo es de 1989: sin bancos ahí
     for cx, cy, R, nb, zoo in ((196, -322, 16, 6, False),  (6.8, -640.6, 15, 6, True)):
@@ -379,7 +396,7 @@ def main():
     pz.material(PINTA, tipo="opaco", color=[1, 1, 1], color_vertice=True, rugosidad=.55)
     pz.material(LETRAS, tipo="opaco", color="tex/rotulos.png", color_vertice=True, rugosidad=.4)
     pz.material(MALLA, tipo="recortado", color="tex/tela.png", color_vertice=True, lado_m=1.0, media=[.3, .32, .31], rugosidad=.5)
-    modelos = {"farola_alta": (farola_alta, "caja", (1.0, .10, .03)), "verja": (verja, "caja", (1.0, .10, .03)),
+    modelos = {"farola_lago": (farola_lago, "caja", (1.0, .10, .03)), "cartel_blanco": (cartel_blanco, "caja", (1.0, .10, .03)), "farola_alta": (farola_alta, "caja", (1.0, .10, .03)), "verja": (verja, "caja", (1.0, .10, .03)),
                "farola_cobra": (farola_cobra, "caja", (1.0, .10, .03)), "farola_paseo": (farola_paseo, "caja", (1.0, .10, .03)), "banco": (banco, "caja", (1.0, .10, .03)),
                "mesa": (mesa, "caja", (1.0, .10, .03)), "papelera_verde": (papelera("#2e5a3a"), "caja", (1.0, .08, .03)), "papelera_parda": (papelera("#5a3d28"), "caja", (1.0, .08, .03)),
                "poste": (poste, "caja", (1.0, .06, .02)), "stop": (stop, "caja", (1.0, .10, .03))}

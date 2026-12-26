@@ -19,13 +19,17 @@ const CSS = `
 .hud .panel td:first-child{color:#ffc01a;padding-right:22px;font-weight:700}
 .hud .panel p{margin:12px 0 0;opacity:.75;font-size:13px}
 @media (max-height:760px){.hud .panel{top:calc(50% + 32px);padding:10px 28px;font-size:13px}.hud .panel h2{margin:0 0 6px;font-size:16px}.hud .panel td{padding:1px 0}}
+.hud .panel{box-sizing:border-box;max-width:calc(100vw - 20px);max-height:calc(100vh - 82px);overflow:auto;pointer-events:auto}
+@media (max-width:640px){.hud .panel{padding:12px;width:calc(100vw - 20px);white-space:normal;font-size:13px}.hud .panel td:first-child{padding-right:10px;width:32%}.hud .aviso{left:10px;top:76px;font-size:13px;max-width:calc(100vw - 195px)}.hud:has(.panel:not([hidden])) .aviso{display:none}}
 `;
 
 export const MANDOS = [
-  ['Clic', 'mirar con el ratón'], ['W A S D o flechas', 'andar'], ['Mayús', 'correr'], ['Espacio', 'saltar (volando: subir)'],
+  ['Clic', 'mirar con el ratón'], ['W A S D o flechas', 'andar y subir o bajar escaleras'], ['Mayús', 'mantener para acelerar al correr'],
+  ['G', 'alternar físicas y paseo sencillo'], ['Espacio', 'saltar con físicas o subir en vuelo'],
+  ['Q', 'cielo, calendario y hora local'],
   ['F', 'volar o volver a andar'], ['C', 'bajar volando (rueda: velocidad)'], ['1 a 9', 'saltar a las vistas'], ['M', 'plano'],
-  ['J · K · L · Ñ', 'calidad: ahorro · normal · fluido · a tope'], ['X', 'callar o poner el sonido'], ['F9', 'grabar vídeo'], ['F3', 'medidas del motor'],
-  ['E', 'subir al tren o bajar'], ['Tab', 'soltar el ratón'], ['P o Esc', 'pausa'], ['H', 'esta ayuda'],
+  ['J · K · L · Ñ', 'ahorro · normal · fluido · máxima nativa'], ['U', 'FSR 1 en calidad ultra'], ['X', 'callar o poner el sonido'], ['F9', 'grabar vídeo'], ['F3', 'medidas del motor'],
+  ['E', 'subir al tren o bajar, donde lo haya'], ['V', 'foto aérea del sitio y dónde estás'], ['Tab', 'soltar el ratón'], ['P o Esc', 'pausa'], ['H', 'esta ayuda'],
 ];
 
 export class Hud {

@@ -20,6 +20,7 @@ from numba import njit
 R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'tools'))
 from lamina import base as aerea  # noqa: E402
+import copa  # noqa: E402
 
 REV = R / 'datos/revision'
 D = np.load(R / 'datos/suelo/tipos.npz')
@@ -143,6 +144,10 @@ def todo():
                         k = 5
                     pinta((T[..., 0] - X0) * E, (Y1 - T[..., 1]) * E, T[..., 2].copy(), np.broadcast_to(C, (len(T), 3)).copy(), k, im, zb, cl)
         print(pieza, 'pintada', flush=True)
+    # la copa de cada árbol, con su tamaño real (las hojas sueltas dejan la mitad de los píxeles sin pintar)
+    disco = cv2.resize(copa.juego(), None, fx=E, fy=E, interpolation=cv2.INTER_NEAREST)
+    a, b = min(H, disco.shape[0]), min(W, disco.shape[1])
+    cl[:a, :b][(disco[:a, :b] > 0) & np.isin(cl[:a, :b], (1, 2))] = 3
     REV.mkdir(parents=True, exist_ok=True)
     np.savez_compressed(REV / 'planta.npz', im=(np.clip(im, 0, 1) ** .9 * 255).astype(np.uint8), cl=cl, z=zb.astype(np.float32))
 
@@ -196,6 +201,9 @@ def cuadros():
     hechos = json.loads(f.read_text(encoding='utf-8'))['cuadros'] if f.exists() else {}
     xs, ys = range(math.floor(X0 / 50) * 50, int(X1), 50), range(math.floor(Y0 / 50) * 50, int(Y1), 50)
     sal = {}
+    # copa (tools/copa.py): la de las aéreas de 1983/1995 y la del juego, ahora y antes de esta revisión; en la caja de tipos de suelo
+    ca, cj = np.load(REV / 'copa_aerea.npz')['copa'] > 0, copa.juego() > 0
+    antes = copa.juego(json.loads((REV / 'arboles_base.json').read_text(encoding='utf-8'))['instancias']) > 0
     for x in xs:
         for y in ys:
             k = f'{x}_{y}'
@@ -204,6 +212,11 @@ def cuadros():
             ant = hechos.get(k, {'estado': 'pendiente'})
             ant['sobra_verde'] = round(float((dif == (60, 60, 230)).all(2).sum() / n), 3)
             ant['falta_verde'] = round(float((dif == (230, 120, 40)).all(2).sum() / n), 3)
+            q = np.s_[max(0, copa.Y1 - y - 50):max(0, copa.Y1 - y), max(0, x - copa.X0):max(0, x + 50 - copa.X0)]
+            if ca[q].size:
+                ant['copa_aerea'], ant['copa_juego'] = round(float(ca[q].mean()), 3), round(float(cj[q].mean()), 3)
+                ant['copa_dif'] = round(float((ca[q] != cj[q]).mean()), 3)
+                ant['copa_falta'], ant['copa_falta_antes'] = round(float((ca[q] & ~cj[q]).mean()), 3), round(float((ca[q] & ~antes[q]).mean()), 3)
             sal[k] = ant
     f.write_text(json.dumps({'lado_m': 50, 'clave': 'x_y de la esquina suroeste', 'aerea': 'ortofoto infrarroja del 23/01/1995 (1 m por píxel)', 'cuadros': sal}, ensure_ascii=False, indent=1), encoding='utf-8')
     peor = sorted(sal.items(), key=lambda q: -(q[1]['sobra_verde'] + q[1]['falta_verde']))

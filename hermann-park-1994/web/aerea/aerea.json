@@ -1,0 +1,28 @@
+{
+ "fotos": [
+  {
+   "id": "1983",
+   "nombre": "17/02/1983",
+   "credito": "La más cercana a 1981 con el lago entero. Un metro por píxel; infrarroja, pasada a color natural.",
+   "m_px": 0.5,
+   "ancho": 3400,
+   "alto": 4580,
+   "niveles": 5,
+   "x0": -600,
+   "y1": 590,
+   "v": 1798223592
+  },
+  {
+   "id": "1995",
+   "nombre": "23/01/1995",
+   "credito": "Ortofoto de enero de 1995, un metro por píxel; infrarroja, pasada a color natural.",
+   "m_px": 0.5,
+   "ancho": 3400,
+   "alto": 4580,
+   "niveles": 5,
+   "x0": -600,
+   "y1": 590,
+   "v": 1798223601
+  }
+ ]
+}

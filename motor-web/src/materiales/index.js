@@ -169,6 +169,7 @@ export function crearMaterial(ranura, ficha, { textura, comunes = {}, lejos = fa
       else u.intensidad = { value: 0 };
       const barniz = ficha.barniz ?? (ficha.pieza === 'vehiculos' && tipo === 'opaco' && /coche|furgon|camion|taxi|autobus|vehic|pintura/.test(ranura) ? 1 : 0);
       if (barniz && !lejos) { def.BARNIZ = ''; u.barniz = { value: barniz }; }
+      if (typeof ficha.pintura === 'string') { def.PINTURA = ''; u.mapaPintura = { value: tex(ficha.pintura) }; }
       if (typeof ficha.detalle === 'string' && !lejos) {
         def.DETALLE = '';
         u.detalle = { value: tex(ficha.detalle) };

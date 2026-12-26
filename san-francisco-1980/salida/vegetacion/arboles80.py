@@ -39,9 +39,9 @@ MONTON = [(0, .92), (.15, 1), (.40, .96), (.65, .80), (.85, .52), (1, .08)]
 # H alto, R radio, hb arranque de la copa, r radio del tronco; n ramillos de `tam` metros con esas celdas del atlas
 A = {
     # plátanos jóvenes de la acera del Fairmont, casi una banda oscura seguida (HAER, 1981); con tutor
-    "pl_joven_a": dict(H=6.2, R=1.90, hb=2.40, r=.060, tipo="guia", perfil=OVAL, corteza="platano", celdas=[3, 1, 3, 27, 0], n=1000, tam=.58, tutor=True, lob=.20, grumos=26),
-    "pl_joven_b": dict(H=5.7, R=1.75, hb=2.30, r=.054, tipo="guia", perfil=BOLA, corteza="platano", celdas=[3, 1, 3, 27, 2], n=900, tam=.57, tutor=True, lob=.22, grumos=22),
-    "pl_joven_c": dict(H=6.6, R=2.00, hb=2.55, r=.066, tipo="guia", perfil=ALTA, corteza="platano", celdas=[3, 1, 3, 27, 0], n=1080, tam=.58, tutor=True, lob=.20, grumos=28),
+    "pl_joven_a": dict(H=6.2, R=1.60, hb=2.40, r=.060, tipo="guia", perfil=OVAL, corteza="platano", celdas=[3, 1, 3, 27, 0], n=700, tam=.58, tutor=True, racimos=(28, .55, .80), lob=.32, grumos=26),
+    "pl_joven_b": dict(H=5.7, R=1.50, hb=2.30, r=.054, tipo="guia", perfil=OVAL, corteza="platano", celdas=[3, 1, 3, 27, 2], n=650, tam=.57, tutor=True, racimos=(28, .55, .80), lob=.30, grumos=22),
+    "pl_joven_c": dict(H=6.6, R=1.75, hb=2.55, r=.066, tipo="guia", perfil=ALTA, corteza="platano", celdas=[3, 1, 3, 27, 0], n=750, tam=.58, tutor=True, racimos=(28, .55, .80), lob=.34, grumos=28),
     # bolas recortadas y muy cerradas de Powell a Joice (1974 y 1979)
     "pl_bola_a": dict(H=6.9, R=2.65, hb=2.45, r=.115, tipo="vaso", brazos=5, perfil=BOLA, corteza="platano", celdas=[3, 1, 0, 27, 3], n=1750, tam=.60, lob=.10, grumos=44, junto=.25),
     "pl_bola_b": dict(H=6.6, R=2.85, hb=2.35, r=.125, tipo="vaso", brazos=6, perfil=BOLA, corteza="platano", celdas=[3, 1, 2, 27, 3], n=1850, tam=.61, lob=.12, grumos=46, junto=.25),
@@ -73,6 +73,8 @@ A = {
     # Powell a Stockton: el ciprés ancho y negro, el del jardín del 850 y el fino
     "cipres": dict(H=10.0, R=4.00, hb=1.70, r=.260, tipo="guia", perfil=[(0, .42), (.08, .74), (.24, .98), (.46, 1), (.68, .86), (.86, .56), (1, .08)], corteza="rugosa", celdas=[20, 21], n=2450, tam=.74,
                    lob=.24, grumos=46, junto=.7, plano=.62, ao=1.1),
+    "cipres_estrecho": dict(H=10.0, R=2.50, hb=1.70, r=.260, tipo="guia", perfil=[(0, .42), (.08, .74), (.24, .98), (.46, 1), (.68, .86), (.86, .56), (1, .08)], corteza="rugosa", celdas=[20, 21], n=1500, tam=.60,
+                   lob=.24, grumos=46, junto=.7, plano=.62, ao=1.1),
     "jardin": dict(H=5.6, R=2.60, hb=1.60, r=.110, tipo="vaso", brazos=5, perfil=ANCHA, corteza="rugosa", celdas=[15, 11, 15], n=1250, tam=0.48, racimos=(34, .72, .68), lob=.22, grumos=34),
     "fino": dict(H=7.0, R=1.50, hb=2.10, r=.060, tipo="guia", perfil=ALTA, corteza="parda", celdas=[6, 8, 6], n=640, tam=0.42, racimos=(24, .46, .75), lob=.26, grumos=20, junto=.5),
     # acera sur: copas densas y oscuras de hoja menuda
@@ -91,9 +93,9 @@ A = {
     "mata_m": dict(H=1.6, R=.95, hb=.04, r=.030, tipo="mata", brazos=6, perfil=MONTON, corteza="parda", celdas=[12, 14, 6], n=380, tam=.34, lob=.20, grumos=14, junto=.4),
     "mata_p": dict(H=.62, R=.42, hb=.02, r=.014, tipo="mata", brazos=5, perfil=MONTON, corteza="parda", celdas=[12, 14], n=130, tam=.20, lob=.18, grumos=6, junto=.4),
 }
-ESPECIALES = ["palmera", "seto_a", "seto_b", "seto_c", "hiedra", "tapiz", "arriate_rojo"]
+ESPECIALES = ["palmera", "seto_a", "seto_b", "seto_c", "hiedra", "tapiz", "arriate_rojo", "hiedra_suelo"]
 CON_ESTAMPA = [*A, "palmera"]                         # 9 x 9 celdas, tres por árbol: caben 27; las matas pequeñas no la llevan
-SIN_ESTAMPA = {"mata_g", "mata_m", "mata_p", "laurel_maceta", "arbolillo", "laurel", "pl_desmochado", "bola_copa", "seco", "fino"}
+SIN_ESTAMPA = {"mata_g", "mata_m", "mata_p", "laurel_maceta", "arbolillo", "laurel", "pl_desmochado", "bola_copa", "seco", "fino", "cipres_estrecho"}
 ESTAMPA = [m for m in CON_ESTAMPA if m not in SIN_ESTAMPA]
 LADO_L, REJ_L = 2048, 9
 assert len(ESTAMPA) * 3 <= REJ_L ** 2, "no caben más estampas"
@@ -768,7 +770,34 @@ def tapiz(celdas, n, tam, alto, ancho=1.0, sem=5, tinte=(1, 1, 1)):
     return out
 
 
+def hiedra_suelo():
+    """Mata de hiedra por el suelo, de 1,4 m: ramillos de hoja de hiedra casi echados, solapados y en montones de distinta altura."""
+    out = []
+    for nivel, k, t in ((0, 150, .27), (1, 46, .46)):
+        r = np.random.default_rng(1957)
+        m = Malla()
+        i = np.arange(k)
+        a, rr = i * 2.39996, .66 * np.sqrt((i + .5) / k)
+        xy = np.stack([rr * np.cos(a), rr * np.sin(a)], -1) + r.uniform(-.07, .07, (k, 2))
+        montes = r.uniform((-.45, -.45, .08), (.45, .45, .24), (6, 3))
+        d = np.linalg.norm(xy[:, None] - montes[None, :, :2], axis=2)
+        h = .03 + (montes[None, :, 2] * np.clip(1 - d / .42, 0, 1)).max(1)
+        z = h * r.uniform(.4, 1.1, k) + .015
+        giro = r.uniform(0, 2 * np.pi, k)
+        eje = unit(np.stack([np.cos(giro), np.sin(giro), r.uniform(-.2, .3, k)], -1))
+        cara = unit(Z + np.concatenate([r.uniform(-.55, .55, (k, 2)), np.zeros((k, 1))], 1))
+        tam = t * r.uniform(.75, 1.3, k)
+        P = np.column_stack([xy, z])
+        pie = P - eje * (tam * .5)[:, None]
+        pie[:, 2] = np.maximum(pie[:, 2], .02 + tam * .12)
+        m.cartas(pie, eje, cara, tam, np.full(k, 25), P - Z * .35, matiz(np.clip(.45 + z * 2.2, 0, 1), r, k, (1, 1, 1), .25), ala=.10, caida=.05, plano=nivel > 0)
+        out.append(m.junta())
+    return out
+
+
 def especial(n):
+    if n == "hiedra_suelo":
+        return hiedra_suelo()
     if n == "palmera":
         return palmera()
     if n == "seto_a":

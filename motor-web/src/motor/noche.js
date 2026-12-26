@@ -17,6 +17,10 @@ void main() {
 }`;
 const CIELO = `uniform vec3 uCenit, uHorizonte, uCrepusculo, uSol, uLuna, uLunaLuz, uCiudad;
 uniform float uLunaRadio, uDisco;
+uniform sampler2D uBoveda;
+uniform vec2 uRotacion;
+uniform vec3 uColorSol;
+uniform float uDia, uTarde, uFuerza;
 varying vec3 vDir;
 void main() {
 	vec3 d = normalize(vDir);
@@ -25,11 +29,27 @@ void main() {
 	float lado = d.x * uCiudad.x - d.z * uCiudad.y;
 	vec3 c = mix(uCenit, uHorizonte * (1. + uCiudad.z * max(lado, 0.)), exp(-h * 5.));
 	c += uCrepusculo * exp(-h * 3.5) * (0.35 + 0.65 * pow(max(dot(normalize(d.xz + 1e-5), normalize(uSol.xz + 1e-5)), 0.), 2.));
+	if (uDia > 0.) {
+		// El mapa HDR sin disco gira para que el resplandor siga al Sol.
+		vec2 eje = vec2(d.x, -d.z);
+		vec2 giro = mat2(uRotacion.x, -uRotacion.y, uRotacion.y, uRotacion.x) * eje;
+		vec2 uv = vec2(fract(atan(giro.x, giro.y) / 6.283185307 + .5), asin(clamp(d.y, -1., 1.)) / 3.141592654 + .5);
+		vec3 cielo = textureLod(uBoveda, uv, 0.).rgb;
+		float frente = max(dot(d, uSol), 0.);
+		float ras = exp(-h * 4.);
+		vec3 tarde = mix(vec3(.045,.085,.23), vec3(.46,.22,.11), ras);
+		tarde += vec3(1.7,.58,.13) * pow(frente, 6.) * ras;
+		tarde *= .84 + .16 * min(2., cielo.g);
+		vec3 tono = mix(cielo, tarde, uTarde);
+		tono += uColorSol * (.26 * pow(frente, 60.) + .88 * pow(frente, 820.)) * uFuerza;
+		c = mix(c, tono, uDia);
+		c += uDisco * uColorSol * 60. * uFuerza * smoothstep(.999986, .999991, frente);
+	}
 	float m = dot(d, uLuna), ang = acos(clamp(m, -1., 1.));
 	c += uLunaLuz * (0.004 / (1. + ang * ang * 900.) + 0.0006 * exp(-ang * 3.));
 	vec3 q = (d - uLuna * m) / uLunaRadio;
 	float r2 = dot(q, q), borde = fwidth(r2);
-	if (uDisco > 0.5 && m > 0. && r2 < 1. + borde) {
+	if (uDisco > 0.5 && uLuna.y > -.015 && m > 0. && r2 < 1. + borde) {
 		vec3 n = normalize(q - uLuna * sqrt(max(1. - r2, 0.)));
 		float luz = smoothstep(-0.02, 0.25, dot(n, uSol));
 		c = mix(c, c * 0.6 + vec3(5., 4.8, 4.4) * luz, 1. - smoothstep(1. - borde, 1. + borde, r2));
@@ -82,7 +102,8 @@ export class Noche {
 		this.colores = [...estrellas.map(e => e.bv ?? 0.5), ...PLANETAS.map(p => COLOR_PLANETA[p])].map(colorEstrella);
 		const u = v => ({value: v}), V = () => u(new THREE.Vector3());
 		this.mCielo = new THREE.ShaderMaterial({name: 'noche', vertexShader: VERTICE_CIELO, fragmentShader: CIELO, depthWrite: false, side: THREE.DoubleSide,
-			uniforms: {uCenit: V(), uHorizonte: V(), uCrepusculo: V(), uSol: V(), uLuna: V(), uLunaLuz: V(), uCiudad: V(), uLunaRadio: u(0.0045), uDisco: u(1)}});
+			uniforms: {uCenit: V(), uHorizonte: V(), uCrepusculo: V(), uSol: V(), uLuna: V(), uLunaLuz: V(), uCiudad: V(), uLunaRadio: u(0.0045), uDisco: u(1),
+				uBoveda: u(motor.cupula.material.uniforms.uMapa.value), uRotacion: u(new THREE.Vector2(1,0)), uColorSol: V(), uDia: u(0), uTarde: u(0), uFuerza: u(0)}});
 		const a = (resplandor.az - desvio) * R;
 		this.mCielo.uniforms.uCiudad.value.set(Math.sin(a), Math.cos(a), resplandor.k);
 		this.mAstros = new THREE.ShaderMaterial({name: 'astros', vertexShader: VERTICE_ASTRO, fragmentShader: ASTRO, transparent: true, depthWrite: false,
@@ -155,11 +176,46 @@ export class Noche {
 		comunes.uSombraTono.value.set(0.25, this.dia.tono.y * Math.min(0.6, media * k.ambiente * 0.35));
 		comunes.uLuzSol.value.set(1, 0.98, 0.95).multiplyScalar(lunaFlujo * k.luna);
 		comunes.uNiebla.value.set(u.uHorizonte.value.x * 0.8, u.uHorizonte.value.y * 0.8, u.uHorizonte.value.z * 0.8, this.dia.niebla.w);
-		const quiere = L.alt > 4 ? u.uLuna.value : v.set(0.3, 0.9, 0.3).normalize();
-		if (comunes.uDirSol.value.angleTo(quiere) > 1.5 * R) { comunes.uDirSol.value.copy(quiere); this.sombras(); }
-		this.entorno();
+		let quiere = L.alt > 4 ? u.uLuna.value : v.set(0.3, 0.9, 0.3).normalize();
+		if (this.calendario) quiere = this.luzDelDia(s, quiere);
+		const repintando = this.enMarcha && (m.sombras.trozo >= 0 || m.sombras.lejana?.trozo >= 0);
+		if (!repintando && comunes.uDirSol.value.angleTo(quiere) > (this.enMarcha ? .8 * R : this.calendario ? 1e-6 : 1.5 * R)) {
+			comunes.uDirSol.value.copy(quiere);
+			this.sombras();
+		}
+		// El cielo visible sigue al reloj. Filtrar los reflejos con menos frecuencia.
+		if (!this.enMarcha || Math.abs(ms - this.ultimoEntorno) >= 180000) {
+			this.entorno();
+			this.ultimoEntorno = ms;
+		}
 		this.mAstros.uniforms.uAlto.value = m.renderer.domElement.height * m.escala;
-		m.ojo.x = Infinity;
+		if (!this.enMarcha) m.ojo.x = Infinity;
+	}
+
+	luzDelDia(s, noche) {
+		const u = this.mCielo.uniforms, d = this.dia;
+		const suave = (a,b) => THREE.MathUtils.smoothstep(s.alt, a, b);
+		const dia = suave(-8, 3), tarde = 1 - suave(-1, 21), fuerza = suave(-0.83, 1);
+		const a = Math.atan2(d.dir.x, -d.dir.z) - (s.az - this.desvio) * R;
+		u.uRotacion.value.set(Math.cos(a), Math.sin(a));
+		u.uDia.value = dia;
+		u.uDisco.value = 1;
+		u.uTarde.value = tarde;
+		u.uFuerza.value = fuerza;
+		u.uColorSol.value.set(1, .9 - .52 * tarde, .76 - .66 * tarde);
+		this.direccion({az:s.az, alt:s.alt + refraccion(s.alt)}, u.uSol.value);
+		this.mAstros.uniforms.uGanancia.value = 1.7 * (1 - suave(-12, -3));
+		this.motor.post.mFinal.uniforms.uLook.value.y = THREE.MathUtils.lerp(.72, d.copia, dia);
+		const ambiente = dia * (1 - .50 * tarde);
+		comunes.uSombraTono.value.lerp(d.tono, ambiente);
+		comunes.uNiebla.value.lerp(d.niebla, dia);
+		comunes.uNiebla.value.x += .2 * tarde * dia;
+		comunes.uNiebla.value.y *= 1 - .32 * tarde * dia;
+		comunes.uNiebla.value.z *= 1 - .57 * tarde * dia;
+		if (fuerza <= 0) return noche;
+		const aire = Math.max(0, masaAire(s.alt) - masaAire(Math.asin(d.dir.y) / R));
+		comunes.uLuzSol.value.set(d.sol.x * Math.exp(-.066 * aire), d.sol.y * Math.exp(-.137 * aire), d.sol.z * Math.exp(-.248 * aire)).multiplyScalar(fuerza);
+		return u.uSol.value;
 	}
 
 	// lo que reflejan el agua y los cristales
@@ -180,8 +236,7 @@ export class Noche {
 		const s = this.motor.sombras;
 		s.cerca.centro.x = Infinity;
 		s.trozo = -1;
-		for (const t of s.lejana?.mapas || []) if (t !== s.zona) t.dispose();
-		s.pintarZona(this.motor.mundo.limite);
+		s.reorientar(this.motor.camara.position, this.enMarcha);
 	}
 
 	encender() {

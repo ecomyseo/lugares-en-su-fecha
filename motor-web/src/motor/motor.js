@@ -8,6 +8,7 @@ import {tomarReflejos} from './reflejos.js';
 import {Post} from './post.js';
 import {ponerHierba} from './hierba.js';
 import {Moviles} from './moviles.js';
+import {Calendario, ubicacion} from './calendario.js';
 
 // lo que ya está en la gráfica no hace falta dos veces en memoria
 function soltar() { this.array = null; }
@@ -17,6 +18,8 @@ const CALIDADES = {
 	normal: {fps: 30, tope: 0.8, ao: true, gpu: 12},
 	fluido: {fps: 60, tope: 0.8, ao: true, gpu: 13},
 	// para mirar y comparar: cada píxel de la pantalla, sin bajar nunca la resolución, y el detalle fino hasta 2,5 veces más lejos
+	// FSR 1 en Ultra Quality conserva el detalle lejano y la resolución del lienzo.
+	fsr: {fps: 60, tope: 1 / 1.3, ao: true, gpu: Infinity, detalle: 0.4, nativa: true, fsr: true},
 	tope: {fps: 60, tope: 1, ao: true, gpu: Infinity, detalle: 0.4, nativa: true},
 };
 const PIXELES = 1600 * 900;
@@ -155,6 +158,12 @@ export class Motor {
 
 	alCada(f) { this.antes.push(f); }
 
+	crearCalendario(nombre, zona) {
+		const sitio = ubicacion(nombre, zona);
+		this.calendario = sitio ? new Calendario(this, sitio) : null;
+		return this.calendario;
+	}
+
 	calidad(nombre) {
 		const c = CALIDADES[nombre];
 		if (!c) throw new Error('Calidad desconocida: ' + nombre);
@@ -162,13 +171,15 @@ export class Motor {
 		this.q = c;
 		this.ojo.x = Infinity;                                     // que rehaga las listas: cambia el detalle
 		this.escala = c.tope;
+		this.holgura = 0;
+		this.reflejo?.calidad(!!c.nativa);
 		this.post.hayAo = c.ao;
 		if (this.mundo) { this.medirLienzo(); if (!this.activo()) this.pintar(); }
 	}
 
 	medirLienzo() {
 		const w = this.lienzo.clientWidth || innerWidth, h = this.lienzo.clientHeight || innerHeight;
-		const k = this.q.nativa ? devicePixelRatio : Math.min(1, Math.sqrt(PIXELES / (w * h)));       // nunca más de 1600 x 900, salvo a tope
+		const k = this.q.nativa ? devicePixelRatio : Math.min(1, Math.sqrt(PIXELES / (w * h)));       // lienzo nativo en calidad máxima y FSR
 		this.renderer.setSize(Math.round(w * k), Math.round(h * k), false);
 		this.camara.aspect = w / h;
 		this.camara.updateProjectionMatrix();
@@ -178,7 +189,7 @@ export class Motor {
 	escalar(e) {
 		this.escala = e;
 		const c = this.renderer.domElement;
-		this.post.tamano(Math.round(c.width * e), Math.round(c.height * e), c.width, c.height);
+		this.post.tamano(Math.max(1, Math.round(c.width * e)), Math.max(1, Math.round(c.height * e)), c.width, c.height, !!this.q.fsr);
 	}
 
 	activo() { return this.corriendo && !document.hidden && document.hasFocus(); }
@@ -214,6 +225,7 @@ export class Motor {
 		this.proximo = Math.max(this.proximo + paso, ahora);
 		const dt = Math.max(0, (ahora - this.ultimo) / 1000);
 		this.ultimo = ahora;
+		this.dtReal = dt;
 		if (dt > 0) this.m.fps += (1 / dt - this.m.fps) * (this.m.fps ? 0.08 : 1);
 		this.fotograma(Math.min(dt, 0.1), false);
 		this.ajustar(ahora);
@@ -222,22 +234,25 @@ export class Motor {
 	/** Una imagen suelta y entera, con las sombras y el reflejo al día aunque el motor esté en pausa: se suman varios fotogramas. */
 	pintar(n = this.ligero ? 1 : 16) {
 		const e = this.escala;
-		if (e < 1 && !this.ligero) this.escalar(1);                // parada no hay prisa: a resolución entera
+		if (e < 1 && !this.ligero && !this.q.fsr) this.escalar(1);                // parada no hay prisa: a resolución entera
 		this.ojo.x = Infinity;
 		this.post.nuevo = this.post.suelta = true;
 		for (let i = 0; i < n; i++) this.fotograma(0, !i);
 		this.post.suelta = false;
-		if (e < 1 && !this.ligero) this.escalar(e);
+		if (e < 1 && !this.ligero && !this.q.fsr) this.escalar(e);
 	}
 
 	// las listas solo se rehacen si la cámara se ha movido lo bastante; el margen del frustum cubre lo que falte
 	listar() {
 		const c = this.camara, lente = c.fov + '/' + c.aspect + '/' + c.zoom;
-		if (c.position.distanceToSquared(this.ojo) < 1 && Math.abs(c.quaternion.dot(this.giro)) > 0.99939 && lente === this.lente) return;
+		if (c.position.distanceToSquared(this.ojo) < 1 && Math.abs(c.quaternion.dot(this.giro)) > this.limiteGiro && lente === this.lente) return;
 		this.ojo.copy(c.position);
 		this.giro.copy(c.quaternion);
 		this.lente = lente;
 		const a = this.ancho, t = Math.tan(c.fov * Math.PI / 360) / c.zoom, margen = Math.tan(5 * Math.PI / 180);
+		// El margen horizontal se estrecha en pantallas anchas. Renovar antes de descubrir el borde.
+		const extra = Math.atan(t * c.aspect + margen) - Math.atan(t * c.aspect);
+		this.limiteGiro = Math.cos(0.4 * extra);
 		const mitad = Math.atan(t) * 180 / Math.PI + 5;
 		a.fov = 2 * mitad;
 		a.aspect = (t * c.aspect + margen) / Math.tan(mitad * Math.PI / 180);
@@ -314,14 +329,18 @@ export class Motor {
 
 	// Baja la resolución si el fotograma no llega y la sube cuando sobra, de décima en décima y sin vaivenes.
 	ajustar(ahora) {
+		if (this.q.nativa) return;  // Escala fija en calidad máxima y FSR Ultra Quality.
 		if (ahora - (this.cambio || 0) < 1500) return;
 		const {ms_gpu, fps} = this.m, q = this.q;
 		const falta = ms_gpu ? ms_gpu > q.gpu : fps < q.fps * 0.85;
 		const sobra = ms_gpu ? ms_gpu < q.gpu * 0.7 : fps > q.fps * 0.97;
-		const e = Math.round(10 * (this.escala + (falta ? -0.1 : sobra && ms_gpu ? 0.1 : 0))) / 10;
+		// Sin cronómetro de GPU esperar tres intervalos buenos antes de recuperar resolución.
+		this.holgura = sobra && this.escala < q.tope ? (this.holgura || 0) + 1 : 0;
+		const subir = sobra && (ms_gpu > 0 || this.holgura >= 3);
+		const e = Math.round(10 * (this.escala + (falta ? -0.1 : subir ? 0.1 : 0))) / 10;
 		const nueva = Math.min(q.tope, Math.max(0.5, e));
 		this.cambio = ahora;
-		if (Math.abs(nueva - this.escala) > 0.01) this.escalar(nueva);
+		if (Math.abs(nueva - this.escala) > 0.01) { this.holgura = 0; this.escalar(nueva); }
 	}
 
 	medirMemoria(datos) {

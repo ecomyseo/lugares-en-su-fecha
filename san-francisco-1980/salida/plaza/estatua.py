@@ -109,13 +109,13 @@ def construir(pz):
         UV = np.stack([.5 + a_loc / (2 * rm), .5 - (b_loc - bm) / (2 * rm)], -1)
         m.cuad(Q, "plaza_medallon", UV=UV)
     with m.en(0):
-        for a in np.linspace(0, 2 * np.pi, 56, endpoint=False):
+        for a in np.linspace(0, 2 * np.pi, 92, endpoint=False):
             b = bm + (rm - .03) * np.cos(a)
             bola(m, f, (rm - .03) * np.sin(a), b, cara(b) + .048, .012, .012, .012, "plaza_inox", "#e4e6e6", n=6, k=3)
     # ---- figura: el faldón cónico
     y0 = 2.15
     robe = [(y0, .66, .455, 0, 2.5), (y0 + .9, .585, .41, 0, 2.5), (y0 + 1.8, .515, .365, 0, 2.5), (y0 + 2.45, .465, .33, 0, 2.5)]
-    anillos(m, f, robe, "plaza_inox", "#e4e6e6", n=56, suave=50)
+    anillos(m, f, robe, "plaza_inox", "#e4e6e6", n=22, suave=9)        # chapas planas soldadas: cada paño coge la luz a su aire
 
     def borde(b, ang):
         k = np.interp(b, [r[0] for r in robe], [r[1] for r in robe])

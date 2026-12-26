@@ -1,0 +1,138 @@
+{
+ "suelo_cesped": {
+  "tipo": "opaco",
+  "color": "tex/suelo_cesped.png",
+  "color_vertice": true,
+  "lado_m": 2.0,
+  "media": [
+   0.1038,
+   0.1585,
+   0.0334
+  ],
+  "variacion": 0.2,
+  "rugosidad": 1.0
+ },
+ "suelo_tierra": {
+  "tipo": "opaco",
+  "color": "tex/suelo_tierra.png",
+  "color_vertice": true,
+  "lado_m": 2.5,
+  "media": [
+   0.1986,
+   0.1341,
+   0.051
+  ],
+  "variacion": 0.2,
+  "normal": "tex/suelo_tierra_n.png",
+  "rugosidad": "tex/suelo_tierra_r.png"
+ },
+ "suelo_senda": {
+  "tipo": "opaco",
+  "color": "tex/suelo_senda.png",
+  "color_vertice": true,
+  "lado_m": 2.5,
+  "media": [
+   0.5235,
+   0.482,
+   0.4074
+  ],
+  "variacion": 0.2,
+  "normal": "tex/suelo_senda_n.png",
+  "rugosidad": "tex/suelo_senda_r.png"
+ },
+ "suelo_hormigon": {
+  "tipo": "opaco",
+  "color": "tex/suelo_hormigon.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   0.2437,
+   0.2026,
+   0.1631
+  ],
+  "variacion": 0.2,
+  "normal": "tex/suelo_hormigon_n.png",
+  "rugosidad": "tex/suelo_hormigon_r.png"
+ },
+ "suelo_ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/suelo_ladrillo.png",
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "media": [
+   0.3135,
+   0.1097,
+   0.0716
+  ],
+  "variacion": 0.2,
+  "rugosidad": 0.85
+ },
+ "suelo_asfalto": {
+  "tipo": "opaco",
+  "color": "tex/suelo_asfalto.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   0.1387,
+   0.1358,
+   0.1272
+  ],
+  "variacion": 0.2,
+  "rugosidad": 0.92
+ },
+ "suelo_parterre": {
+  "tipo": "opaco",
+  "color": "tex/suelo_parterre.png",
+  "color_vertice": true,
+  "lado_m": 1.5,
+  "media": [
+   0.0924,
+   0.0545,
+   0.0191
+  ],
+  "variacion": 0.2,
+  "normal": "tex/suelo_parterre_n.png",
+  "rugosidad": "tex/suelo_parterre_r.png"
+ },
+ "suelo_granito": {
+  "tipo": "opaco",
+  "color": "tex/suelo_granito.png",
+  "color_vertice": true,
+  "lado_m": 1.5,
+  "media": [
+   0.377,
+   0.331,
+   0.3323
+  ],
+  "variacion": 0.2,
+  "normal": "tex/suelo_granito_n.png",
+  "rugosidad": "tex/suelo_granito_r.png"
+ },
+ "suelo_carril": {
+  "tipo": "opaco",
+  "color": "tex/suelo_carril.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.5701,
+   0.5154,
+   0.4197
+  ],
+  "variacion": 0.2,
+  "normal": "tex/suelo_carril_n.png",
+  "rugosidad": "tex/suelo_carril_r.png"
+ },
+ "suelo_tapiz": {
+  "tipo": "opaco",
+  "color": "tex/suelo_tapiz.png",
+  "color_vertice": true,
+  "lado_m": 1.1,
+  "media": [
+   0.084,
+   0.1337,
+   0.0275
+  ],
+  "variacion": 0.2,
+  "rugosidad": 1.0
+ }
+}

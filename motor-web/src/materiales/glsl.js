@@ -6,6 +6,10 @@ uniform float tiempo, limite;
 out vec3 vP, vN;
 out vec2 vUv;
 out vec4 vCol;
+#ifdef PINTURA
+in vec3 aPintura;       // raíz del color de la chapa: cada coche, el suyo (chapa.js)
+flat out vec3 vPintura;
+#endif
 #ifdef LUZ_VERTICE
 out vec4 vLuz;          // irradiancia
 #endif
@@ -17,6 +21,9 @@ void main() {
   vec4 w = m * vec4(position, 1.0);
   vec3 n = mat3(m) * normal;
   vCol = vec4(1.0);
+  #ifdef PINTURA
+    vPintura = aPintura;
+  #endif
   #if defined(USE_COLOR_ALPHA)
     vCol = color;
   #elif defined(USE_COLOR)

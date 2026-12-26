@@ -1,19 +1,19 @@
 {
- "disco_mb": 256,
- "gpu_texturas_mb": 198.5,
- "gpu_mallas_mb": 99.8,
- "texturas": 158,
- "lotes": 159,
- "mallas_repetidas": 82,
- "instancias": 19783,
+ "disco_mb": 259.3,
+ "gpu_texturas_mb": 198.2,
+ "gpu_mallas_mb": 108.2,
+ "texturas": 155,
+ "lotes": 248,
+ "mallas_repetidas": 74,
+ "instancias": 26757,
  "triangulos_colocados_por_nivel": [
-  184755440,
-  42398997,
-  562604
+  256832104,
+  59183621,
+  878393
  ],
  "colision": {
-  "casillas_con_piso": 6474518,
-  "m2": 2330826
+  "casillas_con_piso": 6364797,
+  "m2": 2291327
  },
  "alturas_huecos_rellenados": 655405,
  "psnr_color_min": 38.53,
@@ -22,6 +22,9 @@
   "arboles/tex/arboles_n.png": 43.96,
   "arboles/tex/lejos.png": 41.15,
   "arboles/tex/lejos_n.png": 43.1,
+  "comun/tex/c_pintura.png": 63,
+  "comun/tex/c_pintura_n.png": 49.93,
+  "comun/tex/c_pintura_r.png": 58.25,
   "gente/tex/gente_a2.png": 48.74,
   "gente/tex/gente_a2_n.png": 49.86,
   "gente/tex/gente_pelo.png": 41.27,
@@ -32,9 +35,7 @@
   "comun/tex/c_hierro.png": 48.97,
   "comun/tex/c_hierro_n.png": 45.8,
   "comun/tex/c_hierro_r.png": 46.85,
-  "comun/tex/c_pintura.png": 63,
-  "comun/tex/c_pintura_n.png": 49.93,
-  "comun/tex/c_pintura_r.png": 58.25,
+  "vehiculos/tex/chapa.png": 108.13,
   "vehiculos/tex/placas.png": 55.98,
   "comun/tex/c_piedra.png": 55.02,
   "comun/tex/c_piedra_n.png": 49.33,
@@ -43,6 +44,15 @@
   "comun/tex/c_madera_n.png": 54.66,
   "comun/tex/c_madera_r.png": 50.7,
   "zoo/tex/cebra.png": 44.21,
+  "entorno/tex/azotea.png": 52.94,
+  "entorno/tex/azotea_n.png": 48.45,
+  "entorno/tex/azotea_r.png": 108.13,
+  "entorno/tex/bloque.png": 58.7,
+  "entorno/tex/bloque_n.png": 55.6,
+  "entorno/tex/bloque_r.png": 108.13,
+  "entorno/tex/hormigon.png": 61.98,
+  "entorno/tex/hormigon_n.png": 48.43,
+  "entorno/tex/hormigon_r.png": 108.13,
   "comun/tex/c_estuco_viejo.png": 53.36,
   "comun/tex/c_estuco_viejo_n.png": 39.17,
   "comun/tex/c_estuco_viejo_r.png": 63.3,
@@ -66,19 +76,29 @@
   "suelo/tex/tierra_a_n.png": 42.7,
   "suelo/tex/tierra_a_r.png": 47.01,
   "suelo/tex/tierra_b.png": 48.83,
+  "entorno/tex/casa.png": 59.37,
+  "entorno/tex/casa_n.png": 56.24,
+  "entorno/tex/casa_r.png": 108.13,
+  "entorno/tex/teja.png": 51.79,
+  "entorno/tex/teja_n.png": 47.53,
+  "entorno/tex/teja_r.png": 108.13,
   "comun/tex/c_hormigon.png": 56.53,
   "comun/tex/c_hormigon_n.png": 47.39,
   "comun/tex/c_hormigon_r.png": 54.83,
+  "comun/tex/c_madera_tabla.png": 52.43,
+  "comun/tex/c_madera_tabla_n.png": 41.93,
+  "comun/tex/c_madera_tabla_r.png": 48.82,
   "comun/tex/c_bronce.png": 46.21,
   "comun/tex/c_bronce_n.png": 47.81,
   "comun/tex/c_bronce_r.png": 46.8,
+  "suelo/tex/pradera_a.png": 38.53,
+  "suelo/tex/pradera_a_n.png": 35.81,
+  "suelo/tex/pradera_a_r.png": 43.4,
+  "suelo/tex/pradera_b.png": 42.97,
   "comun/tex/c_acero.png": 62.24,
   "comun/tex/c_acero_n.png": 60.77,
   "comun/tex/c_acero_r.png": 47.02,
   "tren/tex/balasto.png": 50.13,
-  "comun/tex/c_madera_tabla.png": 52.43,
-  "comun/tex/c_madera_tabla_n.png": 41.93,
-  "comun/tex/c_madera_tabla_r.png": 48.82,
   "comun/tex/c_cubierta_clara.png": 53.57,
   "comun/tex/c_cubierta_clara_n.png": 52.06,
   "comun/tex/c_cubierta_clara_r.png": 62.03,
@@ -93,15 +113,6 @@
   "gente/tex/perro_canela_0.png": 52.72,
   "gente/tex/perro_negro_0.png": 53.19,
   "gente/tex/perro_negro_1.png": 108.13,
-  "entorno/tex/azotea.png": 52.94,
-  "entorno/tex/azotea_n.png": 48.45,
-  "entorno/tex/azotea_r.png": 108.13,
-  "entorno/tex/bloque.png": 58.7,
-  "entorno/tex/bloque_n.png": 55.6,
-  "entorno/tex/bloque_r.png": 108.13,
-  "entorno/tex/hormigon.png": 61.98,
-  "entorno/tex/hormigon_n.png": 48.43,
-  "entorno/tex/hormigon_r.png": 108.13,
   "entorno/tex/oficina.png": 56.78,
   "entorno/tex/oficina_n.png": 56.88,
   "entorno/tex/oficina_r.png": 108.13,
@@ -111,20 +122,9 @@
   "comun/tex/c_estuco.png": 57.27,
   "comun/tex/c_estuco_n.png": 46.64,
   "comun/tex/c_estuco_r.png": 63.27,
-  "suelo/tex/pradera_a.png": 38.53,
-  "suelo/tex/pradera_a_n.png": 35.81,
-  "suelo/tex/pradera_a_r.png": 43.4,
-  "suelo/tex/pradera_b.png": 42.97,
-  "entorno/tex/casa.png": 59.37,
-  "entorno/tex/casa_n.png": 56.24,
-  "entorno/tex/casa_r.png": 108.13,
-  "entorno/tex/teja.png": 51.79,
-  "entorno/tex/teja_n.png": 47.53,
-  "entorno/tex/teja_r.png": 108.13,
   "mobiliario/tex/rotulos.png": 52.98,
   "comun/tex/c_granito.png": 42.59,
   "comun/tex/c_granito_n.png": 94.53,
-  "comun/tex/c_granito_r.png": 54.83,
   "monumentos/tex/hermann.png": 52.9,
   "entorno/tex/metodista.png": 54.54,
   "entorno/tex/metodista_n.png": 57.3,
@@ -132,7 +132,6 @@
   "lago/tex/placa.png": 53.05,
   "comun/tex/c_granito_claro.png": 46.36,
   "comun/tex/c_granito_claro_n.png": 93.02,
-  "comun/tex/c_granito_claro_r.png": 54.56,
   "monumentos/tex/nombre_houston.png": 52.86,
   "monumentos/tex/nombre_sam.png": 52.84,
   "comun/tex/c_prefabricado.png": 61.94,
@@ -152,8 +151,6 @@
   "comun/tex/c_cubierta.png": 46.52,
   "comun/tex/c_cubierta_n.png": 35.26,
   "comun/tex/c_cubierta_r.png": 50.63,
-  "tren/tex/torsion.png": 52.9,
-  "tren/tex/torsion_n.png": 38.73,
   "entorno/tex/club.png": 62.18,
   "entorno/tex/club_n.png": 56.56,
   "entorno/tex/club_r.png": 108.13,
@@ -180,78 +177,78 @@
  "vistas": [
   {
    "vista": "salida",
-   "triangulos": 665096,
-   "llamadas": 286
+   "triangulos": 753376,
+   "llamadas": 295
   },
   {
    "vista": "lago_oeste",
-   "triangulos": 788256,
-   "llamadas": 357
+   "triangulos": 937103,
+   "llamadas": 353
   },
   {
    "vista": "puente_tren",
-   "triangulos": 550248,
-   "llamadas": 193
+   "triangulos": 682868,
+   "llamadas": 210
   },
   {
    "vista": "estanque",
-   "triangulos": 646284,
-   "llamadas": 220
+   "triangulos": 767471,
+   "llamadas": 233
   },
   {
    "vista": "sam_houston",
-   "triangulos": 329917,
-   "llamadas": 127
+   "triangulos": 329304,
+   "llamadas": 133
   },
   {
    "vista": "teatro",
-   "triangulos": 434282,
-   "llamadas": 313
+   "triangulos": 531674,
+   "llamadas": 330
   },
   {
    "vista": "museo",
-   "triangulos": 452822,
-   "llamadas": 192
+   "triangulos": 538392,
+   "llamadas": 185
   },
   {
    "vista": "zoo",
-   "triangulos": 702735,
-   "llamadas": 294
+   "triangulos": 885162,
+   "llamadas": 318
   },
   {
    "vista": "golf",
-   "triangulos": 267733,
-   "llamadas": 165
+   "triangulos": 365779,
+   "llamadas": 169
   },
   {
    "vista": "tren_estacion",
-   "triangulos": 734936,
-   "llamadas": 320
+   "triangulos": 884027,
+   "llamadas": 327
   },
   {
    "vista": "bayou",
-   "triangulos": 151181,
-   "llamadas": 136
+   "triangulos": 232104,
+   "llamadas": 132
   },
   {
    "vista": "cenital_lago",
-   "triangulos": 364808,
-   "llamadas": 203
+   "triangulos": 409770,
+   "llamadas": 175
   },
   {
    "vista": "cenital_norte",
-   "triangulos": 146946,
-   "llamadas": 215
+   "triangulos": 169845,
+   "llamadas": 196
   },
   {
    "vista": "cenital_golf",
-   "triangulos": 207153,
-   "llamadas": 251
+   "triangulos": 239587,
+   "llamadas": 244
   },
   {
    "vista": "cenital_zoo",
-   "triangulos": 189857,
-   "llamadas": 219
+   "triangulos": 220431,
+   "llamadas": 229
   }
  ],
  "avisos": []

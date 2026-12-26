@@ -1,0 +1,26 @@
+{
+ "edificios_mantillo": {
+  "tipo": "opaco",
+  "color": "tex/edificios_mantillo.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   0.294,
+   0.103,
+   0.0454
+  ],
+  "rugosidad": 1.0
+ },
+ "edificios_espiga": {
+  "tipo": "opaco",
+  "color": "tex/edificios_espiga.png",
+  "color_vertice": true,
+  "lado_m": 1.6,
+  "media": [
+   0.2437,
+   0.0878,
+   0.0656
+  ],
+  "rugosidad": 0.85
+ }
+}

@@ -349,6 +349,16 @@ def bajo(pz):
                     if np.linalg.norm(np.cross(tri[1] - tri[0], tri[2] - tri[0])) > 1e-4:
                         m.tri([tri], "c_granito_claro", "#d7d3ca")
     m.prisma(rect(s0, s1, t0, t1), Z - .1, Z, "c_granito_claro", "#8f8c87")
+    # el damero solo se pinta de cerca: de lejos la azotea tiene que seguir siendo clara, casi blanca (aéreas de 1956 a 1984 y cenital de 1987, z5-010)
+    with m.en(1, 2):
+        ss, tt = np.linspace(s0, s1, 10), np.linspace(t0, t1, 18)          # en retícula: con dos triángulos, la sombra de las esquinas teñía toda la azotea
+        m.tri([[W(a, b, Z + .02) for a, b in q] for a0, a1 in zip(ss, ss[1:]) for b0, b1 in zip(tt, tt[1:])
+               for q in (((a0, b0), (a1, b0), (a1, b1)), ((a0, b0), (a1, b1), (a0, b1)))], "c_granito_claro", "#e4dfd2")
+    # las jardineras cuadradas sueltas que se ven sobre la azotea en las cenitales
+    for cs, ct in ((662.0, -21.0), (660.5, -37.5)):
+        m.prisma(rect(cs - .8, cs + .8, ct - .8, ct + .8), Z, Z + .55, "c_hormigon", "#a29d92")
+        with m.en(0, 1):
+            m.torno(W(cs, ct, Z + .5), [(.55, 0), (.7, .35), (.45, .75), (0, .9)], "c_estuco", "#3d5230", n=9)
     # el cuerpo alto bajo la tercera sombrilla (láser: 36,5)
     sx, st = [float(v) for v in geo.a_calle(365.98, 39.31)]
     for f, L in caras(sx - 3.0, sx + 3.0, st - 2.8, st + 2.8).values():

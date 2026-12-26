@@ -1,0 +1,696 @@
+{
+ "nombre": "Hermann Park, hoy",
+ "desvio": 0.0,
+ "centro": [
+  120.0,
+  -560.0,
+  12.0
+ ],
+ "radios": {
+  "detalle": 3000,
+  "medio": 4000
+ },
+ "sol": {
+  "azimut": 233.7,
+  "altura": 32.9,
+  "azimut_cuadricula": 233.7,
+  "momento_utc": "1981-10-17T21:00:00Z"
+ },
+ "inicio": [
+  2,
+  -520,
+  11.72
+ ],
+ "limite": [
+  [
+   -470,
+   -1620
+  ],
+  [
+   980,
+   -1620
+  ],
+  [
+   980,
+   390
+  ],
+  [
+   -470,
+   390
+  ]
+ ],
+ "vistas": [
+  {
+   "nombre": "salida",
+   "titulo": "El lago McGovern desde la orilla sur",
+   "pos": [
+    2,
+    -520,
+    13.37
+   ],
+   "mira": [
+    0,
+    -430,
+    10.9
+   ],
+   "fov": 46.7,
+   "fov_h": 75
+  },
+  {
+   "nombre": "isla",
+   "titulo": "La isla de las aves",
+   "pos": [
+    -40,
+    -492,
+    13.38
+   ],
+   "mira": [
+    -110,
+    -480,
+    15.5
+   ],
+   "fov": 43.0,
+   "fov_h": 70
+  },
+  {
+   "nombre": "puentes",
+   "titulo": "Los puentes de la laguna",
+   "pos": [
+    -60,
+    -400,
+    13.43
+   ],
+   "mira": [
+    -82,
+    -386,
+    11.1
+   ],
+   "fov": 43.0,
+   "fov_h": 70
+  },
+  {
+   "nombre": "obelisco",
+   "titulo": "La plaza del obelisco y el estanque",
+   "pos": [
+    3,
+    -352,
+    13.79
+   ],
+   "mira": [
+    3,
+    -200,
+    12.85
+   ],
+   "fov": 43.0,
+   "fov_h": 70
+  },
+  {
+   "nombre": "sam_houston",
+   "titulo": "Sam Houston desde el césped",
+   "pos": [
+    2,
+    -40,
+    14.09
+   ],
+   "mira": [
+    1,
+    -3,
+    21.46
+   ],
+   "fov": 37.3,
+   "fov_h": 62
+  },
+  {
+   "nombre": "teatro",
+   "titulo": "Miller Outdoor Theatre desde la colina",
+   "pos": [
+    150,
+    -190,
+    19.41
+   ],
+   "mira": [
+    212,
+    -262,
+    16.75
+   ],
+   "fov": 43.0,
+   "fov_h": 70
+  },
+  {
+   "nombre": "jardines",
+   "titulo": "Los jardines del centenario",
+   "pos": [
+    355,
+    -60,
+    14.18
+   ],
+   "mira": [
+    291,
+    -3,
+    24.77
+   ],
+   "fov": 43.0,
+   "fov_h": 70
+  },
+  {
+   "nombre": "mirador",
+   "titulo": "Desde lo alto del montículo",
+   "pos": [
+    291,
+    -3,
+    21.42
+   ],
+   "mira": [
+    380,
+    -80,
+    12.56
+   ],
+   "fov": 46.7,
+   "fov_h": 75
+  },
+  {
+   "nombre": "museo",
+   "titulo": "Museo de Ciencias Naturales",
+   "pos": [
+    168,
+    -48,
+    14.9
+   ],
+   "mira": [
+    110,
+    25,
+    19.66
+   ],
+   "fov": 49.0,
+   "fov_h": 78
+  },
+  {
+   "nombre": "estacion",
+   "titulo": "Kinder Station",
+   "pos": [
+    118,
+    -524,
+    13.46
+   ],
+   "mira": [
+    141,
+    -525,
+    14.12
+   ],
+   "fov": 44.5,
+   "fov_h": 72
+  },
+  {
+   "nombre": "golf",
+   "titulo": "El campo de golf",
+   "pos": [
+    455,
+    -540,
+    13.23
+   ],
+   "mira": [
+    640,
+    -470,
+    15.64
+   ],
+   "fov": 43.0,
+   "fov_h": 70
+  },
+  {
+   "nombre": "bayou",
+   "titulo": "Brays Bayou",
+   "pos": [
+    330,
+    -1505,
+    12.51
+   ],
+   "mira": [
+    250,
+    -1545,
+    -1.04
+   ],
+   "fov": 46.7,
+   "fov_h": 75
+  },
+  {
+   "nombre": "cenital_lago",
+   "titulo": "El lago a vista de pájaro",
+   "pos": [
+    5,
+    -462,
+    269.9
+   ],
+   "mira": [
+    5,
+    -460,
+    9.9
+   ],
+   "fov": 37.3,
+   "fov_h": 62
+  },
+  {
+   "nombre": "cenital_norte",
+   "titulo": "El norte del parque a vista de pájaro",
+   "pos": [
+    90,
+    -122,
+    432.23
+   ],
+   "mira": [
+    90,
+    -120,
+    12.21
+   ],
+   "fov": 37.3,
+   "fov_h": 62
+  }
+ ],
+ "recorridos": [],
+ "solidos": [],
+ "surtidores": [
+  {
+   "id": "mecom_cupula_centro",
+   "p": [
+    2.6,
+    270.3,
+    14.55
+   ],
+   "alto": 1.9,
+   "caida": 0.35,
+   "radio": 3.4,
+   "bocas": 24,
+   "abre": 4.1,
+   "viento": 202,
+   "deriva": 0.2,
+   "gotas": 7920,
+   "grosor": 0.12
+  },
+  {
+   "id": "mecom_centro",
+   "p": [
+    2.6,
+    270.3,
+    15.17
+   ],
+   "alto": 7.4,
+   "caida": 0.9,
+   "viento": 202,
+   "deriva": 1.2,
+   "gotas": 2200,
+   "grosor": 0.13
+  },
+  {
+   "id": "mecom_cupula_norte",
+   "p": [
+    14.0,
+    286.73,
+    14.55
+   ],
+   "alto": 1.5,
+   "caida": 0.35,
+   "radio": 1.9,
+   "bocas": 14,
+   "abre": 3.0,
+   "viento": 202,
+   "deriva": 0.2,
+   "gotas": 4620,
+   "grosor": 0.12
+  },
+  {
+   "id": "mecom_norte",
+   "p": [
+    14.0,
+    286.73,
+    15.17
+   ],
+   "alto": 4.4,
+   "caida": 0.9,
+   "viento": 202,
+   "deriva": 1.2,
+   "gotas": 1300,
+   "grosor": 0.13
+  },
+  {
+   "id": "mecom_cupula_sur",
+   "p": [
+    -8.8,
+    253.87,
+    14.55
+   ],
+   "alto": 1.5,
+   "caida": 0.35,
+   "radio": 1.9,
+   "bocas": 14,
+   "abre": 3.0,
+   "viento": 202,
+   "deriva": 0.2,
+   "gotas": 4620,
+   "grosor": 0.12
+  },
+  {
+   "id": "mecom_sur",
+   "p": [
+    -8.8,
+    253.87,
+    15.17
+   ],
+   "alto": 4.4,
+   "caida": 0.9,
+   "viento": 202,
+   "deriva": 1.2,
+   "gotas": 1300,
+   "grosor": 0.13
+  },
+  {
+   "id": "lago",
+   "p": [
+    21.7,
+    -458.0,
+    11.6
+   ],
+   "alto": 6.0,
+   "caida": 0.32,
+   "viento": 202,
+   "deriva": 3.0,
+   "gotas": 5000,
+   "grosor": 0.13,
+   "lago": 3.0
+  },
+  {
+   "id": "lago_0",
+   "p": [
+    -74,
+    -441,
+    11.5
+   ],
+   "alto": 1.1,
+   "caida": 0.5,
+   "viento": 202,
+   "deriva": 0.3,
+   "gotas": 900,
+   "grosor": 0.1
+  },
+  {
+   "id": "lago_1",
+   "p": [
+    -151,
+    -484,
+    11.5
+   ],
+   "alto": 1.1,
+   "caida": 0.5,
+   "viento": 202,
+   "deriva": 0.3,
+   "gotas": 900,
+   "grosor": 0.1
+  },
+  {
+   "id": "lago_2",
+   "p": [
+    -82,
+    -386,
+    11.5
+   ],
+   "alto": 1.1,
+   "caida": 0.5,
+   "viento": 202,
+   "deriva": 0.3,
+   "gotas": 900,
+   "grosor": 0.1
+  },
+  {
+   "id": "obelisco_0",
+   "p": [
+    -5,
+    -320,
+    12.22
+   ],
+   "alto": 1.2,
+   "caida": 0.5,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 800,
+   "grosor": 0.08
+  },
+  {
+   "id": "obelisco_1",
+   "p": [
+    12,
+    -320,
+    12.25
+   ],
+   "alto": 1.2,
+   "caida": 0.5,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 800,
+   "grosor": 0.08
+  },
+  {
+   "id": "obelisco_2",
+   "p": [
+    -5,
+    -337,
+    12.24
+   ],
+   "alto": 1.2,
+   "caida": 0.5,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 800,
+   "grosor": 0.08
+  },
+  {
+   "id": "obelisco_3",
+   "p": [
+    12,
+    -336,
+    12.28
+   ],
+   "alto": 1.2,
+   "caida": 0.5,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 800,
+   "grosor": 0.08
+  },
+  {
+   "id": "jardines_0",
+   "p": [
+    416,
+    -79,
+    10.59
+   ],
+   "alto": 1.4,
+   "caida": 0.4,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 700,
+   "grosor": 0.08
+  },
+  {
+   "id": "jardines_1",
+   "p": [
+    414,
+    -82,
+    10.59
+   ],
+   "alto": 1.4,
+   "caida": 0.4,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 700,
+   "grosor": 0.08
+  },
+  {
+   "id": "jardines_2",
+   "p": [
+    412,
+    -85,
+    10.59
+   ],
+   "alto": 1.4,
+   "caida": 0.4,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 700,
+   "grosor": 0.08
+  },
+  {
+   "id": "jardines_3",
+   "p": [
+    410,
+    -88,
+    10.59
+   ],
+   "alto": 1.4,
+   "caida": 0.4,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 700,
+   "grosor": 0.08
+  },
+  {
+   "id": "jardines_4",
+   "p": [
+    408,
+    -91,
+    10.59
+   ],
+   "alto": 1.4,
+   "caida": 0.4,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 700,
+   "grosor": 0.08
+  },
+  {
+   "id": "jardines_5",
+   "p": [
+    406,
+    -94,
+    10.59
+   ],
+   "alto": 1.4,
+   "caida": 0.4,
+   "viento": 202,
+   "deriva": 0.1,
+   "gotas": 700,
+   "grosor": 0.08
+  }
+ ],
+ "fechas": {
+  "aqui": "hoy",
+  "otra": "1981",
+  "ruta": "../"
+ },
+ "fabrica": {
+  "radios": {
+   "*": 99999
+  },
+  "fuera": [],
+  "niveles": {
+   "suelo/": [
+    110,
+    320
+   ],
+   "arboles/": [
+    24,
+    85
+   ]
+  },
+  "cortes": [
+   80,
+   240
+  ],
+  "celdas": [
+   360,
+   360,
+   360
+  ],
+  "radio_min": {
+   "90": 1.0,
+   "240": 5
+  },
+  "distancia_max": {
+   "arboles/mata": 90
+  },
+  "tope_objeto": 14000,
+  "alcance_por_radio": 260,
+  "colision": {
+   "paso": 0.6,
+   "capas": 2
+  },
+  "instanciar": [
+   "arboles/",
+   "zoo/",
+   "tren/",
+   "teatro/",
+   "vehiculos/",
+   "mobiliario/",
+   "gente/"
+  ],
+  "suelo": [
+   "suelo/suelo_verde",
+   "suelo/suelo_firme",
+   "puentes/puente_pasarela_00",
+   "puentes/puente_pasarela_01",
+   "puentes/puente_pasarela_02",
+   "puentes/puente_pasarela_03",
+   "puentes/puente_pasarela_04",
+   "puentes/puente_pasarela_05",
+   "puentes/puente_pasarela_06",
+   "puentes/puente_pasarela_07",
+   "puentes/puente_pasarela_08",
+   "puentes/puente_pasarela_09",
+   "puentes/puente_pasarela_10",
+   "puentes/puente_pasarela_11",
+   "puentes/puente_pasarela_12",
+   "puentes/puente_pasarela_13",
+   "puentes/puente_pasarela_14",
+   "puentes/puente_pasarela_15",
+   "puentes/puente_pasarela_16",
+   "puentes/puente_pasarela_17",
+   "puentes/puente_pasarela_18",
+   "puentes/puente_pasarela_19",
+   "puentes/puente_pasarela_20",
+   "puentes/puente_pasarela_21",
+   "puentes/pasarela"
+  ],
+  "alturas": {
+   "medio": 1200,
+   "paso": 2,
+   "mallas": [
+    "suelo/suelo_verde",
+    "suelo/suelo_firme",
+    "puentes/puente_pasarela_00",
+    "puentes/puente_pasarela_01",
+    "puentes/puente_pasarela_02",
+    "puentes/puente_pasarela_03",
+    "puentes/puente_pasarela_04",
+    "puentes/puente_pasarela_05",
+    "puentes/puente_pasarela_06",
+    "puentes/puente_pasarela_07",
+    "puentes/puente_pasarela_08",
+    "puentes/puente_pasarela_09",
+    "puentes/puente_pasarela_10",
+    "puentes/puente_pasarela_11",
+    "puentes/puente_pasarela_12",
+    "puentes/puente_pasarela_13",
+    "puentes/puente_pasarela_14",
+    "puentes/puente_pasarela_15",
+    "puentes/puente_pasarela_16",
+    "puentes/puente_pasarela_17",
+    "puentes/puente_pasarela_18",
+    "puentes/puente_pasarela_19",
+    "puentes/puente_pasarela_20",
+    "puentes/puente_pasarela_21",
+    "puentes/pasarela"
+   ]
+  },
+  "troncos": {
+   "mallas": [
+    "arboles/"
+   ],
+   "radio": 0.35,
+   "alto_min": 3
+  },
+  "vetos": [],
+  "rampas": [],
+  "recortes": [],
+  "matas": [
+   "mata_cerca_a",
+   "mata_cerca_b",
+   "mata_lejos_a",
+   "mata_lejos_b"
+  ],
+  "texel": {
+   "min": 0.0022,
+   "por_metro": 0.0016,
+   "lado_sin_uso": 256,
+   "normal_suelo": 0.6,
+   "rugosidad": 0.5
+  },
+  "rejillas_alfa": {}
+ }
+}

@@ -1,9 +1,9 @@
 {
- "disco_mb": 207.5,
- "gpu_texturas_mb": 302.5,
- "gpu_mallas_mb": 93.7,
- "texturas": 163,
- "lotes": 240,
+ "disco_mb": 198.8,
+ "gpu_texturas_mb": 312.4,
+ "gpu_mallas_mb": 91.4,
+ "texturas": 178,
+ "lotes": 259,
  "mallas_repetidas": 48,
  "instancias": 10928,
  "triangulos_colocados_por_nivel": [
@@ -57,48 +57,63 @@
   "vehiculos/tex/coche_diplomat.png": 46.41,
   "vehiculos/tex/coche_diplomat_n.png": 52.11,
   "vehiculos/tex/coche_diplomat_r.png": 46.15,
+  "vehiculos/tex/coche_diplomat_p.png": 108.13,
   "vehiculos/tex/coche_fairmont.png": 55.26,
   "vehiculos/tex/coche_fairmont_n.png": 49.98,
   "vehiculos/tex/coche_fairmont_r.png": 53.05,
+  "vehiculos/tex/coche_fairmont_p.png": 108.13,
   "vehiculos/tex/coche_cutlass.png": 55.04,
   "vehiculos/tex/coche_cutlass_n.png": 50.09,
   "vehiculos/tex/coche_cutlass_r.png": 50.39,
+  "vehiculos/tex/coche_cutlass_p.png": 108.13,
   "vehiculos/tex/coche_newyorker.png": 56.13,
   "vehiculos/tex/coche_newyorker_n.png": 49.98,
   "vehiculos/tex/coche_newyorker_r.png": 49.86,
+  "vehiculos/tex/coche_newyorker_p.png": 108.13,
   "vehiculos/tex/coche_matador.png": 52.71,
   "vehiculos/tex/coche_matador_n.png": 50.02,
   "vehiculos/tex/coche_matador_r.png": 47.42,
+  "vehiculos/tex/coche_matador_p.png": 108.13,
   "vehiculos/tex/coche_monaco.png": 48.9,
   "vehiculos/tex/coche_monaco_n.png": 47.37,
   "vehiculos/tex/coche_monaco_r.png": 42.94,
+  "vehiculos/tex/coche_monaco_p.png": 42.4,
   "vehiculos/tex/coche_corolla.png": 54.54,
   "vehiculos/tex/coche_corolla_n.png": 73.07,
   "vehiculos/tex/coche_corolla_r.png": 52.72,
+  "vehiculos/tex/coche_corolla_p.png": 108.13,
   "vehiculos/tex/coche_ranchera.png": 55.73,
   "vehiculos/tex/coche_ranchera_n.png": 49.87,
   "vehiculos/tex/coche_ranchera_r.png": 52.42,
+  "vehiculos/tex/coche_ranchera_p.png": 108.13,
   "vehiculos/tex/coche_madera.png": 50.94,
   "vehiculos/tex/coche_madera_n.png": 108.13,
   "vehiculos/tex/coche_madera_r.png": 108.13,
+  "vehiculos/tex/coche_madera_p.png": 108.13,
   "vehiculos/tex/coche_datsun.png": 49.55,
   "vehiculos/tex/coche_datsun_n.png": 52.4,
   "vehiculos/tex/coche_datsun_r.png": 73.16,
+  "vehiculos/tex/coche_datsun_p.png": 108.13,
   "vehiculos/tex/coche_escarabajo.png": 66.76,
   "vehiculos/tex/coche_escarabajo_n.png": 108.13,
   "vehiculos/tex/coche_escarabajo_r.png": 108.13,
+  "vehiculos/tex/coche_escarabajo_p.png": 108.13,
   "vehiculos/tex/coche_elcamino.png": 84.25,
   "vehiculos/tex/coche_elcamino_n.png": 108.13,
   "vehiculos/tex/coche_elcamino_r.png": 108.13,
+  "vehiculos/tex/coche_elcamino_p.png": 108.13,
   "vehiculos/tex/furgon_volkswagen.png": 44.75,
   "vehiculos/tex/furgon_volkswagen_n.png": 49.13,
   "vehiculos/tex/furgon_volkswagen_r.png": 49.52,
+  "vehiculos/tex/furgon_volkswagen_p.png": 43.42,
   "vehiculos/tex/furgon_chevy.png": 44.11,
   "vehiculos/tex/furgon_chevy_n.png": 53.61,
   "vehiculos/tex/furgon_chevy_r.png": 46.43,
+  "vehiculos/tex/furgon_chevy_p.png": 108.13,
   "vehiculos/tex/camioneta_gmc.png": 41.28,
   "vehiculos/tex/camioneta_gmc_n.png": 46.73,
   "vehiculos/tex/camioneta_gmc_r.png": 43.83,
+  "vehiculos/tex/camioneta_gmc_p.png": 35.72,
   "entorno/tex/../../suelo/tex/asf_a.png": 56.52,
   "entorno/tex/../../suelo/tex/asf_a_n.png": 66.37,
   "entorno/tex/../../suelo/tex/asf_a_r.png": 70.64,
@@ -147,10 +162,10 @@
   "suelo/tex/hor_a_n.png": 45.54,
   "suelo/tex/hor_a_r.png": 65.83,
   "suelo/tex/hor_b.png": 52.82,
-  "suelo/tex/cesped_a_web.png": 48.66,
-  "suelo/tex/cesped_a_web_n.png": 36.72,
-  "suelo/tex/cesped_a_web_r.png": 54.81,
-  "suelo/tex/cesped_b_web.png": 44.03,
+  "suelo/tex/ces_a.png": 40.18,
+  "suelo/tex/ces_a_n.png": 38.17,
+  "suelo/tex/ces_a_r.png": 46.19,
+  "suelo/tex/ces_b.png": 41.19,
   "suelo/tex/tie_a.png": 50.04,
   "suelo/tex/tie_a_n.png": 48.76,
   "suelo/tex/tie_a_r.png": 65.83,
@@ -185,43 +200,43 @@
  "vistas": [
   {
    "vista": "parque",
-   "triangulos": 1366308,
-   "llamadas": 424
+   "triangulos": 1362400,
+   "llamadas": 416
   },
   {
    "vista": "canon",
-   "triangulos": 1438805,
-   "llamadas": 342
+   "triangulos": 1437745,
+   "llamadas": 339
   },
   {
    "vista": "obelisco",
-   "triangulos": 1783766,
-   "llamadas": 411
+   "triangulos": 1781524,
+   "llamadas": 405
   },
   {
    "vista": "puente",
-   "triangulos": 1091055,
-   "llamadas": 379
+   "triangulos": 1087371,
+   "llamadas": 372
   },
   {
    "vista": "bahia",
-   "triangulos": 1048417,
-   "llamadas": 348
+   "triangulos": 1044855,
+   "llamadas": 341
   },
   {
    "vista": "casas",
-   "triangulos": 2348768,
-   "llamadas": 415
+   "triangulos": 2345966,
+   "llamadas": 408
   },
   {
    "vista": "prado",
-   "triangulos": 1163562,
-   "llamadas": 387
+   "triangulos": 1159878,
+   "llamadas": 380
   },
   {
    "vista": "alto",
-   "triangulos": 2004422,
-   "llamadas": 425
+   "triangulos": 2001760,
+   "llamadas": 419
   }
  ],
  "avisos": []

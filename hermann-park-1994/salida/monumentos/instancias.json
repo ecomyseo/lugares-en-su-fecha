@@ -142,6 +142,17 @@
     0.25,
     0.08
    ]
+  },
+  "pabellon_taipei_techo": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
   }
  },
  "instancias": {
@@ -254,6 +265,15 @@
    ]
   ],
   "monumento_hermann": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "pabellon_taipei_techo": [
    [
     0.0,
     0.0,

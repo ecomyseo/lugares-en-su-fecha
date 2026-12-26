@@ -35,9 +35,9 @@ def vista(nombre, titulo, ojo, mira, fov_h=70):
 
 
 VISTAS = [
-    vista('salida', 'El lago McGovern desde la orilla sur', (10, -551.5, 1.65), (0, -430, 1.0), 75),
-    vista('lago_oeste', 'El lago desde la orilla oeste', (-103, -470, 1.65), (30, -450, 1.0), 70),
-    vista('puente_tren', 'El puente del tren miniatura', (-56, -418, 1.65), (-84, -385, 1.2), 62),
+    vista('salida', 'El lago McGovern desde la orilla sur', (10, -544.3, 1.65), (0, -430, 1.0), 75),
+    vista('lago_oeste', 'El lago desde el muelle del oeste', (-101, -470, 1.65), (30, -450, 1.0), 70),
+    vista('puente_tren', 'El puente del tren y el de peatones', (-52, -418, 1.65), (-84, -395, 1.2), 62),
     vista('estanque', 'El estanque largo hacia Sam Houston', (4, -290, 1.65), (2, -3, 8), 60),
     vista('sam_houston', 'Sam Houston desde el césped', (2, -40, 1.65), (1, -3, 7), 62),
     vista('teatro', 'Miller Outdoor Theatre desde la colina', (150, -190, 1.65), (212, -262, 4), 70),
@@ -66,14 +66,14 @@ def zona():
         'nombre': 'Hermann Park, 1981', 'desvio': 0.0, 'centro': [CX, CY, CZ],
         'radios': {'detalle': 3000, 'medio': 4000},
         'sol': {'azimut': AZ, 'altura': ALT, 'azimut_cuadricula': AZ, 'momento_utc': '1981-10-17T21:00:00Z'},
-        'inicio': [10, -551.5, round(cota(10, -551.5), 2)],     # paseo sur del lago de 1981
+        'inicio': [10, -544.3, round(cota(10, -544.3), 2)],     # muelles del sur
         'limite': [[-470, -1620], [980, -1620], [980, 390], [-470, 390]],
         'vistas': VISTAS, 'recorridos': [], 'solidos': [],
         'surtidores': leer('datos/surtidores.json')['surtidores'],
         'anillos': anillos(),
-        'hoy': {'fichero': 'lago_hoy.json', 'nombre': 'el lago de hoy'},          # tecla O (tools/lago_hoy.py)
+        'fechas': {'aqui': '1981', 'otra': 'hoy', 'ruta': 'hoy/'},                # tecla O: pasa a hermann-park-hoy, servido en web/hoy (motor-web/src/mandos/fecha.js)
         # tecla N: noche de invierno con el cielo exacto (motor-web/src/mandos/sirio.js). Sin hoja, los que salen pelados en la aérea de enero (especies.json)
-        'sirio': {'lat': 29.7215907, 'lon': -95.3909695, 'utc': -6, 'pos': [26, -547], 'desde': '1981-12-01', 'hasta': '1982-03-20', 'dia': '1982-01-15',
+        'sirio': {'lat': 29.7215907, 'lon': -95.3909695, 'utc': -6, 'pos': [10, -544.3], 'desde': '1981-12-01', 'hasta': '1982-03-20', 'dia': '1982-01-15',
                   'dias': ['1981-12-01', '1981-12-21', '1982-01-01', '1982-01-15', '1982-02-01', '1982-02-14', '1982-03-01', '1982-03-20'],
                   'estrellas': 'estrellas.json', 'lejosPelado': 'lejos_pelado.png', 'sinHoja': '^(olmo|pacana|nigra|sicomoro|ambar)', 'sinHojaDesde': {'^calvo': '1982-01-01'},   # el ciprés calvo guarda la hoja, ya óxido, hasta fin de año
                    'sinGente': '^gente'},
@@ -81,7 +81,7 @@ def zona():
             'radios': {'*': 99999}, 'fuera': [],
             'niveles': {'suelo/': [110, 320], 'arboles/': [24, 85]}, 'cortes': [80, 240], 'celdas': [360, 360, 360],
             'radio_min': {'90': 1.0, '240': 5}, 'distancia_max': {'arboles/mata': 90}, 'tope_objeto': 14000, 'alcance_por_radio': 260,
-            'colision': {'paso': .6, 'capas': 2}, 'instanciar': ['arboles/', 'zoo/', 'tren/', 'teatro/', 'vehiculos/', 'mobiliario/', 'gente/'],
+            'colision': {'paso': .6, 'capas': 2}, 'instanciar': ['arboles/', 'zoo/', 'tren/', 'teatro/', 'vehiculos/', 'mobiliario/', 'gente/', 'aves/'],
             'suelo': andar, 'alturas': {'medio': 1200, 'paso': 2, 'mallas': andar},
             'troncos': {'mallas': ['arboles/'], 'radio': .35, 'alto_min': 3},
             'vetos': [], 'rampas': [], 'recortes': [], 'matas': ['mata_cerca_a', 'mata_cerca_b', 'mata_lejos_a', 'mata_lejos_b'],
@@ -189,7 +189,7 @@ def pagina():
     assert t.count(corte) == 1, 'ha cambiado la página de San Francisco'
     t = t.replace(corte, "\tconst sirio = zona.sirio ? await (await import('/src/mandos/sirio.js')).ponerSirio(motor, mandos, zona) : null;\n"
                          "\tif (zona.anillos) (await import('/src/mandos/anillos.js')).ponerAnillos(motor, mandos, zona.anillos);\n"
-                         "\tif (zona.hoy) (await import('/src/mandos/lago_hoy.js')).ponerHoy(motor, mandos, zona.hoy);\n" + corte)
+                         "\tif (zona.fechas) (await import('/src/mandos/fecha.js')).ponerFechas(motor, mandos, zona.fechas);\n" + corte)
     t = t.replace('{motor, mandos, ver', '{motor, mandos, sirio, ver')
     shutil.copy(R / 'datos/estrellas.json', WEB / 'estrellas.json')
     (WEB / 'index.html').write_text(t, encoding='utf-8')
@@ -205,8 +205,6 @@ if __name__ == '__main__':
     (WEB / 'zona.json').write_text(json.dumps(z, ensure_ascii=False, indent=1), encoding='utf-8')
     (WEB / 'luz_zona.json').write_text(json.dumps(luz(piezas), ensure_ascii=False, indent=1), encoding='utf-8')
     mandos()
-    import lago_hoy
-    lago_hoy.main()
     import lugares
     lugares.main()                                       # el plano con sus lugares (tecla M)
     print('piezas', piezas, '| restos de la página de origen:', pagina(), '| por donde se anda:', len(z['fabrica']['suelo']))

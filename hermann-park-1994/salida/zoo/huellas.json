@@ -18,7 +18,7 @@
     -623.9
    ]
   ],
-  "cota_base": 11.1,
+  "cota_base": 10.8,
   "alto_m": 2.9,
   "nota": "Caseta de cobro supuesta"
  },
@@ -41,7 +41,7 @@
     -617.4
    ]
   ],
-  "cota_base": 11.1,
+  "cota_base": 10.8,
   "alto_m": 2.9,
   "nota": "Caseta de cobro supuesta"
  },
@@ -128,7 +128,7 @@
     -635.9
    ]
   ],
-  "cota_base": 10.9,
+  "cota_base": 10.6,
   "alto_m": 7.9,
   "nota": "Casa con la aérea"
  },
@@ -231,7 +231,7 @@
     -589.6
    ]
   ],
-  "cota_base": 11.17,
+  "cota_base": 10.87,
   "alto_m": 9.6,
   "nota": "Centro movido 1,6 m al este respecto al inventario; diámetro 35 m según la aérea"
  },
@@ -254,7 +254,7 @@
     -682.0
    ]
   ],
-  "cota_base": 10.33,
+  "cota_base": 10.03,
   "alto_m": 0.55,
   "nota": "Vaso calcado del de la ortofoto de 1983; la marina de 1989 no existía"
  },
@@ -277,7 +277,7 @@
     -734.0
    ]
   ],
-  "cota_base": 11.47,
+  "cota_base": 11.17,
   "alto_m": 7.6,
   "nota": "Tres cuerpos según la cubierta de la aérea"
  },
@@ -308,7 +308,7 @@
     -781.3
    ]
   ],
-  "cota_base": 11.13,
+  "cota_base": 10.83,
   "alto_m": 4.8,
   "nota": "Como el inventario"
  },
@@ -339,7 +339,7 @@
     -678.0
    ]
   ],
-  "cota_base": 11.05,
+  "cota_base": 10.75,
   "alto_m": 5.2,
   "nota": "La cubierta de la aérea es un rectángulo de unos 40 x 49 m, algo al este de la huella del inventario"
  },
@@ -362,7 +362,7 @@
     -730.5
    ]
   ],
-  "cota_base": 11.14,
+  "cota_base": 10.84,
   "alto_m": 3.6,
   "nota": "Cubierta blanca de la aérea"
  },
@@ -385,7 +385,7 @@
     -742.9
    ]
   ],
-  "cota_base": 11.11,
+  "cota_base": 10.81,
   "alto_m": 2.8,
   "nota": "Cubierta blanca de la aérea"
  },
@@ -408,7 +408,7 @@
     -661.0
    ]
   ],
-  "cota_base": 11.33,
+  "cota_base": 11.03,
   "alto_m": 3.4,
   "nota": "Cubierta blanca de la aérea"
  },
@@ -431,7 +431,7 @@
     -657.3
    ]
   ],
-  "cota_base": 10.71,
+  "cota_base": 10.41,
   "alto_m": 3.6,
   "nota": "Cubierta blanca de la aérea"
  },
@@ -534,7 +534,7 @@
     -889.6
    ]
   ],
-  "cota_base": 11.04,
+  "cota_base": 10.74,
   "alto_m": 3.9,
   "nota": "Anillo de 44 m con patio de 18 m"
  },
@@ -605,30 +605,30 @@
     -937.4
    ]
   ],
-  "cota_base": 10.71,
+  "cota_base": 10.41,
   "alto_m": 6.4,
   "nota": "Casa con la aérea"
  },
  "felinos_casa": {
   "poligono_local": [
    [
-    -14.0,
-    -947.1
+    -18.0,
+    -952.0
    ],
    [
-    40.0,
-    -947.1
+    39.0,
+    -952.0
    ],
    [
-    40.0,
-    -939.5
+    39.0,
+    -941.0
    ],
    [
-    -14.0,
-    -939.5
+    -18.0,
+    -941.0
    ]
   ],
-  "cota_base": 11.31,
+  "cota_base": 11.01,
   "alto_m": 4.4,
   "nota": "Cubierta blanca alargada de la aérea"
  },
@@ -651,7 +651,7 @@
     -1088.1
    ]
   ],
-  "cota_base": 10.79,
+  "cota_base": 10.49,
   "alto_m": 3.8,
   "nota": "Cubierta blanca de la aérea; uso supuesto"
  },
@@ -674,7 +674,7 @@
     -764.5
    ]
   ],
-  "cota_base": 11.16,
+  "cota_base": 10.86,
   "alto_m": 5.4,
   "nota": "Caseta de la ortofoto de 1983; alzado supuesto"
  },
@@ -697,7 +697,7 @@
     -762.0
    ]
   ],
-  "cota_base": 11.06,
+  "cota_base": 10.76,
   "alto_m": 3.8,
   "nota": "Caseta de la ortofoto de 1983; alzado supuesto"
  },
@@ -720,7 +720,7 @@
     -826.5
    ]
   ],
-  "cota_base": 11.46,
+  "cota_base": 11.16,
   "alto_m": 4.6000000000000005,
   "nota": "Planta de la ortofoto de 1983; alzado y uso supuestos"
  },
@@ -743,7 +743,7 @@
     -826.5
    ]
   ],
-  "cota_base": 10.78,
+  "cota_base": 10.48,
   "alto_m": 4.6000000000000005,
   "nota": "Planta de la ortofoto de 1983; alzado y uso supuestos"
  },
@@ -766,7 +766,7 @@
     -813.0
    ]
   ],
-  "cota_base": 11.46,
+  "cota_base": 11.16,
   "alto_m": 5.4,
   "nota": "Planta de la ortofoto de 1983; alzado y uso supuestos"
  },
@@ -789,7 +789,7 @@
     -1129.9
    ]
   ],
-  "cota_base": 10.67,
+  "cota_base": 10.37,
   "alto_m": 6.0,
   "nota": "Supuesto: zona de contacto con animales de granja"
  }

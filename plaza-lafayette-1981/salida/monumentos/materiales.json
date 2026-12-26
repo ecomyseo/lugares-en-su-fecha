@@ -1,0 +1,49 @@
+{
+ "monumentos_clay": {
+  "tipo": "opaco",
+  "color": "tex/clay.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "lado_m": 1.0
+ },
+ "monumentos_franklin": {
+  "tipo": "opaco",
+  "color": "tex/franklin.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "lado_m": 1.0
+ },
+ "monumentos_mcdonogh": {
+  "tipo": "opaco",
+  "color": "tex/mcdonogh.png",
+  "rugosidad": 0.55,
+  "metal": 0.0,
+  "lado_m": 1.0
+ },
+ "monumentos_granito": {
+  "tipo": "opaco",
+  "color": "tex/granito.png",
+  "color_vertice": true,
+  "rugosidad": 0.75,
+  "metal": 0.0,
+  "lado_m": 1.0,
+  "media": [
+   0.6583748172794485,
+   0.6583748172794485,
+   0.6583748172794485
+  ]
+ },
+ "monumentos_patina": {
+  "tipo": "opaco",
+  "color": "tex/patina.png",
+  "color_vertice": true,
+  "rugosidad": 0.52,
+  "metal": 0.12,
+  "lado_m": 1.0,
+  "media": [
+   0.6104955708078648,
+   0.6104955708078648,
+   0.6104955708078648
+  ]
+ }
+}

@@ -121,6 +121,11 @@ def explanada(m):
         P = np.column_stack([s, t])
         # cortada por su contorno y 12 cm metida bajo la acera: por la junta se veía el cielo
         zona = Polygon(P).buffer(0).buffer(.12, join_style=2)
+        # bajo el césped y el paseo no hay calzada: con celdas de 3 m asomaba por encima de ellos de lejos (z5-007)
+        from shapely.geometry import LineString
+        from jardines import CESPED, PASEO
+        verde = Polygon(CESPED)
+        zona = zona.difference(verde.union(LineString(PASEO).buffer(1.3, cap_style=2).difference(Polygon([(170.4, 10), (175, 10), (175, 40), (170.4, 40)]))).buffer(-.05))
         for paso, niveles in ((1.0, (0,)), (3.0, (1, 2))):
             x0, y0, x1, y1 = zona.bounds
             tris, tonos = [], []
@@ -221,12 +226,20 @@ def cuerpo_powell(m):
     m.muro(g, 0, l, 0, LADRILLO - z0, (), "c_ladrillo_pintado", "#74757a")
     # ---- paño de ladrillo gris de la esquina (el escudo con la F y el letrero KSFO los pone «carteles»)
     f, L = fac(266.5, 14.2, 282.2, 14.2, z=z0)
-    m.muro(f, 0, L, 0, LADRILLO - z0, (), "c_ladrillo_pintado", "#74757a")
+    # cinco ventanas estrechas en lo alto (KSFO, foto de 1971; sin foto de 1976-1991 que lo confirme ni lo contradiga)
+    ejes = (5.0, 7.2, 9.4, 11.6, 13.8)
+    altas = [Hueco(a, LADRILLO - z0 - 3.6, .70, 2.4, prof=.25) for a in ejes]
+    m.muro(f, 0, L, 0, LADRILLO - z0, altas, "c_ladrillo_pintado", "#74757a")
+    for h in altas:
+        m.ventana(f, h, "guillotina", "#d9d5c8")
+        m.alfeizar(f, h, "c_hormigon", "#9a978e")
     arquillos(m, f, L, LADRILLO - z0)
     with m.en(0):
         for k in range(26):
             a = m.azar.random() * (L - .6) + .3
             h = .6 + m.azar.random() * 2.4
+            if min(abs(a - x) for x in ejes) < .75:          # los chorretones no pasan por encima de los huecos
+                continue
             C = np.array([[m.tinte("c_ladrillo_pintado", "#74757a")] * 2 + [m.tinte("c_ladrillo_pintado", "#55565a")] * 2])
             m.cuad([f.p([a - .1, a + .1, a + .35, a - .35], [LADRILLO - .1 - z0 - h, LADRILLO - .1 - z0 - h, LADRILLO - .1 - z0, LADRILLO - .1 - z0], .006)], "c_ladrillo_pintado", C=C)
     m.bajante(f, L - .5, suelo(281, 12.6) - z0, LADRILLO - .4 - z0, color="#55565a")

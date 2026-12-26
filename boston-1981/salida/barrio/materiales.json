@@ -1,0 +1,13 @@
+{
+ "barrio_rotulos": {
+  "tipo": "opaco",
+  "color": "tex/rotulos.png",
+  "color_vertice": true,
+  "lado_m": 1.0,
+  "media": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ }
+}

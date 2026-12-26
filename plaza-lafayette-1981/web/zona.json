@@ -1,0 +1,347 @@
+{
+ "nombre": "Lafayette Square, 1981",
+ "desvio": 0.0,
+ "centro": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "radios": {
+  "detalle": 3000,
+  "medio": 4000
+ },
+ "sol": {
+  "azimut": 236.2,
+  "altura": 28.9,
+  "azimut_cuadricula": 236.2,
+  "momento_utc": "1981-10-17T21:00:00Z"
+ },
+ "inicio": [
+  24,
+  -6,
+  -1.49
+ ],
+ "limite": [
+  [
+   -400,
+   -400
+  ],
+  [
+   400,
+   -400
+  ],
+  [
+   400,
+   400
+  ],
+  [
+   -400,
+   400
+  ]
+ ],
+ "vistas": [
+  {
+   "nombre": "salida",
+   "titulo": "Henry Clay y Gallier Hall desde el centro de la plaza",
+   "pos": [
+    24,
+    -6,
+    0.16
+   ],
+   "mira": [
+    -60,
+    14,
+    2.67
+   ],
+   "fov": 44.5,
+   "fov_h": 72
+  },
+  {
+   "nombre": "clay",
+   "titulo": "La estatua de Henry Clay",
+   "pos": [
+    -13,
+    3,
+    0.16
+   ],
+   "mira": [
+    0,
+    0,
+    5.07
+   ],
+   "fov": 39.4,
+   "fov_h": 65
+  },
+  {
+   "nombre": "franklin",
+   "titulo": "Benjamin Franklin, del lado de Camp Street",
+   "pos": [
+    54,
+    -12.5,
+    0.02
+   ],
+   "mira": [
+    43,
+    -10,
+    2.36
+   ],
+   "fov": 39.4,
+   "fov_h": 65
+  },
+  {
+   "nombre": "mcdonogh",
+   "titulo": "John McDonogh, del lado de St. Charles Avenue",
+   "pos": [
+    -53,
+    13,
+    -0.49
+   ],
+   "mira": [
+    -43,
+    10.5,
+    1.85
+   ],
+   "fov": 39.4,
+   "fov_h": 65
+  },
+  {
+   "nombre": "gallier",
+   "titulo": "Gallier Hall desde la acera de la plaza",
+   "pos": [
+    -55,
+    19,
+    -0.75
+   ],
+   "mira": [
+    -92,
+    27,
+    5.79
+   ],
+   "fov": 49.0,
+   "fov_h": 78
+  },
+  {
+   "nombre": "tranvia",
+   "titulo": "El tranvía de St. Charles",
+   "pos": [
+    -56,
+    -8,
+    -0.44
+   ],
+   "mira": [
+    -64,
+    12,
+    -0.51
+   ],
+   "fov": 43.0,
+   "fov_h": 70
+  },
+  {
+   "nombre": "tribunal",
+   "titulo": "El Tribunal de Apelaciones desde la plaza",
+   "pos": [
+    47,
+    -28,
+    -0.03
+   ],
+   "mira": [
+    95,
+    -50,
+    6.61
+   ],
+   "fov": 46.7,
+   "fov_h": 75
+  },
+  {
+   "nombre": "norte",
+   "titulo": "North Maestri Place y Poydras Street",
+   "pos": [
+    30,
+    20,
+    0.05
+   ],
+   "mira": [
+    10,
+    90,
+    8.49
+   ],
+   "fov": 46.7,
+   "fov_h": 75
+  },
+  {
+   "nombre": "cenital",
+   "titulo": "La plaza a vista de pájaro",
+   "pos": [
+    0,
+    -1,
+    190.01
+   ],
+   "mira": [
+    0,
+    0,
+    0.07
+   ],
+   "fov": 37.3,
+   "fov_h": 62
+  }
+ ],
+ "recorridos": [],
+ "solidos": [],
+ "fabrica": {
+  "radios": {
+   "*": 99999
+  },
+  "fuera": [],
+  "niveles": {
+   "suelo/": [
+    90,
+    260
+   ],
+   "arboles/": [
+    30,
+    95
+   ]
+  },
+  "cortes": [
+   80,
+   240
+  ],
+  "celdas": [
+   360,
+   360,
+   360
+  ],
+  "radio_min": {
+   "90": 1.0,
+   "240": 5
+  },
+  "distancia_max": {
+   "arboles/mata": 90
+  },
+  "tope_objeto": 14000,
+  "alcance_por_radio": 260,
+  "colision": {
+   "paso": 0.6,
+   "capas": 2
+  },
+  "instanciar": [
+   "arboles/",
+   "vehiculos/",
+   "mobiliario/"
+  ],
+  "unicas": [
+   "arboles/",
+   "monumentos/"
+  ],
+  "suelo": [
+   "suelo/suelo_0_0",
+   "suelo/suelo_0_1",
+   "suelo/suelo_0_2",
+   "suelo/suelo_0_3",
+   "suelo/suelo_0_4",
+   "suelo/suelo_0_5",
+   "suelo/suelo_1_0",
+   "suelo/suelo_1_1",
+   "suelo/suelo_1_2",
+   "suelo/suelo_1_3",
+   "suelo/suelo_1_4",
+   "suelo/suelo_1_5",
+   "suelo/suelo_2_0",
+   "suelo/suelo_2_1",
+   "suelo/suelo_2_2",
+   "suelo/suelo_2_3",
+   "suelo/suelo_2_4",
+   "suelo/suelo_2_5",
+   "suelo/suelo_3_0",
+   "suelo/suelo_3_1",
+   "suelo/suelo_3_2",
+   "suelo/suelo_3_3",
+   "suelo/suelo_3_4",
+   "suelo/suelo_3_5",
+   "suelo/suelo_4_0",
+   "suelo/suelo_4_1",
+   "suelo/suelo_4_2",
+   "suelo/suelo_4_3",
+   "suelo/suelo_4_4",
+   "suelo/suelo_4_5",
+   "suelo/suelo_5_0",
+   "suelo/suelo_5_1",
+   "suelo/suelo_5_2",
+   "suelo/suelo_5_3",
+   "suelo/suelo_5_4",
+   "suelo/suelo_5_5",
+   "suelo/suelo_bordillos",
+   "suelo/suelo_carriles",
+   "suelo/suelo_monticulos"
+  ],
+  "alturas": {
+   "medio": 420,
+   "paso": 1,
+   "mallas": [
+    "suelo/suelo_0_0",
+    "suelo/suelo_0_1",
+    "suelo/suelo_0_2",
+    "suelo/suelo_0_3",
+    "suelo/suelo_0_4",
+    "suelo/suelo_0_5",
+    "suelo/suelo_1_0",
+    "suelo/suelo_1_1",
+    "suelo/suelo_1_2",
+    "suelo/suelo_1_3",
+    "suelo/suelo_1_4",
+    "suelo/suelo_1_5",
+    "suelo/suelo_2_0",
+    "suelo/suelo_2_1",
+    "suelo/suelo_2_2",
+    "suelo/suelo_2_3",
+    "suelo/suelo_2_4",
+    "suelo/suelo_2_5",
+    "suelo/suelo_3_0",
+    "suelo/suelo_3_1",
+    "suelo/suelo_3_2",
+    "suelo/suelo_3_3",
+    "suelo/suelo_3_4",
+    "suelo/suelo_3_5",
+    "suelo/suelo_4_0",
+    "suelo/suelo_4_1",
+    "suelo/suelo_4_2",
+    "suelo/suelo_4_3",
+    "suelo/suelo_4_4",
+    "suelo/suelo_4_5",
+    "suelo/suelo_5_0",
+    "suelo/suelo_5_1",
+    "suelo/suelo_5_2",
+    "suelo/suelo_5_3",
+    "suelo/suelo_5_4",
+    "suelo/suelo_5_5",
+    "suelo/suelo_bordillos",
+    "suelo/suelo_carriles",
+    "suelo/suelo_monticulos"
+   ]
+  },
+  "troncos": {
+   "mallas": [
+    "arboles/"
+   ],
+   "radio": 0.4,
+   "alto_min": 3
+  },
+  "vetos": [],
+  "rampas": [],
+  "recortes": [],
+  "matas": [
+   "mata_cerca_a",
+   "mata_cerca_b",
+   "mata_lejos_a",
+   "mata_lejos_b"
+  ],
+  "texel": {
+   "min": 0.0022,
+   "por_metro": 0.0016,
+   "lado_sin_uso": 256,
+   "normal_suelo": 0.6,
+   "rugosidad": 0.5
+  },
+  "rejillas_alfa": {}
+ }
+}

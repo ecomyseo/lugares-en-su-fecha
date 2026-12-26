@@ -6,7 +6,7 @@ Este proyecto no tiene ánimo de lucro. Algunos de los modelos de abajo no admit
 ## Code and own models / Código y modelos propios
 
 No open licence has been chosen yet: all rights stay with the author of this repository until one is added here.
-Todavía no se ha elegido una licencia abierta: los derechos son de quien publica este repositorio hasta que se añada una aquí.
+El autor conserva los derechos sobre el código y los modelos propios. Todavía no se ha elegido una licencia abierta para esas obras.
 
 ## Works by others / Obras de otras personas
 
@@ -24,6 +24,25 @@ Todavía no se ha elegido una licencia abierta: los derechos son de quien public
 
 All third-party models were adapted: scaled, simplified and in some cases recoloured.
 Todos los modelos ajenos están adaptados: escalados, simplificados y, en algunos casos, recoloreados.
+
+## Additional credits / Más créditos
+
+- [Three.js](motor-web/vendor/three/LICENSE) y [AMD FidelityFX Super Resolution 1](motor-web/src/motor/fsr1.js), adaptado a WebGL 2. Los archivos conservan sus avisos MIT.
+- San Francisco. Los peatones se generaron a partir de los avatares, texturas y animaciones de [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), con mallas adaptadas y animación por vértices. [MIT, © 2020 Microsoft](san-francisco-1980/salida/gente/ROCKETBOX-LICENSE.md).
+- Vehículos adaptados de Sketchfab con atribución por modelo, CC BY 4.0 y CC BY-NC 4.0. [Boston](boston-1981/salida/vehiculos/CREDITOS.md) y [Lafayette Square](plaza-lafayette-1981/salida/vehiculos/CREDITOS.md).
+- Edificios y árboles de Lafayette Square. [Fotografías de Ktkvtsh y ajay_suresh](plaza-lafayette-1981/salida/edificios/CREDITOS.md) usadas como referencia para medir el relieve y [hojas y cortezas de ambientCG](plaza-lafayette-1981/salida/arboles/CREDITOS.md).
+- Grabaciones de aves de Wikimedia Commons. [Boston](boston-1981/web/mandos/sonido/CREDITOS_SONIDO.md), [Nueva Orleans](plaza-lafayette-1981/web/mandos/sonido/CREDITOS_SONIDO.md), [San Francisco](san-francisco-1980/web/mandos/sonido/CREDITOS_SONIDO.md), [Houston histórico](hermann-park-1994/web/mandos/sonido/CREDITOS_SONIDO.md) y [Houston actual](hermann-park-hoy/web/mandos/sonido/CREDITOS_SONIDO.md).
+- [Índice de fotografías y vídeos](fotos/indice.csv). La atribución, la licencia y la fuente de cada fotografía se conservan en su ficha. Los enlaces a fotos externas no otorgan permisos sobre ellas.
+
+## Aerial imagery / Fotografía aérea
+
+Las vistas de la tecla **V** están recortadas, ajustadas a las coordenadas del juego y divididas en teselas. La fecha real de las imágenes varía según el lugar.
+
+- Boston. [Ortofotos en blanco y negro de los años noventa](https://www.mass.gov/info-details/massgis-data-1990s-aerial-imagery). MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS. [Condiciones de uso](https://www.mass.gov/info-details/massgis-frequently-asked-questions).
+- Brooklyn. [NYC Map Tiles](https://maps.nyc.gov/tiles/), ortofoto de 1996, © City of New York, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Nueva Orleans. Vuelo de 1978 del [USGS](https://earthexplorer.usgs.gov/), dominio público.
+- Houston. Ortofotos infrarrojas de 1983 y 1995 convertidas a color natural para la vista del juego. Imagen NAIP de 2022 para el parque actual. Véanse las [fichas de las fotografías](fotos/indice.csv).
+- San Francisco. La referencia de 1993 procede del [servidor cartográfico municipal](https://tile.sf.gov/). Se conserva el enlace mientras se comprueban las condiciones específicas de redistribución de esa capa. La tecla **V** no está disponible en esta escena de la copia pública.
 
 ## Data / Datos
 

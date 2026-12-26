@@ -36,9 +36,9 @@
   "color_vertice": true,
   "lado_m": 1,
   "media": [
-   0.4234,
-   0.4342,
-   0.4233
+   0.4421,
+   0.4312,
+   0.3891
   ],
   "rugosidad": 0.28,
   "metal": 0.85
@@ -58,19 +58,16 @@
  },
  "plaza_inox": {
   "tipo": "opaco",
-  "color": [
-   0.84,
-   0.77,
-   0.7
-  ],
+  "color": "tex/inox.png",
+  "normal": "tex/inox_n.png",
+  "rugosidad": "tex/inox_r.png",
   "color_vertice": true,
-  "lado_m": 1,
+  "lado_m": 1.6,
   "media": [
-   1,
-   1,
-   1
+   0.59,
+   0.6025,
+   0.5945
   ],
-  "rugosidad": 0.4,
-  "metal": 0.45
+  "metal": 1.0
  }
 }

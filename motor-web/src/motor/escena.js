@@ -1,9 +1,10 @@
 // Lotes e instancias: niveles de detalle por distancia, fundido tramado y descarte por celdas.
 // Cada pasada (vista, sombra cercana, sombra de zona, reflejo) es un Conjunto con su escena y sus listas.
 import * as THREE from 'three';
+import {chapa} from '../materiales/chapa.js';
 
 const CELDA = 32;
-const _m = new THREE.Matrix4(), _caja = new THREE.Box3(), _esfera = new THREE.Sphere(), _p = new THREE.Vector3();
+const _m = new THREE.Matrix4(), _caja = new THREE.Box3(), _esfera = new THREE.Sphere(), _p = new THREE.Vector3(), _q = new THREE.Quaternion();
 
 // El fundido se inyecta en cualquier material: a = 0 entero; a > 0 se va (queda 1-a); a < 0 llega (lleva 1+a). Las dos tramas se complementan.
 function conFundido(material, instanciado) {
@@ -52,6 +53,8 @@ export function prepararMundo(datos, material) {
 		escena.updateMatrixWorld(true);
 		escena.traverse(o => {
 			if (!o.isMesh) return;
+			const suya = o.geometry.attributes._pintura;            // coches fundidos en un lote: el color viene en cada vértice
+			if (suya) { o.geometry.setAttribute('aPintura', suya); o.geometry.deleteAttribute('_pintura'); }
 			o.geometry.computeBoundingBox();
 			o.geometry.computeBoundingSphere();     // ahora: los vértices se sueltan al subirlos
 			const ranura = o.material.name.replace(/\.\d+$/, '');
@@ -84,16 +87,22 @@ export function prepararMundo(datos, material) {
 	for (const [nombre, def] of Object.entries(mundo.mallas || {})) {
 		const d = instancias.get(nombre);
 		if (!d?.length) continue;
-		const n = d.length / 5, lods = def.lods.map((l, k) => ({hasta: l.hasta_m ?? Infinity, prims: primitivas(l.f, true, k > 0 && def.lods[k - 1].hasta_m >= LEJOS)}));
+		const campos = mundo.instancias[nombre]?.campos || 5;     // con 7, los dos últimos son cabeceo y alabeo: coches en cuesta
+		const n = d.length / campos, lods = def.lods.map((l, k) => ({hasta: l.hasta_m ?? Infinity, prims: primitivas(l.f, true, k > 0 && def.lods[k - 1].hasta_m >= LEJOS)}));
 		const caja = new THREE.Box3();
 		for (const p of lods[0].prims) caja.union(_caja.copy(p.geo.boundingBox).applyMatrix4(p.local));
 		const esfera = caja.getBoundingSphere(new THREE.Sphere());
 		const matrices = lods.map(l => l.prims.map(() => new Float32Array(n * 16)));
 		const centros = new Float32Array(n * 4), celdas = new Map(), q = new THREE.Quaternion(), eje = new THREE.Vector3(0, 1, 0);
 		const s = new THREE.Vector3(), pos = new THREE.Vector3(), base = new THREE.Matrix4();
+		const colores = lods.some(l => l.prims.some(p => p.ficha?.pintura)) ? new Float32Array(n * 3) : null, suyos = mundo.instancias[nombre]?.chapa;
+		if (colores) for (let i = 0; i < n; i++) chapa(colores, i * 3, nombre, i, suyos?.[i]);
 		for (let i = 0; i < n; i++) {
-			const [x, y, z, giro, escala] = d.subarray(i * 5, i * 5 + 5);
-			base.compose(pos.set(x, z, -y), q.setFromAxisAngle(eje, giro), s.setScalar(escala));
+			const [x, y, z, giro, escala, cabeceo, alabeo] = d.subarray(i * campos, (i + 1) * campos);
+			q.setFromAxisAngle(eje, giro);
+			if (cabeceo) q.multiply(_q.setFromAxisAngle(_p.set(0, 0, 1), cabeceo));
+			if (alabeo) q.multiply(_q.setFromAxisAngle(_p.set(1, 0, 0), alabeo));
+			base.compose(pos.set(x, z, -y), q, s.setScalar(escala));
 			lods.forEach((l, k) => l.prims.forEach((p, j) => _m.multiplyMatrices(base, p.local).toArray(matrices[k][j], i * 16)));
 			_p.copy(esfera.center).applyMatrix4(base).toArray(centros, i * 4);
 			centros[i * 4 + 3] = esfera.radius * escala;
@@ -110,7 +119,7 @@ export function prepararMundo(datos, material) {
 			e.radius = r;
 			return {ids: Int32Array.from(ids), esfera: e, d: 0};
 		});
-		lista.push({nombre, n, lods, matrices, centros, celdas: cc, radio: esfera.radius, sombra: def.sombra !== false, lejos: def.distancia_max || Infinity});
+		lista.push({nombre, n, lods, matrices, colores, centros, celdas: cc, radio: esfera.radius, sombra: def.sombra !== false, lejos: def.distancia_max || Infinity});
 	}
 	// primitivas(f, instanciada, lejos) queda a mano para quien pinte por su cuenta (moviles.js)
 	return {lotes, mallas: lista, materiales, primitivas};
@@ -147,19 +156,20 @@ export class Conjunto {
 		})}));
 
 		this.mallas = mundo.mallas.filter(vale).map(m => ({m, lods: m.lods.map((l, k) => l.prims.filter(proyecta).map(p => {
-			let geo = p.geo, fundido = null;
+			let geo = p.geo, fundido = null, pintura = null;
 			if (modo === 'vista') {
 				geo = new THREE.BufferGeometry();
 				geo.setIndex(p.geo.index);
 				for (const k in p.geo.attributes) geo.setAttribute(k, p.geo.attributes[k]);
 				fundido = new THREE.InstancedBufferAttribute(new Float32Array(m.n), 1).setUsage(THREE.DynamicDrawUsage);
 				geo.setAttribute('aFundido', fundido);
+				if (p.ficha?.pintura) geo.setAttribute('aPintura', pintura = new THREE.InstancedBufferAttribute(new Float32Array(m.n * 3), 3).setUsage(THREE.DynamicDrawUsage));
 			}
 			const o = poner(new THREE.InstancedMesh(geo, sombra ? p.sombra || porDefecto : p.material, m.n), p.alfa ? 100 : 0);
 			o.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
 			o.boundingSphere = new THREE.Sphere();             // el descarte es nuestro; que three no la calcule
 			geo.boundingSphere = p.geo.boundingSphere;
-			return {o, fundido, de: m.matrices[k][l.prims.indexOf(p)], n: 0, cerca: 0};
+			return {o, fundido, pintura, de: m.matrices[k][l.prims.indexOf(p)], n: 0, cerca: 0};
 		}))}));
 	}
 
@@ -237,6 +247,7 @@ export class Conjunto {
 					p.fundido.addUpdateRange(0, p.n);
 					p.fundido.needsUpdate = true;
 				}
+				if (p.pintura) { p.pintura.clearUpdateRanges(); p.pintura.addUpdateRange(0, p.n * 3); p.pintura.needsUpdate = true; }
 			}
 		}
 	}
@@ -247,6 +258,7 @@ export class Conjunto {
 			const p = prims[j], de = p.de, a16 = p.o.instanceMatrix.array, o = p.n * 16, s = i * 16;
 			for (let x = 0; x < 16; x++) a16[o + x] = de[s + x];
 			if (p.fundido) p.fundido.array[p.n] = a;
+			if (p.pintura) for (let x = 0; x < 3; x++) p.pintura.array[p.n * 3 + x] = m.colores[i * 3 + x];
 			if (orden < p.cerca) p.cerca = orden;
 			p.n++;
 		}

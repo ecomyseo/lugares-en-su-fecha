@@ -1,0 +1,39 @@
+{
+ "nombre": "Ciudad de Nueva York",
+ "caja": [40.49, -74.27, 40.92, -73.68],
+ "licencia": "NYC Open Data, condiciones de uso de la ciudad de Nueva York (libre, con atribución): https://opendata.cityofnewyork.us/overview/#termsofuse",
+ "edificios": {
+  "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.geojson",
+  "donde": "intersects(the_geom,'POLYGON(({o} {s},{e} {s},{e} {n},{o} {n},{o} {s}))')",
+  "id": "bin",
+  "ano": "construction_year",
+  "alto": "height_roof",
+  "alto_en_pies": true,
+  "nombre": "Building Footprints (NYC OTI)",
+  "enlace": "https://data.cityofnewyork.us/d/5zhs-2jue"
+ },
+ "arboles": [
+  {
+   "url": "https://data.cityofnewyork.us/resource/kyad-zm4j.json",
+   "donde": "latitude>'{s}' AND latitude<'{n}'",
+   "lat": "latitude",
+   "lon": "longitude",
+   "especie": "spc_latin",
+   "diametro_pulgadas": "diameter",
+   "ano_inventario": 1995,
+   "error_posicion_m": 8,
+   "nombre": "1995 Street Tree Census (NYC Parks)",
+   "enlace": "https://data.cityofnewyork.us/d/kyad-zm4j"
+  }
+ ],
+ "aereas": [
+  {"ano": 1924, "teselas": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/{z}/{y}/{x}", "zoom": 19, "autor": "Ciudad de Nueva York"},
+  {"ano": 1951, "teselas": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/{z}/{y}/{x}", "zoom": 19, "autor": "Ciudad de Nueva York"},
+  {"ano": 1996, "teselas": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/{z}/{y}/{x}", "zoom": 19, "autor": "Ciudad de Nueva York"}
+ ],
+ "buscar_a_mano": [
+  "NYC Department of Records, fotografías de impuestos de 1983-1988: una foto de cada fachada de la ciudad (https://nycrecords.access.preservica.com/)",
+  "NYC Parks Archive: planos y fotos de parques y plazas (https://www.nycgovparks.org/about/history)",
+  "Landmarks Preservation Commission: informes de distritos históricos con fecha y materiales de cada casa (https://www.nyc.gov/site/lpc/)"
+ ]
+}

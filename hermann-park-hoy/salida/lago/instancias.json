@@ -1,0 +1,26 @@
+{
+ "mallas": {
+  "obelisco": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "obelisco": [
+   [
+    -3.6,
+    -30.5,
+    -0.45,
+    0.0,
+    1.0
+   ]
+  ]
+ }
+}

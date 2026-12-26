@@ -9,6 +9,17 @@
   "color_vertice": true,
   "rugosidad": 0.24
  },
+ "vehiculos_chapa": {
+  "tipo": "opaco",
+  "color": [
+   1,
+   1,
+   1
+  ],
+  "color_vertice": true,
+  "rugosidad": 0.24,
+  "pintura": "tex/chapa.png"
+ },
  "vehiculos_cristal": {
   "tipo": "cristal"
  },

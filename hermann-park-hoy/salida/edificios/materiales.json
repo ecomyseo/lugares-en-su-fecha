@@ -1,0 +1,119 @@
+{
+ "edificios_casa": {
+  "tipo": "opaco",
+  "color": "tex/casa.png",
+  "normal": "tex/casa_n.png",
+  "rugosidad": "tex/casa_r.png",
+  "color_vertice": true,
+  "lado_m": 4.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "edificios_bloque": {
+  "tipo": "opaco",
+  "color": "tex/bloque.png",
+  "normal": "tex/bloque_n.png",
+  "rugosidad": "tex/bloque_r.png",
+  "color_vertice": true,
+  "lado_m": 3.6,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "edificios_ladrillo": {
+  "tipo": "opaco",
+  "color": "tex/ladrillo.png",
+  "normal": "tex/ladrillo_n.png",
+  "rugosidad": "tex/ladrillo_r.png",
+  "color_vertice": true,
+  "lado_m": 3.4,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "edificios_oficina": {
+  "tipo": "opaco",
+  "color": "tex/oficina.png",
+  "normal": "tex/oficina_n.png",
+  "rugosidad": "tex/oficina_r.png",
+  "color_vertice": true,
+  "lado_m": 6.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "edificios_vidrio": {
+  "tipo": "opaco",
+  "color": "tex/vidrio.png",
+  "normal": "tex/vidrio_n.png",
+  "rugosidad": "tex/vidrio_r.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "edificios_garaje": {
+  "tipo": "opaco",
+  "color": "tex/garaje.png",
+  "normal": "tex/garaje_n.png",
+  "rugosidad": "tex/garaje_r.png",
+  "color_vertice": true,
+  "lado_m": 9.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "edificios_teja": {
+  "tipo": "opaco",
+  "color": "tex/teja.png",
+  "normal": "tex/teja_n.png",
+  "rugosidad": "tex/teja_r.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "edificios_azotea": {
+  "tipo": "opaco",
+  "color": "tex/azotea.png",
+  "normal": "tex/azotea_n.png",
+  "rugosidad": "tex/azotea_r.png",
+  "color_vertice": true,
+  "lado_m": 6.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ },
+ "edificios_muro": {
+  "tipo": "opaco",
+  "color": "tex/muro.png",
+  "normal": "tex/muro_n.png",
+  "rugosidad": "tex/muro_r.png",
+  "color_vertice": true,
+  "lado_m": 3.0,
+  "media": [
+   1,
+   1,
+   1
+  ]
+ }
+}

@@ -63,12 +63,19 @@ const materiales = {}, mallas = [];
 for (const pieza of readdirSync(SALIDA).sort()) {
   if (!statSync(join(SALIDA, pieza)).isDirectory()) continue;
   const fi = join(SALIDA, pieza, 'instancias.json');
-  if (!existsSync(fi)) { avisar(`${pieza} sin instancias.json: no entra`); continue; }
+  if (!existsSync(fi)) { // una carpeta sin mallas (los dibujos del plano) no es una pieza
+    if (readdirSync(join(SALIDA, pieza)).some((f) => f.endsWith(".glb"))) avisar(`${pieza} sin instancias.json: no entra`);
+    continue;
+  }
   const inst = leer(fi);
   const fm = join(SALIDA, pieza, 'materiales.json');
   for (const [r, d] of Object.entries(existsSync(fm) ? leer(fm) : {})) materiales[r] = {...d, pieza};
   const nombres = new Set([...Object.keys(inst.mallas ?? {}), ...Object.keys(inst.instancias ?? {})]);
-  for (const nombre of nombres) mallas.push({pieza, nombre, clave: `${pieza}/${nombre}`, info: inst.mallas?.[nombre] ?? {}, todas: inst.instancias?.[nombre] ?? []});
+  for (const nombre of nombres) {
+    const colores = inst.colores?.[nombre];            // el color de chapa de cada coche viaja pegado a su copia
+    const todas = (inst.instancias?.[nombre] ?? []).map((i, k) => colores?.[k] ? Object.assign([...i], {chapa: colores[k]}) : i);
+    mallas.push({pieza, nombre, clave: `${pieza}/${nombre}`, info: inst.mallas?.[nombre] ?? {}, todas});
+  }
 }
 
 /** Niveles que hay en disco, con sus triángulos, y la caja del nivel 0 en ejes del juego (locales). */
@@ -107,6 +114,13 @@ function mirar(m) {
   return true;
 }
 function j0(f) { return (cabecera(f).nodes ?? []).some(n => n.translation || n.rotation || n.scale || n.matrix); }
+
+/** Giro de una copia [x, y, z, giro, escala, cabeceo, alabeo], en grados, como matriz 3x3 en ejes de three: cabeceo sube el morro (+x) y alabeo el costado izquierdo (+y). */
+function girar(i) {
+  const [g, p, r] = [i?.[3] ?? 0, i?.[5] ?? 0, i?.[6] ?? 0].map(q => q * Math.PI / 180);
+  const cg = Math.cos(g), sg = Math.sin(g), cp = Math.cos(p), sp = Math.sin(p), cr = Math.cos(r), sr = Math.sin(r);
+  return [cg * cp, sg * sr - cg * sp * cr, cg * sp * sr + sg * cr, sp, cp * cr, -cp * sr, -sg * cp, sg * sp * cr + cg * sr, cg * cr - sg * sp * sr];
+}
 
 function cajaMundo(m, [x, y, z, giro = 0, e = 1]) {
   const c = Math.cos(giro * Math.PI / 180), s = Math.sin(giro * Math.PI / 180);
@@ -361,15 +375,17 @@ const celdaDe = (p, m) => {
   const lado = porPrefijo(F.celdas_pieza, m.clave, null) ?? (F.celdas ?? [128, 384, 1200])[p.dc < Z.radios.detalle ? 0 : p.dc < Z.radios.medio ? 1 : 2];       // más grandes: menos llamadas y más triángulos fuera de cuadro
   const x = (p.r[0] + p.r[2]) / 2, y = (p.r[1] + p.r[3]) / 2;
   // las posiciones van en 16 bits por lote: algo de kilómetros (el mar, 240 km) en el mismo lote redondearía a metros un mástil. Lo enorme, aparte
-  const enorme = Math.max(p.r[2] - p.r[0], p.r[3] - p.r[1]) > ENORME ? 'enorme_' : '';
-  return `${enorme}${lado}_${Math.floor(x / lado)}_${Math.floor(y / lado)}`;
+  // y una calle entera junto a una estatua la redondea a 13 mm: su placa parpadea contra la piedra. Lo que no cabe en su celda, en otro lote
+  const ancho = Math.max(p.r[2] - p.r[0], p.r[3] - p.r[1]), clase = ancho > ENORME ? 'enorme_' : ancho > lado ? 'grande_' : '';
+  return `${clase}${lado}_${Math.floor(x / lado)}_${Math.floor(y / lado)}`;
 };
 for (const m of vivas) {
   const radio = Math.hypot(m.caja[3] - m.caja[0], m.caja[4] - m.caja[1], m.caja[5] - m.caja[2]) / 2;
   const n = m.puestas.length;
   m.radio = radio;
   const suelta = MIN && F.muestra.sueltas.some(([c]) => c === m.clave);       // en la muestra, para probar las instancias
-  if (suelta || (n > 1 && ((casa(F.instanciar, m.clave) && m.niveles[0].tri > 100) || n * m.niveles[0].tri > 40000))) {
+  // fabrica.unicas: lo que pesa mucho y va una sola vez (cada árbol calcado, cada estatua) lleva su propio nivel según su distancia; en un lote iría siempre entero
+  if (suelta || casa(F.unicas, m.clave) || (n > 1 && ((casa(F.instanciar, m.clave) && m.niveles[0].tri > 100) || n * m.niveles[0].tri > 40000))) {
     const esc = m.puestas.map(p => p.i[4] ?? 1).sort()[n >> 1];
     const dw = Math.min(...m.puestas.map(p => p.dw));
     m.rangos = rangos(m, dw, radio * esc);
@@ -438,24 +454,25 @@ function unir(partes) {
   const hay = k => partes.some(p => p.g[k]);
   const pos = new Float32Array(nv * 3), nor = new Float32Array(nv * 3), uv = hay('uv') ? new Float32Array(nv * 2) : null;
   const col = hay('col') ? new Float32Array(nv * 4).fill(1) : null, idx = new Uint32Array(ni);
+  const chapa = partes.some(p => p.i?.chapa) ? new Float32Array(nv * 4) : null;
   let v = 0, k = 0;
   for (const {g, i} of partes) {
     const n = g.pos.length / 3;
-    const [x, y, z, giro = 0, e = 1] = i ?? [CX, CY, CZ];
-    const c = Math.cos(giro * Math.PI / 180), s = Math.sin(giro * Math.PI / 180);
-    const tx = x - CX, ty = z - CZ, tz = -(y - CY);
+    const [x, y, z, , e = 1] = i ?? [CX, CY, CZ];
+    const M = girar(i), tx = x - CX, ty = z - CZ, tz = -(y - CY);
     for (let a = 0; a < n; a++) {
       const px = g.pos[a * 3] * e, py = g.pos[a * 3 + 1] * e, pz = g.pos[a * 3 + 2] * e, o = (v + a) * 3;
-      pos[o] = px * c + pz * s + tx; pos[o + 1] = py + ty; pos[o + 2] = -px * s + pz * c + tz;
-      const nx = g.nor[a * 3], nz = g.nor[a * 3 + 2];
-      nor[o] = nx * c + nz * s; nor[o + 1] = g.nor[a * 3 + 1]; nor[o + 2] = -nx * s + nz * c;
+      const nx = g.nor[a * 3], ny = g.nor[a * 3 + 1], nz = g.nor[a * 3 + 2];
+      pos[o] = px * M[0] + py * M[1] + pz * M[2] + tx; pos[o + 1] = px * M[3] + py * M[4] + pz * M[5] + ty; pos[o + 2] = px * M[6] + py * M[7] + pz * M[8] + tz;
+      nor[o] = nx * M[0] + ny * M[1] + nz * M[2]; nor[o + 1] = nx * M[3] + ny * M[4] + nz * M[5]; nor[o + 2] = nx * M[6] + ny * M[7] + nz * M[8];
     }
     if (g.uv) uv.set(g.uv, v * 2);
     if (g.col) col.set(g.col, v * 4);
+    if (chapa && i?.chapa) for (let a = 0; a < n; a++) chapa.set(i.chapa, (v + a) * 4);
     for (let a = 0; a < g.idx.length; a++) idx[k + a] = g.idx[a] + v;
     v += n; k += g.idx.length;
   }
-  return {pos, nor, uv, col, idx};
+  return {pos, nor, uv, col, chapa, idx};
 }
 
 // quita los bits de la mantisa que no se ven: las coordenadas largas se comprimen mucho mejor
@@ -483,6 +500,7 @@ async function escribir(f, ranuras) {                // ranuras: Map ranura -> {
       for (let i = 0; i < c.length; i++) c[i] = Math.max(0, Math.min(255, Math.round(g.col[i] * 255)));
       p.setAttribute('COLOR_0', acc(c, 'VEC4', true));
     }
+    if (g.chapa && d?.pintura) p.setAttribute('_PINTURA', acc(Uint8Array.from(g.chapa, v => Math.round(Math.sqrt(v) * 255)), 'VEC4', true));     // en raíz, como src/materiales/chapa.js
     malla.addPrimitive(p);
     tri += g.idx.length / 3;
   }
@@ -516,10 +534,10 @@ for (const l of lotes) {
 function guardarInstancias(nombre, lista) {          // [[x, y, z, giro_grados, escala]] -> Float32 relativo al centro, ordenado por celdas de 32 m
   const celda = p => Math.floor(p[1] / 32) * 4096 + Math.floor(p[0] / 32);
   lista.sort((a, b) => celda(a) - celda(b));
-  const b = new Float32Array(lista.length * 5);
-  lista.forEach(([x, y, z, giro = 0, e = 1], i) => b.set([x - CX, y - CY, z - CZ, giro * Math.PI / 180, e], i * 5));
+  const campos = lista.some(p => p[5] || p[6]) ? 7 : 5, b = new Float32Array(lista.length * campos);
+  lista.forEach(([x, y, z, giro = 0, e = 1, cabeceo = 0, alabeo = 0], i) => b.set([x - CX, y - CY, z - CZ, giro * Math.PI / 180, e, cabeceo * Math.PI / 180, alabeo * Math.PI / 180].slice(0, campos), i * campos));
   writeFileSync(join(DATOS, 'inst', nombre + '.bin'), b);
-  mundo.instancias[nombre] = {f: `inst/${nombre}.bin`, n: lista.length};
+  mundo.instancias[nombre] = {f: `inst/${nombre}.bin`, n: lista.length, ...(campos > 5 && {campos}), ...(lista.some(p => p.chapa) && {chapa: lista.map(p => p.chapa ?? null)})};
 }
 
 async function mallaRepetida(nombre, niveles, sombra, dm) {       // niveles: [{f (glb de origen), r, hasta}]
@@ -577,13 +595,12 @@ if (TRAFICO.length && !MIN) {
 async function* triangulos(m, puestas) {
   const enteras = await primitivas(m.niveles[0].f);
   for (const p of puestas) {
-    const [x, y, z, giro = 0, e = 1] = p.i, prims = recortar(m, enteras, p.i);
-    const c = Math.cos(giro * Math.PI / 180), s = Math.sin(giro * Math.PI / 180);
+    const [x, y, z, , e = 1] = p.i, prims = recortar(m, enteras, p.i), M = girar(p.i);
     for (const g of prims) for (let k = 0; k < g.idx.length; k += 3) {
       const t = new Array(9);
       for (let v = 0; v < 3; v++) {
-        const a = g.idx[k + v] * 3, u = g.pos[a] * e, w = -g.pos[a + 2] * e;
-        t[v * 3] = x + u * c - w * s; t[v * 3 + 1] = y + u * s + w * c; t[v * 3 + 2] = z + g.pos[a + 1] * e;
+        const a = g.idx[k + v] * 3, px = g.pos[a] * e, py = g.pos[a + 1] * e, pz = g.pos[a + 2] * e;
+        t[v * 3] = x + px * M[0] + py * M[1] + pz * M[2]; t[v * 3 + 1] = y - px * M[6] - py * M[7] - pz * M[8]; t[v * 3 + 2] = z + px * M[3] + py * M[4] + pz * M[5];
       }
       yield {t, ranura: g.ranura};
     }
@@ -681,7 +698,27 @@ if (F.colision) {
   for (const [a, b, c, d] of F.rampas ?? []) suelos.push([...a, ...b, ...c], [...a, ...c, ...d]);       // huecos entre piezas que no se pueden saltar
   col = construir({limite: LIM, suelos, obstaculos, agua, circulos, vetos: F.vetos, inicio: Z.inicio, z0: CZ});
 }
+if (col.corrido) avisar(`colisión: algo tapa el inicio ${Z.inicio}; el piso libre más cercano está a ${col.corrido[2].toFixed(1)} m, en ${col.corrido[0].toFixed(1)}, ${col.corrido[1].toFixed(1)}`);
 if (col.sobran) avisar(`colisión: ${col.sobran} pisos no caben en ${col.json.capas} capas`);
+{ // lo que el jugador tiene que poder pisar: las vistas a pie y los lugares del mapa. Una losa fuera de fabrica.suelo es un muro y nadie lo ve
+  const {origen, n: [nx, ny], paso, z0, escala, vacio, capas} = col.json;
+  const sePisa = (x, y, r, z) => {
+    const i0 = Math.floor((x - r - origen[0]) / paso), i1 = Math.floor((x + r - origen[0]) / paso), j0 = Math.floor((y - r - origen[1]) / paso), j1 = Math.floor((y + r - origen[1]) / paso);
+    for (let j = Math.max(0, j0); j <= Math.min(ny - 1, j1); j++) for (let i = Math.max(0, i0); i <= Math.min(nx - 1, i1); i++) for (let c = 0; c < capas; c++) {
+      const v = col.bin[(c * ny + j) * nx + i];
+      if (v === vacio) break;
+      if (z === undefined || Math.abs(z0 + v * escala - z) < 2.5) return true;
+    }
+    return false;
+  };
+  const fl = join(WEB, 'mandos', 'lugares.json'), lugares = existsSync(fl) ? leer(fl) : [];
+  const malos = (Z.vistas ?? []).filter(v => !v.aire && !/cenital|aire|vuelo/.test(v.nombre) && dentro(LIM, v.pos[0], v.pos[1]) && !sePisa(v.pos[0], v.pos[1], 2.5, v.pos[2] - 1.65)).map(v => `vista ${v.nombre}`);
+  for (const l of Array.isArray(lugares) ? lugares : lugares.lugares ?? []) {
+    const p = l.llegada ?? l.pos;
+    if (p && dentro(LIM, p[0], p[1]) && !sePisa(p[0], p[1], l.llegada ? 2.5 : 15)) malos.push(l.nombre);
+  }
+  if (malos.length) avisar(`a pie no se llega a: ${malos.join(', ')} (fabrica/por_que_no_se_pasa.py dice qué lo corta)`);
+}
 writeFileSync(join(DATOS, 'colision.bin'), col.bin);
 writeFileSync(join(DATOS, 'colision.json'), JSON.stringify(col.json));
 mundo.colision = {f: 'colision.bin', json: 'colision.json'};
@@ -719,6 +756,7 @@ for (const [ranura, d] of Object.entries(mundo.materiales)) {
   if (typeof d.color === 'string') poner(d.color, 'color', recorte);
   if (typeof d.normal === 'string' && d.tipo !== 'ventana') poner(d.normal, 'normal', false);
   if (typeof d.rugosidad === 'string' && d.tipo !== 'hoja') poner(d.rugosidad, 'rugosidad', false, u => u.mpu * F.texel.rugosidad);
+  if (typeof d.pintura === 'string') poner(d.pintura, 'rugosidad', false);       // chapa de los coches
   if (typeof d.detalle === 'string') {
     poner(d.detalle, 'datos', false, () => d.detalle_m || 2);
     if (typeof d.detalle_normal === 'string') poner(d.detalle_normal, 'normal', false, () => d.detalle_m || 2);
@@ -740,11 +778,16 @@ for (const [clave, t] of pedidas) {
   const tope = MIN ? F.muestra.lado_max : porPrefijo(F.lado_max, clave, 2048);
   const reducir = 2 ** Math.max(0, Math.floor(Math.log2(lado / Math.min(lado, tope, Math.max(t.necesita, 64))) + 0.2));
   const [pieza, , nombre] = clave.split('/');
-  const f = `tex/${pieza}_${basename(nombre ?? clave, '.png')}.ktx2`;
+  // una textura prestada de otra pieza ('entorno/tex/../../suelo/tex/asf_a.png') lleva el nombre de las dos: con '..' se pisaban
+  const f = clave.includes('..')
+    ? `tex/${pieza}_de_${clave.split('/').slice(1).filter(x => x !== '..' && x !== 'tex').join('_').replace(/\.png$/, '')}.ktx2`
+    : `tex/${pieza}_${basename(nombre ?? clave, '.png')}.ktx2`;
   const rejilla = porPrefijo(F.rejillas_alfa, clave, 1);
   const firma = [statSync(t.origen).mtimeMs, reducir, rejilla, t.uso, t.alfa && alfa, VERSION].join('|');
   trabajos.push({clave, f, firma, origen: t.origen, destino: join(DATOS, f + '.raw'), uso: t.uso, alfa: t.alfa && alfa, reducir, rejilla});
 }
+const repetidos = trabajos.map(t => t.f).filter((f, i, l) => l.indexOf(f) !== i);
+if (repetidos.length) throw new Error('dos texturas con el mismo fichero: ' + [...new Set(repetidos)].join(', '));
 const nuevos = trabajos.filter(t => hechos[t.clave]?.firma !== t.firma || !existsSync(join(DATOS, t.f)));
 const BLOQUE = {bc7: [145, 134, 16], bc5: [141, 132, 16], bc4: [139, 131, 8]};
 
@@ -788,13 +831,32 @@ if (nuevos.length) {
   rmSync(fj); rmSync(fj + '.hecho.json');
   writeFileSync(fHechos, JSON.stringify(hechos));
 }
+// En WebGL, los formatos comprimidos por bloques requieren una base múltiplo de cuatro.
+// Los dos modos ligeros pueden empezar en la primera o la segunda reducción de la imagen.
+function bloquesValidos(w, h) {
+  for (let nivel = 0; ; nivel++) {
+    if (w % 4 || h % 4) return false;
+    if (nivel === 2 || w <= 128) return true;
+    w = Math.max(1, w >> 1);
+    h = Math.max(1, h >> 1);
+  }
+}
 let bytesGpu = 0;
+const usadas = new Set(trabajos.map(t => basename(t.f)).concat('_hechos.json'));
 for (const t of trabajos) {
   const h = hechos[t.clave];
-  bytesGpu += h.tam.reduce((a, b) => a + b, 0);
   mundo.texturas[t.clave] = {f: t.f, uso: t.uso, alfa: t.alfa, ancho: h.ancho, alto: h.alto, ...(t.alfa && t.uso === 'color' ? {corte: 0.4} : {})};
+  if (t.uso === 'color' && !bloquesValidos(h.ancho, h.alto)) {
+    const png = t.f.replace(/\.ktx2$/, '.png');
+    const {w, h: alto} = medidasPng(t.origen);
+    writeFileSync(join(DATOS, png), readFileSync(t.origen));
+    usadas.add(basename(png));
+    Object.assign(mundo.texturas[t.clave], {f: png, ancho: w, alto});
+    bytesGpu += Math.ceil(w * alto * 4 * 4 / 3);
+  } else {
+    bytesGpu += h.tam.reduce((a, b) => a + b, 0);
+  }
 }
-const usadas = new Set(trabajos.map(t => basename(t.f)).concat('_hechos.json'));
 for (const f of readdirSync(join(DATOS, 'tex'))) if (!usadas.has(f)) rmSync(join(DATOS, 'tex', f));
 writeFileSync(join(DATOS, 'mundo.json'), JSON.stringify(mundo));
 
@@ -822,7 +884,7 @@ function vista(v) {                            // lo que entraría en pantalla: 
     if (!mundo.instancias[nombre]) continue;
     const b = new Float32Array(new Uint8Array(readFileSync(join(DATOS, mundo.instancias[nombre].f))).buffer);
     const cuantas = m.lods.map(() => 0);
-    for (let i = 0; i < b.length; i += 5) {
+    for (let i = 0; i < b.length; i += mundo.instancias[nombre].campos ?? 5) {
       const c = [b[i] + CX, b[i + 1] + CY, b[i + 2] + CZ + (m.caja[2] + m.caja[5]) / 2 * b[i + 4]];
       const dist = Math.hypot(c[0] - ojo[0], c[1] - ojo[1], c[2] - ojo[2]);
       if ((m.distancia_max && dist > m.distancia_max) || !ve(c, m.radio * b[i + 4])) continue;

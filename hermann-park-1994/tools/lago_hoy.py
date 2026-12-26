@@ -1,6 +1,6 @@
 """python -X utf8 tools/lago_hoy.py : web/lago_hoy.json, el lago McGovern de hoy encima del de 1981 (motor-web/src/mandos/lago_hoy.js, tecla O).
 
-El de hoy, de OpenStreetMap (ODbL): lago, laguna de las barcas e islas. El de 1981, de datos/lago_1981.json. Sirve para comparar, no como prueba de cómo era.
+El de hoy, de OpenStreetMap (ODbL): lago, laguna de las barcas e islas. El de 1981, de datos/lago_1995.json. Sirve para comparar, no como prueba de cómo era.
 """
 import json
 import sys
@@ -69,7 +69,7 @@ def main():
     N = {e['id']: e for e in el.values() if e['type'] == 'node'}
     fuera.append(np.array(loc(w['geometry'] if 'geometry' in w else [N[n] for n in w['nodes']])))
     hoy = mascara(fuera, islas)
-    antes = mascara([np.array([geo.a_local(*c) for c in leer('datos/lago_1981.json')['elementos']['lago_mcgovern']['puntos']])])
+    antes = mascara([np.array([geo.a_local(*c) for c in leer('datos/lago_1995.json')['elementos']['lago_mcgovern']['puntos']])])
     agua = float(leer('datos/suelo/aguas.json')['lago']['nivel'])
 
     def alto(P):

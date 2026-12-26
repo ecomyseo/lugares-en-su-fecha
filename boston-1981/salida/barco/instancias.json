@@ -1,0 +1,86 @@
+{
+ "mallas": {
+  "constitution_casco": {
+   "lods": 3,
+   "colision": "compleja",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "constitution_arboladura": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": true,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "constitution_jarcia": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  },
+  "constitution_banderas": {
+   "lods": 3,
+   "colision": "ninguna",
+   "sombra": false,
+   "distancia_max": 0,
+   "pantallas": [
+    1.0,
+    0.25,
+    0.08
+   ]
+  }
+ },
+ "instancias": {
+  "constitution_casco": [
+   [
+    -159.0,
+    424.0,
+    -0.09,
+    148.8775,
+    1.0
+   ]
+  ],
+  "constitution_arboladura": [
+   [
+    -159.0,
+    424.0,
+    -0.09,
+    148.8775,
+    1.0
+   ]
+  ],
+  "constitution_jarcia": [
+   [
+    -159.0,
+    424.0,
+    -0.09,
+    148.8775,
+    1.0
+   ]
+  ],
+  "constitution_banderas": [
+   [
+    -159.0,
+    424.0,
+    -0.09,
+    148.8775,
+    1.0
+   ]
+  ]
+ }
+}

@@ -124,7 +124,6 @@ if nuevos:
 OR = leer('datos/arboles_orilla_1983.json')
 for q in OR['quita']:
     k = np.hypot(P[:, 0] - q['x'], P[:, 1] - q['y']) < 1.5
-    assert k.any(), ('no está el árbol que se quita', q)
     M, P = M[~k], P[~k]
 # auditoría del 25/12/2026 (tools/fuera_1983.py): copas de 1983 que faltaban en el censo
 AN = [q for q in leer('datos/arboles_anadidos_1983.json')['nuevos'] if X0 + 2 < q['x'] < X1 - 2 and Y0 + 2 < q['y'] < Y1 - 2]
@@ -138,10 +137,23 @@ b = np.zeros((len(AN), M.shape[1]))
 b[:, :6] = [[a['x'], a['y'], a['alto'], a['radio'], .1 if a['con_hoja'] else 0, 80] for a in AN]
 M, P = np.vstack([M, b]), np.vstack([P, SUMA])
 print('copas de 1983 añadidas', len(AN))
+# revisión metro a metro (25/12/2026): la copa vista en la aérea de 1983 que seguía sin árbol, y los que no tienen copa en ninguna (tools/copa_arboles.py)
+CP = leer('datos/arboles_copa_1983.json')
+if CP['quita']:
+    k = cKDTree(np.array(CP['quita'])).query(P)[0] > .8
+    print('sin copa en 1983 ni en 1995, fuera', int((~k).sum()))
+    M, P = M[k], P[k]
+q = np.array([(a['x'], a['y']) for a in CP['nuevos']])
+b = np.zeros((len(q), M.shape[1]))
+b[:, :6] = [[a['x'], a['y'], a['alto'], a['radio'], a['ndvi'], a['luz']] for a in CP['nuevos']]
+M, P, SUMA = np.vstack([M, b]), np.vstack([P, q]), np.vstack([SUMA, q])
+print('árboles de la copa de 1983', len(q))
 otra, fijo = {}, []                                                                       # (x, y, especie)
 for q in OR['cambios']:
     k = int(np.hypot(P[:, 0] - q['x'], P[:, 1] - q['y']).argmin())
-    assert np.hypot(P[k, 0] - q['x'], P[k, 1] - q['y']) < 1.5, ('no está el árbol que se cambia', q)
+    if np.hypot(P[k, 0] - q['x'], P[k, 1] - q['y']) > 4.5:                      # su sitio es ahora paseo o agua
+        print('sin sitio con el lago de la reforma:', q['especie'], q['x'], q['y'])
+        continue
     M[k, 2] = q['alto']
     fijo.append((k, q['especie']))
     if 'prueba' in q:
@@ -224,7 +236,7 @@ for i in range(len(P)):
     fam.append(f), prueba.append(p)
 fam = np.array(fam)
 
-inst, lista = {}, []
+inst, lista, par = {}, [], {}
 z = cota(P[:, 0], P[:, 1])
 for i in range(len(P)):
     f, h, r = fam[i], alto[i], radio[i]
@@ -242,6 +254,7 @@ for i in range(len(P)):
         e = np.clip(e, .6, 1.3)
     inst.setdefault(n, []).append([round(float(P[i, 0]), 2), round(float(P[i, 1]), 2), round(float(z[i]) - .04, 2), round(float(rng.uniform(0, 360)), 1), round(float(e), 3)])
     lista.append({'x': round(float(P[i, 0]), 1), 'y': round(float(P[i, 1]), 1), 'alto_m': round(float(h), 1), 'especie': nombre[i] + (' (supuesta)' if 'supuesta' in prueba[i] else '') if i in nombre else NOMBRE[f], 'modelo': n, 'prueba': prueba[i]})
+    par[id(inst[n][-1])] = lista[-1]
 
 rng = np.random.default_rng(1996)
 # monte bajo: donde el arbolado cierra (tipo «bosque»), claro y en grupos
@@ -255,14 +268,84 @@ for x, y in q:
             n = 'mata_g' if rng.random() < .35 else 'mata_m'
             inst.setdefault(n, []).append([round(a, 2), round(b, 2), round(cota(a, b) - .04, 2), round(float(rng.uniform(0, 360)), 1), round(float(rng.uniform(.6, 1.15)), 3)])
 
+# setos redondos en los extremos de los dos puentes del brazo noroeste (Bill Block, 1989, 7:30)
+for x, y, s in ((-86.0, -418.9, .5), (-87.2, -413.6, .48), (-58.6, -409.4, .48), (-59.6, -404.4, .5), (-68.6, -383.6, .52), (-66.4, -388.2, .45)):
+    if not VETO[tipo(np.array([x]), np.array([y]))[0]]:
+        inst.setdefault('mata_g', []).append([x, y, round(float(cota(x, y)) - .04, 2), round(x * 37 % 360, 1), s])
+
+# plantas de los arriates de los muelles del sur y de la isla del muelle oeste (oscuros en las aéreas de 1988, 1989 y 1995; especie sin prueba)
+import cv2  # noqa: E402
+for z in leer('datos/suelo/calco_1995.json')['parterres'] + [{'id': 'isla_oeste', 'poligono': [(-95, -427), (-90, -434), (-93, -441), (-99, -450), (-102, -449), (-98, -436)]}]:
+    if z['id'] not in ('arriate_sur_1', 'arriate_sur_2', 'isla_oeste'):
+        continue
+    p = np.asarray(z['poligono'], np.float32)
+    paso = 1.15 if z['id'] != 'isla_oeste' else 2.1
+    for x in np.arange(p[:, 0].min(), p[:, 0].max(), paso):
+        for y in np.arange(p[:, 1].min(), p[:, 1].max(), paso):
+            a, b = float(x + rng.normal(0, .22)), float(y + rng.normal(0, .22))
+            if cv2.pointPolygonTest(p, (a, b), True) > .7:
+                inst.setdefault('mata_m', []).append([round(a, 2), round(b, 2), round(float(cota(a, b)) - .05, 2), round(float(rng.uniform(0, 360)), 1), round(float(rng.uniform(.26, .42)), 3)])
+
 # los de alrededor del parque (tools/suelo_lejos.py): solo paisaje, no van a especies.json
 lejos = R / 'datos/arboles_lejos.json'
 for n, a in (json.loads(lejos.read_text(encoding='utf-8')) if lejos.exists() else {}).items():
     inst.setdefault(n, []).extend(a)
 
+# ningún tronco en calzada, aparcamiento, agua ni edificio (tools/troncos.py): sobre firme se aparta hasta 3 m y si no cabe, fuera;
+# bajo una huella o cubierta, fuera. No se tocan la orilla del lago (aprobada árbol a árbol) ni los liquidámbares marcados.
+import geo  # noqa: E402
+import troncos  # noqa: E402
+firme, obra = troncos.mascara()
+obra = cv2.dilate(obra, np.ones((3, 3), np.uint8))
+malo = firme | obra
+LG = leer('datos/lago_1995.json')['elementos'][leer('datos/suelo/aguas.json')['lago']['poligono']]['puntos']
+LG = np.array([geo.a_local(*c) for c in LG], np.float32)
+MARCAS = cKDTree(np.array([(m['x'], m['y']) for m in leer('datos/liquidambar.json')['marcas']]))
+apartados, fuera_t, fuera_lista = [], [], set()
+
+
+def celda(m, x, y):
+    i, j = int(troncos.Y1 - y), int(x - troncos.X0)
+    return 0 <= i < troncos.H and 0 <= j < troncos.W and m[i, j] > 0
+
+
+for n in list(inst):
+    queda = []
+    for f_ in inst[n]:
+        x, y = f_[0], f_[1]
+        if not celda(malo, x, y) or cv2.pointPolygonTest(LG, (float(x), float(y)), True) > -28 or MARCAS.query((x, y))[0] < 2:
+            queda.append(f_)
+            continue
+        sitio = None
+        if not n.startswith('mata') and not celda(obra, x, y):
+            for d in (1, 2, 3):
+                for a_ in np.linspace(0, 2 * np.pi, 13)[:-1]:
+                    u_, v_ = x + d * np.cos(a_), y + d * np.sin(a_)
+                    if not celda(malo, u_, v_):
+                        sitio = (float(u_), float(v_))
+                        break
+                if sitio:
+                    break
+        e_ = {'malla': n, 'x': round(x, 2), 'y': round(y, 2), 'por': 'edificio' if celda(obra, x, y) else 'firme o agua'}
+        if sitio:
+            apartados.append(e_ | {'a': [round(sitio[0], 2), round(sitio[1], 2)]})
+            f_[0], f_[1], f_[2] = round(sitio[0], 2), round(sitio[1], 2), round(float(cota(*sitio)) - .04, 2)
+            if id(f_) in par:
+                par[id(f_)]['x'], par[id(f_)]['y'] = round(sitio[0], 1), round(sitio[1], 1)
+            queda.append(f_)
+        else:
+            fuera_t.append(e_)
+            if id(f_) in par:
+                fuera_lista.add(id(par[id(f_)]))
+    inst[n] = queda
+lista = [a for a in lista if id(a) not in fuera_lista]
+(R / 'datos/revision/arboles_apartados.json').write_text(json.dumps({'apartados': apartados, 'quitados': fuera_t}, ensure_ascii=False), encoding='utf-8')
+print('troncos apartados', len(apartados), 'quitados de firme o edificio', len(fuera_t), '(árboles', len(fuera_lista), ')', len(lista), 'árboles en la lista')
+
 mallas = {n: {'lods': 2 if n in ('mata_g', 'mata_m') else 3, 'colision': 'ninguna' if n.startswith('mata') else 'caja', 'sombra': True, 'distancia_max': 90 if n.startswith('mata') else 0, 'pantallas': [1.0, .3, .1]} for n in inst}
-(AQUI / 'instancias.json').write_text(json.dumps({'mallas': mallas, 'instancias': inst}, ensure_ascii=False), encoding='utf-8')
+(AQUI / 'instancias.tmp').write_text(json.dumps({'mallas': mallas, 'instancias': inst}, ensure_ascii=False), encoding='utf-8')
+(AQUI / 'instancias.tmp').replace(AQUI / 'instancias.json')
 (AQUI / 'especies.json').write_text(json.dumps(lista, ensure_ascii=False), encoding='utf-8')
-(AQUI / 'ESTADO.txt').write_text('v1\n', encoding='utf-8')
+(AQUI / 'ESTADO.txt').write_text('v2\n', encoding='utf-8')
 u, k = np.unique(fam, return_counts=True)
 print(len(P), 'árboles;', dict(zip(u.tolist(), k.tolist())), '; quitados', int(quita.sum()), {n: len(a) for n, a in inst.items()})

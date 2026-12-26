@@ -65,7 +65,7 @@ try {
 	const mandos = await crearMandos(motor, {lienzo, zona, nombre: 'hermann-park-1981', sinHud: q.get('hud') === '0'});
 	const sirio = zona.sirio ? await (await import('/src/mandos/sirio.js')).ponerSirio(motor, mandos, zona) : null;
 	if (zona.anillos) (await import('/src/mandos/anillos.js')).ponerAnillos(motor, mandos, zona.anillos);
-	if (zona.hoy) (await import('/src/mandos/lago_hoy.js')).ponerHoy(motor, mandos, zona.hoy);
+	if (zona.fechas) (await import('/src/mandos/fecha.js')).ponerFechas(motor, mandos, zona.fechas);
 	window.juego = {motor, mandos, sirio, ver: n => mandos.ver(n), ir: (...a) => mandos.ir(...a)};
 	const vista = q.get('vista');
 	if (vista && !mandos.ver(isNaN(vista) ? vista : +vista)) throw new Error('No hay ninguna vista «' + vista + '» en zona.json');

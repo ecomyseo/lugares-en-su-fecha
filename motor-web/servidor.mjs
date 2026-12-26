@@ -1,11 +1,14 @@
 // node servidor.mjs <carpeta web> [puerto]. Sirve la web del juego y, además, /src y /vendor de motor-web. Solo 127.0.0.1.
 import {createServer} from 'node:http';
-import {createReadStream, statSync} from 'node:fs';
-import {dirname, extname, join, resolve, sep} from 'node:path';
+import {createReadStream, existsSync, statSync} from 'node:fs';
+import {basename, dirname, extname, join, resolve, sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const motor = dirname(fileURLToPath(import.meta.url));
 const web = resolve(process.argv[2] || '.'), puerto = +process.argv[3] || 8765;
+// tecla O: /hoy/ es el mismo lugar hoy. Si no está dentro de la web, se busca en el proyecto de al lado (hermann-park-1994 -> hermann-park-hoy)
+const vecino = join(dirname(web), '..', basename(dirname(web)).replace(/-\d{4}$/, '-hoy'), 'web');
+const hoy = !existsSync(join(web, 'hoy')) && existsSync(vecino) && vecino !== web ? vecino : null;
 const TIPOS = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8',
 	'.json': 'application/json; charset=utf-8', '.css': 'text/css; charset=utf-8', '.wasm': 'application/wasm', '.glb': 'model/gltf-binary',
 	'.ktx2': 'image/ktx2', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon',
@@ -15,8 +18,9 @@ createServer((q, r) => {
 	let ruta;
 	try { ruta = decodeURIComponent(new URL(q.url, 'http://x').pathname); } catch { r.writeHead(400).end(); return; }
 	if (ruta === '/favicon.ico') { r.writeHead(204).end(); return; }
-	const base = /^\/(src|vendor)\//.test(ruta) ? motor : web;
-	let f = join(base, ruta), s;
+	const aHoy = hoy && ruta.startsWith('/hoy/');
+	const base = /^\/(src|vendor)\//.test(ruta) ? motor : aHoy ? hoy : web;
+	let f = join(base, aHoy ? ruta.slice(4) : ruta), s;
 	if (f !== base && !f.startsWith(base + sep)) { r.writeHead(403).end(); return; }
 	try {
 		s = statSync(f);
@@ -27,7 +31,7 @@ createServer((q, r) => {
 		return;
 	}
 	// En los datos la caché es larga menos en los .json: el motor les añade ?v=<fecha del json> y así un horneado nuevo se ve al recargar.
-	const dato = /^\/datos[^/]*\//.test(ruta) && !f.endsWith('.json');
+	const dato = /^\/(hoy\/)?datos[^/]*\//.test(ruta) && !f.endsWith('.json');
 	const h = {'Content-Type': TIPOS[extname(f).toLowerCase()] || 'application/octet-stream', 'Accept-Ranges': 'bytes',
 		'Cache-Control': dato ? 'public, max-age=31536000, immutable' : 'no-cache', 'Last-Modified': s.mtime.toUTCString()};
 	if (!dato && q.headers['if-modified-since'] === h['Last-Modified']) { r.writeHead(304, h).end(); return; }
