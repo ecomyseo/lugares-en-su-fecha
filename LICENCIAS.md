@@ -5,8 +5,8 @@ Este proyecto no tiene ánimo de lucro. Algunos de los modelos de abajo no admit
 
 ## Code and own models / Código y modelos propios
 
-No open licence has been chosen yet: all rights stay with the author of this repository until one is added here.
-El autor conserva los derechos sobre el código y los modelos propios. Todavía no se ha elegido una licencia abierta para esas obras.
+The author gives the community permission to use, modify and share everything that is their own work, including the code and their own models. Third-party material (models, photographs, textures, maps, data) keeps its own licence.
+El autor da permiso a la comunidad para usar, modificar y compartir todo lo que es obra suya, incluidos el código y los modelos propios. El material de terceros (modelos, fotos, texturas, mapas, datos) mantiene su licencia.
 
 ## Works by others / Obras de otras personas
 

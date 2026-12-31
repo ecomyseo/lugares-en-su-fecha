@@ -14,7 +14,7 @@ Can the photographs listed in [`fotos/indice.csv`](fotos/indice.csv) be used in 
 | "No known restrictions", GFDL | ⚠️ See the conditions below |
 | Rights reserved, "private reference only", unknown licence | ❌ No, not without the author's permission |
 
-**This covers only third-party photographs, according to their licences.** It grants no permission over this repository's code or the author's own models and scenes: they have no open licence yet, so ask the author first. Third-party models, sounds and textures have their own credits in [LICENCIAS.md](LICENCIAS.md).
+**This covers only third-party photographs, according to their licences.** The author gives the community permission to use, modify and share everything that is their own work, including the code and their own models. Third-party material (models, photographs, textures, maps, data) keeps its own licence. Credits for third-party material are in [LICENCIAS.md](LICENCIAS.md).
 
 **If in doubt, the licence at the original source prevails.** This list is generated automatically from the index; the sources have not been re-checked one by one and this is not legal advice. Take the author and source link for each credit from the index.
 
@@ -38,7 +38,7 @@ Can the photographs listed in [`fotos/indice.csv`](fotos/indice.csv) be used in 
 | «Sin restricciones conocidas», GFDL | ⚠️ Ver las condiciones de abajo |
 | Con derechos, «solo consulta privada» o licencia desconocida | ❌ No, sin permiso de su autor |
 
-**Esto trata solo de fotografías de terceros, según su licencia.** No concede permiso sobre el código ni sobre los modelos y escenarios propios del autor de este repositorio: aún no tienen licencia abierta, así que hay que preguntarle. Los modelos, sonidos y texturas de terceros tienen sus créditos en [LICENCIAS.md](LICENCIAS.md).
+**Esto trata solo de fotografías de terceros, según su licencia.** El autor da permiso a la comunidad para usar, modificar y compartir todo lo que es obra suya, incluidos el código y los modelos propios. El material de terceros (modelos, fotos, texturas, mapas, datos) mantiene su licencia. Los créditos del material de terceros están en [LICENCIAS.md](LICENCIAS.md).
 
 **Ante cualquier duda manda la licencia de la fuente original.** La lista se genera automáticamente a partir del índice; las fuentes no se han vuelto a comprobar una por una y esto no es asesoramiento jurídico. El autor y el enlace de cada crédito están en el índice.
 
