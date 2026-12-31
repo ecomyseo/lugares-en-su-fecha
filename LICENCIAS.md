@@ -53,3 +53,5 @@ Las vistas de la tecla **V** están recortadas, ajustadas a las coordenadas del 
 
 If something of yours is here and should not be, or is credited wrongly, open an issue and it will be corrected or removed.
 Si aquí hay algo tuyo que no debería estar o que está mal citado, abre una incidencia y se corrige o se quita.
+
+¿Se pueden usar las fotos en un juego en Godot? / Can the photos be used in a Godot game? [FOTOS_Y_GODOT.md](FOTOS_Y_GODOT.md)

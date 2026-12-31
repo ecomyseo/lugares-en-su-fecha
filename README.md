@@ -36,3 +36,5 @@ For Boston, open [http://127.0.0.1:8129/](http://127.0.0.1:8129/). If a port is 
 The [engine](motor-web) serves each scene directly from its web folder. Rebuilding the source assets can require Blender, Python, external datasets and local development paths. The original Lafayette Unreal project is documented separately.
 
 [Archive references](fotos) include descriptions, authors, dates, usage terms and source links where available. [Game screenshots](capturas) are separate from archive photographs. Google Earth and Street View references open in their own viewers. This is a non-commercial project. Check the [credits](LICENCIAS.md) before reusing assets.
+
+Can the photographs be used in a Godot game? See [FOTOS_Y_GODOT.md](FOTOS_Y_GODOT.md).
